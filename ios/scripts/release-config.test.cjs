@@ -6,6 +6,23 @@ const { spawnSync } = require('node:child_process');
 const root = path.resolve(__dirname, '../..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 
+test('fresh launch requests ATT independently of completed games and Google ad availability', () => {
+  const manager = read('ios/Sources/QuizzUp/AdsManager.swift');
+  const start = manager.split('func start() {')[1].split('private func refreshPrivacyRequirement')[0];
+  assert.ok(start.indexOf('requestTrackingAuthorizationIfNeeded()') >= 0,
+    'ATT must be requested from startup, before a completed game');
+  assert.ok(start.indexOf('requestTrackingAuthorizationIfNeeded()') < start.indexOf('requestConsentInfoUpdate'),
+    'Do not contact advertising consent services before resolving ATT');
+  const tracking = manager.split('func requestTrackingAuthorizationIfNeeded() {')[1].split('/// No inventory')[0];
+  assert.doesNotMatch(tracking, /trackingPending|consentUpdated|ConsentInformation/, 'ATT cannot depend on match completion, UMP success or ad inventory');
+  assert.match(tracking, /applicationState == \.active/);
+  assert.match(tracking, /deferTrackingAuthorization/);
+  assert.match(tracking, /self\?\.start\(\)|self\.start\(\)/, 'Resume normal startup after ATT resolves');
+  assert.doesNotMatch(manager, /trackingPending/);
+  assert.doesNotMatch(tracking, /for _ in 0\.\.<30/, 'A long sign-in/settings sheet cannot permanently exhaust ATT presentation eligibility');
+  assert.match(tracking, /while !Task\.isCancelled/);
+});
+
 test('archive API validator accepts optional empty vendor arrays but requires root declarations and entry reasons', () => {
   const workflow = read('.github/workflows/ios.yml');
   const source = workflow.match(/          def validate_accessed_apis[\s\S]*?(?=          app =)/)?.[0];

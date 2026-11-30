@@ -13,7 +13,7 @@ final class AdsManager: NSObject, ObservableObject {
     @Published private(set) var privacyNotice: String?
     var presentationAllowed: () -> Bool = { false }
     var isPremium = false {
-        didSet { if isPremium { invalidateAd() } else { startAdsIfAllowed() } }
+        didSet { if isPremium { invalidateAd() } else { start(); startAdsIfAllowed() } }
     }
     private let policy = NativeAdsPolicy()
     private let launch = NativeAdContinuation()
@@ -26,7 +26,7 @@ final class AdsManager: NSObject, ObservableObject {
     private var consentGeneration = UUID()
     private var consentTimeout: Task<Void, Never>?
     private var deferredConsent: Task<Void, Never>?
-    private var trackingPending = false
+    private var deferredTracking: Task<Void, Never>?
     private var trackingBusy = false
     private var lastTrackingStatus = ATTrackingManager.trackingAuthorizationStatus
     private var sdkStarted = false
@@ -69,7 +69,12 @@ final class AdsManager: NSObject, ObservableObject {
 
     /// Once per app launch; errors can be retried without resetting stored choices.
     func start() {
-        guard !isCapture, !consentAttempted, !consentBusy, !trackingBusy,
+        guard !isCapture, !isPremium else { return }
+        // ATT belongs to first launch, independently of games, UMP or ad inventory.
+        // Resolve the system choice before contacting the advertising services.
+        requestTrackingAuthorizationIfNeeded()
+        guard ATTrackingManager.trackingAuthorizationStatus != .notDetermined else { return }
+        guard !consentAttempted, !consentBusy, !trackingBusy,
               !launch.isPending, Date() >= retryAfter,
               UIApplication.shared.applicationState == .active,
               UIApplication.shared.topMostViewController != nil else { return }
@@ -227,24 +232,40 @@ final class AdsManager: NSObject, ObservableObject {
     }
     func noteMatchFinished(id: String) {
         policy.noteCompletedMatch(id: id)
-        trackingPending = true
     }
     func requestTrackingAuthorizationIfNeeded() {
-        guard !isCapture, trackingPending, presentationAllowed(), !isPremium, consentUpdated,
-              !consentBusy, !consentFormPending, !trackingBusy, !launch.isPending,
-              ConsentInformation.shared.canRequestAds,
-              UIApplication.shared.applicationState == .active,
-              UIApplication.shared.activeRootViewController?.presentedViewController == nil else { return }
-        guard ATTrackingManager.trackingAuthorizationStatus == .notDetermined else {
-            trackingPending = false
-            startAdsIfAllowed()
-            return
-        }
-        trackingPending = false
-        trackingBusy = true
-        invalidateAd()
-        ATTrackingManager.requestTrackingAuthorization { [weak self] _ in
-            Task { @MainActor in self?.trackingBusy = false; self?.startAdsIfAllowed() }
+        guard !isCapture, !isPremium, !trackingBusy,
+              ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { return }
+        deferTrackingAuthorization()
+    }
+    private func deferTrackingAuthorization() {
+        guard deferredTracking == nil else { return }
+        deferredTracking = Task { @MainActor [weak self] in
+            defer { self?.deferredTracking = nil }
+            // Allow the first frame and any sign-in/sheet transition to finish.
+            // UIKit can otherwise ignore ATT without displaying its system UI.
+            while !Task.isCancelled {
+                do { try await Task.sleep(nanoseconds: 1_000_000_000) } catch { return }
+                guard let self, !self.isCapture, !self.isPremium,
+                      UIApplication.shared.applicationState == .active,
+                      ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { return }
+                guard !self.consentBusy, !self.consentFormPending, !self.launch.isPending,
+                      self.presentationAllowed(),
+                      UIApplication.shared.applicationState == .active,
+                      UIApplication.shared.activeRootViewController?.presentedViewController == nil,
+                      UIApplication.shared.topMostViewController?.viewIfLoaded?.window != nil else { continue }
+                self.trackingBusy = true
+                self.invalidateAd()
+                let status = await ATTrackingManager.requestTrackingAuthorization()
+                self.trackingBusy = false
+                // Do not repeatedly prompt after a system dismissal. A later
+                // foreground/stage event can retry an undetermined choice.
+                if status != .notDetermined {
+                    self.lastTrackingStatus = status
+                    self.start()
+                }
+                return
+            }
         }
     }
 
