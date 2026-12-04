@@ -84,7 +84,7 @@ test('advertising update pins verified SDKs and keeps test creatives out of prod
   assert.match(project, /QuizzUpInterstitialUnitID: "ca-app-pub-8063787213241660\/1263426767"/);
   assert.doesNotMatch(project, /3940256099942544|QuizzUpAdsTestMode:\s*true/);
   assert.match(project, /NSUserTrackingUsageDescription:/);
-  assert.match(project, /MARKETING_VERSION: "1\.1"/);
+  assert.match(project, /MARKETING_VERSION: "1\.1\.1"/);
   const manager = read('ios/Sources/QuizzUp/AdsManager.swift');
   assert.match(manager, /NativeAdEnvironment\.usesTestAds/);
   assert.match(manager, /#if STORE_CAPTURE/);
