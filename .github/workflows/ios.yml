@@ -218,7 +218,7 @@ jobs:
                   assert isinstance(reasons, list) and reasons and all(isinstance(r, str) and r for r in reasons), privacy_path
           app = pathlib.Path(os.environ['APP_PATH'])
           info = plistlib.loads((app / 'Info.plist').read_bytes())
-          assert info['CFBundleShortVersionString'] == '1.1'
+          assert info['CFBundleShortVersionString'] == '1.1.1'
           assert info['GADApplicationIdentifier'] == 'ca-app-pub-8063787213241660~8267818819'
           assert info['QuizzUpInterstitialUnitID'] == 'ca-app-pub-8063787213241660/1263426767'
           assert info['NSUserTrackingUsageDescription'].strip()
