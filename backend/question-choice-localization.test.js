@@ -12,6 +12,11 @@ const cases = [
       'Les aurores méridionales': 'Southern lights', 'Les aurores du sud': 'Southern lights',
       'Les aurores boréales': 'Northern lights', 'Les nuages noctulescents': 'Noctilucent clouds', 'Les arcs-en-ciel lunaires': 'Moonbows',
     } },
+  { bank: require('./data/mathematiques_logique.json'), text: "Comment appelle-t-on la méthode d'Ératosthène pour trouver les nombres premiers ?",
+    correct: "Le crible d'Ératosthène", english: {
+      "Le crible d'Ératosthène": 'The sieve of Eratosthenes', "Le tamis d'Ératosthène": 'The sieve of Eratosthenes',
+      "L'algorithme d'Euclide": 'The Euclidean algorithm', 'Le triangle de Pascal': "Pascal's triangle", 'La suite de Fibonacci': 'The Fibonacci sequence',
+    } },
 ];
 
 for (const row of cases) test('canonical options describe four distinct answers in both languages: ' + row.text, () => {

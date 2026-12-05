@@ -1,5 +1,6 @@
 {
   "strings": {
+    "Gríma Langue-de-Serpent": "Gríma Wormtongue",
     "Plan Dalí": "Dalí Plan", "Cinquième Rashō": "Fifth Rashō", "Deuxième Rashō": "Second Rashō",
     "Premier Rashō": "First Rashō", "Quatrième Rashō": "Fourth Rashō", "Troisième Rashō": "Third Rashō",
     "La Niña": "La Niña", "Le Hōōden": "The Hōōden", "Le Kaikō": "The Kaikō", "Le Kantō": "Kantō",
@@ -379,6 +380,10 @@
     }
   },
   "questions": {
+    "c89ec8bff428c258320bc087dcfff5da5ac9c6ba751471c1ac3ce1288960dc9d": {
+      "text": "What is Eratosthenes' method for finding prime numbers called?",
+      "answers": { "Le crible d'Ératosthène": "The sieve of Eratosthenes", "L'algorithme d'Euclide": "The Euclidean algorithm", "Le triangle de Pascal": "Pascal's triangle", "La suite de Fibonacci": "The Fibonacci sequence" }
+    },
     "0d87dc78e6f4e25b76e0a40daad66f78bdf5c672e862556651769d97655c1700": {
       "text": "Which animal is the symbol of Slytherin house?"
     },
