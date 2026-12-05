@@ -64,16 +64,23 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
   } };
 }
 
-function loadReviewedTranslationOverrides() {
+function loadReviewedTranslationOverrides(corpus) {
   const science = require('../data/localization/en-science-reviewed.json');
   const reviewed = require('../data/localization/en-reviewed-overrides.json');
-  const questions = structuredClone(science.questions);
+  const portraits = require('./portrait-quiz-translations.cjs');
+  if (!corpus) {
+    const { CATEGORIES, isReleaseExcludedTopic } = require('../questions');
+    const { fingerprintQuestion } = require('../question-localization');
+    corpus = { topics: Object.entries(CATEGORIES).filter(([key]) => !isReleaseExcludedTopic(key))
+      .map(([key, category]) => ({ key, questions: category.questions.map(source => ({ source, fingerprint: fingerprintQuestion(source) })) })) };
+  }
+  const questions = { ...portraits.reviewedPortraitQuestions(corpus), ...structuredClone(science.questions) };
   for (const [key, correction] of Object.entries(reviewed.questions)) {
     questions[key] = { ...questions[key], ...correction,
       answers: { ...questions[key]?.answers, ...correction.answers } };
   }
   return { strings: { ...require('../data/localization/en-reviewed-identities.json'), ...reviewed.strings },
-    topics: { ...science.topics, ...reviewed.topics }, questions, reviewSources: reviewed.reviewSources };
+    topics: { ...science.topics, ...reviewed.topics }, questions, reviewSources: [...reviewed.reviewSources, ...portraits.reviewSources] };
 }
 
 module.exports = { compileQuizTranslations, loadReviewedTranslationOverrides };
@@ -92,7 +99,7 @@ if (require.main === module) {
   const result = compileQuizTranslations(corpus, { sourceDigest: meta.sourceDigest, rows }, {
     englishLabels: require('../data/localization/en-topic-labels.json'),
     identities: require('../data/localization/en-reviewed-identities.json'),
-    overrides: overridesPath ? read(overridesPath) : loadReviewedTranslationOverrides(),
+    overrides: overridesPath ? read(overridesPath) : loadReviewedTranslationOverrides(corpus),
   });
   fs.mkdirSync(path.dirname(path.resolve(outputPath)), { recursive: true });
   fs.writeFileSync(outputPath, JSON.stringify(result.dictionary) + '\n');
