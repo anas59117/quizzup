@@ -38,10 +38,18 @@ final class NativeQuizLanguageTests: XCTestCase {
         XCTAssertEqual(NativeQuizCatalogRequest(language: "es").url(host: "example.test")?.query, "lang=fr")
     }
 
-    func testEnglishBackendLabelWinsWhenTheBundledTranslationIsMissing() {
+    func testEnglishBackendLabelOverridesMissingOrMisleadingBundledTranslations() {
         XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: nil, backend: "Science", language: "en"), "Science")
         XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "", backend: "Science", language: "en"), "Science")
-        XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "Sciences", backend: "Science", language: "en"), "Sciences")
+        XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Jeux vidéo", english: "Jeux vidéo", backend: "Video Games", language: "en"), "Video Games")
+        XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Géographie", english: "Géographie", backend: "Geography", language: "en"), "Geography")
+        XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Séries Cultes", english: "Séries Cultes", backend: "Classic TV Series", language: "en"), "Classic TV Series")
         XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "Sciences", backend: "Science", language: "fr"), "Les sciences")
+    }
+
+    func testBundledEnglishTitleIsOnlyUsedWhenTheBackendLabelIsBlank() {
+        XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "Science", backend: "", language: "en"), "Science")
+        XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "Science", backend: " \n", language: "en"), "Science")
+        XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "", backend: "", language: "en"), "")
     }
 }

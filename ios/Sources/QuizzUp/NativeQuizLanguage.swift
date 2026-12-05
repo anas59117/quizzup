@@ -18,6 +18,9 @@ enum NativeQuizLanguage {
 
     static func topicTitle(french: String, english: String?, backend: String, language: String) -> String {
         guard normalized(language) == "en" else { return french }
+        // A nonempty bundled englishLabel may still be French. Successful EN
+        // catalog responses are authoritative about the available quiz's title.
+        if !backend.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { return backend }
         if let english, !english.isEmpty { return english }
         return backend
     }
