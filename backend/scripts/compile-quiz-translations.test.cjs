@@ -74,3 +74,22 @@ test('flags numerical or formula corruption for semantic review', () => {
   assert.ok(result.report.warnings.some(row => row.code === 'FORMULA_CHANGED'));
   assert.equal(result.report.status, 'draft-requires-semantic-review');
 });
+
+test('reviewed name repairs preserve the answer mapping while the full dictionary stays a draft', () => {
+  const questions = [
+    { text: 'Où joue Paquetá ?', answers: ['Club A', 'Club B', 'Club C', 'Club D'], correct: 1 },
+    { text: 'Quel nom ?', answers: ['Paquetá', 'A', 'B', 'C'], correct: 0 },
+  ];
+  const corpus = buildTranslationCorpus({ sports: { label: 'Sport', questions } }, { fingerprintQuestion });
+  const strings = { 'Où joue Paquetá ?': 'Where does Package ⁇ play?', 'Quel nom ?': 'Which name?', Paquetá: 'Package ⁇' };
+  for (const q of questions) for (const answer of q.answers) if (!strings[answer]) strings[answer] = answer;
+  const rows = Object.entries(strings).map(([source, en]) => ({ source, en }));
+  const result = compileQuizTranslations(corpus, { sourceDigest: corpus.sourceDigest, rows }, {
+    englishLabels: { sports: 'Sport' }, identities: { Paquetá: 'Paquetá' },
+  });
+  assert.equal(result.report.structurallyComplete, true);
+  assert.equal(result.dictionary.strings['Où joue Paquetá ?'], 'Where does Paquetá play?');
+  assert.equal(result.dictionary.strings.Paquetá, 'Paquetá');
+  assert.ok(result.report.nameRepairs.length >= 1);
+  assert.equal(result.dictionary.reviewStatus, 'draft-requires-semantic-review');
+});

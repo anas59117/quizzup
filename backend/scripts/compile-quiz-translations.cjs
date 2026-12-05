@@ -1,4 +1,5 @@
 const { createQuestionLocalizer } = require('../question-localization');
+const { repairDraftNameTokens } = require('./repair-quiz-name-tokens.cjs');
 
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const numbers = value => (value.match(/\d+(?:[.,]\d+)?/gu) || []).map(x => x.replace(',', '.')).sort().join('|');
@@ -6,7 +7,7 @@ const formula = value => /[=²³⁰¹⁴⁵⁶⁷⁸⁹√∑∫π≠≤≥]/u.t
 
 // Compilation proves source coverage and answer mapping, never semantic quality.
 // The output remains a draft until a separate editorial review is completed.
-function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overrides = {} } = {}) {
+function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overrides = {}, identities = {} } = {}) {
   if (!corpus?.sourceDigest || corpus.sourceDigest !== checkpoint?.sourceDigest) throw new Error('Source digest mismatch');
   if (!Array.isArray(checkpoint.rows)) throw new TypeError('Translation rows required');
   const known = new Set(corpus.strings.map(row => row.source));
@@ -17,6 +18,7 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
     strings[row.source] = row.en.trim();
   }
   Object.assign(strings, overrides.strings || {});
+  const repaired = repairDraftNameTokens(strings, identities, checkpoint.rows);
   const topics = Object.fromEntries(corpus.topics.map(topic => [topic.key, {
     ...(overrides.topics?.[topic.key] || {}),
     label: englishLabels[topic.key] || overrides.topics?.[topic.key]?.label,
@@ -24,7 +26,7 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
   // Missing labels are recorded as failures; undefined is not a valid override.
   for (const topic of Object.values(topics)) if (topic.label === undefined) delete topic.label;
   const dictionary = { version: 1, language: 'en', sourceDigest: corpus.sourceDigest,
-    reviewStatus: 'draft-requires-semantic-review', strings, topics, questions: overrides.questions || {} };
+    reviewStatus: 'draft-requires-semantic-review', strings: repaired.strings, topics, questions: overrides.questions || {} };
   const localizer = createQuestionLocalizer(dictionary);
   const failures = [], warnings = [], readyTopics = [];
   let translatedQuestions = 0;
@@ -58,7 +60,7 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
     status: 'draft-requires-semantic-review', sourceDigest: corpus.sourceDigest,
     structurallyComplete: failures.length === 0, topics: corpus.topics.length,
     questions: corpus.stats.questions, translatedQuestions, translatedStrings: Object.keys(strings).length,
-    readyTopics, failures, warnings,
+    readyTopics, failures, warnings, nameRepairs: repaired.repairs,
   } };
 }
 
@@ -89,6 +91,7 @@ if (require.main === module) {
   const meta = read(checkpointPath + '.meta.json');
   const result = compileQuizTranslations(corpus, { sourceDigest: meta.sourceDigest, rows }, {
     englishLabels: require('../data/localization/en-topic-labels.json'),
+    identities: require('../data/localization/en-reviewed-identities.json'),
     overrides: overridesPath ? read(overridesPath) : loadReviewedTranslationOverrides(),
   });
   fs.mkdirSync(path.dirname(path.resolve(outputPath)), { recursive: true });
