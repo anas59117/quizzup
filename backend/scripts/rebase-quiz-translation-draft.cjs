@@ -1,6 +1,10 @@
+const { validateTranslationCorpus } = require('./quiz-translation-corpus.cjs');
+
 function rebaseTranslationDraft(previous, next, checkpoint) {
   if (!previous?.sourceDigest || previous.sourceDigest !== checkpoint?.sourceDigest) throw Error('Source digest mismatch');
   if (previous.sourceLanguage !== next?.sourceLanguage || previous.targetLanguage !== next?.targetLanguage) throw Error('Language mismatch');
+  validateTranslationCorpus(previous);
+  validateTranslationCorpus(next);
   const oldStrings = new Set(previous.strings.map(row => row.source));
   const newStrings = new Set(next.strings.map(row => row.source));
   const seen = new Map(), rows = [];

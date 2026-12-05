@@ -29,3 +29,20 @@ test('stale manifests, unknown rows and conflicting translations cannot be rebou
     rows: [{ source: 'A', en: 'A' }, { source: 'A', en: 'Other' }] }), /Conflicting translation/);
   assert.throws(() => rebaseTranslationDraft(previous, { ...next, targetLanguage: 'de' }, { sourceDigest: previous.sourceDigest, rows: [] }), /Language mismatch/);
 });
+
+test('rebase verifies actual old and new corpus content before binding a checkpoint digest', () => {
+  for (const position of ['previous', 'next']) {
+    for (const mutate of [
+      c => { c.topics[0].questions[0].source.correct = 1; },
+      c => { c.topics[0].questions[0].source.image = '/changed.jpg'; },
+      c => { c.topics[0].questions[0].fingerprint = 'a'.repeat(64); },
+      c => { c.strings[0].source = 'Injected'; },
+      c => { c.stats.questions++; },
+    ]) {
+      const oldCorpus = structuredClone(previous), newCorpus = structuredClone(next);
+      mutate(position === 'previous' ? oldCorpus : newCorpus);
+      assert.throws(() => rebaseTranslationDraft(oldCorpus, newCorpus,
+        { sourceDigest: previous.sourceDigest, rows: [] }), /Invalid translation corpus/);
+    }
+  }
+});

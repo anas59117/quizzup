@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
-const { buildTranslationCorpus } = require('./quiz-translation-corpus.cjs');
+const { buildTranslationCorpus, validateTranslationCorpus } = require('./quiz-translation-corpus.cjs');
 
 const fingerprintQuestion = q => crypto.createHash('sha256').update(JSON.stringify([
   q.text, q.image || '', [...q.answers].sort(), q.answers[q.correct],
@@ -48,4 +48,56 @@ test('rejects invalid source questions rather than exporting corrupted answer ma
   for (const patch of [{ correct: 4 }, { answers: ['a', 'a', 'c', 'd'] }, { text: '' }]) {
     assert.throws(() => buildTranslationCorpus({ bio: { label: 'Biologie', questions: [{ ...question(), ...patch }] } }, options), /Invalid source question/);
   }
+});
+
+const fixture = () => buildTranslationCorpus({ bio: { label: 'Biologie', questions: [question()] },
+  other: { label: 'Autre', questions: [question()] } }, options);
+
+test('validates a serialized corpus without mutation and returns the verified input', () => {
+  const corpus = JSON.parse(JSON.stringify(fixture()));
+  const before = structuredClone(corpus);
+  assert.equal(validateTranslationCorpus(corpus), corpus);
+  assert.deepEqual(corpus, before);
+});
+
+test('actual source changes invalidate a previously recorded digest including non-display metadata', () => {
+  for (const patch of [{ text: 'Autre question ?' }, { correct: 1 },
+    { answers: ['Noyau', 'Peau', 'Sang', 'Foie'] }, { image: '/other.jpg' },
+    { credit: { author: 'Changed', licence: 'CC BY' } }, { angle: 'changed' },
+    { fact: 'changed' }, { difficulty: 3 }]) {
+    const corpus = fixture();
+    Object.assign(corpus.topics[0].questions[0].source, patch);
+    assert.throws(() => validateTranslationCorpus(corpus), /Invalid translation corpus/);
+  }
+});
+
+test('checks stored fingerprints, indices, topic identity and inventory against real source content', () => {
+  const mutations = [
+    c => { c.topics[0].questions[0].fingerprint = 'a'.repeat(64); },
+    c => { c.topics[0].questions[0].index = 8; },
+    c => { c.topics[0].key = 'renamed'; },
+    c => { c.topics[0].label = 'Changed'; },
+    c => { c.topics[1].key = c.topics[0].key; },
+    c => { c.topics.reverse(); },
+    c => { c.strings.pop(); },
+    c => { c.strings.push({ source: 'Injected', occurrences: 1, roles: ['answer'], topics: ['bio'] }); },
+    c => { c.strings[0].source = 'Changed'; },
+    c => { c.strings[0].occurrences++; },
+    c => { c.strings[0].roles = ['wrong']; },
+    c => { c.strings[0].topics = ['wrong']; },
+    c => { c.stats.topics++; }, c => { c.stats.questions++; }, c => { c.stats.strings++; },
+    c => { c.sourceDigest = 'a'.repeat(64); },
+  ];
+  for (const mutate of mutations) {
+    const corpus = fixture(); mutate(corpus);
+    assert.throws(() => validateTranslationCorpus(corpus), /Invalid translation corpus/);
+  }
+});
+
+test('rejects malformed or wrong-language corpus envelopes', () => {
+  for (const patch of [{ version: 2 }, { sourceLanguage: 'en' }, { targetLanguage: 'de' },
+    { topics: {} }, { strings: null }, { stats: null }, { sourceDigest: undefined }]) {
+    assert.throws(() => validateTranslationCorpus({ ...fixture(), ...patch }), /Invalid translation corpus/);
+  }
+  assert.throws(() => validateTranslationCorpus(null), /Invalid translation corpus/);
 });
