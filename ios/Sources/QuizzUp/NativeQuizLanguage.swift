@@ -25,6 +25,13 @@ enum NativeQuizLanguage {
         return backend
     }
 
+    /// Navigation routes and messages retain keys across a language change;
+    /// their old Category value is not a label from the newly loaded catalog.
+    static func catalogTitle(key: String, categories: [Category], french: String, english: String?, language: String) -> String {
+        topicTitle(french: french, english: english ?? key,
+                   backend: categories.first { $0.key == key }?.label ?? "", language: language)
+    }
+
     static func topicDescription(french: String?, english: String?, title: String, language: String) -> String? {
         guard normalized(language) == "en" else { return french }
         if let english, !english.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { return english }

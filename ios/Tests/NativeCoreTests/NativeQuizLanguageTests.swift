@@ -59,4 +59,25 @@ final class NativeQuizLanguageTests: XCTestCase {
         XCTAssertEqual(NativeQuizLanguage.topicDescription(french: "Découvre les sciences.", english: "Explore science.", title: "Science", language: "en"), "Explore science.")
         XCTAssertEqual(NativeQuizLanguage.topicDescription(french: "Découvre les sciences.", english: "Explore science.", title: "Science", language: "fr"), "Découvre les sciences.")
     }
+
+    func testOpenTopicAndChallengeTitlesResolveTheRefreshedCatalogByStableKey() {
+        let current = [Category(key: "geography", label: "Geography", icon: "", count: 40)]
+        let title = NativeQuizLanguage.catalogTitle(key: "geography", categories: current,
+                                                   french: "Géographie", english: "World Geography", language: "en")
+        XCTAssertEqual(title, "Geography")
+        XCTAssertEqual(NativeQuizLanguage.topicDescription(french: nil, english: nil, title: title, language: "en"),
+                       "Test your knowledge of Geography.")
+        XCTAssertEqual(NativeQuizLanguage.catalogTitle(key: "geography", categories: current,
+                                                      french: "Géographie", english: "World Geography", language: "fr"), "Géographie")
+    }
+
+    func testChangingLanguageUsesReviewedEnglishWhileTheNewCatalogIsLoading() {
+        XCTAssertEqual(NativeQuizLanguage.catalogTitle(key: "rap_fr", categories: [],
+                                                      french: "Rap Français", english: "French Rap", language: "en"), "French Rap")
+        let unrelated = [Category(key: "movies", label: "Movies", icon: "", count: 40)]
+        XCTAssertEqual(NativeQuizLanguage.catalogTitle(key: "rap_fr", categories: unrelated,
+                                                      french: "Rap Français", english: "French Rap", language: "en"), "French Rap")
+        XCTAssertEqual(NativeQuizLanguage.catalogTitle(key: "legacy_topic", categories: [],
+                                                      french: "Ancien thème", english: nil, language: "en"), "legacy_topic")
+    }
 }

@@ -263,6 +263,12 @@ struct NativeMessageThread: View {
         let starters = starterKeys.compactMap { key in game.categories.first { $0.key == key && $0.key != preferredCategory?.key } }
         return (preferredCategory.map { [$0] } ?? []) + starters
     }
+    private func topicTitle(_ key: String) -> String {
+        let entry = NativeCatalog.entry(for: key)
+        return NativeQuizLanguage.catalogTitle(key: key, categories: game.categories,
+                                               french: entry?.label ?? key, english: entry?.englishLabel,
+                                               language: game.lang)
+    }
 
     var body: some View {
         ScrollViewReader { proxy in
@@ -291,7 +297,7 @@ struct NativeMessageThread: View {
                 HStack(spacing: 0) {
                     Menu {
                         ForEach(challengeCategories) { category in
-                            Button(NativeCatalog.title(for: category, lang: game.lang)) { game.challengeFriend(friend.id, category: category.key) }
+                            Button(topicTitle(category.key)) { game.challengeFriend(friend.id, category: category.key) }
                         }
                     } label: { Image(systemName: "bolt.fill").frame(width: 44, height: 44) }
                     .accessibilityLabel(fr ? "Défier cet ami" : "Challenge this friend")
@@ -310,7 +316,7 @@ struct NativeMessageThread: View {
             if let challenge = message.challenge {
                 VStack(alignment: .leading, spacing: 10) {
                     Label(fr ? "Défi en duel" : "Duel challenge", systemImage: "bolt.fill").font(.headline)
-                    Text(NativeCatalog.entry(for: challenge.category)?.label ?? challenge.category).font(.subheadline)
+                    Text(topicTitle(challenge.category)).font(.subheadline)
                     if challenge.status == "pending" && challenge.toId == game.clientId {
                         if challenge.mode == "async" {
                             Link(fr ? "Ouvrir ce défi sur le site" : "Open this challenge on the website", destination: URL(string: "https://\(GameSocket.frontendHost)/")!)

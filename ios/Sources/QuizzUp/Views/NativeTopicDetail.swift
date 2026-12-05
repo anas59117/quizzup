@@ -16,7 +16,15 @@ struct NativeTopicDetail: View {
     private let accent = Color(hex: 0xFFE49C)
     private var fr: Bool { game.lang == "fr" }
     private var entry: NativeCatalogEntry? { NativeCatalog.entry(for: category.key) }
-    private var title: String { NativeCatalog.title(for: category, lang: game.lang) }
+    private var title: String {
+        NativeQuizLanguage.catalogTitle(key: category.key, categories: game.categories,
+                                        french: entry?.label ?? category.label, english: entry?.englishLabel,
+                                        language: game.lang)
+    }
+    private var displayCategory: Category {
+        let current = game.categories.first { $0.key == category.key } ?? category
+        return Category(key: category.key, label: title, icon: current.icon, count: current.count)
+    }
     private var eyebrow: String {
         entry?.detailEyebrow ?? NativeCatalog.familyTitle(for: category, lang: game.lang)
     }
@@ -71,13 +79,13 @@ struct NativeTopicDetail: View {
         .background(tint.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .sheet(isPresented: $showPlay, onDismiss: { game.completePlaySheetDismissal() }) {
-            NativePlaySheet(category: category)
+            NativePlaySheet(category: displayCategory)
         }
-        .sheet(isPresented: $showRanking) { NativeTopicRankingSheet(category: category) }
+        .sheet(isPresented: $showRanking) { NativeTopicRankingSheet(category: displayCategory) }
     }
 
     private func artwork(height: CGFloat) -> some View {
-        NativeTopicArt(category: category, ratio: nil, detail: true, tint: tint)
+        NativeTopicArt(category: displayCategory, ratio: nil, detail: true, tint: tint)
             .frame(height: height)
             .overlay {
                 LinearGradient(
