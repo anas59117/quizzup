@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { CATEGORIES, isReleaseExcludedTopic } = require('../questions');
-const { createQuestionLocalizer } = require('../question-localization');
+const { createQuestionLocalizer, fingerprintQuestion } = require('../question-localization');
 const overrides = require('../data/localization/en-reviewed-overrides.json');
 
 test('reviewed corrections refer to released source content and never collapse answer choices', () => {
@@ -21,6 +21,16 @@ test('reviewed corrections refer to released source content and never collapse a
       assert.equal(view.correct, q.correct);
       assert.equal(view.answers.length, 4);
     }
+  }
+  const released = Object.entries(CATEGORIES).filter(([key]) => !isReleaseExcludedTopic(key)).flatMap(([, c]) => c.questions);
+  for (const [fingerprint, override] of Object.entries(overrides.questions)) {
+    const q = released.find(q => fingerprintQuestion(q) === fingerprint);
+    assert.ok(q, 'Unknown question fingerprint: ' + fingerprint);
+    for (const answer of Object.keys(override.answers || {})) assert.ok(q.answers.includes(answer), answer);
+    const filler = Object.fromEntries([q.text, ...q.answers].map(text => [text, 'UNREVIEWED: ' + text]));
+    const view = createQuestionLocalizer({ version: 1, language: 'en', strings: filler, questions: { [fingerprint]: override } })
+      .localizeQuestion(q, 'en');
+    assert.equal(view.correct, q.correct);
   }
 });
 

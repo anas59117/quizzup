@@ -69,7 +69,8 @@ enum StoreCaptureConfiguration {
         // Reuse the bundled real catalogue; only account/score values are fixtures.
         game.categories = NativeCatalog.entries.keys.sorted().map { key in
             let entry = NativeCatalog.entries[key]!
-            return Category(key: key, label: entry.label, icon: entry.icon ?? "", count: 0)
+            let label = options.language == "en" ? (entry.englishLabel ?? entry.label) : entry.label
+            return Category(key: key, label: label, icon: entry.icon ?? "", count: 0)
         }
         game.followedThemes = ["ligue_champions", "rap_fr", "harry_potter", "minecraft"]
         game.topicProgress = [.init(key: "ligue_champions", level: 8), .init(key: "rap_fr", level: 5), .init(key: "harry_potter", level: 3), .init(key: "minecraft", level: 2)]

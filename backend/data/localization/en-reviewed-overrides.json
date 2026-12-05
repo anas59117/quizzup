@@ -1,5 +1,7 @@
 {
   "strings": {
+    "Öland": "Öland",
+    "Åland": "Åland",
     "Combien de planètes compte le système solaire ?": "How many planets are in the Solar System?",
     "Sur « Hurry Up Tomorrow », quel titre suit « Given Up On Me » ?": "On Hurry Up Tomorrow, which track comes after Given Up On Me?",
     "Quel est le vrai prénom de The Weeknd ?": "What is The Weeknd's real first name?",
@@ -346,10 +348,18 @@
     }
   },
   "questions": {
+    "3f801c3b90960bf2e224627953e2101bca0000065d3f4f6db2c85cd89c8a4963": {
+      "answers": { "Des pois": "Peas", "Des haricots": "Common beans", "Des lentilles": "Lentils", "Des fèves": "Broad beans" }
+    },
+    "576f02391085368452abdb46e056e86418846526d292708cfeb93624709980f0": {
+      "text": "Which category of offences does France's tribunal correctionnel generally try?",
+      "answers": { "Les délits": "Délits (intermediate offences)", "Les crimes": "Crimes (serious offences)", "Les contraventions": "Contraventions (minor offences)", "Les litiges civils": "Civil disputes" }
+    },
     "3cba6d44b68cf9edf45c4941db01412eb17c6d0ce1d92430c0d416ab0eecb973": {
       "answers": {
         "Le noyau": "The nucleus"
       }
     }
-  }
+  },
+  "reviewSources": ["https://www.service-public.gouv.fr/particuliers/vosdroits/F1157"]
 }
