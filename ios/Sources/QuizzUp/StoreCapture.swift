@@ -118,10 +118,10 @@ enum StoreCaptureConfiguration {
             game.selectedAnswer = 1; game.answerAccepted = true; game.answerCorrect = true; game.answerPoints = 18; game.score = 52
         }
         game.roundIntro = RoundIntro(round: 1, totalRounds: 6, category: "Science", icon: "", isBonus: false)
-        // Verbatim existing science question and options, in both UI locales.
+        // Reviewed localization of the same canonical science question/options.
         game.question = Question(
             round: 3, totalRounds: 6,
-            question: "Combien de planètes compte le système solaire ?",
+            question: options.language == "fr" ? "Combien de planètes compte le système solaire ?" : "How many planets are in the Solar System?",
             category: "Science", icon: "🧬", answers: ["7", "8", "9", "10"],
             timeLimit: 10, isBonus: false, image: nil, credit: nil
         )
