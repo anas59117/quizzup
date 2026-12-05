@@ -44,6 +44,16 @@ test('reports incomplete coverage and English answer collisions rather than clai
   assert.equal(collision.report.failures[0].code, 'QUESTION_TRANSLATION_DUPLICATE_ANSWERS');
 });
 
+test('unknown Unicode tokens and decoding corruption block structural readiness', () => {
+  const { corpus, rows, sourceDigest } = fixture();
+  for (const broken of ['The ⁇', 'The \uFFFD']) {
+    rows[1].en = broken;
+    const result = compileQuizTranslations(corpus, { sourceDigest, rows }, options);
+    assert.equal(result.report.structurallyComplete, false);
+    assert.equal(result.report.failures[0].code, 'UNKNOWN_TRANSLATION_TOKEN');
+  }
+});
+
 test('topic and fingerprint corrections override model output without changing other topics', () => {
   const { corpus, rows, sourceDigest } = fixture();
   rows[1].en = 'The kernel';

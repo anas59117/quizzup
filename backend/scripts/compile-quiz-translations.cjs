@@ -34,6 +34,9 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
     for (const row of topic.questions) {
       try {
         const view = localizer.localizeQuestion({ ...row.source, category: topic.label }, 'en', topic.key);
+        if ([view.text, ...view.answers].some(text => /[\u2047\uFFFD]/u.test(text))) {
+          throw Object.assign(new Error('Unknown translation token'), { code: 'UNKNOWN_TRANSLATION_TOKEN' });
+        }
         translatedQuestions++;
         [row.source.text, ...row.source.answers].forEach((source, index) => {
           const en = index === 0 ? view.text : view.answers[index - 1];
