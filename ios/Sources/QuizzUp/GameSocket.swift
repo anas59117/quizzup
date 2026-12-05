@@ -50,6 +50,11 @@ final class GameSocket: ObservableObject {
     func toggleLang() {
         lang = lang == "fr" ? "en" : "fr"
         UserDefaults.standard.set(lang, forKey: "quizzup.lang")
+        // The server freezes an active match's questions. Only future choices
+        // and the catalog follow this preference; a queued action keeps its lang.
+        _ = send(["type": "set_language"])
+        categories = []
+        loadCategories()
     }
 
     @Published var myId: String?
@@ -113,6 +118,7 @@ final class GameSocket: ObservableObject {
     var messageAttempt = UUID()
     private var generation = UUID()
     private var pendingAction: [String: Any]?
+    private var catalogRequest: NativeQuizCatalogRequest?
     // Set once by identify(idToken:authManager:) after sign-in. Kept only as
     // a fallback for the immediate identify — every reconnect asks
     // `authManager` for a fresh token instead, since Firebase ID tokens
@@ -148,6 +154,7 @@ final class GameSocket: ObservableObject {
     /// a fresh token instead of one that may have expired since sign-in.
     private func connect(_ payload: [String: Any]) {
         guard !StoreCaptureConfiguration.enabled else { return }
+        let payload = NativeQuizLanguage.payload(payload, language: lang)
         if connected { send(payload); return }
         pendingAction = payload
         guard task == nil, let authManager else { ensureConnected(); return }
@@ -206,6 +213,7 @@ final class GameSocket: ObservableObject {
 
     @discardableResult
     func send(_ payload: [String: Any]) -> Bool {
+        let payload = NativeQuizLanguage.payload(payload, language: lang)
         guard !StoreCaptureConfiguration.enabled, let task,
               connected || payload["type"] as? String == "identify",
               let data = try? JSONSerialization.data(withJSONObject: payload) else { return false }
@@ -455,14 +463,15 @@ final class GameSocket: ObservableObject {
 
     func loadCategories() {
         guard !StoreCaptureConfiguration.enabled else { return }
-        var comps = URLComponents()
-        comps.scheme = "https"
-        comps.host = Self.backendHost
-        comps.path = "/categories"
-        guard let url = comps.url else { return }
+        let request = NativeQuizCatalogRequest(language: lang)
+        catalogRequest = request
+        guard let url = request.url(host: Self.backendHost) else { return }
         URLSession.shared.dataTask(with: url) { [weak self] data, _, _ in
             guard let data, let list = try? JSONDecoder().decode([Category].self, from: data) else { return }
-            Task { @MainActor in self?.categories = list }
+            Task { @MainActor in
+                guard let self, request.isCurrent(self.catalogRequest, language: self.lang) else { return }
+                self.categories = list
+            }
         }.resume()
     }
 

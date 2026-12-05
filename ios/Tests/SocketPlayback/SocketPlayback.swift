@@ -18,6 +18,32 @@ enum StoreCaptureConfiguration { static let enabled = true }
             precondition(condition, message)
             print("PASS " + message)
         }
+        let savedLanguage = UserDefaults.standard.string(forKey: "quizzup.lang")
+        defer {
+            if let savedLanguage { UserDefaults.standard.set(savedLanguage, forKey: "quizzup.lang") }
+            else { UserDefaults.standard.removeObject(forKey: "quizzup.lang") }
+        }
+        let localized = GameSocket()
+        localized.lang = "fr"
+        localized.question = Question(round: 1, totalRounds: 6, question: "Quelle planète est rouge ?",
+                                      category: "Science", icon: "", answers: ["Mars", "Vénus", "Saturne", "Jupiter"],
+                                      timeLimit: 10, isBonus: false, image: nil, credit: nil)
+        localized.roundIntro = RoundIntro(round: 1, totalRounds: 6, category: "Science", icon: "", isBonus: false)
+        localized.stage = .question
+        localized.selectedAnswer = 0
+        localized.timeLeft = 6
+        localized.toggleLang()
+        check(localized.lang == "en" && UserDefaults.standard.string(forKey: "quizzup.lang") == "en",
+              "Language changes update and persist the preference immediately")
+        check(localized.stage == .question && localized.question?.question == "Quelle planète est rouge ?"
+              && localized.question?.answers == ["Mars", "Vénus", "Saturne", "Jupiter"]
+              && localized.roundIntro?.round == 1 && localized.selectedAnswer == 0 && localized.timeLeft == 6,
+              "Changing the UI language never changes an active question, answer order, selection or clock")
+        localized.stage = .waiting
+        localized.cancelPending = true
+        localized.toggleLang()
+        check(localized.stage == .waiting && localized.cancelPending && !localized.isStarting,
+              "Changing language does not bypass a pending queue cancellation or start another match")
         let returningID = "restore-test-\(UUID().uuidString)"
         let newID = "setup-test-\(UUID().uuidString)"
         defer {

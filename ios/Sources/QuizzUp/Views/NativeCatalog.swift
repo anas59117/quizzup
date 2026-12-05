@@ -64,8 +64,8 @@ enum NativeCatalog {
     }
     static func title(for category: Category, lang: String) -> String {
         guard let entry = entries[category.key] else { return category.label }
-        if lang != "fr", let english = entry.englishLabel, !english.isEmpty { return english }
-        return entry.label
+        return NativeQuizLanguage.topicTitle(french: entry.label, english: entry.englishLabel,
+                                            backend: category.label, language: lang)
     }
     static func familyTitle(for category: Category, lang: String) -> String {
         families.first { $0.id == entries[category.key]?.family }?.title(lang: lang) ?? "Quiz"
