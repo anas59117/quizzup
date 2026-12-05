@@ -79,7 +79,8 @@ function loadReviewedTranslationOverrides(corpus) {
     questions[key] = { ...questions[key], ...correction,
       answers: { ...questions[key]?.answers, ...correction.answers } };
   }
-  return { strings: { ...require('../data/localization/en-reviewed-identities.json'), ...reviewed.strings },
+  return { strings: { ...require('../data/localization/en-reviewed-identities.json'),
+    ...require('../data/localization/en-reviewed-texts.json'), ...reviewed.strings },
     topics: { ...science.topics, ...reviewed.topics }, questions, reviewSources: [...reviewed.reviewSources, ...portraits.reviewSources] };
 }
 
