@@ -1649,12 +1649,12 @@ function getQuestions(count, categoryKey, random = Math.random) {
 // Curated French content is authoritative. OpenTDB remains an emergency fallback for
 // an unexpectedly undersized bank, but it no longer overrides the difficulty
 // curve or injects random English questions into normal matches.
-async function getMixedQuestions(count, categoryKey) {
+async function getMixedQuestions(count, categoryKey, { allowExternal = true } = {}) {
   const localPool = categoryPool(categoryKey)
     .filter((q) => !reports.isQuarantined(questionKey(q)));
   const questions = selectProgressiveQuestions(localPool, count, Math.random, CATEGORIES[categoryKey]?.variety);
 
-  if (questions.length < count && categoryKey && CATEGORIES[categoryKey] && trivia.isSupported(categoryKey)) {
+  if (allowExternal && questions.length < count && categoryKey && CATEGORIES[categoryKey] && trivia.isSupported(categoryKey)) {
     const cat = CATEGORIES[categoryKey];
     const seen = new Set(questions.map(questionKey));
     for (const q of trivia.takeFromCache((count - questions.length) * 2, categoryKey, cat.label, cat.icon)) {

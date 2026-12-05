@@ -6,6 +6,8 @@ const { WebSocketServer } = require('ws');
 const cors = require('cors');
 const http = require('http');
 const { listCategories, warmCache, questionKey, CATEGORIES, isReleaseExcludedTopic, assertReleaseTopicAllowed } = require('./questions');
+const { normalizeQuestionLanguage, listQuestionCategories,
+  assertQuestionLanguageAvailable, prepareQuestionDisplays, isTranslationFailure } = require('./quiz-language');
 const reports = require('./reports');
 const userReports = require('./user-reports');
 const social = require('./social');
@@ -225,6 +227,7 @@ async function handleIdentify(ws, data, state) {
   }
   // Recovery runs during identify, before a gameplay join can arrive.
   ws.presentationVersion = data.presentationVersion === 1 ? 1 : 0;
+  ws.questionLanguage = normalizeQuestionLanguage(data.lang);
 
   // A live WebSocket is bound to one verified QuizzUp identity. Account
   // switching on the same transport creates ambiguous game/social ownership
@@ -749,11 +752,13 @@ async function handleMessaging(ws, data, state) {
       if (!category) throw Error('INVALID_CATEGORY');
       if (data.mode && !['live', 'async'].includes(data.mode))
         throw Error('INVALID_MODE');
+      assertQuestionLanguageAvailable(ws.questionLanguage, category);
       const fixedQuestions = data.mode === 'async'
         ? require('./questions').getQuestions(6, category)
         : null;
       if (fixedQuestions && fixedQuestions.length !== 6)
         throw Error('INSUFFICIENT_QUESTIONS');
+      if (fixedQuestions) prepareQuestionDisplays(fixedQuestions, ws.questionLanguage, category);
       const challenge = challenges.create(uid, targetId, category, data.mode);
       if (fixedQuestions) asyncChallenges.create(challenge, fixedQuestions);
       const message = messaging.send(uid, targetId, '', {
@@ -776,8 +781,8 @@ async function handleMessaging(ws, data, state) {
       if (isBusy(state.playerId, uid) || isWaiting(uid))
         throw Error('PLAYERS_UNAVAILABLE');
       const result = data.type === 'async_challenge_play'
-        ? asyncChallenges.play(uid, data.challengeId)
-        : asyncChallenges.answer(uid, data.challengeId, data.round, data.answerIndex);
+        ? asyncChallenges.play(uid, data.challengeId, ws.questionLanguage)
+        : asyncChallenges.answer(uid, data.challengeId, data.round, data.answerIndex, ws.questionLanguage);
       await flushAllJsonWriters();
       game.send(ws, {
         type: 'async_challenge_state',
@@ -826,7 +831,7 @@ async function handleMessaging(ws, data, state) {
     game.send(ws, {
       type: 'social_error',
       action: data.type,
-      code: err.message || 'SOCIAL_FAILED',
+      code: err.code || err.message || 'SOCIAL_FAILED',
       challengeId: data.challengeId,
       requestId: typeof data.requestId === 'string'
         ? data.requestId.slice(0, 80) : undefined,
@@ -1118,7 +1123,12 @@ function startGameGuarded(players, categoryKey, options = {}) {
   });
   return game.startGame(players, categoryKey, options)
     .catch((err) => {
-      const code = err && err.message ? err.message : 'GAME_START_FAILED';
+      const code = err.code || err.message || 'GAME_START_FAILED';
+      if (isTranslationFailure(err)) {
+        players.forEach(p => game.send(p.ws, { type: 'match_aborted', code }));
+        if (options.socialChallenge) throw err;
+        return;
+      }
       if (options.socialChallenge) throw err;
       const recoverable = code === 'CLIENT_ALREADY_PLAYING';
       players.forEach((p) => game.send(
@@ -1146,6 +1156,9 @@ function handleGameplay(ws, data, state) {
   }
   if (['join', 'solo', 'create_room', 'join_room'].includes(data.type) && data.presentationVersion === 1) {
     ws.presentationVersion = 1;
+  }
+  if (['join', 'solo', 'create_room'].includes(data.type)) {
+    assertQuestionLanguageAvailable(ws.questionLanguage, validCategoryKey(data.category));
   }
 
   if (data.type === 'game_chat') {
@@ -1459,6 +1472,15 @@ wss.on('connection', (ws, req) => {
         if (state.clientId) clearTimeout(identifyDeadline);
         return;
       }
+      if (data.type === 'set_language') {
+        if (!requireAuth(ws, state)) return;
+        ws.questionLanguage = normalizeQuestionLanguage(data.lang);
+        game.send(ws, { type: 'language_updated', lang: ws.questionLanguage });
+        return;
+      }
+      if (state.clientId && Object.hasOwn(data, 'lang')) {
+        ws.questionLanguage = normalizeQuestionLanguage(data.lang);
+      }
       if (await handleMessaging(ws, data, state)) return;
       if (await handleOnboarding(ws, data, state)) return;
       if (await handleSocial(ws, data, state)) return;
@@ -1467,6 +1489,10 @@ wss.on('connection', (ws, req) => {
       if (handleFeed(ws, data, state)) return;
       handleGameplay(ws, data, state);
     } catch (err) {
+      if (isTranslationFailure(err)) {
+        game.send(ws, { type: 'error', code: err.code, message: err.code });
+        return;
+      }
       console.error(`[ws] handler error for "${data.type}":`, err);
       game.send(ws, { type: 'error', message: 'Internal error' });
     } finally {
@@ -1682,7 +1708,14 @@ app.get('/health', (req, res) =>
     redis: redisAdapter.ready ? 'connected' : 'standalone',
   })
 );
-app.get('/categories', (req, res) => res.json(listCategories()));
+app.get('/categories', (req, res) => {
+  try {
+    res.json(listQuestionCategories(req.query.lang));
+  } catch (error) {
+    if (!isTranslationFailure(error)) throw error;
+    res.status(503).json({ code: error.code });
+  }
+});
 app.get('/reports/stats', (req, res) => res.json(reports.stats()));
 
 // Admin-only analytics: which quiz themes are actually played.

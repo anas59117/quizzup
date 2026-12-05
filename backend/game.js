@@ -11,6 +11,8 @@ const categoryStats = require('./category-stats');
 const topicStats = require('./topic-stats');
 const matchHistory = require('./match-history');
 const { randomId } = require('./ids');
+const { normalizeQuestionLanguage, prepareQuestionDisplays, questionView,
+  listQuestionCategories, assertQuestionLanguageAvailable } = require('./quiz-language');
 
 // Optional hook (set by server.js) told when a player gains XP in a theme,
 // so friends they overtake can be notified.
@@ -28,8 +30,8 @@ const FINISHED_RETENTION_MS = 60 * 1000;
 const rid = (prefix) => randomId(prefix);
 const { send } = require('./transport');
 
-function pickRandomCategory() {
-  const cats = listCategories();
+function pickRandomCategory(language = 'fr') {
+  const cats = language === 'en' ? listQuestionCategories('en') : listCategories();
   return cats.length ? cats[Math.floor(Math.random() * cats.length)].key : null;
 }
 
@@ -197,9 +199,14 @@ async function startGame(rawPlayers, categoryKey, { withBot = false } = {}) {
 
   clientIds.forEach((id) => startingClients.add(id));
   try {
+    const languages = rawPlayers.map(p => normalizeQuestionLanguage(p.ws.questionLanguage));
+    const hasEnglish = languages.includes('en');
+    if (hasEnglish) assertQuestionLanguageAvailable('en', categoryKey);
     const gameId = rid('game_');
-    const resolvedCategory = categoryKey || pickRandomCategory();
-    const questions = await getMixedQuestions(GAME_CONFIG.ROUNDS, resolvedCategory);
+    const resolvedCategory = categoryKey || pickRandomCategory(hasEnglish ? 'en' : 'fr');
+    const questions = await getMixedQuestions(GAME_CONFIG.ROUNDS, resolvedCategory, { allowExternal: !hasEnglish });
+    if (hasEnglish && questions.length !== GAME_CONFIG.ROUNDS) throw Error('INSUFFICIENT_QUESTIONS');
+    const englishDisplays = hasEnglish ? prepareQuestionDisplays(questions, 'en', resolvedCategory) : undefined;
 
     // Re-check after the await as a defensive invariant in case another code
     // path created a session while questions were loading.
@@ -223,8 +230,10 @@ async function startGame(rawPlayers, categoryKey, { withBot = false } = {}) {
     const game = {
       id: gameId,
       players: [
-        ...rawPlayers.map((p) => ({
+        ...rawPlayers.map((p, index) => ({
           ws: p.ws, id: p.id, clientId: p.clientId,
+          questionLanguage: languages[index],
+          questionDisplays: languages[index] === 'en' ? englishDisplays : undefined,
           name: p.name, avatar: p.avatar || '\u{1F43A}',
           frame: stats.getFrame(p.clientId),
           score: 0, connected: true, reconnectTimer: null,
@@ -291,10 +300,11 @@ function nextQuestion(game) {
   const isFinal = nextRound === game.questions.length - 1;
 
   activePlayers(game).forEach((p) => {
+    const view = questionView(game, p);
     send(p.ws, {
       type: 'round_intro', round: nextRound + 1,
       totalRounds: game.questions.length,
-      category: q.category, icon: q.icon, difficulty: q.difficulty, isBonus: isFinal,
+      category: view.category, icon: q.icon, difficulty: q.difficulty, isBonus: isFinal,
       preloadImages: upcomingImages(game, nextRound),
     });
   });
@@ -311,11 +321,12 @@ function nextQuestion(game) {
     game.questionStart = game.presentationStart + presentationDelayMs;
     game.timeLimit = timeLimitFor(q);
     activePlayers(game).forEach((p) => {
+      const view = questionView(game, p);
       send(p.ws, {
         type: 'question', round: nextRound + 1,
         totalRounds: game.questions.length,
-        question: q.text, category: q.category, icon: q.icon, difficulty: q.difficulty,
-        answers: q.answers, timeLimit: game.timeLimit,
+        question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
+        answers: view.answers, timeLimit: game.timeLimit,
         ...questionTiming(game),
         isBonus: isFinal,
         image: q.image || null, credit: q.credit || null,
@@ -529,12 +540,13 @@ function sendCurrentState(game, player) {
 
   const q = game.questions[game.currentRound];
   if (!q || game.currentRound < 0) return;
+  const view = questionView(game, player);
 
   if (game.phase === 'intro') {
     send(player.ws, {
       type: 'round_intro', round: game.currentRound + 1,
       totalRounds: game.questions.length,
-      category: q.category, icon: q.icon,
+      category: view.category, icon: q.icon,
       isBonus: game.currentRound === game.questions.length - 1,
       preloadImages: upcomingImages(game, game.currentRound),
     });
@@ -550,8 +562,8 @@ function sendCurrentState(game, player) {
     send(player.ws, {
       type: 'question', round: game.currentRound + 1,
       totalRounds: game.questions.length,
-      question: q.text, category: q.category, icon: q.icon, difficulty: q.difficulty,
-      answers: q.answers, timeLimit,
+      question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
+      answers: view.answers, timeLimit,
       ...timing,
       isBonus: game.currentRound === game.questions.length - 1,
       image: q.image || null, credit: q.credit || null,
@@ -567,8 +579,8 @@ function sendCurrentState(game, player) {
     send(player.ws, {
       type: 'question', round: game.currentRound + 1,
       totalRounds: game.questions.length,
-      question: q.text, category: q.category, icon: q.icon, difficulty: q.difficulty,
-      answers: q.answers, timeLimit: game.timeLimit || timeLimitFor(q),
+      question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
+      answers: view.answers, timeLimit: game.timeLimit || timeLimitFor(q),
       ...questionTiming(game),
       answerOpensInMs: 0, remainingMs: 0,
       isBonus: game.currentRound === game.questions.length - 1,

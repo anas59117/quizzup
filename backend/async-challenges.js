@@ -2,6 +2,7 @@ const { createJsonWriter, readJsonFileSync } = require('./json-writer');
 const { getStorePath } = require('./store-path');
 const { GAME_CONFIG } = require('./config');
 const { assertReleaseTopicAllowed } = require('./questions');
+const { normalizeQuestionLanguage, prepareQuestionDisplays } = require('./quiz-language');
 const PRESENTATION_MS = 2050,
   WINDOW_MS = 10000,
   ROUNDS = 6,
@@ -108,6 +109,25 @@ function createAsyncChallenges({
     persist();
     return feedback;
   }
+  function prepareAttempt(run, p, language) {
+    if (p.questionLanguage === 'en') {
+      const displays = p.questionDisplays;
+      const valid = Array.isArray(displays) && displays.length === run.questions.length && displays.every(view =>
+        view && typeof view.text === 'string' && view.text.trim() && Array.isArray(view.answers) &&
+        view.answers.length === 4 && view.answers.every(a => typeof a === 'string' && a.trim()) &&
+        new Set(view.answers.map(a => a.normalize('NFC').trim().replace(/\s+/gu, ' ').toLowerCase())).size === 4);
+      if (!valid) throw Object.assign(Error('QUESTION_TRANSLATION_UNAVAILABLE'), { code: 'QUESTION_TRANSLATION_UNAVAILABLE' });
+    }
+    if (p.questionLanguage) return;
+    // Older saved attempts that have already shown a question remain French.
+    const chosen = p.round > 0 || p.opensAt !== null ? 'fr' : normalizeQuestionLanguage(language);
+    const displays = prepareQuestionDisplays(run.questions, chosen, run.category);
+    // Validate the entire English attempt before opening a deadline or writing
+    // its chosen language. A translation failure leaves it safe to retry.
+    p.questionLanguage = chosen;
+    if (displays) p.questionDisplays = displays;
+    persist();
+  }
   function state(run, p, feedback) {
     const completed = run.players.every((p) => p.round === ROUNDS);
     if (completed && !run.recorded) {
@@ -138,10 +158,15 @@ function createAsyncChallenges({
         persist();
       }
       const q = run.questions[p.round];
+      const view = p.questionDisplays?.[p.round] || q;
       response.question = {
-        question: q.text || q.question,
-        answers: [...q.answers],
+        question: view.text || view.question,
+        answers: [...view.answers],
         ...(q.image ? { image: q.image } : {}),
+        ...(q.credit ? { credit: q.credit } : {}),
+        ...(q.source ? { source: q.source } : {}),
+        ...(q.tags ? { tags: q.tags } : {}),
+        ...(view.category ? { category: view.category } : {}),
         timeLimit: 10,
         remainingMs: Math.max(
           0,
@@ -157,8 +182,9 @@ function createAsyncChallenges({
     }
     return response;
   }
-  function play(uid, id) {
+  function play(uid, id, language) {
     const { run, player: p } = owned(uid, id);
+    prepareAttempt(run, p, language);
     let feedback;
     if (
       p.round < ROUNDS &&
@@ -168,7 +194,7 @@ function createAsyncChallenges({
       feedback = finishRound(run, p, -1);
     return state(run, p, feedback);
   }
-  function answer(uid, id, round, index) {
+  function answer(uid, id, round, index, language) {
     const { run, player: p } = owned(uid, id);
     if (
       !Number.isInteger(round) ||
@@ -179,11 +205,15 @@ function createAsyncChallenges({
       index > 3
     )
       throw Error('INVALID_ANSWER');
-    if (round < p.round) return state(run, p, p.feedback[round]);
+    if (round < p.round) {
+      prepareAttempt(run, p, language);
+      return state(run, p, p.feedback[round]);
+    }
     if (round !== p.round || p.opensAt === null) throw Error('INVALID_ROUND');
     if (now() < p.opensAt) throw Error('ANSWER_NOT_OPEN');
     if (index === -1 && now() < p.opensAt + WINDOW_MS)
       throw Error('ROUND_NOT_EXPIRED');
+    prepareAttempt(run, p, language);
     return state(run, p, finishRound(run, p, index));
   }
   function deleteUser(uid) { for (const [id, run] of runs) if (run.players.some(p => p.id === uid)) runs.delete(id); persist(); }
