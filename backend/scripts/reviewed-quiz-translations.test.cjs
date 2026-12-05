@@ -2,7 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { CATEGORIES, isReleaseExcludedTopic } = require('../questions');
 const { createQuestionLocalizer, fingerprintQuestion } = require('../question-localization');
-const overrides = require('../data/localization/en-reviewed-overrides.json');
+const { loadReviewedTranslationOverrides } = require('./compile-quiz-translations.cjs');
+const overrides = loadReviewedTranslationOverrides();
 
 test('reviewed corrections refer to released source content and never collapse answer choices', () => {
   const all = new Set(Object.entries(CATEGORIES).filter(([key]) => !isReleaseExcludedTopic(key))
@@ -12,7 +13,7 @@ test('reviewed corrections refer to released source content and never collapse a
     assert.ok(!isReleaseExcludedTopic(key));
     const category = CATEGORIES[key];
     const bank = new Set(category.questions.flatMap(q => [q.text, ...q.answers]));
-    for (const source of Object.keys(topic.strings)) assert.ok(bank.has(source), key + ': ' + source);
+    for (const source of Object.keys(topic.strings || {})) assert.ok(bank.has(source), key + ': ' + source);
     const filler = Object.fromEntries([...bank].map(source => [source, 'UNREVIEWED: ' + source]));
     const localizer = createQuestionLocalizer({ version: 1, language: 'en', strings: { ...filler, ...overrides.strings },
       topics: { [key]: topic }, questions: {} });
@@ -41,4 +42,22 @@ test('domain corrections preserve scientific meaning and localized character ide
   assert.equal(overrides.topics.pokemon.strings.Bulbizarre, 'Bulbasaur');
   assert.equal(overrides.topics.logos_grandes_marques.strings.Mode, 'Fashion');
   assert.match(overrides.strings['Sur « Hurry Up Tomorrow », quel titre suit « Given Up On Me » ?'], /comes after Given Up On Me/);
+});
+
+test('all 50 Science questions have reviewed prompts and four choices with canonical scoring and image metadata', () => {
+  const localizer = createQuestionLocalizer({ version: 1, language: 'en', ...overrides });
+  assert.equal(CATEGORIES.science.questions.length, 50);
+  for (const q of CATEGORIES.science.questions) {
+    const en = localizer.localizeQuestion({ ...q, category: 'Science' }, 'en', 'science');
+    assert.notEqual(en.text, q.text);
+    assert.equal(en.correct, q.correct);
+    assert.equal(en.image, q.image);
+    assert.deepEqual(en.credit, q.credit);
+    assert.equal(en.answers.length, 4);
+    assert.equal(en.category, 'Science');
+  }
+  const planets = CATEGORIES.science.questions.find(q => q.text === 'Combien de planètes compte le système solaire ?');
+  const en = localizer.localizeQuestion(planets, 'en', 'science');
+  assert.equal(en.text, 'How many planets are in the Solar System?');
+  assert.equal(en.answers[en.correct], '8');
 });

@@ -1,5 +1,36 @@
 {
   "strings": {
+    "Plan Dalí": "Dalí Plan", "Cinquième Rashō": "Fifth Rashō", "Deuxième Rashō": "Second Rashō",
+    "Premier Rashō": "First Rashō", "Quatrième Rashō": "Fourth Rashō", "Troisième Rashō": "Third Rashō",
+    "La Niña": "La Niña", "Le Hōōden": "The Hōōden", "Le Kaikō": "The Kaikō", "Le Kantō": "Kantō",
+    "Le Paraguaná": "Paraguaná", "Le Paraná": "Paraná", "Le Tünel": "The Tünel", "Le colón": "The colón",
+    "Le córdoba": "The córdoba", "Le forró": "Forró", "Le kendō": "Kendō", "Le kidō": "Kidō", "Le kipá": "The kipá",
+    "Les Zenúes": "The Zenú people", "L’Âne": "The Donkey", "l'Âne": "the Donkey", "Remod'île": "Island Designer",
+    "180 × 90 pieds": "180 × 90 feet", "185 × 85 pieds": "185 × 85 feet", "1920 × 1080 pixels": "1920 × 1080 pixels",
+    "200 × 100 pieds": "200 × 100 feet", "200 × 85 pieds": "200 × 85 feet", "1er-2 octobre 1936": "1–2 October 1936",
+    "Buñol en Espagne": "Buñol, Spain", "Des masques de Dalí": "Dalí masks", "La Casa Batlló": "Casa Batlló",
+    "La Fábrica": "La Fábrica", "La San Sebastián": "San Sebastián", "La víbora": "The víbora",
+    "Le Clásico": "El Clásico", "Le Hōgyoku": "The Hōgyoku", "Le Maracanã": "The Maracanã",
+    "Le Metrobüs": "The Metrobüs", "Le Río Uruguay": "The Uruguay River", "Le São Francisco": "The São Francisco River",
+    "Le Sōkyoku": "The Sōkyoku", "Le Yucatán": "Yucatán", "Le chachachá": "Cha-cha-cha", "Le clan Hyūga": "The Hyūga clan",
+    "Le guaraná": "Guaraná", "Le guaraní": "Guaraní", "le guaraní": "Guaraní", "Le jūdō": "Jūdō",
+    "Le lac Poopó": "Lake Poopó", "Le nuage (☁️)": "The cloud (☁️)", "Le palais Güell": "Palau Güell",
+    "Le parc Güell": "Park Güell", "Le shōgi": "Shōgi", "Le shōjo": "Shōjo", "Les frères Hyūga": "The Hyūga brothers",
+    "Mol et Sørum": "Mol and Sørum", "Ryō et Kaori": "Ryō and Kaori", "Stade Maracanã": "Maracanã Stadium",
+    "Α (alpha)": "Α (alpha)", "π × d": "π × d", "π × r": "π × r", "元 (yuan)": "元 (yuan)", "円 (en)": "円 (yen)",
+    "Adieu Ryō-san": "Farewell, Ryō-san", "Borger et Büthe": "Borger and Büthe", "Deportivo La Corogne": "Deportivo La Coruña",
+    "L'Académie Yūei": "U.A. High School", "L'Agent Ryō": "Agent Ryō", "L'État Chimú": "The Chimú state",
+    "L'île Tenrō": "Tenrō Island", "La Guerre de Kantō": "The Kantō War", "La Seleção": "The Seleção",
+    "La culture Chavín": "The Chavín culture", "La rivière Iguazú": "The Iguazú River", "Le Gento Kōken": "Gento Kōken",
+    "Le Haleakalā": "Haleakalā", "Le Huascarán": "Huascarán", "Le Kantō Manji": "Kantō Manji",
+    "Le Kōshien final": "The Kōshien final", "Le Mineirão": "The Mineirão", "Le Prix Kōdansha": "The Kōdansha Award",
+    "Le prix Kōdansha": "The Kōdansha Award", "Le Rabinal Achí": "Rabinal Achí", "Le Superclásico": "The Superclásico",
+    "Le São Paulo FC": "São Paulo FC", "Le Tōzai News": "The Tōzai News", "Le bandit Tajōmaru": "The bandit Tajōmaru",
+    "Le danzón": "Danzón", "Le lac Gatún": "Lake Gatún", "Le lac Junín": "Lake Junín", "Le lycée Hakuhō": "Hakuhō High School",
+    "Le lycée Shōhoku": "Shōhoku High School", "Le prix Puskás": "The Puskás Award", "Le trophée Puskás": "The Puskás trophy",
+    "Le stade Maracanã": "Maracanã Stadium", "Les Galácticos": "The Galácticos", "Marta et Lucía": "Marta and Lucía",
+    "Opération Weserübung": "Operation Weserübung", "Pentacampeão uniquement": "Pentacampeão only",
+    "Ran et Rindō": "Ran and Rindō", "Reyes et Agüero": "Reyes and Agüero",
     "Öland": "Öland",
     "Åland": "Åland",
     "Combien de planètes compte le système solaire ?": "How many planets are in the Solar System?",
@@ -348,6 +379,15 @@
     }
   },
   "questions": {
+    "13b1d1258c661d913f82a1a8fb94dd0a658dd9c9a907a72d08f3890ac084260d": {
+      "answers": { "Les hématies": "Erythrocytes" }
+    },
+    "8acabd5811996fa1d8695c2f798be3e56adaecac954a98a170efc469d42b9d77": {
+      "answers": { "Golgo Vacances": "Golgo Vacation" }
+    },
+    "b2d572bf9d4d2a75b8bd63376e9b36aa9306dcfae2be769aa43d62e8b3274109": {
+      "answers": { "Fédération francophone de rugby": "French-speaking Rugby Federation", "Fédération française de rugby": "French Rugby Federation" }
+    },
     "3f801c3b90960bf2e224627953e2101bca0000065d3f4f6db2c85cd89c8a4963": {
       "answers": { "Des pois": "Peas", "Des haricots": "Common beans", "Des lentilles": "Lentils", "Des fèves": "Broad beans" }
     },

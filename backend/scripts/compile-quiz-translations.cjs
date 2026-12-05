@@ -62,7 +62,19 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
   } };
 }
 
-module.exports = { compileQuizTranslations };
+function loadReviewedTranslationOverrides() {
+  const science = require('../data/localization/en-science-reviewed.json');
+  const reviewed = require('../data/localization/en-reviewed-overrides.json');
+  const questions = structuredClone(science.questions);
+  for (const [key, correction] of Object.entries(reviewed.questions)) {
+    questions[key] = { ...questions[key], ...correction,
+      answers: { ...questions[key]?.answers, ...correction.answers } };
+  }
+  return { strings: { ...require('../data/localization/en-reviewed-identities.json'), ...reviewed.strings },
+    topics: { ...science.topics, ...reviewed.topics }, questions, reviewSources: reviewed.reviewSources };
+}
+
+module.exports = { compileQuizTranslations, loadReviewedTranslationOverrides };
 
 if (require.main === module) {
   const fs = require('node:fs');
@@ -77,7 +89,7 @@ if (require.main === module) {
   const meta = read(checkpointPath + '.meta.json');
   const result = compileQuizTranslations(corpus, { sourceDigest: meta.sourceDigest, rows }, {
     englishLabels: require('../data/localization/en-topic-labels.json'),
-    overrides: overridesPath ? read(overridesPath) : require('../data/localization/en-reviewed-overrides.json'),
+    overrides: overridesPath ? read(overridesPath) : loadReviewedTranslationOverrides(),
   });
   fs.mkdirSync(path.dirname(path.resolve(outputPath)), { recursive: true });
   fs.writeFileSync(outputPath, JSON.stringify(result.dictionary) + '\n');
