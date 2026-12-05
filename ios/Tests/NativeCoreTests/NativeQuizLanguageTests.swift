@@ -52,4 +52,11 @@ final class NativeQuizLanguageTests: XCTestCase {
         XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "Science", backend: " \n", language: "en"), "Science")
         XCTAssertEqual(NativeQuizLanguage.topicTitle(french: "Les sciences", english: "", backend: "", language: "en"), "")
     }
+
+    func testEnglishTopicIntroductionNeverFallsBackToFrenchCopy() {
+        XCTAssertEqual(NativeQuizLanguage.topicDescription(french: "Découvre les sciences.", english: nil, title: "Science", language: "en"), "Test your knowledge of Science.")
+        XCTAssertEqual(NativeQuizLanguage.topicDescription(french: "Découvre les sciences.", english: "  ", title: "Science", language: "en"), "Test your knowledge of Science.")
+        XCTAssertEqual(NativeQuizLanguage.topicDescription(french: "Découvre les sciences.", english: "Explore science.", title: "Science", language: "en"), "Explore science.")
+        XCTAssertEqual(NativeQuizLanguage.topicDescription(french: "Découvre les sciences.", english: "Explore science.", title: "Science", language: "fr"), "Découvre les sciences.")
+    }
 }

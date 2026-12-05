@@ -21,7 +21,8 @@ struct NativeTopicDetail: View {
         entry?.detailEyebrow ?? NativeCatalog.familyTitle(for: category, lang: game.lang)
     }
     private var description: String? {
-        (fr ? entry?.detailDescription : entry?.detailEnglishDescription) ?? entry?.description
+        NativeQuizLanguage.topicDescription(french: entry?.detailDescription ?? entry?.description,
+                                           english: entry?.detailEnglishDescription, title: title, language: game.lang)
     }
     private var tint: Color {
         guard let value = entry?.detailTint, let hex = UInt32(value.dropFirst(), radix: 16) else {

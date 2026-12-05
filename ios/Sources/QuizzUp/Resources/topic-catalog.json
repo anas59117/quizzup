@@ -1,7 +1,7 @@
 {
   "movies": {
     "label": "Films",
-    "englishLabel": "Films",
+    "englishLabel": "Movies",
     "icon": "🎬",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Debrie%20Parvo%2035mm%20Movie%20Camera.jpg?width=960",
@@ -15,7 +15,7 @@
   },
   "music": {
     "label": "Musique",
-    "englishLabel": "Musique",
+    "englishLabel": "Music",
     "icon": "🎵",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/BBC%20Proms%2031.jpg?width=960",
@@ -43,7 +43,7 @@
   },
   "geography": {
     "label": "Géographie",
-    "englishLabel": "Géographie",
+    "englishLabel": "Geography",
     "icon": "🌍",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/OrteliusWorldMap.jpeg?width=960",
@@ -57,7 +57,7 @@
   },
   "gaming": {
     "label": "Jeux vidéo",
-    "englishLabel": "Jeux vidéo",
+    "englishLabel": "Video Games",
     "icon": "🎮",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/ArcadeGames.jpg?width=960",
@@ -71,7 +71,7 @@
   },
   "science": {
     "label": "Sciences",
-    "englishLabel": "Sciences",
+    "englishLabel": "Science",
     "icon": "🧬",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Laboratory.jpg?width=960",
@@ -85,7 +85,7 @@
   },
   "rap_fr": {
     "label": "Rap Français",
-    "englishLabel": "Rap Français",
+    "englishLabel": "French Rap",
     "icon": "🎤",
     "family": "music",
     "src": "/images/covers/approved-v2/rap_fr-640.webp",
@@ -118,7 +118,7 @@
   },
   "cinema_fr": {
     "label": "Cinéma Français",
-    "englishLabel": "Cinéma Français",
+    "englishLabel": "French Cinema",
     "icon": "🎭",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Famous%20French%20Actors.jpg?width=960",
@@ -132,7 +132,7 @@
   },
   "culture_fr": {
     "label": "Culture Générale FR",
-    "englishLabel": "Culture Générale FR",
+    "englishLabel": "French General Knowledge",
     "icon": "🇫🇷",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mont%20Saint-Michel%20France.jpg?width=960",
@@ -233,7 +233,7 @@
   },
   "actors": {
     "label": "Acteurs",
-    "englishLabel": "Acteurs",
+    "englishLabel": "Actors",
     "icon": "⭐",
     "family": "cinema",
     "src": "/images/players/brad_pitt.jpg",
@@ -382,7 +382,7 @@
   },
   "f1": {
     "label": "Formule 1",
-    "englishLabel": "Formule 1",
+    "englishLabel": "Formula 1",
     "icon": "🏎️",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lewis%20Hamilton%20during%20Hungarian%20Formula%201%20GP.jpg?width=960",
@@ -396,7 +396,7 @@
   },
   "nba": {
     "label": "Basket NBA",
-    "englishLabel": "Basket NBA",
+    "englishLabel": "NBA Basketball",
     "icon": "🏀",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/LeBron%20James%20(31944491583).jpg?width=960",
@@ -410,7 +410,7 @@
   },
   "tv_shows": {
     "label": "Séries Cultes",
-    "englishLabel": "Séries Cultes",
+    "englishLabel": "Classic TV Series",
     "icon": "📺",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Central%20Perk%20set.jpg?width=960",
@@ -424,7 +424,7 @@
   },
   "histoire_fr": {
     "label": "Histoire de France",
-    "englishLabel": "Histoire de France",
+    "englishLabel": "History of France",
     "icon": "⚜️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Eug%C3%A8ne%20Delacroix%20-%20La%20libert%C3%A9%20guidant%20le%20peuple%20-%20apr%C3%A8s%20restauration%202024.jpg?width=960",
@@ -438,7 +438,7 @@
   },
   "retro_games": {
     "label": "Jeux Vidéo Rétro",
-    "englishLabel": "Jeux Vidéo Rétro",
+    "englishLabel": "Retro Video Games",
     "icon": "👾",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/NES-Console-Set.jpg?width=960",
@@ -452,7 +452,7 @@
   },
   "seconde_guerre_mondiale": {
     "label": "Seconde Guerre Mondiale",
-    "englishLabel": "Seconde Guerre Mondiale",
+    "englishLabel": "World War II",
     "icon": "⚔️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/WW2Montage.PNG?width=960",
@@ -466,7 +466,7 @@
   },
   "espace_astronomie": {
     "label": "Espace & Astronomie",
-    "englishLabel": "Espace & Astronomie",
+    "englishLabel": "Space & Astronomy",
     "icon": "🚀",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pillars%20of%20Creation.jpeg?width=960",
@@ -480,7 +480,7 @@
   },
   "corps_humain": {
     "label": "Corps Humain",
-    "englishLabel": "Corps Humain",
+    "englishLabel": "The Human Body",
     "icon": "🫀",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Human%20Anatomy%20(NIH%20BioArt%20519%20-%20657946).png?width=960",
@@ -511,7 +511,7 @@
   },
   "coupe_du_monde_histoire": {
     "label": "Coupe du Monde (Histoire)",
-    "englishLabel": "Coupe du Monde (Histoire)",
+    "englishLabel": "World Cup History",
     "icon": "🌍",
     "family": "football",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kylian%20Mbapp%C3%A9%20World%20Cup%20Trophy.jpg?width=960",
@@ -539,7 +539,7 @@
   },
   "jo_ete_histoire": {
     "label": "JO d'Été (Histoire)",
-    "englishLabel": "JO d'Été (Histoire)",
+    "englishLabel": "Summer Olympics History",
     "icon": "🥇",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Olympic%20rings%20on%20the%20Eiffel%20Tower%202024%20(11).jpg?width=960",
@@ -553,7 +553,7 @@
   },
   "can_foot_africain": {
     "label": "CAN (Foot Africain)",
-    "englishLabel": "CAN (Foot Africain)",
+    "englishLabel": "Africa Cup of Nations",
     "icon": "🌍",
     "family": "football",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Troph%C3%A9e%20CAN%20(1).jpg?width=960",
@@ -581,7 +581,7 @@
   },
   "legendes_foot_allemand_anglais_italien": {
     "label": "Légendes Foot ALL/ANG/ITA",
-    "englishLabel": "Légendes Foot ALL/ANG/ITA",
+    "englishLabel": "German, English & Italian Football Legends",
     "icon": "⭐",
     "family": "football",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cristiano%20Ronaldo%202018%20(4x5%20cropped).jpg?width=960",
@@ -623,7 +623,7 @@
   },
   "basketball": {
     "label": "Basketteurs en photo",
-    "englishLabel": "Basketteurs en photo",
+    "englishLabel": "Basketball Players in Pictures",
     "icon": "🏀",
     "family": "sport",
     "src": "/images/quizphotos/basketball/michael_jordan.jpg",
@@ -651,7 +651,7 @@
   },
   "boxe": {
     "label": "Boxeurs en photo",
-    "englishLabel": "Boxeurs en photo",
+    "englishLabel": "Boxers in Pictures",
     "icon": "🥊",
     "family": "sport",
     "src": "/images/quizphotos/boxe/mohamed_ali.jpg",
@@ -665,7 +665,7 @@
   },
   "athletisme": {
     "label": "Athlétisme",
-    "englishLabel": "Athlétisme",
+    "englishLabel": "Athletics",
     "icon": "🏃",
     "family": "sport",
     "src": "/images/quizphotos/athletisme/usain_bolt.jpg",
@@ -679,7 +679,7 @@
   },
   "science_stars": {
     "label": "Savants Célèbres",
-    "englishLabel": "Savants Célèbres",
+    "englishLabel": "Famous Scientists",
     "icon": "🔬",
     "family": "culture",
     "src": "/images/quizphotos/science/leonard_de_vinci.webp",
@@ -693,7 +693,7 @@
   },
   "humour": {
     "label": "Humour",
-    "englishLabel": "Humour",
+    "englishLabel": "Comedy",
     "icon": "😂",
     "family": "culture",
     "src": "/images/quizphotos/humour/charlie_chaplin.jpg",
@@ -707,7 +707,7 @@
   },
   "mode": {
     "label": "Mode",
-    "englishLabel": "Mode",
+    "englishLabel": "Fashion",
     "icon": "💃",
     "family": "culture",
     "src": "/images/quizphotos/mode/marilyn_monroe.jpg",
@@ -735,7 +735,7 @@
   },
   "series_ado_romance": {
     "label": "Séries Ado & Romance",
-    "englishLabel": "Séries Ado & Romance",
+    "englishLabel": "Teen & Romance Series",
     "icon": "💕",
     "family": "series",
     "src": "/images/quizphotos/series_ado_romance/zendaya.jpg",
@@ -793,7 +793,7 @@
   },
   "tennis_atp": {
     "label": "Tennis ATP",
-    "englishLabel": "Tennis ATP",
+    "englishLabel": "ATP Tennis",
     "icon": "🎾",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Carlos%20Alcaraz%20Argentina%20Open%202024.jpg?width=960",
@@ -807,7 +807,7 @@
   },
   "tennis_wta": {
     "label": "Tennis WTA",
-    "englishLabel": "Tennis WTA",
+    "englishLabel": "WTA Tennis",
     "icon": "🎾",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Iga%20Swiatek%202023%20(cropped).jpg?width=960",
@@ -849,7 +849,7 @@
   },
   "rugby_top_14": {
     "label": "Rugby Top 14",
-    "englishLabel": "Rugby Top 14",
+    "englishLabel": "Top 14 Rugby",
     "icon": "🏉",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/ST%20vs%20RCT%202012%2012%20Thierry%20Dusautoir%202.jpg?width=960",
@@ -863,7 +863,7 @@
   },
   "mma_ufc": {
     "label": "MMA/UFC",
-    "englishLabel": "MMA/UFC",
+    "englishLabel": "MMA & UFC",
     "icon": "🥋",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conor%20McGregor%202015.jpg?width=960",
@@ -877,7 +877,7 @@
   },
   "legendes_du_cyclisme": {
     "label": "Légendes du cyclisme",
-    "englishLabel": "Légendes du cyclisme",
+    "englishLabel": "Cycling Legends",
     "icon": "🚴",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Eddy%20Merckx-1973.jpg?width=960",
@@ -891,7 +891,7 @@
   },
   "natation_olympique": {
     "label": "Natation olympique",
-    "englishLabel": "Natation olympique",
+    "englishLabel": "Olympic Swimming",
     "icon": "🏊",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Michael%20Phelps%20conquista%2020%C2%AA%20medalha%20de%20ouro%20e%20%C3%A9%20ovacionado%201036417-09082016-%20mg%206661%2001.jpg?width=960",
@@ -905,7 +905,7 @@
   },
   "jo_d_hiver_histoire": {
     "label": "JO d'hiver (histoire)",
-    "englishLabel": "JO d'hiver (histoire)",
+    "englishLabel": "Winter Olympics History",
     "icon": "☃️",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cortina%20d%E2%80%99Ampezzo%20Olympic%20Rings%202025%20-%20XXV%20Giochi%20olimpici%20invernali.jpg?width=960",
@@ -933,7 +933,7 @@
   },
   "ski_alpin": {
     "label": "Ski alpin",
-    "englishLabel": "Ski alpin",
+    "englishLabel": "Alpine Skiing",
     "icon": "⛷️",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lindsey%20Vonn%20in%20Courchevel%2C%2020%20december%202015%2009.JPG?width=960",
@@ -947,7 +947,7 @@
   },
   "sports_d_hiver": {
     "label": "Sports d'hiver",
-    "englishLabel": "Sports d'hiver",
+    "englishLabel": "Winter Sports",
     "icon": "🥌",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Martin%20Fourcade%20au%20tir%20lors%20des%20Jeux%20Mondiaux%20Militaires%202013.JPG?width=960",
@@ -989,7 +989,7 @@
   },
   "baseball_mlb": {
     "label": "Baseball MLB",
-    "englishLabel": "Baseball MLB",
+    "englishLabel": "MLB Baseball",
     "icon": "⚾",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Shohei%20Ohtani%20on%20April%2023%2C%202024%20(2)%2053677192000.jpg?width=960",
@@ -1017,7 +1017,7 @@
   },
   "rallye_wrc": {
     "label": "Rallye WRC",
-    "englishLabel": "Rallye WRC",
+    "englishLabel": "WRC Rallying",
     "icon": "🏎️",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/S%C3%A9bastien%20Loeb%20-%202007%20Rally%20Portugal.jpg?width=960",
@@ -1193,7 +1193,7 @@
   },
   "zelda": {
     "label": "Zelda",
-    "englishLabel": "Zelda",
+    "englishLabel": "The Legend of Zelda",
     "icon": "🛡️",
     "family": "gaming",
     "src": "/images/covers/approved-v2/zelda-640.webp",
@@ -1208,7 +1208,7 @@
   },
   "univers_mario": {
     "label": "Univers Mario",
-    "englishLabel": "Univers Mario",
+    "englishLabel": "Mario Universe",
     "icon": "🍄",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mario%20and%20Luigi%20at%20Super%20Nintendo%20World.jpg?width=960",
@@ -1222,7 +1222,7 @@
   },
   "rugby_coupe_du_monde": {
     "label": "Rugby Coupe du Monde",
-    "englishLabel": "Rugby Coupe du Monde",
+    "englishLabel": "Rugby World Cup",
     "icon": "🏉",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/RWC%202011%20final%20FRA%20-%20NZL%20McCaw%20with%20Ellis%20Cup.jpg?width=960",
@@ -1236,7 +1236,7 @@
   },
   "xv_de_france": {
     "label": "XV de France",
-    "englishLabel": "XV de France",
+    "englishLabel": "France Rugby Team",
     "icon": "🐓",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Antoine%20Dupont%20February%202023.jpg?width=960",
@@ -1250,7 +1250,7 @@
   },
   "boxe_champions": {
     "label": "Boxe : champions & combats",
-    "englishLabel": "Boxe : champions & combats",
+    "englishLabel": "Boxing Champions & Fights",
     "icon": "🥊",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Muhammad%20Ali%20fights%20Brian%20London%20on%20August%206%2C%201966%20(cropped).jpg?width=960",
@@ -1292,7 +1292,7 @@
   },
   "gymnastique": {
     "label": "Gymnastique",
-    "englishLabel": "Gymnastique",
+    "englishLabel": "Gymnastics",
     "icon": "🤸",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Simone%20biles%202024%20Olympics.jpg?width=960",
@@ -1306,7 +1306,7 @@
   },
   "patinage_artistique": {
     "label": "Patinage artistique",
-    "englishLabel": "Patinage artistique",
+    "englishLabel": "Figure Skating",
     "icon": "⛸️",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/2019%20Skate%20Canada%20International%20-%20Yuzuru%20Hanyu%20FS.jpg?width=960",
@@ -1320,7 +1320,7 @@
   },
   "sports_extremes": {
     "label": "Sports extrêmes",
-    "englishLabel": "Sports extrêmes",
+    "englishLabel": "Extreme Sports",
     "icon": "🪂",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tony%20Hawk%20skating%20the%20Ann%20Arbor%20skatepark%20at%20Veteran's%20Memorial%20Park%20(cropped).jpg?width=960",
@@ -1334,7 +1334,7 @@
   },
   "femmes_du_sport": {
     "label": "Femmes du sport",
-    "englishLabel": "Femmes du sport",
+    "englishLabel": "Women in Sport",
     "icon": "🏅",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/SERENA%20WILLIAMS%20(3247978825).jpg?width=960",
@@ -1348,7 +1348,7 @@
   },
   "jeunes_talents_du_sport": {
     "label": "Jeunes talents du sport",
-    "englishLabel": "Jeunes talents du sport",
+    "englishLabel": "Rising Sports Stars",
     "icon": "🌟",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lamine%20Yamal%20in%202025%20(cropped).jpg?width=960",
@@ -1362,7 +1362,7 @@
   },
   "legendes_du_sport_francais": {
     "label": "Légendes du sport français",
-    "englishLabel": "Légendes du sport français",
+    "englishLabel": "French Sporting Legends",
     "icon": "🇫🇷",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Zinedine%20zidane%20wcf%202006.jpg?width=960",
@@ -1390,7 +1390,7 @@
   },
   "beach_volley": {
     "label": "Beach-volley",
-    "englishLabel": "Beach-volley",
+    "englishLabel": "Beach Volleyball",
     "icon": "🏐",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Woman%20beach%20volley%20at%20Paris%202024%20olympics%20France%20vs%20Germany%2028%2007%202024%20group%20stage%20(cropped).jpg?width=960",
@@ -1404,7 +1404,7 @@
   },
   "k_pop_groupes_feminins": {
     "label": "K-pop groupes féminins",
-    "englishLabel": "K-pop groupes féminins",
+    "englishLabel": "K-pop Girl Groups",
     "icon": "🎤",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Blackpink%20Pink%20Carpet%20Event%201.jpg?width=960",
@@ -1418,7 +1418,7 @@
   },
   "k_pop_groupes_masculins": {
     "label": "K-pop groupes masculins",
-    "englishLabel": "K-pop groupes masculins",
+    "englishLabel": "K-pop Boy Groups",
     "icon": "🎶",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/190115%20BTS%20at%20the%202019%20Seoul%20Music%20Awards.jpg?width=960",
@@ -1475,7 +1475,7 @@
   },
   "latin_pop_reggaeton": {
     "label": "Latin pop & reggaeton",
-    "englishLabel": "Latin pop & reggaeton",
+    "englishLabel": "Latin Pop & Reggaeton",
     "icon": "🔥",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bad%20Bunny%20Performs.jpg?width=960",
@@ -1489,7 +1489,7 @@
   },
   "rap_us_legendes": {
     "label": "Rap US légendes",
-    "englishLabel": "Rap US légendes",
+    "englishLabel": "American Rap Legends",
     "icon": "🎙️",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Eminem%20performing%20in%202014%20(cropped).jpg?width=960",
@@ -1517,7 +1517,7 @@
   },
   "variete_francaise": {
     "label": "Variété française",
-    "englishLabel": "Variété française",
+    "englishLabel": "French Pop",
     "icon": "🇫🇷",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jean-Jacques%20Goldman%20-%20may%202002.jpg?width=960",
@@ -1531,7 +1531,7 @@
   },
   "chanson_francaise_classique": {
     "label": "Chanson française classique",
-    "englishLabel": "Chanson française classique",
+    "englishLabel": "Classic French Chanson",
     "icon": "🎼",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Edith%20Piaf%20Harcourt%201950%202.jpg?width=960",
@@ -1545,7 +1545,7 @@
   },
   "rock_francais": {
     "label": "Rock français",
-    "englishLabel": "Rock français",
+    "englishLabel": "French Rock",
     "icon": "🎸",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Concert%20Indochine%20Arena%20Tour%20LDLC%20Arena%20-%20D%C3%A9cines-Charpieu%20(FR69)%20-%202025-02-07%20-%2079.jpg?width=960",
@@ -1559,7 +1559,7 @@
   },
   "rock_legendes_anglo_us": {
     "label": "Rock légendes anglo-US",
-    "englishLabel": "Rock légendes anglo-US",
+    "englishLabel": "British & American Rock Legends",
     "icon": "🤘",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FreddieMercuryNov1977.jpg?width=960",
@@ -1587,7 +1587,7 @@
   },
   "pop_rock_2000s": {
     "label": "Pop rock 2000s",
-    "englishLabel": "Pop rock 2000s",
+    "englishLabel": "2000s Pop Rock",
     "icon": "🎸",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Avril%20Lavigne%20Stage%20Greatest%20Hits%20Tour%202025.jpg?width=960",
@@ -1601,7 +1601,7 @@
   },
   "electro_edm": {
     "label": "Electro/EDM",
-    "englishLabel": "Electro/EDM",
+    "englishLabel": "Electronic Music & EDM",
     "icon": "🎛️",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/David%20Guetta%20DJing%20at%20Ushua%C3%AFa%20Ibiza%202023-07-03%20hq.jpg?width=960",
@@ -1615,7 +1615,7 @@
   },
   "house_techno": {
     "label": "House & techno",
-    "englishLabel": "House & techno",
+    "englishLabel": "House & Techno",
     "icon": "🎚️",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Daft%20Punk%2C%2014-6-2007%2C%20Bercy%2C%20Paris.jpg?width=960",
@@ -1629,7 +1629,7 @@
   },
   "reggae_dancehall": {
     "label": "Reggae & dancehall",
-    "englishLabel": "Reggae & dancehall",
+    "englishLabel": "Reggae & Dancehall",
     "icon": "🇯🇲",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bob-Marley.jpg?width=960",
@@ -1643,7 +1643,7 @@
   },
   "jazz_legendes": {
     "label": "Jazz légendes",
-    "englishLabel": "Jazz légendes",
+    "englishLabel": "Jazz Legends",
     "icon": "🎷",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Miles%20Davis%20Strasbourg%20profil%20bis.jpg?width=960",
@@ -1657,7 +1657,7 @@
   },
   "compositeurs_classiques": {
     "label": "Compositeurs classiques",
-    "englishLabel": "Compositeurs classiques",
+    "englishLabel": "Classical Composers",
     "icon": "🎼",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Beethoven.jpg?width=960",
@@ -1685,7 +1685,7 @@
   },
   "festivals_de_musique": {
     "label": "Festivals de musique",
-    "englishLabel": "Festivals de musique",
+    "englishLabel": "Music Festivals",
     "icon": "🎪",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Coachella%20main%20stage%20at%20sunset%202004.jpg?width=960",
@@ -1699,7 +1699,7 @@
   },
   "clips_iconiques": {
     "label": "Clips iconiques",
-    "englishLabel": "Clips iconiques",
+    "englishLabel": "Iconic Music Videos",
     "icon": "🎬",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Michael%20Jackson%20in%201988%20(cropped).jpg?width=960",
@@ -1713,7 +1713,7 @@
   },
   "duos_collabs_celebres": {
     "label": "Duos & collabs célèbres",
-    "englishLabel": "Duos & collabs célèbres",
+    "englishLabel": "Famous Duets & Collaborations",
     "icon": "🤝",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Beyonc%C3%A9%20and%20Jay-Z%20On%20The%20Run%20II.jpg?width=960",
@@ -1727,7 +1727,7 @@
   },
   "bandes_originales_de_films": {
     "label": "Bandes originales de films",
-    "englishLabel": "Bandes originales de films",
+    "englishLabel": "Movie Soundtracks",
     "icon": "🎞️",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Hans%20Zimmer%20live.jpg?width=960",
@@ -1741,7 +1741,7 @@
   },
   "comedies_musicales": {
     "label": "Comédies musicales",
-    "englishLabel": "Comédies musicales",
+    "englishLabel": "Musicals",
     "icon": "🎭",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Stage%20of%20the%20Walter%20Kerr%20Theatre%20with%20the%20set%20of%20Hadestown.jpg?width=960",
@@ -1755,7 +1755,7 @@
   },
   "girl_groups_boys_bands_2000s_2010s": {
     "label": "Girl groups & boys bands",
-    "englishLabel": "Girl groups & boys bands",
+    "englishLabel": "Girl Groups & Boy Bands",
     "icon": "🎤",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spice%20Girls.jpg?width=960",
@@ -1769,7 +1769,7 @@
   },
   "musique_annees_80": {
     "label": "Musique années 80",
-    "englishLabel": "Musique années 80",
+    "englishLabel": "1980s Music",
     "icon": "📼",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Madonna%20in%20concert%20wearing%20fishnets%201987%20(cropped).jpg?width=960",
@@ -1783,7 +1783,7 @@
   },
   "anime_shonen": {
     "label": "Anime shōnen",
-    "englishLabel": "Anime shōnen",
+    "englishLabel": "Shōnen Anime",
     "icon": "⚔️",
     "family": "manga",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Japan%20Expo%202006%20-%202006-07-07%20-%20Cosplay%20Naruto%20Luffy.jpg?width=960",
@@ -1811,7 +1811,7 @@
   },
   "anime_cultes": {
     "label": "Anime cultes",
-    "englishLabel": "Anime cultes",
+    "englishLabel": "Classic Anime",
     "icon": "📺",
     "family": "manga",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Group%20Portrait%20of%20Sailor%20Moon%20Cosplayers%20at%20CWT41%2020151212.jpg?width=960",
@@ -1825,7 +1825,7 @@
   },
   "culture_manga": {
     "label": "Culture manga",
-    "englishLabel": "Culture manga",
+    "englishLabel": "Manga Culture",
     "icon": "📚",
     "family": "manga",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bookshelves%20with%20manga.jpg?width=960",
@@ -1856,7 +1856,7 @@
   },
   "films_pixar": {
     "label": "Films Pixar",
-    "englishLabel": "Films Pixar",
+    "englishLabel": "Pixar Movies",
     "icon": "💡",
     "family": "cinema",
     "src": "/images/covers/approved-v2/films_pixar-640.webp",
@@ -1871,7 +1871,7 @@
   },
   "films_dreamworks": {
     "label": "Films DreamWorks",
-    "englishLabel": "Films DreamWorks",
+    "englishLabel": "DreamWorks Movies",
     "icon": "🌙",
     "family": "cinema",
     "src": "/images/covers/approved-v2/films_dreamworks-640.webp",
@@ -1886,7 +1886,7 @@
   },
   "comedies_francaises": {
     "label": "Comédies françaises",
-    "englishLabel": "Comédies françaises",
+    "englishLabel": "French Comedies",
     "icon": "🇫🇷",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Louis%20de%20Fun%C3%A8s%201970.jpg?width=960",
@@ -1900,7 +1900,7 @@
   },
   "comedies_us_cultes": {
     "label": "Comédies US cultes",
-    "englishLabel": "Comédies US cultes",
+    "englishLabel": "Classic American Comedies",
     "icon": "😂",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Montreal%20Comiccon%202016%20-%20The%20Mask%20(27999721470).jpg?width=960",
@@ -1914,7 +1914,7 @@
   },
   "films_d_horreur": {
     "label": "Horreur",
-    "englishLabel": "Horror",
+    "englishLabel": "Horror Movies",
     "icon": "👻",
     "family": "cinema",
     "src": "/images/covers/approved-v2/films_d_horreur-640.webp",
@@ -1944,7 +1944,7 @@
   },
   "films_cultes_90s": {
     "label": "Films cultes 90s",
-    "englishLabel": "Films cultes 90s",
+    "englishLabel": "Classic 1990s Movies",
     "icon": "📼",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quentin%20Tarantino%20Uma%20Thurman%20John%20Travolta%20Cannes%202014.jpg?width=960",
@@ -1958,7 +1958,7 @@
   },
   "films_cultes_2000s": {
     "label": "Films cultes 2000s",
-    "englishLabel": "2000s Cult Movies",
+    "englishLabel": "Classic 2000s Movies",
     "icon": "💿",
     "family": "cinema",
     "src": "/images/covers/approved-v2/films_cultes_2000s-640.webp",
@@ -1973,7 +1973,7 @@
   },
   "oscars_histoire": {
     "label": "Oscars — histoire",
-    "englishLabel": "Oscars — histoire",
+    "englishLabel": "Oscars History",
     "icon": "🏆",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ingrid%20Bergman%20Holding%20Oscar.jpg?width=960",
@@ -1987,7 +1987,7 @@
   },
   "cesars": {
     "label": "Césars",
-    "englishLabel": "Césars",
+    "englishLabel": "César Awards",
     "icon": "🎬",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quentin%20Tarantino%20C%C3%A9sars%202011.jpg?width=960",
@@ -2001,7 +2001,7 @@
   },
   "k_pop_rookies_2025_26": {
     "label": "K-pop rookies 2025-26",
-    "englishLabel": "K-pop rookies 2025-26",
+    "englishLabel": "K-pop Rookies 2025–26",
     "icon": "🌟",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Babymonster%20at%20Incheon%20Airport.jpg?width=960",
@@ -2015,7 +2015,7 @@
   },
   "pop_us_montante": {
     "label": "Pop US montante",
-    "englishLabel": "Pop US montante",
+    "englishLabel": "Rising American Pop Stars",
     "icon": "🎙️",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sabrina%20Carpenter%20-%20O2%20Arena%202025%20-%20070%20(cropped).jpg?width=960",
@@ -2029,7 +2029,7 @@
   },
   "chappell_roan_pop_alternative": {
     "label": "Chappell Roan & pop alternative",
-    "englishLabel": "Chappell Roan & pop alternative",
+    "englishLabel": "Chappell Roan & Alternative Pop",
     "icon": "💖",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chappell%20Roan%20Sziget%202025.jpg?width=960",
@@ -2043,7 +2043,7 @@
   },
   "rap_us_nouvelle_generation": {
     "label": "Rap US nouvelle génération",
-    "englishLabel": "Rap US nouvelle génération",
+    "englishLabel": "The New Generation of American Rap",
     "icon": "🔥",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Travis%20Scott%20Circus%20Maximus%20Tour%20Orlando%2C%20FL.jpg?width=960",
@@ -2057,7 +2057,7 @@
   },
   "drill_fr_uk": {
     "label": "Drill FR/UK",
-    "englishLabel": "Drill FR/UK",
+    "englishLabel": "French & British Drill",
     "icon": "🎧",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Central%20cee-5.jpg?width=960",
@@ -2071,7 +2071,7 @@
   },
   "musique_annees_90": {
     "label": "Musique années 90",
-    "englishLabel": "Musique années 90",
+    "englishLabel": "1990s Music",
     "icon": "💿",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Britney%20Spears%201999.jpg?width=960",
@@ -2085,7 +2085,7 @@
   },
   "musique_annees_2010": {
     "label": "Musique années 2010",
-    "englishLabel": "Musique années 2010",
+    "englishLabel": "2010s Music",
     "icon": "🎵",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Taylor%20Swift%20The%20Eras%20Tour%201989%20Era%20Set%20(53109939870)%20(cropped).jpg?width=960",
@@ -2099,7 +2099,7 @@
   },
   "sons_viraux_tiktok": {
     "label": "Sons viraux TikTok",
-    "englishLabel": "Sons viraux TikTok",
+    "englishLabel": "Viral TikTok Songs",
     "icon": "📱",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Charli%20D'Amelio.jpg?width=960",
@@ -2113,7 +2113,7 @@
   },
   "nouvelle_scene_rap_fr": {
     "label": "Nouvelle scène rap FR",
-    "englishLabel": "Nouvelle scène rap FR",
+    "englishLabel": "The New French Rap Scene",
     "icon": "🚀",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TiakolaConcert.jpg?width=960",
@@ -2225,7 +2225,7 @@
   },
   "films_de_braquage": {
     "label": "Films de braquage",
-    "englishLabel": "Films de braquage",
+    "englishLabel": "Heist Movies",
     "icon": "💰",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Affleck09The%20Town.jpg?width=960",
@@ -2239,7 +2239,7 @@
   },
   "realisateurs_cultes": {
     "label": "Réalisateurs cultes",
-    "englishLabel": "Réalisateurs cultes",
+    "englishLabel": "Iconic Film Directors",
     "icon": "🎥",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Steven%20Spielberg%20at%20Berlinale%202023%20Ausschnitt.jpg?width=960",
@@ -2253,7 +2253,7 @@
   },
   "acteurs_hollywoodiens_actuels": {
     "label": "Acteurs hollywoodiens actuels",
-    "englishLabel": "Acteurs hollywoodiens actuels",
+    "englishLabel": "Today's Hollywood Actors",
     "icon": "🎭",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Timoth%C3%A9e%20Chalamet-63815b.jpg?width=960",
@@ -2267,7 +2267,7 @@
   },
   "actrices_hollywoodiennes_actuelles": {
     "label": "Actrices hollywoodiennes actuelles",
-    "englishLabel": "Actrices hollywoodiennes actuelles",
+    "englishLabel": "Today's Hollywood Actresses",
     "icon": "🌟",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Margot%20Robbie%20at%2029th%20Critics'%20Choice%20Awards.jpg?width=960",
@@ -2281,7 +2281,7 @@
   },
   "stars_du_cinema_coreen": {
     "label": "Stars du cinéma coréen",
-    "englishLabel": "Stars du cinéma coréen",
+    "englishLabel": "Korean Movie Stars",
     "icon": "🎬",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lee%20Byung-hun%202025%20Toronto%20(cropped).jpg?width=960",
@@ -2295,7 +2295,7 @@
   },
   "sitcoms_cultes": {
     "label": "Sitcoms cultes",
-    "englishLabel": "Sitcoms cultes",
+    "englishLabel": "Classic Sitcoms",
     "icon": "📺",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Friends%20actors%20montage.jpg?width=960",
@@ -2309,7 +2309,7 @@
   },
   "tele_realite_fr": {
     "label": "Télé-réalité FR",
-    "englishLabel": "Télé-réalité FR",
+    "englishLabel": "French Reality TV",
     "icon": "🎦",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nabilla%20Benattia%202023%20(cropped).jpg?width=960",
@@ -2323,7 +2323,7 @@
   },
   "humoristes_francais": {
     "label": "Humoristes français",
-    "englishLabel": "Humoristes français",
+    "englishLabel": "French Comedians",
     "icon": "😂",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gad%20Elmaleh%20-%20D'ailleurs.jpg?width=960",
@@ -2337,7 +2337,7 @@
   },
   "stand_up_us": {
     "label": "Stand-up US",
-    "englishLabel": "Stand-up US",
+    "englishLabel": "American Stand-up Comedy",
     "icon": "🎙️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kevin%20Hart%20(15789082350).jpg?width=960",
@@ -2351,7 +2351,7 @@
   },
   "youtubeurs_francais": {
     "label": "YouTubeurs français",
-    "englishLabel": "YouTubeurs français",
+    "englishLabel": "French YouTubers",
     "icon": "▶️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Squeezie%20Zack%20en%20Roue%20Libre%202025%20(cropped).png?width=960",
@@ -2365,7 +2365,7 @@
   },
   "streamers_twitch_fr": {
     "label": "Streamers Twitch FR",
-    "englishLabel": "Streamers Twitch FR",
+    "englishLabel": "French Twitch Streamers",
     "icon": "🟣",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Inoxtag-2023.jpg?width=960",
@@ -2379,7 +2379,7 @@
   },
   "streamers_internationaux": {
     "label": "Streamers internationaux",
-    "englishLabel": "Streamers internationaux",
+    "englishLabel": "International Streamers",
     "icon": "🌍",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kai%20Cenat%202023%20(cropped).jpg?width=960",
@@ -2393,7 +2393,7 @@
   },
   "tiktokeurs_celebres": {
     "label": "TikTokeurs célèbres",
-    "englishLabel": "TikTokeurs célèbres",
+    "englishLabel": "Famous TikTok Creators",
     "icon": "📱",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Khaby%20Lame%2C%20Jake%20from%20State%20Farm%2C%20and%20Mat%20during%20Tik%20Tok%20video%20shoots%20(Khaby%20Lame%20cropped).jpg?width=960",
@@ -2407,7 +2407,7 @@
   },
   "influenceurs_beaute": {
     "label": "Influenceurs beauté",
-    "englishLabel": "Influenceurs beauté",
+    "englishLabel": "Beauty Influencers",
     "icon": "💄",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/James%20Charles%20-%20GLAAD%20Media%20Awards%202024%20(cropped).png?width=960",
@@ -2421,7 +2421,7 @@
   },
   "createurs_gaming": {
     "label": "Créateurs gaming",
-    "englishLabel": "Créateurs gaming",
+    "englishLabel": "Gaming Creators",
     "icon": "🎮",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/PewDiePie%20at%20PAX%202015.jpg?width=960",
@@ -2435,7 +2435,7 @@
   },
   "celebrites_reseaux_sociaux": {
     "label": "Célébrités réseaux sociaux",
-    "englishLabel": "Célébrités réseaux sociaux",
+    "englishLabel": "Social Media Stars",
     "icon": "📲",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/MrBeast%20in%202026%20(3x4%20cropped).png?width=960",
@@ -2449,7 +2449,7 @@
   },
   "mode_defiles": {
     "label": "Mode & défilés",
-    "englishLabel": "Mode & défilés",
+    "englishLabel": "Fashion & Runway Shows",
     "icon": "👗",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Paris%20Fashion%20Week.jpg?width=960",
@@ -2463,7 +2463,7 @@
   },
   "icones_de_la_mode": {
     "label": "Icônes de la mode",
-    "englishLabel": "Icônes de la mode",
+    "englishLabel": "Fashion Icons",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Diane%20von%20F%C3%BCrstenberg%20Spring-Summer%202014%2007.jpg?width=960",
@@ -2477,7 +2477,7 @@
   },
   "emissions_jeunesse_cultes": {
     "label": "Émissions jeunesse cultes",
-    "englishLabel": "Émissions jeunesse cultes",
+    "englishLabel": "Classic Children's Shows",
     "icon": "📺",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Doroth%C3%A9e%201992.jpg?width=960",
@@ -2491,7 +2491,7 @@
   },
   "dessins_animes_90s_2000s": {
     "label": "Dessins animés 90s-2000s",
-    "englishLabel": "Dessins animés 90s-2000s",
+    "englishLabel": "1990s & 2000s Cartoons",
     "icon": "🖍️",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/SpongeBob%20SquarePants%20character%20montage.png?width=960",
@@ -2505,7 +2505,7 @@
   },
   "disney_renaissance": {
     "label": "Renaissance Disney",
-    "englishLabel": "Disney Renaissance",
+    "englishLabel": "The Disney Renaissance",
     "icon": "🏰",
     "family": "cinema",
     "src": "/images/covers/approved-v2/disney_renaissance-640.webp",
@@ -2520,7 +2520,7 @@
   },
   "sagas_fantastiques": {
     "label": "Sagas fantastiques",
-    "englishLabel": "Sagas fantastiques",
+    "englishLabel": "Fantasy Sagas",
     "icon": "🐉",
     "family": "sagas",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bag%20End%2C%20Bilbo%20Baggins%20House%2C%20Hobbiton%20Movie%20Set%2C%20Matamata%2C%20New%20Zealand%202016%20(50797462102).jpg?width=960",
@@ -2534,7 +2534,7 @@
   },
   "sherlock_holmes_enquetes": {
     "label": "Sherlock Holmes & enquêtes",
-    "englishLabel": "Sherlock Holmes & enquêtes",
+    "englishLabel": "Sherlock Holmes & Mysteries",
     "icon": "🔎",
     "family": "sagas",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Statue%20of%20Sherlock%20Holmes%2C%20London%2C%202015-04-13.jpg?width=960",
@@ -2548,7 +2548,7 @@
   },
   "series_policieres": {
     "label": "Séries policières",
-    "englishLabel": "Séries policières",
+    "englishLabel": "Crime Series",
     "icon": "🚔",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/NCIS%20cast%20members%20at%20Miramar%20(cropped).jpg?width=960",
@@ -2562,7 +2562,7 @@
   },
   "series_medicales": {
     "label": "Séries médicales",
-    "englishLabel": "Séries médicales",
+    "englishLabel": "Medical Dramas",
     "icon": "🩺",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ellen%20Pompeo%20LF.JPG?width=960",
@@ -2576,7 +2576,7 @@
   },
   "stars_bollywood": {
     "label": "Stars Bollywood",
-    "englishLabel": "Stars Bollywood",
+    "englishLabel": "Bollywood Stars",
     "icon": "🎞️",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Shah%20Rukh%20Khan%20in%202023%20(1).jpg?width=960",
@@ -2590,7 +2590,7 @@
   },
   "cinema_d_auteur_francais": {
     "label": "Cinéma d’auteur français",
-    "englishLabel": "Cinéma d’auteur français",
+    "englishLabel": "French Arthouse Cinema",
     "icon": "🇫🇷",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Agn%C3%A8s%20Varda%20(Berlinale%202019)%20(cropped).jpg?width=960",
@@ -2604,7 +2604,7 @@
   },
   "palme_d_or_cannes": {
     "label": "Palme d’Or Cannes",
-    "englishLabel": "Palme d’Or Cannes",
+    "englishLabel": "Cannes Palme d'Or",
     "icon": "🌿",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Palme%20d'or.jpg?width=960",
@@ -2618,7 +2618,7 @@
   },
   "acteurs_britanniques": {
     "label": "Acteurs britanniques",
-    "englishLabel": "Acteurs britanniques",
+    "englishLabel": "British Actors",
     "icon": "🇬🇧",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Benedict%20Cumberbatch-67228.jpg?width=960",
@@ -2632,7 +2632,7 @@
   },
   "comediens_cultes": {
     "label": "Comédiens cultes",
-    "englishLabel": "Comédiens cultes",
+    "englishLabel": "Legendary Screen Actors",
     "icon": "🎭",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Robert%20De%20Niro%20Cannes%202016.jpg?width=960",
@@ -2646,7 +2646,7 @@
   },
   "personnages_de_contes_de_fees": {
     "label": "Personnages de contes de fées",
-    "englishLabel": "Personnages de contes de fées",
+    "englishLabel": "Fairy Tale Characters",
     "icon": "🧚",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cinderella%20-%20Project%20Gutenberg%20etext%2019993.jpg?width=960",
@@ -2660,7 +2660,7 @@
   },
   "sagas_young_adult": {
     "label": "Sagas young adult",
-    "englishLabel": "Sagas young adult",
+    "englishLabel": "Young Adult Sagas",
     "icon": "📚",
     "family": "sagas",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Jennifer%20Lawrence%20as%20Katniss%20Everdeen%20(33694624814).jpg?width=960",
@@ -2674,7 +2674,7 @@
   },
   "emissions_de_cuisine": {
     "label": "Émissions de cuisine",
-    "englishLabel": "Émissions de cuisine",
+    "englishLabel": "Cooking Shows",
     "icon": "📺",
     "family": "series",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking%20Show.jpg?width=960",
@@ -2688,7 +2688,7 @@
   },
   "chefs_celebres": {
     "label": "Chefs célèbres",
-    "englishLabel": "Chefs célèbres",
+    "englishLabel": "Famous Chefs",
     "icon": "👨‍🍳",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chef%20Gordon%20Ramsay.jpg?width=960",
@@ -2702,7 +2702,7 @@
   },
   "top_models": {
     "label": "Top models",
-    "englishLabel": "Top models",
+    "englishLabel": "Supermodels",
     "icon": "📸",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gigi%20Hadid%20in%202019.jpg?width=960",
@@ -2730,7 +2730,7 @@
   },
   "culture_meme_internet": {
     "label": "Culture mème & Internet",
-    "englishLabel": "Culture mème & Internet",
+    "englishLabel": "Memes & Internet Culture",
     "icon": "🧠",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kabosu%20and%20Atsuko%20Sato%202023-11-02%20(1).jpg?width=960",
@@ -2744,7 +2744,7 @@
   },
   "comedies_romantiques": {
     "label": "Comédies romantiques",
-    "englishLabel": "Comédies romantiques",
+    "englishLabel": "Romantic Comedies",
     "icon": "💞",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Julia%20Roberts%20Cannes%202016.jpg?width=960",
@@ -2758,7 +2758,7 @@
   },
   "films_musicaux": {
     "label": "Films musicaux",
-    "englishLabel": "Films musicaux",
+    "englishLabel": "Musical Movies",
     "icon": "🎶",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gentlemen%20Prefer%20Blondes%20Movie%20Trailer%20Screenshot%20(34).jpg?width=960",
@@ -2772,7 +2772,7 @@
   },
   "biopics_celebres": {
     "label": "Biopics célèbres",
-    "englishLabel": "Biopics célèbres",
+    "englishLabel": "Famous Biopics",
     "icon": "🎬",
     "family": "cinema",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cillian%20Murphy%20at%20Berlinale%202024-1.jpg?width=960",
@@ -2786,7 +2786,7 @@
   },
   "capitales_du_monde": {
     "label": "Capitales du monde",
-    "englishLabel": "Capitales du monde",
+    "englishLabel": "World Capitals",
     "icon": "🌍",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Paris%20Eiffel%20Tower%20from%20Trocadero.jpg?width=960",
@@ -2800,7 +2800,7 @@
   },
   "fleuves_montagnes": {
     "label": "Fleuves & montagnes",
-    "englishLabel": "Fleuves & montagnes",
+    "englishLabel": "Rivers & Mountains",
     "icon": "🏔️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mount%20Everest%2C%20Himalayas.jpg?width=960",
@@ -2814,7 +2814,7 @@
   },
   "europe_culture_histoire": {
     "label": "Europe (culture/histoire)",
-    "englishLabel": "Europe (culture/histoire)",
+    "englishLabel": "European Culture & History",
     "icon": "🏰",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Berlaymont%20EU%20flags.jpg?width=960",
@@ -2828,7 +2828,7 @@
   },
   "afrique_culture_histoire": {
     "label": "Afrique (culture/histoire)",
-    "englishLabel": "Afrique (culture/histoire)",
+    "englishLabel": "African Culture & History",
     "icon": "🌍",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Maasai%20Culture.jpg?width=960",
@@ -2842,7 +2842,7 @@
   },
   "asie_culture_histoire": {
     "label": "Asie (culture/histoire)",
-    "englishLabel": "Asie (culture/histoire)",
+    "englishLabel": "Asian Culture & History",
     "icon": "🏯",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Great%20Wall%20of%20China%20at%20Jinshanling.jpg?width=960",
@@ -2856,7 +2856,7 @@
   },
   "amerique_latine": {
     "label": "Amérique latine",
-    "englishLabel": "Amérique latine",
+    "englishLabel": "Latin America",
     "icon": "🌎",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Historic%20Sanctuary%20of%20Machu%20Picchu-109690.jpg?width=960",
@@ -2870,7 +2870,7 @@
   },
   "etats_unis_culture_generale": {
     "label": "États-Unis (culture générale)",
-    "englishLabel": "États-Unis (culture générale)",
+    "englishLabel": "United States General Knowledge",
     "icon": "🗽",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Statue%20of%20Liberty%2C%20NY%20(cropped).jpg?width=960",
@@ -2884,7 +2884,7 @@
   },
   "histoire_antique": {
     "label": "Histoire antique",
-    "englishLabel": "Histoire antique",
+    "englishLabel": "Ancient History",
     "icon": "🏛️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Athen's%20Acropolis%20at%20sunset.jpg?width=960",
@@ -2898,7 +2898,7 @@
   },
   "mythologie_grecque": {
     "label": "Mythologie grecque",
-    "englishLabel": "Mythologie grecque",
+    "englishLabel": "Greek Mythology",
     "icon": "⚡",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Zeus%20Otricoli%20Pio-Clementino%20Inv257.jpg?width=960",
@@ -2912,7 +2912,7 @@
   },
   "mythologie_nordique": {
     "label": "Mythologie nordique",
-    "englishLabel": "Mythologie nordique",
+    "englishLabel": "Norse Mythology",
     "icon": "🔨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Claes%20Kurck%20Sk%C3%A5ne%20hammer%20-%20HST%20DIG55488%20original%20(cropped).jpg?width=960",
@@ -2926,7 +2926,7 @@
   },
   "mythologie_egyptienne": {
     "label": "Mythologie égyptienne",
-    "englishLabel": "Mythologie égyptienne",
+    "englishLabel": "Egyptian Mythology",
     "icon": "𓂀",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Egypt%20Abou%20Simbel3.jpg?width=960",
@@ -2940,7 +2940,7 @@
   },
   "moyen_age": {
     "label": "Moyen Âge",
-    "englishLabel": "Moyen Âge",
+    "englishLabel": "The Middle Ages",
     "icon": "⚔️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Knights%20engage%20in%20sword%20fight%20during%20a%20historical%20reenactment%20event%20in%20a%20medieval%20setting%20with%20an%20audience%20watching%20closely.jpg?width=960",
@@ -2954,7 +2954,7 @@
   },
   "premiere_guerre_mondiale": {
     "label": "Première Guerre mondiale",
-    "englishLabel": "Première Guerre mondiale",
+    "englishLabel": "World War I",
     "icon": "🪖",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Soldiers%20in%20trench.jpg?width=960",
@@ -2968,7 +2968,7 @@
   },
   "revolutions_dans_le_monde": {
     "label": "Révolutions dans le monde",
-    "englishLabel": "Révolutions dans le monde",
+    "englishLabel": "Revolutions Around the World",
     "icon": "✊",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Anonymous%20-%20Prise%20de%20la%20Bastille.jpg?width=960",
@@ -2982,7 +2982,7 @@
   },
   "grandes_explorations": {
     "label": "Grandes explorations",
-    "englishLabel": "Grandes explorations",
+    "englishLabel": "Great Explorations",
     "icon": "🧭",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Landing%20of%20Columbus%20(2).jpg?width=960",
@@ -2996,7 +2996,7 @@
   },
   "litterature_francaise_classique": {
     "label": "Littérature française classique",
-    "englishLabel": "Littérature française classique",
+    "englishLabel": "Classic French Literature",
     "icon": "📖",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Victor%20Hugo%20by%20%C3%89tienne%20Carjat%201876%20-%20full.jpg?width=960",
@@ -3010,7 +3010,7 @@
   },
   "litterature_mondiale": {
     "label": "Littérature mondiale",
-    "englishLabel": "Littérature mondiale",
+    "englishLabel": "World Literature",
     "icon": "📚",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Shakespeare.jpg?width=960",
@@ -3024,7 +3024,7 @@
   },
   "philosophes_celebres": {
     "label": "Philosophes célèbres",
-    "englishLabel": "Philosophes célèbres",
+    "englishLabel": "Famous Philosophers",
     "icon": "💭",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Socrates%20Louvre.jpg?width=960",
@@ -3038,7 +3038,7 @@
   },
   "peintres_oeuvres_d_art": {
     "label": "Peintres & œuvres d'art",
-    "englishLabel": "Peintres & œuvres d'art",
+    "englishLabel": "Painters & Works of Art",
     "icon": "🎨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg?width=960",
@@ -3052,7 +3052,7 @@
   },
   "sculpteurs_monuments": {
     "label": "Sculpteurs & monuments",
-    "englishLabel": "Sculpteurs & monuments",
+    "englishLabel": "Sculptors & Monuments",
     "icon": "🗿",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Michelangelo's%20David%202015.jpg?width=960",
@@ -3066,7 +3066,7 @@
   },
   "architecture_celebre": {
     "label": "Architecture célèbre",
-    "englishLabel": "Architecture célèbre",
+    "englishLabel": "Famous Architecture",
     "icon": "🏛️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sagrada%20Familia%2001.jpg?width=960",
@@ -3080,7 +3080,7 @@
   },
   "merveilles_du_monde": {
     "label": "Merveilles du monde",
-    "englishLabel": "Merveilles du monde",
+    "englishLabel": "Wonders of the World",
     "icon": "🌐",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/All%20Gizah%20Pyramids.jpg?width=960",
@@ -3094,7 +3094,7 @@
   },
   "animaux": {
     "label": "Animaux",
-    "englishLabel": "Animaux",
+    "englishLabel": "Animals",
     "icon": "🐾",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lion%20waiting%20in%20Namibia.jpg?width=960",
@@ -3108,7 +3108,7 @@
   },
   "oceans": {
     "label": "Océans",
-    "englishLabel": "Océans",
+    "englishLabel": "Oceans",
     "icon": "🌊",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Coral%20reef%20at%20palmyra.jpg?width=960",
@@ -3122,7 +3122,7 @@
   },
   "dinosaures": {
     "label": "Dinosaures",
-    "englishLabel": "Dinosaures",
+    "englishLabel": "Dinosaurs",
     "icon": "🦖",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FMNH%20Tyrannosaurus%20rex%20Sue.jpg?width=960",
@@ -3136,7 +3136,7 @@
   },
   "environnement_ecologie": {
     "label": "Environnement & écologie",
-    "englishLabel": "Environnement & écologie",
+    "englishLabel": "Environment & Ecology",
     "icon": "🌱",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Earth%20seen%20from%20Apollo%2017.jpg?width=960",
@@ -3150,7 +3150,7 @@
   },
   "inventions_inventeurs": {
     "label": "Inventions & inventeurs",
-    "englishLabel": "Inventions & inventeurs",
+    "englishLabel": "Inventions & Inventors",
     "icon": "💡",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thomas%20Edison2.jpg?width=960",
@@ -3164,7 +3164,7 @@
   },
   "prix_nobel": {
     "label": "Prix Nobel",
-    "englishLabel": "Prix Nobel",
+    "englishLabel": "Nobel Prizes",
     "icon": "🏅",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nobel%20prize%20medal%20awarded%20to%20Alexander%20Fleming%2C%201945.%20(9660573705).jpg?width=960",
@@ -3178,7 +3178,7 @@
   },
   "langues_du_monde": {
     "label": "Langues du monde",
-    "englishLabel": "Langues du monde",
+    "englishLabel": "Languages of the World",
     "icon": "🗣️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Rosetta%20Stone.JPG?width=960",
@@ -3192,7 +3192,7 @@
   },
   "traditions_fetes_du_monde": {
     "label": "Traditions & fêtes du monde",
-    "englishLabel": "Traditions & fêtes du monde",
+    "englishLabel": "Traditions & Celebrations Around the World",
     "icon": "🎊",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Holi%20Festival%20of%20Colors%20Utah%2C%20United%20States%202013.jpg?width=960",
@@ -3206,7 +3206,7 @@
   },
   "gastronomie_francaise": {
     "label": "Gastronomie française",
-    "englishLabel": "Gastronomie française",
+    "englishLabel": "French Cuisine",
     "icon": "🥐",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Collage%20French%20Cuisine%20by%20User-EME.png?width=960",
@@ -3220,7 +3220,7 @@
   },
   "gastronomie_du_monde": {
     "label": "Gastronomie du monde",
-    "englishLabel": "Gastronomie du monde",
+    "englishLabel": "World Cuisine",
     "icon": "🍜",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gastronomiasdelmundo.jpg?width=960",
@@ -3234,7 +3234,7 @@
   },
   "hymnes_nationaux": {
     "label": "Hymnes nationaux",
-    "englishLabel": "Hymnes nationaux",
+    "englishLabel": "National Anthems",
     "icon": "🎼",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/John%20Carlos%2C%20Tommie%20Smith%2C%20Peter%20Norman%201968cr.jpg?width=960",
@@ -3248,7 +3248,7 @@
   },
   "femmes_celebres_de_l_histoire": {
     "label": "Femmes célèbres de l'histoire",
-    "englishLabel": "Femmes célèbres de l'histoire",
+    "englishLabel": "Famous Women in History",
     "icon": "👩‍🏫",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marie%20Curie%20c1920.jpg?width=960",
@@ -3262,7 +3262,7 @@
   },
   "dates_cles_de_l_histoire": {
     "label": "Dates clés de l'histoire",
-    "englishLabel": "Dates clés de l'histoire",
+    "englishLabel": "Key Dates in History",
     "icon": "📅",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/History%20collage.png?width=960",
@@ -3276,7 +3276,7 @@
   },
   "rois_reines_d_europe": {
     "label": "Rois & reines d'Europe",
-    "englishLabel": "Rois & reines d'Europe",
+    "englishLabel": "Kings & Queens of Europe",
     "icon": "👑",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Queen%20Elizabeth%20II%20on%20her%20Coronation%20Day%20(cropped%207-9).jpg?width=960",
@@ -3290,7 +3290,7 @@
   },
   "presidents_francais": {
     "label": "Présidents français",
-    "englishLabel": "Présidents français",
+    "englishLabel": "French Presidents",
     "icon": "🇫🇷",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Emmanuel%20Macron%20portrait%20(cropped).jpg?width=960",
@@ -3304,7 +3304,7 @@
   },
   "presidents_americains": {
     "label": "Présidents américains",
-    "englishLabel": "Présidents américains",
+    "englishLabel": "American Presidents",
     "icon": "🇺🇸",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mount%20Rushmore%20National%20Memorial%204%20Presidents.jpg?width=960",
@@ -3318,7 +3318,7 @@
   },
   "grandes_villes_du_monde": {
     "label": "Grandes villes du monde",
-    "englishLabel": "Grandes villes du monde",
+    "englishLabel": "Great Cities of the World",
     "icon": "🏙️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/New%20York%20City%20Skyline.jpg?width=960",
@@ -3332,7 +3332,7 @@
   },
   "especes_en_voie_de_disparition": {
     "label": "Espèces en voie de disparition",
-    "englishLabel": "Espèces en voie de disparition",
+    "englishLabel": "Endangered Species",
     "icon": "🐼",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Amur%20Leopard.jpg?width=960",
@@ -3405,7 +3405,7 @@
   },
   "christianisme": {
     "label": "Christianisme",
-    "englishLabel": "Christianisme",
+    "englishLabel": "Christianity",
     "icon": "✝️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saint%20Peter's%20Basilica%20facade%2C%20Rome%2C%20Italy.jpg?width=960",
@@ -3419,7 +3419,7 @@
   },
   "judaisme": {
     "label": "Judaïsme",
-    "englishLabel": "Judaïsme",
+    "englishLabel": "Judaism",
     "icon": "✡️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20prayer%20to%20God%20in%20the%20Western%20Wall%20in%20Jerusalem.jpg?width=960",
@@ -3433,7 +3433,7 @@
   },
   "bouddhisme": {
     "label": "Bouddhisme",
-    "englishLabel": "Bouddhisme",
+    "englishLabel": "Buddhism",
     "icon": "☸️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/80%20Feet%20Budhdha%20of%20Bodh%20Gaya%2C%20Bihar.jpg?width=960",
@@ -3447,7 +3447,7 @@
   },
   "hindouisme": {
     "label": "Hindouisme",
-    "englishLabel": "Hindouisme",
+    "englishLabel": "Hinduism",
     "icon": "🕉️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Diwali%20worship.jpg?width=960",
@@ -3591,7 +3591,7 @@
   },
   "legendes_de_l_esport": {
     "label": "Légendes de l'esport",
-    "englishLabel": "Légendes de l'esport",
+    "englishLabel": "Esports Legends",
     "icon": "🏆",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Caps%202025.jpg?width=960",
@@ -3605,7 +3605,7 @@
   },
   "streamers_gaming_fr": {
     "label": "Streamers gaming FR",
-    "englishLabel": "Streamers gaming FR",
+    "englishLabel": "French Gaming Streamers",
     "icon": "🎙️",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gotaga%202026.jpg?width=960",
@@ -3619,7 +3619,7 @@
   },
   "jeux_mobile_populaires": {
     "label": "Jeux mobile populaires",
-    "englishLabel": "Jeux mobile populaires",
+    "englishLabel": "Popular Mobile Games",
     "icon": "📱",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/People%20playing%20Pok%C3%A9mon%20go.jpg?width=960",
@@ -3633,7 +3633,7 @@
   },
   "histoire_des_consoles": {
     "label": "Histoire des consoles",
-    "englishLabel": "Histoire des consoles",
+    "englishLabel": "Console History",
     "icon": "🎮",
     "family": "gaming",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The%20Nostalgia%20Box%20-%20Museum%20Space.jpg?width=960",
@@ -3647,7 +3647,7 @@
   },
   "fc_barcelone": {
     "label": "FC Barcelone",
-    "englishLabel": "FC Barcelone",
+    "englishLabel": "FC Barcelona",
     "icon": "🔵",
     "family": "football",
     "src": "/images/covers/approved-v2/fc_barcelone-640.webp",
@@ -3789,7 +3789,7 @@
   },
   "cyclisme_stars": {
     "label": "Cyclisme (Stars)",
-    "englishLabel": "Cyclisme (Stars)",
+    "englishLabel": "Cycling Stars",
     "icon": "🚴",
     "family": "sport",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tadej%20Pogacar%20wearing%20yellow%20jersey%20of%20Tour%20de%20France%202025%20in%20stage%2014.jpg?width=960",
@@ -3803,7 +3803,7 @@
   },
   "musique_stars": {
     "label": "Musique (Stars)",
-    "englishLabel": "Musique (Stars)",
+    "englishLabel": "Music Stars",
     "icon": "🎤",
     "family": "music",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Concert%20The%20Weeknd%20Paris%2011.jpg?width=960",
@@ -4379,7 +4379,7 @@
   },
   "saint_seiya": {
     "label": "Saint Seiya (Chevaliers du Zodiaque)",
-    "englishLabel": "Saint Seiya (Chevaliers du Zodiaque)",
+    "englishLabel": "Saint Seiya",
     "icon": "📖",
     "family": "manga",
     "src": "/images/covers/editorial-v1/saint_seiya.webp",
@@ -4407,7 +4407,7 @@
   },
   "captain_tsubasa": {
     "label": "Captain Tsubasa (Olive et Tom)",
-    "englishLabel": "Captain Tsubasa (Olive et Tom)",
+    "englishLabel": "Captain Tsubasa",
     "icon": "📖",
     "family": "manga",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/485/1213495.jpg",
@@ -4477,7 +4477,7 @@
   },
   "city_hunter": {
     "label": "City Hunter (Nicky Larson)",
-    "englishLabel": "City Hunter (Nicky Larson)",
+    "englishLabel": "City Hunter",
     "icon": "📖",
     "family": "manga",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/26/66121.jpg",
@@ -4491,7 +4491,7 @@
   },
   "detective_conan": {
     "label": "Détective Conan",
-    "englishLabel": "Détective Conan",
+    "englishLabel": "Case Closed (Detective Conan)",
     "icon": "📖",
     "family": "manga",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/170/425395.jpg",
@@ -4519,7 +4519,7 @@
   },
   "hokuto_no_ken": {
     "label": "Ken le Survivant (Hokuto no Ken)",
-    "englishLabel": "Ken le Survivant (Hokuto no Ken)",
+    "englishLabel": "Fist of the North Star",
     "icon": "📖",
     "family": "manga",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/86/215309.jpg",
@@ -4659,7 +4659,7 @@
   },
   "kindaichi": {
     "label": "Les Enquêtes de Kindaichi",
-    "englishLabel": "Les Enquêtes de Kindaichi",
+    "englishLabel": "The Kindaichi Case Files",
     "icon": "📖",
     "family": "manga",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/490/1226187.jpg",
@@ -4687,7 +4687,7 @@
   },
   "la_casa_de_papel": {
     "label": "La Casa de Papel",
-    "englishLabel": "La Casa de Papel",
+    "englishLabel": "Money Heist",
     "icon": "🎬",
     "family": "series",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/376/940830.jpg",
@@ -4771,7 +4771,7 @@
   },
   "les_simpson": {
     "label": "Les Simpson",
-    "englishLabel": "Les Simpson",
+    "englishLabel": "The Simpsons",
     "icon": "🎬",
     "family": "series",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/637/1594614.jpg",
@@ -4785,7 +4785,7 @@
   },
   "avatar_le_dernier_maitre_de_l_air": {
     "label": "Avatar : le dernier maître de l’air",
-    "englishLabel": "Avatar : le dernier maître de l’air",
+    "englishLabel": "Avatar: The Last Airbender",
     "icon": "🎬",
     "family": "series",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/79/199224.jpg",
@@ -4799,7 +4799,7 @@
   },
   "bob_l_eponge": {
     "label": "Bob l’éponge",
-    "englishLabel": "Bob l’éponge",
+    "englishLabel": "SpongeBob SquarePants",
     "icon": "🎬",
     "family": "series",
     "src": "https://static.tvmaze.com/uploads/images/original_untouched/594/1486607.jpg",
@@ -4855,7 +4855,7 @@
   },
   "le_seigneur_des_anneaux": {
     "label": "Le Seigneur des anneaux",
-    "englishLabel": "Le Seigneur des anneaux",
+    "englishLabel": "The Lord of the Rings",
     "icon": "🎬",
     "family": "sagas",
     "src": "https://media.themoviedb.org/t/p/w500/5OPg6M0yHr21Ovs1fni2H1xpKuF.jpg",
@@ -5065,7 +5065,7 @@
   },
   "equipe_de_france_football": {
     "label": "Équipe de France de football",
-    "englishLabel": "Équipe de France de football",
+    "englishLabel": "France Football Team",
     "icon": "⚽",
     "family": "football",
     "src": "/images/covers/approved-v2/equipe_de_france_football-640.webp",
@@ -5080,7 +5080,7 @@
   },
   "maroc_football": {
     "label": "Maroc — Lions de l’Atlas",
-    "englishLabel": "Maroc — Lions de l’Atlas",
+    "englishLabel": "Morocco — Atlas Lions",
     "icon": "⚽",
     "family": "football",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Achraf_Hakimi_vs_Niger_%28cropped%29.jpg/960px-Achraf_Hakimi_vs_Niger_%28cropped%29.jpg",
@@ -5094,7 +5094,7 @@
   },
   "algerie_football": {
     "label": "Algérie — Fennecs",
-    "englishLabel": "Algérie — Fennecs",
+    "englishLabel": "Algeria — Desert Foxes",
     "icon": "⚽",
     "family": "football",
     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Riyad_Mahez_2021.jpg",
@@ -5122,7 +5122,7 @@
   },
   "bresil_football": {
     "label": "Brésil — Seleção",
-    "englishLabel": "Brésil — Seleção",
+    "englishLabel": "Brazil — Seleção",
     "icon": "⚽",
     "family": "football",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/960px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
@@ -5136,7 +5136,7 @@
   },
   "argentine_football": {
     "label": "Argentine — Albiceleste",
-    "englishLabel": "Argentine — Albiceleste",
+    "englishLabel": "Argentina — Albiceleste",
     "icon": "⚽",
     "family": "football",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
@@ -5350,7 +5350,7 @@
   },
   "automobile": {
     "label": "Automobile",
-    "englishLabel": "Automobile",
+    "englishLabel": "Cars",
     "icon": "✨",
     "family": "culture",
     "src": "https://images.unsplash.com/photo-1743039980096-7a1232bd0cc2?auto=format&fit=crop&fm=jpg&q=80&w=1200",
@@ -5364,7 +5364,7 @@
   },
   "logos_grandes_marques": {
     "label": "Logos et grandes marques",
-    "englishLabel": "Logos et grandes marques",
+    "englishLabel": "Logos & Major Brands",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Times%20Square%20Billboards.jpg?width=960",
@@ -5392,7 +5392,7 @@
   },
   "marques_de_luxe": {
     "label": "Marques de luxe",
-    "englishLabel": "Marques de luxe",
+    "englishLabel": "Luxury Brands",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Louis%20Vuitton%20flagship%20store%20at%20Avenue%20des%20Champs-%C3%89lys%C3%A9es%20(22288053650).jpg?width=960",
@@ -5420,7 +5420,7 @@
   },
   "technologie_grand_public": {
     "label": "Technologie grand public",
-    "englishLabel": "Technologie grand public",
+    "englishLabel": "Consumer Technology",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Consumer%20Electronics%20Association%20(CEA)%20booth%2C%20CES2013.jpg?width=960",
@@ -5434,7 +5434,7 @@
   },
   "fast_food": {
     "label": "Fast-food",
-    "englishLabel": "Fast-food",
+    "englishLabel": "Fast Food",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Burger%20King%20Double%20Cheeseburger%20Meal%20(25074117756).jpg?width=960",
@@ -5448,7 +5448,7 @@
   },
   "annees_2000": {
     "label": "Années 2000",
-    "englishLabel": "Années 2000",
+    "englishLabel": "The 2000s",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Nokia%203310%20blue.jpg?width=960",
@@ -5462,7 +5462,7 @@
   },
   "internet_reseaux_sociaux": {
     "label": "Internet et réseaux sociaux",
-    "englishLabel": "Internet et réseaux sociaux",
+    "englishLabel": "Internet & Social Media",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Social%20Media%20App%20Icons%20On%20The%20Screen%20of%20A%20Smartphone.jpg?width=960",
@@ -5476,7 +5476,7 @@
   },
   "monuments_de_france": {
     "label": "Monuments de France",
-    "englishLabel": "Monuments de France",
+    "englishLabel": "French Landmarks",
     "icon": "✨",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mont%20Saint%20Michel%20at%20sunset%2C%20April%202025.jpg?width=960",
@@ -5490,7 +5490,7 @@
   },
   "geographie_de_france": {
     "label": "Géographie de France",
-    "englishLabel": "Géographie de France",
+    "englishLabel": "Geography of France",
     "icon": "🗺️",
     "family": "culture",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/France%20relief%20location%20map.jpg?width=960",
@@ -5504,7 +5504,7 @@
   },
   "ballon_d_or": {
     "label": "Ballon d’Or",
-    "englishLabel": "Ballon d’Or",
+    "englishLabel": "Ballon d'Or",
     "icon": "⚽",
     "family": "football",
     "src": "/images/covers/approved-v2/ballon_d_or-640.webp",
@@ -5607,7 +5607,7 @@
   },
   "qui_suis_je_boissons": {
     "label": "Qui suis-je ? Boissons & sodas",
-    "englishLabel": "Who Am I? Drinks & Sodas",
+    "englishLabel": "What Am I? Drinks & Soft Drinks",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/15-09-26-RalfR-WLC-0098%20-%20Coca-Cola%20glass%20bottle%20(Germany).jpg?width=960",
@@ -5663,7 +5663,7 @@
   },
   "qui_suis_je_fastfood": {
     "label": "Qui suis-je ? Fast-food",
-    "englishLabel": "Who Am I? Fast Food",
+    "englishLabel": "What Am I? Fast Food",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Burger%20King%20Double%20Cheeseburger%20Meal%20(25074117756).jpg?width=960",
@@ -5677,7 +5677,7 @@
   },
   "qui_suis_je_foot": {
     "label": "Qui suis-je ? Footballeurs",
-    "englishLabel": "Who Am I? Football Players",
+    "englishLabel": "Who Am I? Footballers",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Erling%20Haaland%202023%20(cropped-v2).jpg?width=960",
@@ -5719,7 +5719,7 @@
   },
   "qui_suis_je_influenceurs": {
     "label": "Qui suis-je ? Influenceurs & réseaux",
-    "englishLabel": "Who Am I? Influencers",
+    "englishLabel": "Who Am I? Influencers & Social Media",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Social%20Media%20App%20Icons%20On%20The%20Screen%20of%20A%20Smartphone.jpg?width=960",
@@ -5761,7 +5761,7 @@
   },
   "qui_suis_je_mascottes": {
     "label": "Qui suis-je ? Mascottes & persos cultes",
-    "englishLabel": "Who Am I? Mascots & Icons",
+    "englishLabel": "Who Am I? Mascots & Iconic Characters",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pikachu%20Parade%20(14905092432).jpg?width=960",
@@ -5803,7 +5803,7 @@
   },
   "qui_suis_je_origine_plats": {
     "label": "Qui suis-je ? Plats du monde",
-    "englishLabel": "Who Am I? World Dishes",
+    "englishLabel": "What Am I? Dishes Around the World",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sushi%20platter.jpg?width=960",
@@ -5817,7 +5817,7 @@
   },
   "qui_suis_je_pop_rock_anglo": {
     "label": "Qui suis-je ? Pop-rock anglo",
-    "englishLabel": "Who Am I? Anglo Pop-Rock",
+    "englishLabel": "Who Am I? English-Language Pop Rock",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Freddie%20Mercury%20performing%20in%20New%20Haven%2C%20CT%2C%20November%201977.jpg?width=960",
@@ -5845,7 +5845,7 @@
   },
   "qui_suis_je_rap_emergent": {
     "label": "Qui suis-je ? Rap émergent",
-    "englishLabel": "Who Am I? Emerging Rap",
+    "englishLabel": "Who Am I? Rising Rap Stars",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tyler%20the%20Creator%20(52163761341)%20(cropped).jpg?width=960",
@@ -5873,7 +5873,7 @@
   },
   "qui_suis_je_rap_us": {
     "label": "Qui suis-je ? Rap US",
-    "englishLabel": "Who Am I? US Rap",
+    "englishLabel": "Who Am I? American Rap",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Snoop%20Dogg%202019%20by%20Glenn%20Francis.jpg?width=960",
@@ -5887,7 +5887,7 @@
   },
   "qui_suis_je_sauces": {
     "label": "Qui suis-je ? Sauces",
-    "englishLabel": "Who Am I? Sauces",
+    "englishLabel": "What Am I? Sauces",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fermented%20hot%20sauce.jpg?width=960",
@@ -5915,7 +5915,7 @@
   },
   "qui_suis_je_snacks": {
     "label": "Qui suis-je ? Snacks & bonbons",
-    "englishLabel": "Who Am I? Snacks & Candy",
+    "englishLabel": "What Am I? Snacks & Sweets",
     "icon": "🕵️",
     "family": "qui_suis_je",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Plain-M%26Ms-Pile.jpg?width=960",
@@ -6208,7 +6208,7 @@
   },
   "surf": {
     "label": "Surf",
-    "englishLabel": "Surf",
+    "englishLabel": "Surfing",
     "icon": "🏆",
     "family": "sport",
     "src": "/images/covers/expanded-v1/surf-640.webp",
@@ -6223,7 +6223,7 @@
   },
   "skateboard": {
     "label": "Skateboard",
-    "englishLabel": "Skateboard",
+    "englishLabel": "Skateboarding",
     "icon": "🏆",
     "family": "sport",
     "src": "/images/covers/expanded-v1/skateboard-512.webp",
@@ -6237,7 +6237,7 @@
   },
   "escalade": {
     "label": "Escalade",
-    "englishLabel": "Escalade",
+    "englishLabel": "Climbing",
     "icon": "🏆",
     "family": "sport",
     "src": "/images/covers/expanded-v1/escalade-640.webp",
@@ -6282,7 +6282,7 @@
   },
   "musique_arabe_rai": {
     "label": "Musique Arabe & Raï",
-    "englishLabel": "Musique Arabe & Raï",
+    "englishLabel": "Arabic Music & Raï",
     "icon": "🎵",
     "family": "music",
     "src": "/images/covers/expanded-v1/musique_arabe_rai-464.webp",
@@ -6340,7 +6340,7 @@
   },
   "rappeurs_uk": {
     "label": "Rappeurs UK",
-    "englishLabel": "Rappeurs UK",
+    "englishLabel": "British Rappers",
     "icon": "🎵",
     "family": "music",
     "src": "/images/covers/expanded-v1/rappeurs_uk-640.webp",
@@ -6669,7 +6669,7 @@
   },
   "congo_rdc": {
     "label": "Congo RDC",
-    "englishLabel": "Congo RDC",
+    "englishLabel": "DR Congo",
     "icon": "🌍",
     "family": "culture",
     "src": "/images/covers/expanded-v1/congo_rdc-flag.svg",
@@ -6713,7 +6713,7 @@
   },
   "phenomenes_naturels": {
     "label": "Phénomènes Naturels",
-    "englishLabel": "Phénomènes Naturels",
+    "englishLabel": "Natural Phenomena",
     "icon": "🌍",
     "family": "culture",
     "src": "/images/covers/expanded-v1/phenomenes_naturels-640.webp",
@@ -6728,7 +6728,7 @@
   },
   "monnaies_du_monde": {
     "label": "Monnaies du monde",
-    "englishLabel": "World Currencies",
+    "englishLabel": "Currencies of the World",
     "icon": "🌍",
     "family": "culture",
     "src": "/images/covers/international-v1/monnaies_du_monde-640.webp",
@@ -6743,7 +6743,7 @@
   },
   "iles_du_monde": {
     "label": "Îles du Monde",
-    "englishLabel": "Îles du Monde",
+    "englishLabel": "Islands of the World",
     "icon": "🌍",
     "family": "culture",
     "src": "/images/covers/expanded-v1/iles_du_monde-640.webp",
@@ -6953,7 +6953,7 @@
   },
   "pirates_des_caraibes": {
     "label": "Pirates des Caraïbes",
-    "englishLabel": "Pirates des Caraïbes",
+    "englishLabel": "Pirates of the Caribbean",
     "icon": "🎬",
     "family": "sagas",
     "src": "/images/covers/catalog-complete/pirates_des_caraibes.png",

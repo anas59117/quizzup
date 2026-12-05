@@ -24,6 +24,12 @@ enum NativeQuizLanguage {
         if let english, !english.isEmpty { return english }
         return backend
     }
+
+    static func topicDescription(french: String?, english: String?, title: String, language: String) -> String? {
+        guard normalized(language) == "en" else { return french }
+        if let english, !english.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { return english }
+        return "Test your knowledge of \(title)."
+    }
 }
 
 /// A same-language refresh can also arrive out of order, so compare request IDs.

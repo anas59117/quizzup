@@ -57,7 +57,7 @@ jobs:
           node --test scripts/release-config.test.cjs
           swift test
           swiftc -parse-as-library \
-            Sources/QuizzUp/{Models,NativeRoundTimeline,NativeAudioPolicy,NativeSocialModels,NativeOnboarding,Localization,GameSocket,NativeSocialSocket,NativeOnboardingSocket}.swift \
+            Sources/QuizzUp/{Models,NativeRoundTimeline,NativeAudioPolicy,NativeSocialModels,NativeOnboarding,NativeQuizLanguage,Localization,GameSocket,NativeSocialSocket,NativeOnboardingSocket}.swift \
             Tests/SocketPlayback/SocketPlayback.swift -o "$RUNNER_TEMP/native-socket-playback"
           "$RUNNER_TEMP/native-socket-playback"
 
