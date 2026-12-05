@@ -2,6 +2,12 @@ const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_pro
 const {profiles,scenarios,validatePng,jpegInfo}=require('./store-assets.cjs');
 const run=(command,args,timeout=180000)=>cp.execFileSync(command,args,{encoding:'utf8',timeout,killSignal:'SIGKILL',stdio:['ignore','pipe','pipe']}).trim();
 const pause=ms=>Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,ms);
+function selectCaptureProfiles(available,key){
+ if(!key||key==='all')return [...available];
+ const selected=available.filter(profile=>profile.key===key);
+ assert.equal(selected.length,1,`Unknown capture profile: ${key}`);
+ return selected;
+}
 function waitForReady(ready,expected,{timeoutMs=120000,now=()=>performance.now(),pause:wait=pause,exists=fs.existsSync,read=file=>fs.readFileSync(file,'utf8')}={}){
  assert.ok(Number.isInteger(timeoutMs)&&timeoutMs>=1000&&timeoutMs<=300000,'Readiness timeout must be 1000–300000ms');
  const started=now(),deadline=started+timeoutMs;
@@ -55,7 +61,8 @@ const avatarReview=visualReview&&process.argv.includes('--avatar-review');
 const appearanceReview=visualReview&&process.argv.includes('--appearance-review');
 const appearanceSettingsReview=appearanceReview&&process.argv.includes('--appearance-settings-review');
 const reviewProfiles=[profiles.find(profile=>profile.type==='iPhone-15'),{key:'iphone-compact-home-button',type:'iPhone-SE-3rd-generation',width:750,height:1334}];
-const captureProfiles=profileReview ? [reviewProfiles[process.argv.includes('--profile-compact')?1:0]] : communityReview ? reviewProfiles : visualReview ? profiles.filter(profile=>profile.type==='iPhone-15') : profiles;
+const requestedProfile=process.argv.find(arg=>arg.startsWith('--capture-profile='))?.split('=')[1];
+const captureProfiles=selectCaptureProfiles(profileReview ? [reviewProfiles[process.argv.includes('--profile-compact')?1:0]] : communityReview ? reviewProfiles : visualReview ? profiles.filter(profile=>profile.type==='iPhone-15') : profiles,requestedProfile);
 const captureLanguages=visualReview ? ['fr'] : ['fr','en'];
 const captureScreens=avatarReview ? ['join','profile-edit'] : onboardingReview ? ['onboarding-home','onboarding-rules','onboarding-trial','onboarding-help','onboarding-progression'] : profileReview ? ['profile','profile-help','profile-friends','personal-posts','result-level-up'] : communityReview ? ['community','community-discussion','community-compose','community-empty'] : audioFeedbackReview ? ['answer','result'] : appearanceSettingsReview ? ['settings','settings-live'] : appearanceReview
  ? ['home','themes','family','profile','messages','thread','community','community-compose','settings','play','auth','auth-email','join','detail','room','profile-edit','settings-live']
@@ -146,8 +153,8 @@ for(const profile of captureProfiles){
 }
 assert.equal(captures.length,captureProfiles.length * captureLanguages.length * (capturePlans.reduce((n,plan)=>n+plan.screens.length,0)+(appearanceReview?2:0)));
 const commit=process.env.GITHUB_SHA||run('git',['-C',root,'rev-parse','HEAD']);
-fs.writeFileSync(path.join(output,'manifest.json'),JSON.stringify({commit,runtime:runtime.identifier,capturedAt:new Date().toISOString(),nativeViews:true,contentLanguage:'FR/EN native interface and localized capture questions',captures},null,2)+'\n');
+fs.writeFileSync(path.join(output,'manifest.json'),JSON.stringify({commit,runtime:runtime.identifier,capturedAt:new Date().toISOString(),nativeViews:true,captureMatrixStatus:requestedProfile&&requestedProfile!=='all'?`selected profile only: ${requestedProfile}`:'complete',contentLanguage:'FR/EN native interface and localized capture questions',captures},null,2)+'\n');
 console.log(`Verified ${captures.length} native, opaque App Store captures; no resizing.`);
 }
-module.exports={waitForReady,saveFailureDiagnostics};
+module.exports={waitForReady,saveFailureDiagnostics,selectCaptureProfiles};
 if(require.main===module)main();

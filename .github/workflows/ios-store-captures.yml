@@ -15,6 +15,11 @@ on:
         type: choice
         options: [macos-26, macos-15, macos-15-intel]
         default: macos-26
+      capture_profile:
+        description: 'Native device for the store posters (all keeps the full matrix)'
+        type: choice
+        options: [all, iphone-large-dynamic-island, iphone-large-face-id, iphone-medium-dynamic-island]
+        default: all
       visual_review:
         description: 'Capture one French iPhone across the app for visual review'
         type: boolean
@@ -108,7 +113,8 @@ jobs:
         run: |
           node scripts/capture-store-screenshots.cjs \
             "$RUNNER_TEMP/ios-capture-build/Build/Products/Debug-iphonesimulator/QuizzUp.app" \
-            "$RUNNER_TEMP/quizzup-native-screenshots"
+            "$RUNNER_TEMP/quizzup-native-screenshots" \
+            "--capture-profile=${{ inputs.capture_profile || 'all' }}"
       - name: Capture app screens for visual review
         if: env.VISUAL_REVIEW == 'true'
         run: |

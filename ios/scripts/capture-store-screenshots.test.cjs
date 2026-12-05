@@ -1,6 +1,15 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
-const {waitForReady,saveFailureDiagnostics}=require('./capture-store-screenshots.cjs');
+const {waitForReady,saveFailureDiagnostics,selectCaptureProfiles}=require('./capture-store-screenshots.cjs');
 const expected={screen:'question',language:'fr',appearance:'light',storedAppearance:'light'};
+
+test('a targeted marketing capture selects the actual requested native device and preserves the full default matrix',()=>{
+ const profiles=[{key:'large'},{key:'compact'}];
+ assert.deepEqual(selectCaptureProfiles(profiles,'large'),[profiles[0]]);
+ assert.deepEqual(selectCaptureProfiles(profiles,'all'),profiles);
+ assert.deepEqual(selectCaptureProfiles(profiles,undefined),profiles);
+ assert.equal(profiles.length,2);
+ for(const key of ['unknown','../large'])assert.throws(()=>selectCaptureProfiles(profiles,key),/Unknown capture profile/);
+});
 
 test('allows a slow first render beyond thirty seconds and validates its receipt',()=>{
  let elapsed=0;
