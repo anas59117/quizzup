@@ -1,5 +1,7 @@
 const { createQuestionLocalizer } = require('../question-localization');
 const { repairDraftNameTokens } = require('./repair-quiz-name-tokens.cjs');
+const { repairDraftTerminology } = require('./repair-quiz-terminology.cjs');
+const { validateTranslationCorpus } = require('./quiz-translation-corpus.cjs');
 
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const numbers = value => (value.match(/\d+(?:[.,]\d+)?/gu) || []).map(x => x.replace(',', '.')).sort().join('|');
@@ -9,6 +11,7 @@ const formula = value => /[=²³⁰¹⁴⁵⁶⁷⁸⁹√∑∫π≠≤≥]/u.t
 // The output remains a draft until a separate editorial review is completed.
 function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overrides = {}, identities = {} } = {}) {
   if (!corpus?.sourceDigest || corpus.sourceDigest !== checkpoint?.sourceDigest) throw new Error('Source digest mismatch');
+  validateTranslationCorpus(corpus);
   if (!Array.isArray(checkpoint.rows)) throw new TypeError('Translation rows required');
   const known = new Set(corpus.strings.map(row => row.source));
   const strings = Object.create(null);
@@ -25,8 +28,10 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
   }]));
   // Missing labels are recorded as failures; undefined is not a valid override.
   for (const topic of Object.values(topics)) if (topic.label === undefined) delete topic.label;
-  const dictionary = { version: 1, language: 'en', sourceDigest: corpus.sourceDigest,
+  const baseDictionary = { version: 1, language: 'en', sourceDigest: corpus.sourceDigest,
     reviewStatus: 'draft-requires-semantic-review', strings: repaired.strings, topics, questions: overrides.questions || {} };
+  const terminology = repairDraftTerminology(corpus, baseDictionary, overrides.terminology || {}, checkpoint.rows, overrides);
+  const dictionary = terminology.dictionary;
   const localizer = createQuestionLocalizer(dictionary);
   const failures = [], warnings = [], readyTopics = [];
   let translatedQuestions = 0;
@@ -60,13 +65,18 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
     status: 'draft-requires-semantic-review', sourceDigest: corpus.sourceDigest,
     structurallyComplete: failures.length === 0, topics: corpus.topics.length,
     questions: corpus.stats.questions, translatedQuestions, translatedStrings: Object.keys(strings).length,
-    readyTopics, failures, warnings, nameRepairs: repaired.repairs,
+    readyTopics, failures, warnings, nameRepairs: repaired.repairs, terminologyRepairs: terminology.repairs,
   } };
 }
 
 function loadReviewedTranslationOverrides(corpus) {
   const science = require('../data/localization/en-science-reviewed.json');
   const reviewed = require('../data/localization/en-reviewed-overrides.json');
+  const terminology = require('../data/localization/en-reviewed-topic-terms.json');
+  const topics = structuredClone(science.topics || {});
+  for (const [key, strings] of Object.entries(terminology)) topics[key] = { ...topics[key], strings: { ...topics[key]?.strings, ...strings } };
+  for (const [key, topic] of Object.entries(reviewed.topics)) topics[key] = { ...topics[key], ...topic,
+    strings: { ...topics[key]?.strings, ...topic.strings } };
   const portraits = require('./portrait-quiz-translations.cjs');
   if (!corpus) {
     const { CATEGORIES, isReleaseExcludedTopic } = require('../questions');
@@ -80,8 +90,9 @@ function loadReviewedTranslationOverrides(corpus) {
       answers: { ...questions[key]?.answers, ...correction.answers } };
   }
   return { strings: { ...require('../data/localization/en-reviewed-identities.json'),
-    ...require('../data/localization/en-reviewed-texts.json'), ...reviewed.strings },
-    topics: { ...science.topics, ...reviewed.topics }, questions, reviewSources: [...reviewed.reviewSources, ...portraits.reviewSources] };
+    ...require('../data/localization/en-reviewed-texts.json'), ...require('../data/localization/en-reviewed-final-prompts-a.json'),
+    ...require('../data/localization/en-reviewed-final-prompts-b.json'), ...reviewed.strings },
+    topics, questions, terminology, reviewSources: [...reviewed.reviewSources, ...portraits.reviewSources] };
 }
 
 module.exports = { compileQuizTranslations, loadReviewedTranslationOverrides };

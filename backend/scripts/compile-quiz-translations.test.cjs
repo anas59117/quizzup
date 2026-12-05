@@ -33,6 +33,20 @@ test('rejects stale inputs and conflicting duplicate source translations', () =>
   assert.throws(() => compileQuizTranslations(corpus, { sourceDigest, rows: [...rows, { source: 'Le noyau', en: 'Kernel' }] }, options), /Conflicting translation/);
 });
 
+test('recorded digest cannot authorize changed scoring, metadata or string inventory', () => {
+  const { corpus, rows, sourceDigest } = fixture();
+  for (const tamper of [
+    value => { value.topics[0].questions[0].source.correct = 1; },
+    value => { value.topics[0].questions[0].source.credit = 'Different author'; },
+    value => { value.topics[0].questions[0].fingerprint = '0'.repeat(64); },
+    value => { value.strings.pop(); },
+  ]) {
+    const changed = structuredClone(corpus);
+    tamper(changed);
+    assert.throws(() => compileQuizTranslations(changed, { sourceDigest, rows }, options), /Invalid translation corpus/);
+  }
+});
+
 test('reports incomplete coverage and English answer collisions rather than claiming readiness', () => {
   const { corpus, rows, sourceDigest } = fixture();
   const partial = compileQuizTranslations(corpus, { sourceDigest, rows: rows.slice(1) }, options);
