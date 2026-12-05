@@ -379,6 +379,14 @@
     }
   },
   "questions": {
+    "534b65593049712d2834231170b0d2eebffd42ab113cc33affe737bf91066a7d": {
+      "text": "What is the name of the ship players jump from at the start of a match?",
+      "answers": { "Le Vaisseau de Largage": "The dropship", "Le Trident": "The Trident", "Le Titan": "The Titan", "L'Arche": "The Ark" }
+    },
+    "05f9b6960fbe836bdffd23c9bd530d7cfa5c408a51c5d5c4e3cd6a313f3fca69": {
+      "text": "What are auroras in the Southern Hemisphere called?",
+      "answers": { "Les aurores australes": "Southern lights (aurora australis)", "Les aurores boréales": "Northern lights", "Les nuages noctulescents": "Noctilucent clouds", "Les arcs-en-ciel lunaires": "Moonbows" }
+    },
     "478c68c395114708f9a8a0f4fbb01ad6dfd8fcc56c4500294ddebb7586e5995d": {
       "answers": { "Le Gant d'Or": "Golden Glove award", "Le Golden Glove": "Golden Glove" }
     },
@@ -407,5 +415,5 @@
       }
     }
   },
-  "reviewSources": ["https://www.service-public.gouv.fr/particuliers/vosdroits/F1157"]
+  "reviewSources": ["https://www.service-public.gouv.fr/particuliers/vosdroits/F1157", "https://science.nasa.gov/sun/auroras/", "https://www.ea.com/games/apex-legends/apex-legends/seasons/amped"]
 }
