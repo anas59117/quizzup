@@ -173,3 +173,17 @@ test('file loading is lazy for French and explicit English exposes missing/corru
   fs.writeFileSync(file, JSON.stringify(dictionary()));
   assert.equal(loadQuestionLocalizer({ file }).localizeQuestion(question(), 'en').text, 'Which color?');
 });
+
+test('a generated draft remains auditable but cannot become a gameplay dictionary by copying its file', (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'quizzup-draft-localization-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const file = path.join(dir, 'en.json');
+  const draft = dictionary({ reviewStatus: 'draft-requires-semantic-review' });
+  assert.equal(createQuestionLocalizer(draft).localizeQuestion(question(), 'en').text, 'Which color?');
+  fs.writeFileSync(file, JSON.stringify(draft));
+  const loaded = loadQuestionLocalizer({ file });
+  assert.equal(loaded.localizeQuestion(question(), 'fr').text, 'Quelle couleur ?');
+  assert.throws(() => loaded.localizeQuestion(question(), 'en'), { code: 'QUESTION_TRANSLATION_UNAVAILABLE' });
+  fs.writeFileSync(file, JSON.stringify({ ...draft, reviewStatus: 'approved' }));
+  assert.equal(loaded.localizeQuestion(question(), 'en').text, 'Which color?');
+});

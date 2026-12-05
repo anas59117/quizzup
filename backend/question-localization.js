@@ -142,6 +142,11 @@ function loadQuestionLocalizer({ file = DEFAULT_DICTIONARY_FILE } = {}) {
       } catch {
         throw failure('INVALID_QUESTION_TRANSLATIONS', 'invalid JSON');
       }
+      // Compiled model drafts can be inspected with createQuestionLocalizer;
+      // a live file loader must not mistake them for reviewed quiz content.
+      if (dictionary?.reviewStatus !== undefined && dictionary.reviewStatus !== 'approved') {
+        throw failure('QUESTION_TRANSLATION_UNAVAILABLE', 'translation review incomplete');
+      }
       english = createQuestionLocalizer(dictionary);
     }
     return english;
