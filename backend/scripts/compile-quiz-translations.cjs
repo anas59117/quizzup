@@ -73,7 +73,8 @@ if (require.main === module) {
   const corpus = read(corpusPath);
   const meta = read(checkpointPath + '.meta.json');
   const result = compileQuizTranslations(corpus, { sourceDigest: meta.sourceDigest, rows }, {
-    englishLabels: require('../data/localization/en-topic-labels.json'), overrides: overridesPath ? read(overridesPath) : {},
+    englishLabels: require('../data/localization/en-topic-labels.json'),
+    overrides: overridesPath ? read(overridesPath) : require('../data/localization/en-reviewed-overrides.json'),
   });
   fs.mkdirSync(path.dirname(path.resolve(outputPath)), { recursive: true });
   fs.writeFileSync(outputPath, JSON.stringify(result.dictionary) + '\n');
