@@ -219,6 +219,7 @@ function AppContent() {
   } = useGameSocket({
     name,
     avatar,
+    lang,
     firebaseUser,
     shouldRecover: !!firebaseUser && stage !== 'error',
     // A page load with a persisted name is only an *opportunistic* recovery
@@ -249,7 +250,7 @@ function AppContent() {
   });
 
   const clientId = firebaseUser?.uid || null;
-  const social = useSocial(wsRef, clientId);
+  const social = useSocial(wsRef, clientId, lang);
   const history = useMatchHistory(wsRef);
   const [messagePeer, setMessagePeer] = useState(null);
   const [messageChallengePeer, setMessageChallengePeer] = useState(null);

@@ -1,12 +1,19 @@
 import { useEffect, useRef, useState } from 'react';
 import { getWebSocketUrl } from './backend';
 
+const QUESTION_ACTIONS = new Set([
+  'solo', 'join', 'create_room', 'join_room', 'start_room', 'rematch',
+  'challenge_create', 'challenge_respond', 'async_challenge_play', 'async_challenge_answer',
+]);
+const questionLanguage = lang => lang === 'en' ? 'en' : 'fr';
+
 // Owns transport/authentication/reconnect concerns. Game/UI state stays in
 // App.js so protocol events remain easy to review, while socket lifecycle is
 // no longer mixed into rendering code.
 export function useGameSocket({
   name,
   avatar,
+  lang = 'fr',
   firebaseUser,
   shouldRecover,
   expectGameRecovery = false,
@@ -25,8 +32,10 @@ export function useGameSocket({
   const queuedActionRef = useRef(null);
   const reconnectingRef = useRef(false);
   const boundUidRef = useRef(null);
+  const socketLanguageRef = useRef(null);
 
-  const identityRef = useRef({ name, avatar, firebaseUser });
+  const selectedLanguage = questionLanguage(lang);
+  const identityRef = useRef({ name, avatar, firebaseUser, lang: selectedLanguage });
   const shouldRecoverRef = useRef(shouldRecover);
   const expectGameRecoveryRef = useRef(expectGameRecovery);
   const expectRoomRecoveryRef = useRef(expectRoomRecovery);
@@ -37,7 +46,7 @@ export function useGameSocket({
 
   const [reconnecting, setReconnecting] = useState(false);
 
-  identityRef.current = { name, avatar, firebaseUser };
+  identityRef.current = { name, avatar, firebaseUser, lang: selectedLanguage };
   shouldRecoverRef.current = shouldRecover;
   expectGameRecoveryRef.current = expectGameRecovery;
   expectRoomRecoveryRef.current = expectRoomRecovery;
@@ -69,12 +78,17 @@ export function useGameSocket({
     // one. This also preserves a pending edit across transport recovery.
     const editingProfile = action.type === 'profile_update';
     ws.send(JSON.stringify({
-      ...action,
+      ...localizedAction(action),
       name: editingProfile && typeof action.name === 'string' ? action.name : identity.name,
       avatar: editingProfile && typeof action.avatar === 'string' ? action.avatar : identity.avatar,
       clientId: identity.firebaseUser?.uid || null,
     }));
     return true;
+  }
+
+  function localizedAction(action) {
+    if (!QUESTION_ACTIONS.has(action?.type)) return action;
+    return { ...action, lang: questionLanguage(action.lang ?? identityRef.current.lang) };
   }
 
   async function sendIdentify(ws) {
@@ -90,8 +104,10 @@ export function useGameSocket({
     try {
       const idToken = await user.getIdToken();
       if (wsRef.current !== ws || ws.readyState !== 1) return;
+      const currentLanguage = identityRef.current.lang;
       ws.send(JSON.stringify({
         type: 'identify',
+        lang: currentLanguage,
         presentationVersion: 1,
         name: identity.name,
         avatar: identity.avatar,
@@ -100,6 +116,7 @@ export function useGameSocket({
         recoverGame: recoverGameOnIdentifyRef.current,
         recoverRoom: recoverRoomOnIdentifyRef.current,
       }));
+      socketLanguageRef.current = currentLanguage;
     } catch (err) {
       console.error('Firebase token retrieval failed', err);
       identifySentRef.current = false;
@@ -149,6 +166,12 @@ export function useGameSocket({
         identifiedRef.current = true;
         identifySentRef.current = false;
         boundUidRef.current = identityRef.current.firebaseUser?.uid || null;
+        // A toggle during token retrieval/identify cannot be sent until auth
+        // completes. The backend preserves any already-started attempt language.
+        if (socketLanguageRef.current !== identityRef.current.lang) {
+          ws.send(JSON.stringify({ type: 'set_language', lang: identityRef.current.lang }));
+          socketLanguageRef.current = identityRef.current.lang;
+        }
 
         // Recoveries can require a specific server-side object to still
         // exist (active match or private lobby). If its grace window expired,
@@ -253,7 +276,7 @@ export function useGameSocket({
 
   function connect(action) {
     if (action && action.type !== 'identify') {
-      queuedActionRef.current = action;
+      queuedActionRef.current = localizedAction(action);
     }
 
     const user = identityRef.current.firebaseUser;
@@ -297,7 +320,7 @@ export function useGameSocket({
   function send(payload) {
     const ws = wsRef.current;
     if (!ws || ws.readyState !== 1 || !identifiedRef.current) return false;
-    ws.send(JSON.stringify(payload));
+    ws.send(JSON.stringify(localizedAction(payload)));
     return true;
   }
 
@@ -321,6 +344,13 @@ export function useGameSocket({
     identifySentRef.current = false;
     boundUidRef.current = null;
   }
+
+  useEffect(() => {
+    const ws = wsRef.current;
+    if (!ws || ws.readyState !== 1 || !identifiedRef.current || socketLanguageRef.current === selectedLanguage) return;
+    ws.send(JSON.stringify({ type: 'set_language', lang: selectedLanguage }));
+    socketLanguageRef.current = selectedLanguage;
+  }, [selectedLanguage]);
 
   useEffect(() => () => {
     if (reconnectTimerRef.current) clearTimeout(reconnectTimerRef.current);

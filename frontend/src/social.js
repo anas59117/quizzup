@@ -5,7 +5,11 @@ import { Icon } from './ui';
 import { PlayerAvatar } from './PlayerAvatar';
 import { FriendInviteActions } from './FriendInviteActions';
 
-export function useSocial(wsRef, clientId) {
+const QUESTION_ACTIONS = new Set(['challenge_create', 'challenge_respond', 'async_challenge_play', 'async_challenge_answer']);
+
+export function useSocial(wsRef, clientId, lang = 'fr') {
+  const languageRef = useRef(lang === 'en' ? 'en' : 'fr');
+  languageRef.current = lang === 'en' ? 'en' : 'fr';
   const [friends, setFriends] = useState([]);
   const [requests, setRequests] = useState([]);
   const [outgoingRequests, setOutgoingRequests] = useState(() => new Set());
@@ -25,7 +29,8 @@ export function useSocial(wsRef, clientId) {
   const send = useCallback(
     (obj) => {
       if (!wsRef.current || wsRef.current.readyState !== 1) return false;
-      try { wsRef.current.send(JSON.stringify(obj)); } catch { return false; }
+      const payload = QUESTION_ACTIONS.has(obj.type) ? { ...obj, lang: languageRef.current } : obj;
+      try { wsRef.current.send(JSON.stringify(payload)); } catch { return false; }
       return true;
     },
     [wsRef]

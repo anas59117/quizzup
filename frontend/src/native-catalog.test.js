@@ -6,6 +6,15 @@ import { localizedTopicTitle } from './topicTitles';
 
 const nativeRoot=path.resolve(__dirname,'../../ios/Sources/QuizzUp');
 const catalog=JSON.parse(fs.readFileSync(path.join(nativeRoot,'Resources/topic-catalog.json'),'utf8'));
+const reviewedEnglishLabels=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../backend/data/localization/en-topic-labels.json'),'utf8'));
+
+test('every web and native English topic title uses the reviewed backend label',()=>{
+  expect(Object.keys(reviewedEnglishLabels).sort()).toEqual(CATEGORIES.map(topic=>topic.key).sort());
+  for(const topic of CATEGORIES){
+    expect(localizedTopicTitle(topic,'en')).toBe(reviewedEnglishLabels[topic.key]);
+    expect(catalog[topic.key].englishLabel).toBe(reviewedEnglishLabels[topic.key]);
+  }
+});
 
 test('the native app exposes the same topic families in the same order as the website',()=>{
   const swift=fs.readFileSync(path.join(nativeRoot,'Views/NativeCatalog.swift'),'utf8');
