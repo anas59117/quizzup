@@ -72,7 +72,18 @@ function compileQuizTranslations(corpus, checkpoint, { englishLabels = {}, overr
 function loadReviewedTranslationOverrides(corpus) {
   const science = require('../data/localization/en-science-reviewed.json');
   const reviewed = require('../data/localization/en-reviewed-overrides.json');
-  const terminology = require('../data/localization/en-reviewed-topic-terms.json');
+  const semantic = require('../data/localization/en-reviewed-semantic.json');
+  const canonBatches = [require('../data/localization/en-reviewed-anime.json'),
+    require('../data/localization/en-reviewed-entertainment.json'), require('../data/localization/en-reviewed-nintendo.json'),
+    require('../data/localization/en-reviewed-film-geography.json'), require('../data/localization/en-reviewed-final-canon.json'),
+    require('../data/localization/en-reviewed-avatar-spongebob.json'), require('../data/localization/en-reviewed-final-checks.json')];
+  const terminology = Object.fromEntries(Object.entries(semantic.topics).map(([key, topic]) => [key, { ...topic.strings }]));
+  for (const [key, strings] of Object.entries(require('../data/localization/en-reviewed-topic-terms.json'))) {
+    terminology[key] = { ...terminology[key], ...strings };
+  }
+  for (const batch of canonBatches) for (const [key, topic] of Object.entries(batch.topics)) {
+    terminology[key] = { ...terminology[key], ...topic.strings };
+  }
   const topics = structuredClone(science.topics || {});
   for (const [key, strings] of Object.entries(terminology)) topics[key] = { ...topics[key], strings: { ...topics[key]?.strings, ...strings } };
   for (const [key, topic] of Object.entries(reviewed.topics)) topics[key] = { ...topics[key], ...topic,
@@ -84,14 +95,17 @@ function loadReviewedTranslationOverrides(corpus) {
     corpus = { topics: Object.entries(CATEGORIES).filter(([key]) => !isReleaseExcludedTopic(key))
       .map(([key, category]) => ({ key, questions: category.questions.map(source => ({ source, fingerprint: fingerprintQuestion(source) })) })) };
   }
-  const questions = { ...portraits.reviewedPortraitQuestions(corpus), ...structuredClone(science.questions) };
-  for (const [key, correction] of Object.entries(reviewed.questions)) {
-    questions[key] = { ...questions[key], ...correction,
-      answers: { ...questions[key]?.answers, ...correction.answers } };
+  const questions = { ...portraits.reviewedPortraitQuestions(corpus),
+    ...require('./music-quiz-translations.cjs').reviewedMusicQuestions(corpus), ...structuredClone(science.questions) };
+  for (const batch of [...canonBatches, reviewed, require('../data/localization/en-reviewed-language-questions.json')]) {
+    for (const [key, correction] of Object.entries(batch.questions || {})) {
+      questions[key] = { ...questions[key], ...correction,
+        answers: { ...questions[key]?.answers, ...correction.answers } };
+    }
   }
   return { strings: { ...require('../data/localization/en-reviewed-identities.json'),
     ...require('../data/localization/en-reviewed-texts.json'), ...require('../data/localization/en-reviewed-final-prompts-a.json'),
-    ...require('../data/localization/en-reviewed-final-prompts-b.json'), ...reviewed.strings },
+    ...require('../data/localization/en-reviewed-final-prompts-b.json'), ...semantic.strings, ...reviewed.strings },
     topics, questions, terminology, reviewSources: [...reviewed.reviewSources, ...portraits.reviewSources] };
 }
 
