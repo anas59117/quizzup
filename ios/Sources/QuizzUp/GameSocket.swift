@@ -118,6 +118,7 @@ final class GameSocket: ObservableObject {
     private var roundTimeline: NativeRoundTimeline?
     private var timelineGeneration = UUID()
     private var awaitingInitialProfile = false
+    private var profileDraft: (clientId: String, name: String, avatar: String)?
     var messageAttempt = UUID()
     private var generation = UUID()
     private var pendingAction: [String: Any]?
@@ -206,7 +207,11 @@ final class GameSocket: ObservableObject {
         } else {
             // A new account must deliberately choose its own identity, even
             // when this installation previously belonged to another player.
-            name = ""; avatar = "robot"
+            if let draft = profileDraft, draft.clientId == clientId {
+                name = draft.name; avatar = draft.avatar
+            } else {
+                name = ""; avatar = "robot"
+            }
             stage = .join
         }
     }
@@ -563,8 +568,10 @@ final class GameSocket: ObservableObject {
     /// opening Home. Only the server's profile_updated event completes setup.
     func failProfileSave(attempt: UUID) {
         guard profileSaving, profileSaveAttempt == attempt else { return }
-        profileSaving = false
         if pendingAction?["type"] as? String == "profile_update" { pendingAction = nil }
+        // Retire this transport so a late success/error from the expired save
+        // cannot overwrite a subsequent attempt. The next tap reconnects.
+        disconnect()
         socialError = t("serverUnreachable")
     }
     func requestProfile() {
@@ -677,6 +684,9 @@ final class GameSocket: ObservableObject {
     }
 
     func disconnect() {
+        if stage == .join, let clientId {
+            profileDraft = (clientId, name, avatar)
+        }
         generation = UUID()
         messageAttempt = UUID()
         stopTimer()
@@ -697,6 +707,7 @@ final class GameSocket: ObservableObject {
     func resetForSignOut() {
         disconnect()
         name = ""; avatar = "robot"
+        profileDraft = nil
         UserDefaults.standard.removeObject(forKey: "quizzup.name")
         UserDefaults.standard.removeObject(forKey: "quizzup.avatar")
         socialError = nil; socialNotice = nil

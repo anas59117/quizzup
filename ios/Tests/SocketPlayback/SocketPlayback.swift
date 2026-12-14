@@ -80,6 +80,13 @@ enum StoreCaptureConfiguration { static let enabled = true }
         check(fresh.profileSaving, "A late failure from a previous save cannot cancel a retry")
         check(!fresh.send(["type":"profile_update", "name":"Nova", "avatar":"owl"]) && !fresh.profileSaving,
               "An unavailable transport releases profile saving immediately")
+        fresh.avatar = "owl"
+        fresh.disconnect()
+        fresh.stage = .authGate; fresh.restoringSession = true
+        fresh.handle(try JSONSerialization.data(withJSONObject: ["type":"identified", "profile":["id":newID, "name":"Player123", "avatar":"robot"]]))
+        fresh.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":emptyStats]))
+        check(fresh.stage == .join && fresh.name == "Nova" && fresh.avatar == "owl",
+              "Reconnecting the same incomplete account restores its nickname draft instead of a generated name")
         fresh.restoringSession = false
         fresh.stage = .error
         fresh.retryConnection()
