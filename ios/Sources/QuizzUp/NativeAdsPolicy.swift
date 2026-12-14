@@ -16,7 +16,7 @@ struct NativeAdsPolicy {
         defaults.set(defaults.integer(forKey: countKey) + 1, forKey: countKey)
     }
     func isDue(at now: TimeInterval) -> Bool {
-        guard defaults.integer(forKey: countKey) >= 4 else { return false }
+        guard defaults.integer(forKey: countKey) >= 3 else { return false }
         let last = defaults.double(forKey: shownKey)
         return last == 0 || now - last >= 180
     }
