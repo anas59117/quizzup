@@ -5,6 +5,7 @@ struct NativeMessagesView: View {
     @FocusState private var searchFocused: Bool
     @State private var search = ""
     @State private var roomSheet: NativeRoomSheet.Mode?
+    @State private var friendCodeSheet: NativeFriendCodeMode?
     var onInvite: (() -> Void)?
     var onJoin: (() -> Void)?
     var preferredCategory: Category?
@@ -66,29 +67,57 @@ struct NativeMessagesView: View {
 
         .onAppear { game.requestInbox() }
         .onChange(of: game.connected) { if $0 { game.requestInbox() } }
+        .sheet(item: $friendCodeSheet) { NativeFriendCodeSheet(mode: $0) }
         .sheet(isPresented: Binding(get: { roomSheet != nil }, set: { if !$0 { roomSheet = nil } })) {
             if let roomSheet { NativeRoomSheet(category: nil, mode: roomSheet) }
         }
     }
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Text("Messages").font(.system(size: 28, weight: .bold)).tracking(-0.8)
-                .accessibilityAddTraits(.isHeader)
-            Spacer()
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 12) {
+                heading
+                Spacer(minLength: 0)
+                addFriendButton.fixedSize(horizontal: true, vertical: false)
+            }
+            VStack(alignment: .leading, spacing: 8) {
+                heading
+                addFriendButton
+            }.frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(.horizontal, 16).padding(.vertical, 18)
         .frame(maxWidth: 600).frame(maxWidth: .infinity)
+    }
+
+    private var heading: some View {
+        Text("Messages").font(.system(size: 28, weight: .bold)).tracking(-0.8)
+            .fixedSize(horizontal: true, vertical: false)
+            .accessibilityAddTraits(.isHeader)
+    }
+
+    private var addFriendButton: some View {
+        Button {
+            searchFocused = false
+            friendCodeSheet = .enter
+        } label: {
+            Label(fr ? "Ajouter un ami" : "Add a friend", systemImage: "person.badge.plus")
+                .font(.subheadline.weight(.semibold))
+                .padding(.horizontal, 12).frame(minHeight: 44)
+                .foregroundColor(accent)
+                .background(accent.opacity(0.10), in: RoundedRectangle(cornerRadius: 12))
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint(fr ? "Ouvre le formulaire de code ami" : "Opens the friend code form")
     }
 
     private var searchField: some View {
         HStack(spacing: 10) {
             Image(systemName: "magnifyingglass").font(.system(size: 16, weight: .medium))
                 .foregroundColor(Theme.muted).accessibilityHidden(true)
-            TextField("", text: $search, prompt: Text(fr ? "Rechercher un ami" : "Search for a friend").foregroundColor(Theme.muted))
+            TextField("", text: $search, prompt: Text(fr ? "Rechercher une conversation" : "Search conversations").foregroundColor(Theme.muted))
                 .font(.system(size: 16)).textInputAutocapitalization(.never)
                 .autocorrectionDisabled().focused($searchFocused)
-                .accessibilityLabel(fr ? "Rechercher un ami" : "Search for a friend")
+                .accessibilityLabel(fr ? "Rechercher une conversation" : "Search conversations")
             if !search.isEmpty {
                 Button { search = "" } label: {
                     Image(systemName: "xmark.circle.fill").foregroundColor(Theme.muted)
@@ -116,7 +145,7 @@ struct NativeMessagesView: View {
             Text(fr ? "Les belles rivalités commencent ici." : "Great rivalries start here.")
                 .font(.system(size: 23, weight: .bold)).tracking(-0.6)
                 .accessibilityAddTraits(.isHeader).padding(.bottom, 12)
-            Text(fr ? "Invitez un ami, puis échangez et défiez-vous dans votre thème préféré." : "Invite a friend, then chat and challenge each other in your favourite topic.")
+            Text(fr ? "Ajoutez un ami avec son code pour échanger et vous défier." : "Add a friend using their code to chat and challenge each other.")
                 .font(.system(size: 14)).foregroundColor(Theme.muted).lineSpacing(4)
         }
         .multilineTextAlignment(.center)
