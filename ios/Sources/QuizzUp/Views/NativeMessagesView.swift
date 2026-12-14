@@ -43,7 +43,7 @@ struct NativeMessagesView: View {
                         if search.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                             emptyState
                         } else {
-                            Text(fr ? "Aucun ami ne correspond à votre recherche." : "No friends match your search.")
+                            Text(fr ? "Aucune conversation ne correspond à votre recherche." : "No conversations match your search.")
                                 .font(.system(size: 14)).foregroundColor(Theme.muted)
                                 .frame(maxWidth: .infinity).padding(.vertical, 24)
                         }
