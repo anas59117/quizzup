@@ -102,7 +102,10 @@ final class GameSocket: ObservableObject {
     @Published var answerFeedback: NativeAnswerFeedback?
     @Published var cancelPending = false
     @Published var rematchWaiting = false
-    @Published var profileSaving = false
+    @Published var profileSaving = false {
+        didSet { if !profileSaving { profileSaveAttempt = UUID() } }
+    }
+    private(set) var profileSaveAttempt = UUID()
     @Published var onboarding = NativeOnboardingSession()
     @Published var onboardingLaunch: NativeOnboardingLaunch?
     @Published var onboardingProgressionVisible = false
@@ -201,6 +204,9 @@ final class GameSocket: ObservableObject {
             markProfileComplete()
             stage = .home
         } else {
+            // A new account must deliberately choose its own identity, even
+            // when this installation previously belonged to another player.
+            name = ""; avatar = "robot"
             stage = .join
         }
     }
@@ -214,13 +220,18 @@ final class GameSocket: ObservableObject {
     @discardableResult
     func send(_ payload: [String: Any]) -> Bool {
         let payload = NativeQuizLanguage.payload(payload, language: lang)
+        let profileAttempt = payload["type"] as? String == "profile_update" ? profileSaveAttempt : nil
         guard !StoreCaptureConfiguration.enabled, let task,
               connected || payload["type"] as? String == "identify",
-              let data = try? JSONSerialization.data(withJSONObject: payload) else { return false }
+              let data = try? JSONSerialization.data(withJSONObject: payload) else {
+            if let profileAttempt { failProfileSave(attempt: profileAttempt) }
+            return false
+        }
         let key = generation
         task.send(.data(data)) { [weak self] error in
             if error != nil { Task { @MainActor in
                 guard let self, self.generation == key else { return }
+                if let profileAttempt { self.failProfileSave(attempt: profileAttempt); return }
                 self.socialError = self.t("serverUnreachable")
             } }
         }
@@ -533,8 +544,28 @@ final class GameSocket: ObservableObject {
 
     func completeProfile(avatar: String) {
         guard !profileSaving else { return }
+        let nickname = String(name.trimmingCharacters(in: .whitespacesAndNewlines).prefix(20))
+        guard !nickname.isEmpty else {
+            socialError = lang == "fr" ? "Choisis un pseudo pour continuer." : "Choose a player name to continue."
+            return
+        }
+        socialError = nil
+        profileSaveAttempt = UUID()
+        let attempt = profileSaveAttempt
         profileSaving = true
-        connect(["type": "profile_update", "name": String(name.trimmingCharacters(in: .whitespacesAndNewlines).prefix(20)), "avatar": avatar])
+        connect(["type": "profile_update", "name": nickname, "avatar": avatar])
+        Task { [weak self] in
+            try? await Task.sleep(nanoseconds: 12_000_000_000)
+            self?.failProfileSave(attempt: attempt)
+        }
+    }
+    /// A transport failure or missing acknowledgement permits a retry without
+    /// opening Home. Only the server's profile_updated event completes setup.
+    func failProfileSave(attempt: UUID) {
+        guard profileSaving, profileSaveAttempt == attempt else { return }
+        profileSaving = false
+        if pendingAction?["type"] as? String == "profile_update" { pendingAction = nil }
+        socialError = t("serverUnreachable")
     }
     func requestProfile() {
         guard !StoreCaptureConfiguration.enabled, task == nil, let authManager else { return }
@@ -665,6 +696,10 @@ final class GameSocket: ObservableObject {
     /// on the mandatory auth gate instead of wherever they were in the app.
     func resetForSignOut() {
         disconnect()
+        name = ""; avatar = "robot"
+        UserDefaults.standard.removeObject(forKey: "quizzup.name")
+        UserDefaults.standard.removeObject(forKey: "quizzup.avatar")
+        socialError = nil; socialNotice = nil
         idToken = nil
         authManager = nil
         awaitingInitialProfile = false

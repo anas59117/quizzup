@@ -64,6 +64,22 @@ enum StoreCaptureConfiguration { static let enabled = true }
         emptyStats["games"] = 0
         fresh.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":emptyStats]))
         check(fresh.stage == .join, "A different new account still gets its own profile setup")
+        check(fresh.name.isEmpty && fresh.avatar == "robot", "A new account starts with a deliberate empty nickname and neutral avatar")
+        fresh.name = "   "
+        fresh.completeProfile(avatar: "owl")
+        check(!fresh.profileSaving && fresh.stage == .join && fresh.socialError != nil,
+              "A blank nickname cannot submit or bypass required profile setup")
+        fresh.name = "Nova"
+        fresh.profileSaving = true
+        let failedAttempt = fresh.profileSaveAttempt
+        fresh.failProfileSave(attempt: failedAttempt)
+        check(!fresh.profileSaving && fresh.stage == .join && fresh.name == "Nova" && fresh.socialError != nil,
+              "A failed or timed-out profile save unlocks the preserved draft without opening Home")
+        fresh.profileSaving = true
+        fresh.failProfileSave(attempt: failedAttempt)
+        check(fresh.profileSaving, "A late failure from a previous save cannot cancel a retry")
+        check(!fresh.send(["type":"profile_update", "name":"Nova", "avatar":"owl"]) && !fresh.profileSaving,
+              "An unavailable transport releases profile saving immediately")
         fresh.restoringSession = false
         fresh.stage = .error
         fresh.retryConnection()
@@ -71,7 +87,13 @@ enum StoreCaptureConfiguration { static let enabled = true }
         fresh.identify(idToken: "capture-fixture", authManager: AuthManager())
         fresh.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":emptyStats]))
         check(fresh.stage == .join, "Retried new account still requires confirmed profile setup")
+        fresh.profileSaving = true
+        let acknowledgedAttempt = fresh.profileSaveAttempt
         fresh.handle(try JSONSerialization.data(withJSONObject: ["type":"profile_updated", "profile":["id":newID, "name":"Sam", "avatar":"owl"]]))
+        fresh.socialError = nil
+        fresh.failProfileSave(attempt: acknowledgedAttempt)
+        check(!fresh.profileSaving && fresh.socialError == nil && fresh.name == "Sam",
+              "A late timeout cannot overwrite acknowledged profile success")
         check(fresh.stage == .home, "Only acknowledged profile completion opens home")
         fresh.stage = .authGate
         fresh.restoringSession = true
@@ -139,6 +161,10 @@ enum StoreCaptureConfiguration { static let enabled = true }
         check(tutor.stage == .home && tutor.onboarding.server?.profileComplete == true && !tutor.onboarding.offersContext,
               "A skipped account can complete its required pseudo without restarting the tutorial")
         tutor.resetForSignOut()
+        check(tutor.name.isEmpty && tutor.avatar == "robot"
+              && UserDefaults.standard.string(forKey: "quizzup.name") == nil
+              && UserDefaults.standard.string(forKey: "quizzup.avatar") == nil,
+              "Signing out clears the previous account's cached nickname and avatar")
         check(tutor.onboarding.server == nil && tutor.onboardingLaunch == nil && tutor.onboarding.pending.isEmpty,
               "Sign out removes all presented help and account-bound in-memory intents")
         let recoveredTutorial = GameSocket()
