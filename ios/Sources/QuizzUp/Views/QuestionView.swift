@@ -33,6 +33,16 @@ struct QuestionView: View {
         }
         .background(NativeDuelColors.arena.ignoresSafeArea())
         .foregroundColor(Color(hex: 0xF7F5F0))
+        #if DEBUG && STORE_CAPTURE
+        .onAppear {
+            if StoreCaptureConfiguration.options?.screen == "question-credit-details" {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+                    imageCreditText = game.question?.credit ?? ""
+                    showImageCredit = true
+                }
+            }
+        }
+        #endif
         .sheet(isPresented: $showImageCredit) {
             NavigationStack {
                 ScrollView { Text(imageCreditText).textSelection(.enabled).padding(24) }

@@ -26,7 +26,7 @@ enum StoreCaptureConfiguration {
             "themes", "family", "detail", "detail-scrolled", "community", "community-compose", "settings",
             "messages", "messages-empty", "friend-search", "friend-search-empty", "friend-search-large", "profile", "profile-empty",
             "auth", "auth-restoring", "auth-email", "auth-email-keyboard", "auth-email-create", "auth-email-reset",
-            "question-muted", "community-suggestion", "community-discussion", "community-empty",
+            "question-muted", "question-credit-details", "question-leave", "community-suggestion", "community-discussion", "community-empty",
             "thread", "play", "join",
             "room", "profile-edit", "settings-live",
             "profile-help", "profile-friends", "personal-posts", "result-level-up",
@@ -126,13 +126,13 @@ enum StoreCaptureConfiguration {
             category: "Science", icon: "🧬", answers: ["7", "8", "9", "10"],
             timeLimit: 10, isBonus: false, image: nil, credit: nil
         )
-        if options.screen == "question-photo" {
-            let source = NativeCatalog.entry(for: "spider_man")?.src
+        if ["question-photo", "question-credit-details", "question-leave"].contains(options.screen) {
+            let source: String? = "/images/quizphotos/drapeaux/andorra.png"
             game.question = Question(
                 round: 2, totalRounds: 6,
-                question: options.language == "fr" ? "Quel personnage est représenté ?" : "Which character is pictured?",
-                category: "Marvel", icon: "", answers: ["Spider-Man", "Batman", "Thor", "Superman"],
-                timeLimit: 10, isBonus: false, image: source, credit: nil
+                question: options.language == "fr" ? "Quel drapeau est représenté ?" : "Which flag is pictured?",
+                category: options.language == "fr" ? "Drapeaux" : "Flags", icon: "", answers: ["Congo", "Iran", options.language == "fr" ? "Andorre" : "Andorra", "Guadeloupe"],
+                timeLimit: 10, isBonus: false, image: source, credit: "Source : flagcdn.com (domaine public, symbole officiel d’État)"
             )
             if let source, let url = GameSocket.absoluteImageURL(source) { NativeImageCache.shared.prefetch([url]) }
         }
@@ -169,7 +169,7 @@ enum StoreCaptureConfiguration {
         case let screen where screen.hasPrefix("auth"): game.stage = .authGate
         case "waiting": game.stage = .waiting
         case "faceoff": game.stage = .roundIntro
-        case "question", "question-photo", "question-muted", "answer": game.stage = .question
+        case "question", "question-photo", "question-muted", "question-credit-details", "question-leave", "answer": game.stage = .question
         case "result", "result-level-up": game.stage = .finished
         default: game.stage = .home
         }

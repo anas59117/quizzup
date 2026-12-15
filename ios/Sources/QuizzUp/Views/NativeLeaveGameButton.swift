@@ -17,6 +17,13 @@ struct NativeLeaveGameButton: View {
         }
         .buttonStyle(.plain).foregroundColor(.white).disabled(game.leavingGame)
         .accessibilityLabel(fr ? "Quitter la partie" : "Leave game")
+        #if DEBUG && STORE_CAPTURE
+        .onAppear {
+            if StoreCaptureConfiguration.options?.screen == "question-leave" {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { showConfirmation = true }
+            }
+        }
+        #endif
         .confirmationDialog(fr ? "Quitter cette partie ?" : "Leave this game?", isPresented: $showConfirmation, titleVisibility: .visible) {
             Button(fr ? "Quitter la partie" : "Leave game", role: .destructive) { game.leaveCurrentGame() }
             Button(fr ? "Continuer à jouer" : "Keep playing", role: .cancel) { }

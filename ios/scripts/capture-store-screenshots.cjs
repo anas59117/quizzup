@@ -59,13 +59,14 @@ const profileReview=visualReview&&process.argv.includes('--profile-review');
 const onboardingReview=visualReview&&process.argv.includes('--onboarding-review');
 const avatarReview=visualReview&&process.argv.includes('--avatar-review');
 const friendSearchReview=visualReview&&process.argv.includes('--friend-search-review');
+const feedbackReview=visualReview&&process.argv.includes('--feedback-review');
 const appearanceReview=visualReview&&process.argv.includes('--appearance-review');
 const appearanceSettingsReview=appearanceReview&&process.argv.includes('--appearance-settings-review');
 const reviewProfiles=[profiles.find(profile=>profile.type==='iPhone-15'),{key:'iphone-compact-home-button',type:'iPhone-SE-3rd-generation',width:750,height:1334}];
 const requestedProfile=process.argv.find(arg=>arg.startsWith('--capture-profile='))?.split('=')[1];
 const captureProfiles=selectCaptureProfiles(profileReview ? [reviewProfiles[process.argv.includes('--profile-compact')?1:0]] : communityReview ? reviewProfiles : visualReview ? profiles.filter(profile=>profile.type==='iPhone-15') : profiles,requestedProfile);
-const captureLanguages=visualReview&&!friendSearchReview ? ['fr'] : ['fr','en'];
-const captureScreens=friendSearchReview ? ['friend-search','friend-search-empty','friend-search-large'] : avatarReview ? ['join','profile-edit'] : onboardingReview ? ['onboarding-home','onboarding-rules','onboarding-trial','onboarding-help','onboarding-progression'] : profileReview ? ['profile','profile-help','profile-friends','personal-posts','result-level-up'] : communityReview ? ['community','community-discussion','community-compose','community-empty'] : audioFeedbackReview ? ['answer','result'] : appearanceSettingsReview ? ['settings','settings-live'] : appearanceReview
+const captureLanguages=visualReview&&!friendSearchReview&&!feedbackReview ? ['fr'] : ['fr','en'];
+const captureScreens=feedbackReview ? ['faceoff','question','question-photo','question-credit-details','question-leave'] : friendSearchReview ? ['friend-search','friend-search-empty','friend-search-large'] : avatarReview ? ['join','profile-edit'] : onboardingReview ? ['onboarding-home','onboarding-rules','onboarding-trial','onboarding-help','onboarding-progression'] : profileReview ? ['profile','profile-help','profile-friends','personal-posts','result-level-up'] : communityReview ? ['community','community-discussion','community-compose','community-empty'] : audioFeedbackReview ? ['answer','result'] : appearanceSettingsReview ? ['settings','settings-live'] : appearanceReview
  ? ['home','themes','family','profile','messages','thread','community','community-compose','settings','play','auth','auth-email','join','detail','room','profile-edit','settings-live']
  : audioReview
  ? ['waiting','faceoff','question','question-photo','answer','question-muted','settings','community','community-suggestion','community-compose']
@@ -116,7 +117,7 @@ for(const profile of captureProfiles){
    const waited=waitForReady(ready,{screen,language,appearance:plan.preference,storedAppearance:finalPreference},{timeoutMs:readyTimeoutMs});
    console.log(`View ready: ${profile.key}/${language}/${screen} after ${waited}ms`);
    const name=`${String(captureScreens.indexOf(screen)+1).padStart(2,'0')}-${screen}`;
-   const relative=`${appearanceReview||communityReview||profileReview||onboardingReview||avatarReview ? plan.key+'/' : ''}${language}/${profile.key}/${name}.jpg`;
+   const relative=`${capturePlans.length>1 ? plan.key+'/' : ''}${language}/${profile.key}/${name}.jpg`;
    const saveCapture=(relative,expectedAppearance,suffix='')=>{
    const raw=path.join(rawDirectory,`${profile.key}-${language}-${name}${suffix}.png`);
    const destination=path.join(output,relative);
@@ -131,7 +132,7 @@ for(const profile of captureProfiles){
    captures.push({screen,language,appearance:plan.key,expectedAppearance,profile:profile.key,path:relative,...info,sha256:crypto.createHash('sha256').update(bytes).digest('hex')});
    console.log(`CAPTURED ${relative} ${info.width}x${info.height}`);
    };
-   const duelScreen=['waiting','faceoff','question','question-photo','question-muted','answer','result','result-level-up'].includes(screen);
+   const duelScreen=['waiting','faceoff','question','question-photo','question-muted','question-credit-details','question-leave','answer','result','result-level-up'].includes(screen);
    saveCapture(relative,duelScreen ? 'dark' : finalPreference==='system' ? plan.system : finalPreference);
    if(appearanceReview&&plan.preference==='system'&&screen==='settings'){
     const changed=plan.system==='dark'?'light':'dark';
@@ -153,6 +154,7 @@ for(const profile of captureProfiles){
  }
 }
 assert.equal(captures.length,captureProfiles.length * captureLanguages.length * (capturePlans.reduce((n,plan)=>n+plan.screens.length,0)+(appearanceReview?2:0)));
+assert.equal(new Set(captures.map(capture=>capture.path)).size,captures.length,'Capture paths must not overwrite another appearance');
 const commit=process.env.GITHUB_SHA||run('git',['-C',root,'rev-parse','HEAD']);
 fs.writeFileSync(path.join(output,'manifest.json'),JSON.stringify({commit,runtime:runtime.identifier,capturedAt:new Date().toISOString(),nativeViews:true,captureMatrixStatus:requestedProfile&&requestedProfile!=='all'?`selected profile only: ${requestedProfile}`:'complete',contentLanguage:'FR/EN native interface and localized capture questions',captures},null,2)+'\n');
 console.log(`Verified ${captures.length} native, opaque App Store captures; no resizing.`);
