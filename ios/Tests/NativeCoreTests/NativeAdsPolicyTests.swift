@@ -2,24 +2,24 @@ import XCTest
 @testable import QuizzUpNativeCore
 
 final class NativeAdsPolicyTests: XCTestCase {
-    func testOnlyFourDistinctCompletedGamesMakeAnAdDue() {
+    func testOnlyThreeDistinctCompletedGamesMakeAnAdDue() {
         let defaults = UserDefaults(suiteName: UUID().uuidString)!
         var policy = NativeAdsPolicy(defaults: defaults)
-        for id in 1...3 {
+        for id in 1...2 {
             policy.noteCompletedMatch(id: "game-\(id)")
             XCTAssertFalse(policy.isDue(at: 1000))
         }
-        policy.noteCompletedMatch(id: "game-3")
+        policy.noteCompletedMatch(id: "game-2")
         XCTAssertFalse(policy.isDue(at: 1000))
-        policy.noteCompletedMatch(id: "game-4")
+        policy.noteCompletedMatch(id: "game-3")
         XCTAssertTrue(policy.isDue(at: 1000))
         // Leaving results, restarting and unavailable inventory do not consume a slot.
         policy = NativeAdsPolicy(defaults: defaults)
         XCTAssertTrue(policy.isDue(at: 1000))
-        policy.noteCompletedMatch(id: "game-4")
+        policy.noteCompletedMatch(id: "game-3")
         policy.noteAdShown(at: 1000)
         XCTAssertFalse(policy.isDue(at: 2000))
-        for id in 5...8 { policy.noteCompletedMatch(id: "game-\(id)") }
+        for id in 4...6 { policy.noteCompletedMatch(id: "game-\(id)") }
         XCTAssertFalse(policy.isDue(at: 1179))
         XCTAssertTrue(policy.isDue(at: 1180))
         XCTAssertFalse(policy.isDue(at: 999))

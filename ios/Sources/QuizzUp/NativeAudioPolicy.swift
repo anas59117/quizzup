@@ -1,6 +1,13 @@
 import Foundation
 
-enum NativeMusicCue: String { case search = "lobby-tv-show", duel = "question-thinking-timer" }
+enum NativeMusicCue: String {
+    case search = "lobby-tv-show", duel = "question-thinking-timer"
+
+    func playbackVolume(ducked: Bool = false) -> Float {
+        if ducked { return 0.05 }
+        return self == .duel ? 0.14 : 0.22
+    }
+}
 enum NativeSoundCue: String { case correct, wrong, victory }
 
 struct NativeAnswerFeedback: Equatable {

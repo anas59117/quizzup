@@ -2,6 +2,7 @@ import SwiftUI
 
 struct JoinView: View {
     @EnvironmentObject var game: GameSocket
+    @EnvironmentObject var auth: AuthManager
     @State private var draftAvatar: String?
     private var fr: Bool { game.lang == "fr" }
     private var selectedAvatar: String { NativeAvatarCatalogue.starterSelection(for: draftAvatar ?? game.avatar) }
@@ -51,6 +52,12 @@ struct JoinView: View {
                     }.frame(maxWidth: .infinity, minHeight: 56)
                 }.background(Theme.gold).foregroundColor(Theme.onGold).cornerRadius(16)
                     .disabled(game.profileSaving || game.name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                Button(fr ? "Changer de compte" : "Switch account") {
+                    auth.signOut()
+                    game.resetForSignOut()
+                }
+                .font(.subheadline.weight(.semibold)).frame(minHeight: 44)
+                .disabled(game.profileSaving)
                 Link(game.t("privacyPolicy"), destination: URL(string: "https://\(GameSocket.frontendHost)/privacy.html")!)
                     .font(.footnote).padding(.top, 12)
             }.foregroundColor(.white).padding(24).frame(maxWidth: 520).frame(maxWidth: .infinity)

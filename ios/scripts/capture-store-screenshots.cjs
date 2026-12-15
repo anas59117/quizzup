@@ -58,20 +58,21 @@ const communityReview=visualReview&&process.argv.includes('--community-review');
 const profileReview=visualReview&&process.argv.includes('--profile-review');
 const onboardingReview=visualReview&&process.argv.includes('--onboarding-review');
 const avatarReview=visualReview&&process.argv.includes('--avatar-review');
+const friendSearchReview=visualReview&&process.argv.includes('--friend-search-review');
 const appearanceReview=visualReview&&process.argv.includes('--appearance-review');
 const appearanceSettingsReview=appearanceReview&&process.argv.includes('--appearance-settings-review');
 const reviewProfiles=[profiles.find(profile=>profile.type==='iPhone-15'),{key:'iphone-compact-home-button',type:'iPhone-SE-3rd-generation',width:750,height:1334}];
 const requestedProfile=process.argv.find(arg=>arg.startsWith('--capture-profile='))?.split('=')[1];
 const captureProfiles=selectCaptureProfiles(profileReview ? [reviewProfiles[process.argv.includes('--profile-compact')?1:0]] : communityReview ? reviewProfiles : visualReview ? profiles.filter(profile=>profile.type==='iPhone-15') : profiles,requestedProfile);
-const captureLanguages=visualReview ? ['fr'] : ['fr','en'];
-const captureScreens=avatarReview ? ['join','profile-edit'] : onboardingReview ? ['onboarding-home','onboarding-rules','onboarding-trial','onboarding-help','onboarding-progression'] : profileReview ? ['profile','profile-help','profile-friends','personal-posts','result-level-up'] : communityReview ? ['community','community-discussion','community-compose','community-empty'] : audioFeedbackReview ? ['answer','result'] : appearanceSettingsReview ? ['settings','settings-live'] : appearanceReview
+const captureLanguages=visualReview&&!friendSearchReview ? ['fr'] : ['fr','en'];
+const captureScreens=friendSearchReview ? ['friend-search','friend-search-empty','friend-search-large'] : avatarReview ? ['join','profile-edit'] : onboardingReview ? ['onboarding-home','onboarding-rules','onboarding-trial','onboarding-help','onboarding-progression'] : profileReview ? ['profile','profile-help','profile-friends','personal-posts','result-level-up'] : communityReview ? ['community','community-discussion','community-compose','community-empty'] : audioFeedbackReview ? ['answer','result'] : appearanceSettingsReview ? ['settings','settings-live'] : appearanceReview
  ? ['home','themes','family','profile','messages','thread','community','community-compose','settings','play','auth','auth-email','join','detail','room','profile-edit','settings-live']
  : audioReview
  ? ['waiting','faceoff','question','question-photo','answer','question-muted','settings','community','community-suggestion','community-compose']
  : visualReview
  ? ['home','home-empty','home-return','themes','family','detail','detail-scrolled','messages','messages-empty','community','community-compose','settings','profile','profile-empty','waiting','faceoff','question','question-photo','answer','result','auth','auth-restoring','auth-email','auth-email-keyboard','auth-email-create','auth-email-reset']
  : scenarios;
-const capturePlans=communityReview||profileReview||onboardingReview||avatarReview ? [
+const capturePlans=communityReview||profileReview||onboardingReview||avatarReview||friendSearchReview ? [
  {key:'light',preference:'light',system:'light',screens:captureScreens},
  {key:'dark',preference:'dark',system:'dark',screens:captureScreens},
 ] : appearanceReview ? [

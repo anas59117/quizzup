@@ -92,7 +92,7 @@ final class NativeAudioManager: NSObject, ObservableObject {
     private func finishEffect() {
         pendingEffectFinish = nil
         if let cue = policy.playableCue, currentCue == cue, let player = music[cue], player.isPlaying {
-            player.setVolume(0.22, fadeDuration: 0.2)
+            player.setVolume(cue.playbackVolume(), fadeDuration: 0.2)
         } else if !effects.values.contains(where: \.isPlaying), !music.values.contains(where: \.isPlaying) {
             deactivateSession()
         }
@@ -125,7 +125,7 @@ final class NativeAudioManager: NSObject, ObservableObject {
         player.numberOfLoops = -1
         player.volume = 0
         currentCue = cue
-        if player.play() { player.setVolume(effects.values.contains(where: \.isPlaying) ? 0.05 : 0.22, fadeDuration: 0.45) }
+        if player.play() { player.setVolume(cue.playbackVolume(ducked: effects.values.contains(where: \.isPlaying)), fadeDuration: 0.45) }
         else { currentCue = nil }
     }
 

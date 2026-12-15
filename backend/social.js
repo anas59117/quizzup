@@ -100,6 +100,39 @@ function areFriends(a, b) {
   );
 }
 
+const searchKey = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/gu, ' ').trim();
+
+// Search public nicknames only. Keep at most twenty candidates in memory;
+// account IDs remain internal request targets, never alternate search terms.
+function searchPlayers(clientId, query) {
+  const deleted = require('./deleted-identities');
+  if (!profiles[clientId] || deleted.isDeleted(clientId) || typeof query !== 'string') return [];
+  const trimmed = query.trim();
+  if (!trimmed || [...trimmed].length > 20) return [];
+  const key = searchKey(trimmed);
+  if (!key) return [];
+  const exactOnly = [...key].length === 1;
+  const candidates = [];
+  for (const [id, profile] of Object.entries(profiles)) {
+    // Onboarding metadata is private guidance, not profile visibility: web
+    // players can already have a public nickname while this flag is pending.
+    if (id === clientId || deleted.isDeleted(id) || blockedPair(clientId, id)) continue;
+    if (typeof profile.name !== 'string' || !require('./content-filter').contentAllowed(profile.name)) continue;
+    const nameKey = searchKey(profile.name);
+    const rank = nameKey === key ? 0 : exactOnly ? -1 : nameKey.startsWith(key) ? 1 : nameKey.includes(key) ? 2 : -1;
+    if (rank < 0) continue;
+    candidates.push({ id, nameKey, rank });
+    candidates.sort((a, b) => a.rank - b.rank || a.nameKey.localeCompare(b.nameKey) || a.id.localeCompare(b.id));
+    if (candidates.length > 20) candidates.pop();
+  }
+  return candidates.map(({ id }) => ({
+    ...profileOf(id),
+    relationship: areFriends(clientId, id) ? 'friends'
+      : (requests[clientId] || []).includes(id) ? 'incoming'
+        : (requests[id] || []).includes(clientId) ? 'outgoing' : 'none',
+  }));
+}
+
 function sendRequest(fromId, toId) {
   if (!fromId || !toId || fromId === toId) return { ok: false };
   if (blockedPair(fromId, toId)) return { ok: false, reason: 'blocked' };
@@ -186,6 +219,6 @@ function deleteUser(clientId) {
 module.exports = {
   setOnline, updateProfile, setOffline, isOnline, getWs, getAllOnline, areFriends,
   sendRequest, acceptRequest, declineRequest, removeFriend,
-  getFriendsList, getPendingRequests, profileOf, deleteUser,
+  getFriendsList, getPendingRequests, profileOf, deleteUser, searchPlayers,
   onboardingOf, updateOnboarding, completeOnboardingProfile, flush: persist.flush,
 };

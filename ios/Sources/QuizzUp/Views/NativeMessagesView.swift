@@ -5,6 +5,7 @@ struct NativeMessagesView: View {
     @FocusState private var searchFocused: Bool
     @State private var search = ""
     @State private var roomSheet: NativeRoomSheet.Mode?
+    @State private var showAddFriend = false
     var onInvite: (() -> Void)?
     var onJoin: (() -> Void)?
     var preferredCategory: Category?
@@ -42,7 +43,7 @@ struct NativeMessagesView: View {
                         if search.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                             emptyState
                         } else {
-                            Text(fr ? "Aucun ami ne correspond à votre recherche." : "No friends match your search.")
+                            Text(fr ? "Aucune conversation ne correspond à votre recherche." : "No conversations match your search.")
                                 .font(.system(size: 14)).foregroundColor(Theme.muted)
                                 .frame(maxWidth: .infinity).padding(.vertical, 24)
                         }
@@ -64,31 +65,64 @@ struct NativeMessagesView: View {
         .background(Theme.contentBackground.ignoresSafeArea())
         .foregroundColor(Theme.ink)
 
-        .onAppear { game.requestInbox() }
+        .onAppear {
+            game.requestInbox()
+            #if DEBUG && STORE_CAPTURE
+            if StoreCaptureConfiguration.options?.screen.hasPrefix("friend-search") == true { showAddFriend = true }
+            #endif
+        }
         .onChange(of: game.connected) { if $0 { game.requestInbox() } }
+        .sheet(isPresented: $showAddFriend) { NativeAddFriendSheet() }
         .sheet(isPresented: Binding(get: { roomSheet != nil }, set: { if !$0 { roomSheet = nil } })) {
             if let roomSheet { NativeRoomSheet(category: nil, mode: roomSheet) }
         }
     }
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Text("Messages").font(.system(size: 28, weight: .bold)).tracking(-0.8)
-                .accessibilityAddTraits(.isHeader)
-            Spacer()
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 12) {
+                heading
+                Spacer(minLength: 0)
+                addFriendButton.fixedSize(horizontal: true, vertical: false)
+            }
+            VStack(alignment: .leading, spacing: 8) {
+                heading
+                addFriendButton
+            }.frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(.horizontal, 16).padding(.vertical, 18)
         .frame(maxWidth: 600).frame(maxWidth: .infinity)
+    }
+
+    private var heading: some View {
+        Text("Messages").font(.system(size: 28, weight: .bold)).tracking(-0.8)
+            .fixedSize(horizontal: true, vertical: false)
+            .accessibilityAddTraits(.isHeader)
+    }
+
+    private var addFriendButton: some View {
+        Button {
+            searchFocused = false
+            showAddFriend = true
+        } label: {
+            Label(fr ? "Ajouter un ami" : "Add a friend", systemImage: "person.badge.plus")
+                .font(.subheadline.weight(.semibold))
+                .padding(.horizontal, 12).frame(minHeight: 44)
+                .foregroundColor(accent)
+                .background(accent.opacity(0.10), in: RoundedRectangle(cornerRadius: 12))
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint(fr ? "Rechercher un ami par son pseudo" : "Find a friend by player name")
     }
 
     private var searchField: some View {
         HStack(spacing: 10) {
             Image(systemName: "magnifyingglass").font(.system(size: 16, weight: .medium))
                 .foregroundColor(Theme.muted).accessibilityHidden(true)
-            TextField("", text: $search, prompt: Text(fr ? "Rechercher un ami" : "Search for a friend").foregroundColor(Theme.muted))
+            TextField("", text: $search, prompt: Text(fr ? "Rechercher une conversation" : "Search conversations").foregroundColor(Theme.muted))
                 .font(.system(size: 16)).textInputAutocapitalization(.never)
                 .autocorrectionDisabled().focused($searchFocused)
-                .accessibilityLabel(fr ? "Rechercher un ami" : "Search for a friend")
+                .accessibilityLabel(fr ? "Rechercher une conversation" : "Search conversations")
             if !search.isEmpty {
                 Button { search = "" } label: {
                     Image(systemName: "xmark.circle.fill").foregroundColor(Theme.muted)
@@ -116,7 +150,7 @@ struct NativeMessagesView: View {
             Text(fr ? "Les belles rivalités commencent ici." : "Great rivalries start here.")
                 .font(.system(size: 23, weight: .bold)).tracking(-0.6)
                 .accessibilityAddTraits(.isHeader).padding(.bottom, 12)
-            Text(fr ? "Invitez un ami, puis échangez et défiez-vous dans votre thème préféré." : "Invite a friend, then chat and challenge each other in your favourite topic.")
+            Text(fr ? "Retrouve tes amis par leur pseudo pour échanger et vous défier." : "Find friends by player name to chat and challenge each other.")
                 .font(.system(size: 14)).foregroundColor(Theme.muted).lineSpacing(4)
         }
         .multilineTextAlignment(.center)
@@ -207,45 +241,6 @@ struct NativeFriendInviteButtons: View {
                 .background(filled ? fill : Color.clear, in: RoundedRectangle(cornerRadius: 15))
                 .overlay(RoundedRectangle(cornerRadius: 15).strokeBorder(line))
         }.buttonStyle(.plain)
-    }
-}
-
-enum NativeFriendCodeMode: String, Identifiable {
-    case share, enter
-    var id: String { rawValue }
-}
-
-struct NativeFriendCodeSheet: View {
-    @EnvironmentObject var game: GameSocket
-    @Environment(\.dismiss) private var dismiss
-    @State private var friendCode = ""
-    let mode: NativeFriendCodeMode
-    private var fr: Bool { game.lang == "fr" }
-
-    var body: some View {
-        NavigationStack {
-            Form {
-                if mode == .share, let id = game.clientId {
-                    Section(fr ? "Mon code ami" : "My friend code") {
-                        Text(id).font(.footnote.monospaced()).textSelection(.enabled)
-                        ShareLink(item: id) { Label(fr ? "Partager mon code" : "Share my code", systemImage: "square.and.arrow.up") }
-                    }
-                }
-                if mode == .enter {
-                    Section(fr ? "Code de ton ami" : "Your friend's code") {
-                        TextField(fr ? "Coller le code" : "Paste the code", text: $friendCode)
-                            .textInputAutocapitalization(.never).autocorrectionDisabled()
-                        Button(fr ? "Envoyer une demande" : "Send friend request") { game.addFriend(friendCode) }
-                            .disabled(!game.connected || friendCode.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                    }
-                }
-                if let notice = game.socialNotice { Text(notice).foregroundColor(Theme.ink) }
-                if let error = game.socialError { Text(error).foregroundColor(Theme.accent) }
-            }
-            .navigationTitle(fr ? "Ajouter un ami" : "Add a friend")
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button(fr ? "Fermer" : "Done") { dismiss() } } }
-            .onAppear { game.socialError = nil; game.socialNotice = nil }
-        }.tint(Theme.accent)
     }
 }
 

@@ -83,6 +83,7 @@ final class GameSocket: ObservableObject {
     var roomScreenOpen = false
     @Published var friends: [NativeFriend] = []
     @Published var friendRequests: [NativeFriend] = []
+    @Published var friendSearch = NativeFriendSearchState()
     @Published var conversations: [NativeConversation] = []
     @Published var messages: [String: [NativeMessage]] = [:]
     @Published var socialError: String?
@@ -102,7 +103,10 @@ final class GameSocket: ObservableObject {
     @Published var answerFeedback: NativeAnswerFeedback?
     @Published var cancelPending = false
     @Published var rematchWaiting = false
-    @Published var profileSaving = false
+    @Published var profileSaving = false {
+        didSet { if !profileSaving { profileSaveAttempt = UUID() } }
+    }
+    private(set) var profileSaveAttempt = UUID()
     @Published var onboarding = NativeOnboardingSession()
     @Published var onboardingLaunch: NativeOnboardingLaunch?
     @Published var onboardingProgressionVisible = false
@@ -115,6 +119,7 @@ final class GameSocket: ObservableObject {
     private var roundTimeline: NativeRoundTimeline?
     private var timelineGeneration = UUID()
     private var awaitingInitialProfile = false
+    private var profileDraft: (clientId: String, name: String, avatar: String)?
     var messageAttempt = UUID()
     private var generation = UUID()
     private var pendingAction: [String: Any]?
@@ -201,6 +206,13 @@ final class GameSocket: ObservableObject {
             markProfileComplete()
             stage = .home
         } else {
+            // A new account must deliberately choose its own identity, even
+            // when this installation previously belonged to another player.
+            if let draft = profileDraft, draft.clientId == clientId {
+                name = draft.name; avatar = draft.avatar
+            } else {
+                name = ""; avatar = "robot"
+            }
             stage = .join
         }
     }
@@ -214,13 +226,18 @@ final class GameSocket: ObservableObject {
     @discardableResult
     func send(_ payload: [String: Any]) -> Bool {
         let payload = NativeQuizLanguage.payload(payload, language: lang)
+        let profileAttempt = payload["type"] as? String == "profile_update" ? profileSaveAttempt : nil
         guard !StoreCaptureConfiguration.enabled, let task,
               connected || payload["type"] as? String == "identify",
-              let data = try? JSONSerialization.data(withJSONObject: payload) else { return false }
+              let data = try? JSONSerialization.data(withJSONObject: payload) else {
+            if let profileAttempt { failProfileSave(attempt: profileAttempt) }
+            return false
+        }
         let key = generation
         task.send(.data(data)) { [weak self] error in
             if error != nil { Task { @MainActor in
                 guard let self, self.generation == key else { return }
+                if let profileAttempt { self.failProfileSave(attempt: profileAttempt); return }
                 self.socialError = self.t("serverUnreachable")
             } }
         }
@@ -533,8 +550,30 @@ final class GameSocket: ObservableObject {
 
     func completeProfile(avatar: String) {
         guard !profileSaving else { return }
+        let nickname = String(name.trimmingCharacters(in: .whitespacesAndNewlines).prefix(20))
+        guard !nickname.isEmpty else {
+            socialError = lang == "fr" ? "Choisis un pseudo pour continuer." : "Choose a player name to continue."
+            return
+        }
+        socialError = nil
+        profileSaveAttempt = UUID()
+        let attempt = profileSaveAttempt
         profileSaving = true
-        connect(["type": "profile_update", "name": String(name.trimmingCharacters(in: .whitespacesAndNewlines).prefix(20)), "avatar": avatar])
+        connect(["type": "profile_update", "name": nickname, "avatar": avatar])
+        Task { [weak self] in
+            try? await Task.sleep(nanoseconds: 12_000_000_000)
+            self?.failProfileSave(attempt: attempt)
+        }
+    }
+    /// A transport failure or missing acknowledgement permits a retry without
+    /// opening Home. Only the server's profile_updated event completes setup.
+    func failProfileSave(attempt: UUID) {
+        guard profileSaving, profileSaveAttempt == attempt else { return }
+        if pendingAction?["type"] as? String == "profile_update" { pendingAction = nil }
+        // Retire this transport so a late success/error from the expired save
+        // cannot overwrite a subsequent attempt. The next tap reconnects.
+        disconnect()
+        socialError = t("serverUnreachable")
     }
     func requestProfile() {
         guard !StoreCaptureConfiguration.enabled, task == nil, let authManager else { return }
@@ -646,6 +685,9 @@ final class GameSocket: ObservableObject {
     }
 
     func disconnect() {
+        if stage == .join, let clientId {
+            profileDraft = (clientId, name, avatar)
+        }
         generation = UUID()
         messageAttempt = UUID()
         stopTimer()
@@ -658,6 +700,11 @@ final class GameSocket: ObservableObject {
         restoringSession = false
         roomPending = false; privateRoom = nil; roomError = nil
         inboxLoading = false; historyLoading = false; pendingMessageID = nil
+        if friendSearch.loading || !friendSearch.sending.isEmpty {
+            friendSearch.requestID = nil; friendSearch.loading = false
+            friendSearch.sending = [:]
+            friendSearch.error = t("serverUnreachable")
+        }
     }
 
     /// Called after AuthManager.signOut() so a signed-out user can't keep
@@ -665,6 +712,11 @@ final class GameSocket: ObservableObject {
     /// on the mandatory auth gate instead of wherever they were in the app.
     func resetForSignOut() {
         disconnect()
+        name = ""; avatar = "robot"
+        profileDraft = nil
+        UserDefaults.standard.removeObject(forKey: "quizzup.name")
+        UserDefaults.standard.removeObject(forKey: "quizzup.avatar")
+        socialError = nil; socialNotice = nil
         idToken = nil
         authManager = nil
         awaitingInitialProfile = false
@@ -673,6 +725,7 @@ final class GameSocket: ObservableObject {
         onboardingProgressionVisible = false; onboardingSyncError = nil
         activeConversation = nil; conversationOpen = false; lastSentMessageID = nil
         friends = []; friendRequests = []; conversations = []; messages = [:]
+        friendSearch = NativeFriendSearchState()
         historyHasMore = [:]
         topicProgress = []; followedThemes = []
         topicLeaderboards = [:]

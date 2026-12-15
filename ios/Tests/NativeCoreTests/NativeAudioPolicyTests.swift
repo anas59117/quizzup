@@ -2,6 +2,18 @@ import XCTest
 @testable import QuizzUpNativeCore
 
 final class NativeAudioPolicyTests: XCTestCase {
+    func testQuizMusicStaysQuieterThanLobbyAndDucksUnderFeedback() {
+        let quiz = NativeMusicCue.duel.playbackVolume()
+        let lobby = NativeMusicCue.search.playbackVolume()
+        XCTAssertGreaterThan(quiz, 0)
+        XCTAssertLessThan(quiz, lobby)
+        XCTAssertLessThanOrEqual(lobby, 1)
+        for cue in [NativeMusicCue.duel, .search] {
+            XCTAssertGreaterThan(cue.playbackVolume(ducked: true), 0)
+            XCTAssertLessThan(cue.playbackVolume(ducked: true), cue.playbackVolume())
+        }
+    }
+
     func testVictoryPlaysOnceAfterTheDuelMusicStops() {
         var policy = NativeAudioPolicy()
         policy.desired = nil

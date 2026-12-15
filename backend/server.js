@@ -164,6 +164,7 @@ const actionLimiters = {
   identifySocket: new RateLimiter(60 * 1000, 6),
   identifyIp: new RateLimiter(60 * 1000, 30),
   friendRequest: new RateLimiter(60 * 1000, 10),
+  friendSearch: new RateLimiter(60 * 1000, 60),
   friendMutation: new RateLimiter(60 * 1000, 30),
   profileUpdate: new RateLimiter(60 * 1000, 8),
   onboardingUpdate: new RateLimiter(60 * 1000, 30),
@@ -862,6 +863,17 @@ async function handleOnboarding(ws, data, state) {
 async function handleSocial(ws, data, state) {
   const { clientId } = state;
   if (handleFollow(ws, data, state)) return true;
+
+  if (data.type === 'friend_search') {
+    const query = typeof data.query === 'string' ? data.query.trim() : '';
+    const requestId = typeof data.requestId === 'string' ? data.requestId.slice(0, 80) : null;
+    const fail = code => game.send(ws, { type: 'friend_search_failed', query: [...query].slice(0, 20).join(''), requestId, code });
+    if (!clientId) { fail('AUTH_REQUIRED'); return true; }
+    if (!actionLimiters.friendSearch.check(clientId)) { fail('FRIEND_SEARCH_RATE_LIMITED'); return true; }
+    if (typeof data.query !== 'string' || [...query].length > 20) { fail('INVALID_QUERY'); return true; }
+    game.send(ws, { type: 'friend_search_results', query, requestId, players: social.searchPlayers(clientId, query) });
+    return true;
+  }
 
   if (data.type === 'profile_update') {
     if (!clientId) {

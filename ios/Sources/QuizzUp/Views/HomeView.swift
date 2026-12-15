@@ -83,7 +83,7 @@ struct HomeView: View {
             #if DEBUG && STORE_CAPTURE
             switch StoreCaptureConfiguration.options?.screen {
             case "themes", "family": tab = .themes
-            case "messages", "messages-empty": tab = .messages
+            case "messages", "messages-empty", "friend-search", "friend-search-empty", "friend-search-large": tab = .messages
             case "profile", "profile-empty", "profile-edit", "profile-help", "profile-friends": tab = .profile
             case "personal-posts": tab = .profile; path = [.myPosts]
             case "community", "community-compose", "community-suggestion", "community-discussion", "community-empty": path = [.community(nil)]

@@ -11,6 +11,13 @@ extension GameSocket {
     func handleSocial(_ type: String, object: [String: Any]) -> Bool {
         if handleCommunity(type, object: object) { return true }
         switch type {
+        case "friend_search_results":
+            guard let requestID = object["requestId"] as? String, requestID == friendSearch.requestID else { return true }
+            friendSearch.players = decode(object["players"], as: [NativeFriendSearchResult].self) ?? []
+            friendSearch.loading = false; friendSearch.error = nil
+        case "friend_search_failed":
+            guard let requestID = object["requestId"] as? String, requestID == friendSearch.requestID else { return true }
+            friendSearch.loading = false; friendSearch.error = t("serverUnreachable")
         case "onboarding_updated": receiveOnboarding(object)
         case "onboarding_update_failed": onboardingUpdateFailed(object)
         case "stats":
@@ -35,17 +42,31 @@ extension GameSocket {
         case "friends_list": friends = decode(object["friends"], as: [NativeFriend].self) ?? []
         case "friend_requests": friendRequests = decode(object["requests"], as: [NativeFriend].self) ?? []
         case "friend_request_received":
-            if let friend = decode(object["from"], as: NativeFriend.self), !friendRequests.contains(where: { $0.id == friend.id }) { friendRequests.append(friend) }
-        case "friend_request_sent": socialNotice = lang == "fr" ? "Demande d’ami envoyée." : "Friend request sent."
-        case "friend_request_rejected": socialError = lang == "fr" ? "Cette demande n’a pas pu être envoyée. Vérifie le code de ton ami." : "This request could not be sent. Check your friend's code."
+            if let friend = decode(object["from"], as: NativeFriend.self) {
+                if !friendRequests.contains(where: { $0.id == friend.id }) { friendRequests.append(friend) }
+                confirmFriendSearch(friend.id, relationship: .incoming)
+            }
+        case "friend_request_sent":
+            if let id = object["targetId"] as? String { confirmFriendSearch(id, relationship: .outgoing) }
+            socialNotice = lang == "fr" ? "Demande d’ami envoyée." : "Friend request sent."
+        case "friend_request_rejected":
+            if let id = object["targetId"] as? String {
+                friendSearch.sending.removeValue(forKey: id)
+                if object["reason"] as? String == "already_sent" { confirmFriendSearch(id, relationship: .outgoing); return true }
+                if object["reason"] as? String == "already_friends" { confirmFriendSearch(id, relationship: .friends); return true }
+            }
+            socialError = lang == "fr" ? "Cette demande n’a pas pu être envoyée. Réessaie dans un instant." : "This request could not be sent. Try again in a moment."
+            friendSearch.actionError = socialError
         case "friend_added":
             if let friend = decode(object["friend"], as: NativeFriend.self) {
+                confirmFriendSearch(friend.id, relationship: .friends)
                 if !friends.contains(where: { $0.id == friend.id }) { friends.append(friend) }
                 friendRequests.removeAll { $0.id == friend.id }
             }
         case "friend_declined": friendRequests.removeAll { $0.id == object["id"] as? String }
         case "friend_removed":
             if let id = object["id"] as? String {
+                confirmFriendSearch(id, relationship: .none)
                 friends.removeAll { $0.id == id }; conversations.removeAll { $0.id == id }; messages.removeValue(forKey: id)
             }
         case "presence":
@@ -87,6 +108,10 @@ extension GameSocket {
                 }
             }
         case "social_error", "dm_unavailable", "rate_limited":
+            if !friendSearch.sending.isEmpty {
+                friendSearch.sending = [:]
+                friendSearch.actionError = t("serverUnreachable")
+            }
             inboxLoading = false; historyLoading = false; pendingMessageID = nil
             if type == "rate_limited" { profileSaving = false }
             socialError = lang == "fr" ? "L’action n’a pas abouti. Vérifie ta connexion et réessaie." : "The action could not be completed. Check your connection and retry."
@@ -139,6 +164,61 @@ extension GameSocket {
         socialError = nil; socialNotice = nil
         let key = id.trimmingCharacters(in: .whitespacesAndNewlines)
         if !key.isEmpty { _ = send(["type": "friend_request", "targetId": key]) }
+    }
+
+    func prepareFriendSearch(_ query: String) {
+        let query = String(query.trimmingCharacters(in: .whitespacesAndNewlines).prefix(20))
+        friendSearch.query = query; friendSearch.requestID = nil
+        friendSearch.players = []; friendSearch.error = nil; friendSearch.actionError = nil
+        friendSearch.loading = !query.isEmpty
+    }
+
+    func searchFriends(_ query: String) {
+        let query = String(query.trimmingCharacters(in: .whitespacesAndNewlines).prefix(20))
+        guard !query.isEmpty, query == friendSearch.query else { return }
+        let requestID = UUID().uuidString
+        friendSearch.requestID = requestID; friendSearch.loading = true; friendSearch.error = nil
+        guard send(["type": "friend_search", "query": query, "requestId": requestID]) else {
+            friendSearch.loading = false; friendSearch.error = t("serverUnreachable")
+            if !connected { requestProfile() }
+            return
+        }
+        Task { [weak self] in
+            try? await Task.sleep(nanoseconds: 10_000_000_000)
+            guard let self, self.friendSearch.requestID == requestID, self.friendSearch.loading else { return }
+            self.friendSearch.loading = false; self.friendSearch.error = self.t("serverUnreachable")
+        }
+    }
+
+    func sendFriendSearchRequest(_ id: String) {
+        guard let player = friendSearch.players.first(where: { $0.id == id }),
+              friendSearch.sending[id] == nil,
+              player.relationship == .none || player.relationship == .incoming else { return }
+        let attempt = UUID()
+        friendSearch.actionError = nil; friendSearch.sending[id] = attempt
+        let incoming = player.relationship == .incoming
+        let payload = incoming ? ["type": "friend_accept", "requesterId": id] : ["type": "friend_request", "targetId": id]
+        guard send(payload) else {
+            friendSearch.sending.removeValue(forKey: id)
+            friendSearch.actionError = t("serverUnreachable"); return
+        }
+        Task { [weak self] in
+            try? await Task.sleep(nanoseconds: 10_000_000_000)
+            guard let self, self.friendSearch.sending[id] == attempt else { return }
+            self.friendSearch.sending.removeValue(forKey: id)
+            self.friendSearch.actionError = self.t("serverUnreachable")
+        }
+    }
+
+    private func confirmFriendSearch(_ id: String, relationship: NativeFriendRelationship) {
+        friendSearch.sending.removeValue(forKey: id)
+        if let index = friendSearch.players.firstIndex(where: { $0.id == id }) {
+            friendSearch.players[index].relationship = relationship
+        }
+        // A search started before this mutation may contain the old relation.
+        let refresh = friendSearch.loading
+        friendSearch.requestID = nil
+        if refresh { searchFriends(friendSearch.query) }
     }
     func respondToFriend(_ id: String, accept: Bool) { _ = send(["type": accept ? "friend_accept" : "friend_decline", "requesterId": id]) }
     func challengeFriend(_ id: String, category: String) {

@@ -13,7 +13,7 @@ struct NativeProfileView: View {
     @State private var showProgressHelp = false
     @State private var showAllFriends = false
     @State private var roomSheet: NativeRoomSheet.Mode?
-    @State private var friendCodeSheet: NativeFriendCodeMode?
+    @State private var showAddFriend = false
     var onOpenMessages: () -> Void = {}
     var onSettings: (() -> Void)?
     var onDiscoverTopics: (() -> Void)?
@@ -70,7 +70,7 @@ struct NativeProfileView: View {
         .sheet(isPresented: $showSettings) { NativeSettingsView() }
         .sheet(isPresented: $showEditor) { NativeProfileEditor() }
         .sheet(isPresented: $showProgressHelp) { progressHelp }
-        .sheet(item: $friendCodeSheet) { NativeFriendCodeSheet(mode: $0) }
+        .sheet(isPresented: $showAddFriend) { NativeAddFriendSheet() }
         .sheet(isPresented: Binding(get: { roomSheet != nil }, set: { if !$0 { roomSheet = nil } })) {
             if let roomSheet { NativeRoomSheet(category: nil, mode: roomSheet) }
         }
@@ -223,19 +223,16 @@ struct NativeProfileView: View {
 
     private var friends: some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 8) {
-                Text(fr ? "Mes amis" : "My friends").font(.headline).accessibilityAddTraits(.isHeader)
-                Spacer(minLength: 0)
-                Button { friendCodeSheet = .enter } label: {
-                    Label(fr ? "Ajouter un ami" : "Add a friend", systemImage: "plus")
-                        .font(.caption.weight(.bold)).frame(minHeight: 44)
-                }.buttonStyle(.plain).foregroundColor(Theme.accent)
-                Menu {
-                    Button(fr ? "Ouvrir les messages" : "Open messages", action: onOpenMessages)
-                    Button(fr ? "Partager mon code ami" : "Share my friend code") { friendCodeSheet = .share }
-                } label: {
-                    Image(systemName: "ellipsis").frame(width: 44, height: 44)
-                }.accessibilityLabel(fr ? "Actions pour mes amis" : "Friend actions")
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) {
+                    friendsTitle.fixedSize()
+                    Spacer(minLength: 8)
+                    addFriendAction.fixedSize(horizontal: true, vertical: false)
+                }
+                VStack(alignment: .leading, spacing: 8) {
+                    friendsTitle
+                    addFriendAction
+                }
             }
             if game.friends.isEmpty {
                 Text(fr ? "Tes amis apparaîtront ici." : "Your friends will appear here.")
@@ -280,6 +277,17 @@ struct NativeProfileView: View {
         }
         .padding(14).frame(maxWidth: .infinity, alignment: .leading)
         .foregroundColor(Theme.ink).background(Theme.paper, in: RoundedRectangle(cornerRadius: 16))
+    }
+
+    private var friendsTitle: some View {
+        Text(fr ? "Mes amis" : "My friends").font(.headline).accessibilityAddTraits(.isHeader)
+    }
+
+    private var addFriendAction: some View {
+        Button { showAddFriend = true } label: {
+            Label(fr ? "Ajouter un ami" : "Add a friend", systemImage: "plus")
+                .font(.caption.weight(.bold)).frame(minHeight: 44)
+        }.buttonStyle(.plain).foregroundColor(Theme.accent)
     }
 
     private var publications: some View {
