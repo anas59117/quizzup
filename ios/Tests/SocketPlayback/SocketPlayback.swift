@@ -11,6 +11,56 @@ enum StoreCaptureConfiguration { static let enabled = true }
 @main struct SocketPlayback {
     @MainActor static func main() throws {
         let game = GameSocket()
+        let friendLookup = GameSocket()
+        func lookupReceive(_ object: [String: Any]) throws {
+            friendLookup.handle(try JSONSerialization.data(withJSONObject: object))
+        }
+        friendLookup.prepareFriendSearch("  Alex  ")
+        friendLookup.friendSearch.requestID = "old-query"
+        friendLookup.prepareFriendSearch("Sam")
+        friendLookup.friendSearch.requestID = "current-query"
+        let twins: [[String: Any]] = [
+            ["id":"sam-one", "name":"Sam", "avatar":"owl", "relationship":"none"],
+            ["id":"sam-two", "name":"Sam", "avatar":"fox", "relationship":"incoming"]
+        ]
+        try lookupReceive(["type":"friend_search_results", "requestId":"old-query", "players":twins])
+        check(friendLookup.friendSearch.players.isEmpty && friendLookup.friendSearch.loading,
+              "A late response cannot replace the current nickname search")
+        try lookupReceive(["type":"friend_search_results", "requestId":"current-query", "players":twins])
+        check(friendLookup.friendSearch.players.count == 2 && !friendLookup.friendSearch.loading,
+              "Players with the same nickname remain separate selectable profiles")
+        friendLookup.sendFriendSearchRequest("sam-one")
+        check(friendLookup.friendSearch.players[0].relationship == .none
+              && friendLookup.friendSearch.sending.isEmpty && friendLookup.friendSearch.actionError != nil,
+              "Failed transport cannot falsely confirm a friend request")
+        friendLookup.friendSearch.sending["sam-one"] = UUID()
+        try lookupReceive(["type":"friend_request_sent", "targetId":"sam-one"])
+        check(friendLookup.friendSearch.players[0].relationship == .outgoing && friendLookup.friendSearch.sending.isEmpty,
+              "Only the server acknowledgement marks a friend request sent")
+        try lookupReceive(["type":"friend_added", "friend":["id":"sam-two", "name":"Sam", "avatar":"fox"]])
+        check(friendLookup.friendSearch.players[1].relationship == .friends && friendLookup.friends.count == 1,
+              "Accepting a received request becomes Friends after server confirmation")
+        try lookupReceive(["type":"friend_removed", "id":"sam-two"])
+        check(friendLookup.friendSearch.players[1].relationship == .none,
+              "A removed friend can be added again without stale relationship state")
+        try lookupReceive(["type":"friend_request_rejected", "targetId":"sam-two", "reason":"already_sent"])
+        check(friendLookup.friendSearch.players[1].relationship == .outgoing,
+              "A confirmed existing request is displayed instead of offering a duplicate")
+        friendLookup.prepareFriendSearch("Sam")
+        friendLookup.friendSearch.requestID = "latest"
+        try lookupReceive(["type":"friend_search_failed", "requestId":"old-query"])
+        check(friendLookup.friendSearch.loading, "A stale search error cannot interrupt a newer search")
+        try lookupReceive(["type":"friend_search_failed", "requestId":"latest"])
+        check(!friendLookup.friendSearch.loading && friendLookup.friendSearch.error != nil,
+              "Current search failure offers a recoverable error")
+        friendLookup.friendSearch.loading = true
+        friendLookup.friendSearch.sending["sam-one"] = UUID()
+        friendLookup.disconnect()
+        check(!friendLookup.friendSearch.loading && friendLookup.friendSearch.sending.isEmpty,
+              "Connection loss releases search and add progress indicators")
+        friendLookup.resetForSignOut()
+        check(friendLookup.friendSearch.query.isEmpty && friendLookup.friendSearch.players.isEmpty,
+              "Switching account clears the previous player's search results")
         func receive(_ object: [String: Any]) throws {
             game.handle(try JSONSerialization.data(withJSONObject: object))
         }

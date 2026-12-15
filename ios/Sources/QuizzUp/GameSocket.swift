@@ -83,6 +83,7 @@ final class GameSocket: ObservableObject {
     var roomScreenOpen = false
     @Published var friends: [NativeFriend] = []
     @Published var friendRequests: [NativeFriend] = []
+    @Published var friendSearch = NativeFriendSearchState()
     @Published var conversations: [NativeConversation] = []
     @Published var messages: [String: [NativeMessage]] = [:]
     @Published var socialError: String?
@@ -699,6 +700,11 @@ final class GameSocket: ObservableObject {
         restoringSession = false
         roomPending = false; privateRoom = nil; roomError = nil
         inboxLoading = false; historyLoading = false; pendingMessageID = nil
+        if friendSearch.loading || !friendSearch.sending.isEmpty {
+            friendSearch.requestID = nil; friendSearch.loading = false
+            friendSearch.sending = [:]
+            friendSearch.error = t("serverUnreachable")
+        }
     }
 
     /// Called after AuthManager.signOut() so a signed-out user can't keep
@@ -719,6 +725,7 @@ final class GameSocket: ObservableObject {
         onboardingProgressionVisible = false; onboardingSyncError = nil
         activeConversation = nil; conversationOpen = false; lastSentMessageID = nil
         friends = []; friendRequests = []; conversations = []; messages = [:]
+        friendSearch = NativeFriendSearchState()
         historyHasMore = [:]
         topicProgress = []; followedThemes = []
         topicLeaderboards = [:]

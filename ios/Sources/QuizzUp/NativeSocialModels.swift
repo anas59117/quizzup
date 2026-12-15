@@ -15,6 +15,28 @@ struct NativeFriend: Codable, Identifiable, Hashable {
     var online: Bool?
 }
 
+enum NativeFriendRelationship: String, Decodable, Equatable {
+    case none, friends, outgoing, incoming
+}
+
+struct NativeFriendSearchResult: Decodable, Identifiable {
+    let id: String
+    let name: String
+    let avatar: String
+    var online: Bool?
+    var relationship: NativeFriendRelationship
+}
+
+struct NativeFriendSearchState {
+    var query = ""
+    var requestID: String?
+    var players: [NativeFriendSearchResult] = []
+    var loading = false
+    var error: String?
+    var actionError: String?
+    var sending: [String: UUID] = [:]
+}
+
 struct NativeChallenge: Codable {
     let id: String
     let fromId: String

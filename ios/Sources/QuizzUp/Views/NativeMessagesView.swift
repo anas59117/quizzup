@@ -5,7 +5,7 @@ struct NativeMessagesView: View {
     @FocusState private var searchFocused: Bool
     @State private var search = ""
     @State private var roomSheet: NativeRoomSheet.Mode?
-    @State private var friendCodeSheet: NativeFriendCodeMode?
+    @State private var showAddFriend = false
     var onInvite: (() -> Void)?
     var onJoin: (() -> Void)?
     var preferredCategory: Category?
@@ -67,7 +67,7 @@ struct NativeMessagesView: View {
 
         .onAppear { game.requestInbox() }
         .onChange(of: game.connected) { if $0 { game.requestInbox() } }
-        .sheet(item: $friendCodeSheet) { NativeFriendCodeSheet(mode: $0) }
+        .sheet(isPresented: $showAddFriend) { NativeAddFriendSheet() }
         .sheet(isPresented: Binding(get: { roomSheet != nil }, set: { if !$0 { roomSheet = nil } })) {
             if let roomSheet { NativeRoomSheet(category: nil, mode: roomSheet) }
         }
@@ -98,7 +98,7 @@ struct NativeMessagesView: View {
     private var addFriendButton: some View {
         Button {
             searchFocused = false
-            friendCodeSheet = .enter
+            showAddFriend = true
         } label: {
             Label(fr ? "Ajouter un ami" : "Add a friend", systemImage: "person.badge.plus")
                 .font(.subheadline.weight(.semibold))
@@ -107,7 +107,7 @@ struct NativeMessagesView: View {
                 .background(accent.opacity(0.10), in: RoundedRectangle(cornerRadius: 12))
         }
         .buttonStyle(.plain)
-        .accessibilityHint(fr ? "Ouvre le formulaire de code ami" : "Opens the friend code form")
+        .accessibilityHint(fr ? "Rechercher un ami par son pseudo" : "Find a friend by player name")
     }
 
     private var searchField: some View {
@@ -145,7 +145,7 @@ struct NativeMessagesView: View {
             Text(fr ? "Les belles rivalités commencent ici." : "Great rivalries start here.")
                 .font(.system(size: 23, weight: .bold)).tracking(-0.6)
                 .accessibilityAddTraits(.isHeader).padding(.bottom, 12)
-            Text(fr ? "Ajoutez un ami avec son code pour échanger et vous défier." : "Add a friend using their code to chat and challenge each other.")
+            Text(fr ? "Retrouve tes amis par leur pseudo pour échanger et vous défier." : "Find friends by player name to chat and challenge each other.")
                 .font(.system(size: 14)).foregroundColor(Theme.muted).lineSpacing(4)
         }
         .multilineTextAlignment(.center)
@@ -236,45 +236,6 @@ struct NativeFriendInviteButtons: View {
                 .background(filled ? fill : Color.clear, in: RoundedRectangle(cornerRadius: 15))
                 .overlay(RoundedRectangle(cornerRadius: 15).strokeBorder(line))
         }.buttonStyle(.plain)
-    }
-}
-
-enum NativeFriendCodeMode: String, Identifiable {
-    case share, enter
-    var id: String { rawValue }
-}
-
-struct NativeFriendCodeSheet: View {
-    @EnvironmentObject var game: GameSocket
-    @Environment(\.dismiss) private var dismiss
-    @State private var friendCode = ""
-    let mode: NativeFriendCodeMode
-    private var fr: Bool { game.lang == "fr" }
-
-    var body: some View {
-        NavigationStack {
-            Form {
-                if mode == .share, let id = game.clientId {
-                    Section(fr ? "Mon code ami" : "My friend code") {
-                        Text(id).font(.footnote.monospaced()).textSelection(.enabled)
-                        ShareLink(item: id) { Label(fr ? "Partager mon code" : "Share my code", systemImage: "square.and.arrow.up") }
-                    }
-                }
-                if mode == .enter {
-                    Section(fr ? "Code de ton ami" : "Your friend's code") {
-                        TextField(fr ? "Coller le code" : "Paste the code", text: $friendCode)
-                            .textInputAutocapitalization(.never).autocorrectionDisabled()
-                        Button(fr ? "Envoyer une demande" : "Send friend request") { game.addFriend(friendCode) }
-                            .disabled(!game.connected || friendCode.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                    }
-                }
-                if let notice = game.socialNotice { Text(notice).foregroundColor(Theme.ink) }
-                if let error = game.socialError { Text(error).foregroundColor(Theme.accent) }
-            }
-            .navigationTitle(fr ? "Ajouter un ami" : "Add a friend")
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button(fr ? "Fermer" : "Done") { dismiss() } } }
-            .onAppear { game.socialError = nil; game.socialNotice = nil }
-        }.tint(Theme.accent)
     }
 }
 
