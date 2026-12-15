@@ -140,7 +140,8 @@ struct NativeAddFriendSheet: View {
                      "astronaut": fr ? "astronaute" : "astronaut", "ninja": "ninja",
                      "dragon": "dragon", "owl": fr ? "hibou" : "owl",
                      "ghost": fr ? "fantôme" : "ghost", "lion": "lion"]
-        let avatar = names[NativeAvatarCatalogue.portraitID(for: player.avatar)] ?? (fr ? "personnalisé" : "custom")
+        let avatar = player.avatar.hasPrefix("/profile-photos/") ? (fr ? "photo de profil" : "profile photo")
+            : names[NativeAvatarCatalogue.portraitID(for: player.avatar)] ?? (fr ? "personnalisé" : "custom")
         return fr ? "\(player.name), avatar \(avatar)" : "\(player.name), \(avatar) avatar"
     }
 

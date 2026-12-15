@@ -12,7 +12,7 @@ fs.writeFileSync(path.join(dir, 'social.json'), JSON.stringify({
     self: profile('Eva'), exact: profile('ÉVA'), duplicate: profile('eva'),
     prefix: profile('Evan'), substring: profile('Super Eva'),
     hidden: profile('Eva hidden'), reverse: profile('Eva reverse'), deleted: profile('Eva ghost'),
-    incomplete: profile('Eva pending', { onboarding: { version: 1, status: 'pending', profileComplete: false } }),
+    incomplete: profile('WebKnown', { onboarding: { version: 1, status: 'pending', profileComplete: false } }),
     short: profile('É'), broad: profile('Élodie'),
   }, friends: {}, requests: {},
 }));
@@ -38,11 +38,18 @@ test('nickname matching ignores case and accents, ranks exact then prefix then s
   assert.deepEqual(social.searchPlayers('self', 'eva'), social.searchPlayers('self', 'ÉVA'));
 });
 
-test('search excludes self, incomplete setup, deleted identities, and blocks in both directions', () => {
+test('search excludes self, deleted identities, and blocks in both directions', () => {
   const ids = social.searchPlayers('self', 'eva').map(p => p.id);
-  for (const id of ['self', 'incomplete', 'hidden', 'reverse', 'deleted']) assert.ok(!ids.includes(id));
+  for (const id of ['self', 'hidden', 'reverse', 'deleted']) assert.ok(!ids.includes(id));
   assert.deepEqual(social.searchPlayers('missing-identity', 'eva'), []);
   assert.deepEqual(social.searchPlayers('deleted', 'eva'), []);
+});
+
+test('existing web nicknames remain findable independently of private onboarding state', () => {
+  const found = social.searchPlayers('self', 'webknown');
+  assert.deepEqual(found.map(p => p.id), ['incomplete']);
+  assert.equal(found[0].name, 'WebKnown');
+  assert.deepEqual(Object.keys(found[0]).sort(), ['avatar', 'id', 'name', 'online', 'relationship']);
 });
 
 test('a one-character nickname is findable by exact match without broad enumeration', () => {

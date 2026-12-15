@@ -114,8 +114,10 @@ function searchPlayers(clientId, query) {
   const exactOnly = [...key].length === 1;
   const candidates = [];
   for (const [id, profile] of Object.entries(profiles)) {
-    if (id === clientId || !profile.onboarding?.profileComplete || deleted.isDeleted(id) || blockedPair(clientId, id)) continue;
-    if (!require('./content-filter').contentAllowed(profile.name)) continue;
+    // Onboarding metadata is private guidance, not profile visibility: web
+    // players can already have a public nickname while this flag is pending.
+    if (id === clientId || deleted.isDeleted(id) || blockedPair(clientId, id)) continue;
+    if (typeof profile.name !== 'string' || !require('./content-filter').contentAllowed(profile.name)) continue;
     const nameKey = searchKey(profile.name);
     const rank = nameKey === key ? 0 : exactOnly ? -1 : nameKey.startsWith(key) ? 1 : nameKey.includes(key) ? 2 : -1;
     if (rank < 0) continue;
