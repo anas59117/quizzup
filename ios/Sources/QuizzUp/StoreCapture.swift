@@ -24,7 +24,7 @@ enum StoreCaptureConfiguration {
         let screens = [
             "home", "home-empty", "home-return", "waiting", "faceoff", "question", "question-photo", "answer", "result",
             "themes", "family", "detail", "detail-scrolled", "community", "community-compose", "settings",
-            "messages", "messages-empty", "profile", "profile-empty",
+            "messages", "messages-empty", "friend-search", "friend-search-empty", "friend-search-large", "profile", "profile-empty",
             "auth", "auth-restoring", "auth-email", "auth-email-keyboard", "auth-email-create", "auth-email-reset",
             "question-muted", "community-suggestion", "community-discussion", "community-empty",
             "thread", "play", "join",
@@ -178,7 +178,7 @@ enum StoreCaptureConfiguration {
     @MainActor
     static func markReady() {
         guard let options else { return }
-        let delay = options.screen == "settings-live" ? 4.0 : options.screen.hasPrefix("community") || ["home-return", "question-photo", "auth-email-keyboard", "personal-posts", "profile-help", "profile-friends", "result", "result-level-up"].contains(options.screen) ? 3.0 : 1.0
+        let delay = options.screen == "settings-live" ? 4.0 : options.screen.hasPrefix("community") || options.screen.hasPrefix("friend-search") || ["home-return", "question-photo", "auth-email-keyboard", "personal-posts", "profile-help", "profile-friends", "result", "result-level-up"].contains(options.screen) ? 3.0 : 1.0
         DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
             let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
             let receipt: [String: String] = ["screen": options.screen, "language": options.language, "appearance": options.appearance.rawValue, "storedAppearance": NativeAppearance.stored(UserDefaults.standard.string(forKey: NativeAppearance.storageKey)).rawValue]

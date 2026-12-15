@@ -77,23 +77,52 @@ struct NativeAddFriendSheet: View {
                 game.friendSearch = NativeFriendSearchState()
                 focused = true
                 if !game.connected { game.requestProfile() }
+                #if DEBUG && STORE_CAPTURE
+                applyCapture()
+                #endif
             }
             .onChange(of: query) { value in
                 if value.count > 20 { query = String(value.prefix(20)) }
                 game.prepareFriendSearch(query)
             }
             .task(id: query) {
+                #if DEBUG && STORE_CAPTURE
+                if StoreCaptureConfiguration.enabled { return }
+                #endif
                 guard !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
                 do { try await Task.sleep(nanoseconds: 300_000_000) } catch { return }
                 guard !Task.isCancelled else { return }
                 game.searchFriends(query)
             }
             .onChange(of: game.connected) { connected in
+                #if DEBUG && STORE_CAPTURE
+                if StoreCaptureConfiguration.enabled { return }
+                #endif
                 if connected { game.searchFriends(query) }
             }
             .onDisappear { game.friendSearch = NativeFriendSearchState() }
         }.tint(Theme.accent).foregroundColor(Theme.ink)
+        #if DEBUG && STORE_CAPTURE
+        .dynamicTypeSize(StoreCaptureConfiguration.options?.screen == "friend-search-large" ? .accessibility3 : .large)
+        #endif
     }
+
+    #if DEBUG && STORE_CAPTURE
+    private func applyCapture() {
+        guard let screen = StoreCaptureConfiguration.options?.screen, screen.hasPrefix("friend-search") else { return }
+        query = screen == "friend-search-empty" ? "Nobody" : "Sam"
+        focused = false; game.connected = true
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 100_000_000)
+            game.friendSearch = NativeFriendSearchState(query: query, players: screen == "friend-search-empty" ? [] : [
+                .init(id: "demo-owl", name: "Sam", avatar: "owl", relationship: .none),
+                .init(id: "demo-fox", name: "Sam", avatar: "fox", relationship: .incoming),
+                .init(id: "demo-cat", name: "Samira", avatar: "cat", relationship: .outgoing),
+                .init(id: "demo-robot", name: "Samantha", avatar: "robot", relationship: .friends),
+            ])
+        }
+    }
+    #endif
 
     private func identity(_ player: NativeFriendSearchResult) -> some View {
         HStack(spacing: 12) {

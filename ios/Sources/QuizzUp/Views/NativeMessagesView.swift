@@ -65,7 +65,12 @@ struct NativeMessagesView: View {
         .background(Theme.contentBackground.ignoresSafeArea())
         .foregroundColor(Theme.ink)
 
-        .onAppear { game.requestInbox() }
+        .onAppear {
+            game.requestInbox()
+            #if DEBUG && STORE_CAPTURE
+            if StoreCaptureConfiguration.options?.screen.hasPrefix("friend-search") == true { showAddFriend = true }
+            #endif
+        }
         .onChange(of: game.connected) { if $0 { game.requestInbox() } }
         .sheet(isPresented: $showAddFriend) { NativeAddFriendSheet() }
         .sheet(isPresented: Binding(get: { roomSheet != nil }, set: { if !$0 { roomSheet = nil } })) {
