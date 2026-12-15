@@ -9,6 +9,8 @@ struct QuestionView: View {
     @ScaledMetric(relativeTo: .title2) private var questionSize: CGFloat = 24
     @State private var questionArtwork: (url: URL, image: UIImage)?
     @State private var failedImageURL: URL?
+    @State private var showImageCredit = false
+    @State private var imageCreditText = ""
 
     var body: some View {
         GeometryReader { geometry in
@@ -31,10 +33,23 @@ struct QuestionView: View {
         }
         .background(NativeDuelColors.arena.ignoresSafeArea())
         .foregroundColor(Color(hex: 0xF7F5F0))
+        .sheet(isPresented: $showImageCredit) {
+            NavigationStack {
+                ScrollView { Text(imageCreditText).textSelection(.enabled).padding(24) }
+                    .navigationTitle(copy("Source de l’image", "Image source"))
+                    .navigationBarTitleDisplayMode(.inline)
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button(copy("Fermer", "Done")) { showImageCredit = false }.frame(minHeight: 44)
+                        }
+                    }
+            }.presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
+        }
     }
 
     private func roundDetails(_ question: Question) -> some View {
         HStack(spacing: 8) {
+            NativeLeaveGameButton()
             NativeAudioToggle()
             HStack(spacing: 8) {
                 Text("Question \(question.round) / \(question.totalRounds)")
@@ -161,12 +176,15 @@ struct QuestionView: View {
                     Image(systemName: "photo").font(.largeTitle).foregroundColor(NativeDuelColors.secondary)
                 } else { ProgressView().tint(Theme.paper) }
             }
-            .overlay(alignment: .bottomLeading) {
-                if game.answerAccepted || game.reveal != nil, let credit, !credit.isEmpty {
-                    Text(credit).font(.caption2).foregroundColor(.white)
-                        .padding(.horizontal, 6).padding(.vertical, 3)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(Color.black.opacity(0.87))
+            .overlay(alignment: .bottomTrailing) {
+                if let credit, !credit.isEmpty {
+                    Button { imageCreditText = credit; showImageCredit = true } label: {
+                        Image(systemName: "info.circle").font(.body)
+                            .frame(width: 44, height: 44).foregroundColor(.white)
+                            .background(Color.black.opacity(0.72), in: RoundedRectangle(cornerRadius: 10))
+                    }
+                    .buttonStyle(.plain).padding(4)
+                    .accessibilityLabel(copy("Source de l’image", "Image source"))
                 }
             }
             .clipShape(RoundedRectangle(cornerRadius: 12))

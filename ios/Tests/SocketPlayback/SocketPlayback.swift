@@ -68,6 +68,45 @@ enum StoreCaptureConfiguration { static let enabled = true }
             precondition(condition, message)
             print("PASS " + message)
         }
+        let quitter = GameSocket()
+        func quitReceive(_ object: [String: Any]) throws {
+            quitter.handle(try JSONSerialization.data(withJSONObject: object))
+        }
+        try quitReceive(["type":"game_start", "gameId":"owned-match", "opponents":[], "totalRounds":6])
+        quitter.stage = .roundIntro
+        var quitAdCompletions = 0
+        quitter.onCompletedMatch = { _ in quitAdCompletions += 1 }
+        quitter.leaveCurrentGame()
+        let quitRequest = quitter.leaveRequestID!
+        let expiredQuitAttempt = quitter.leaveAttempt
+        check(quitter.leavingGame && quitter.stage == .roundIntro && !quitter.recoverGameOnIdentify,
+              "Leaving waits for server acknowledgement instead of pretending the game ended")
+        try quitReceive(["type":"left_game", "requestId":quitRequest, "gameId":"someone-else"])
+        check(quitter.leavingGame && quitter.stage == .roundIntro,
+              "An acknowledgement for another game cannot close this match")
+        try quitReceive(["type":"game_reconnected", "gameId":"owned-match", "score":999])
+        check(quitter.score == 0 && !quitter.recoverGameOnIdentify,
+              "Delayed recovery cannot undo an explicit pending leave")
+        quitter.failLeaveRequest(attempt: expiredQuitAttempt)
+        check(quitter.stage == .error && !quitter.leavingGame && quitter.leaveRequestID == quitRequest,
+              "A missing leave acknowledgement offers retry and preserves the exact intended game")
+        quitter.retryConnection()
+        check(quitter.leavingGame && quitter.leaveRequestID == quitRequest,
+              "Retry resends the same idempotent leave instead of resuming the abandoned match")
+        quitter.failLeaveRequest(attempt: expiredQuitAttempt)
+        check(quitter.leavingGame, "An old leave timeout cannot cancel a newer attempt")
+        try quitReceive(["type":"left_game", "requestId":quitRequest, "gameId":"owned-match"])
+        check(quitter.stage == .home && !quitter.leavingGame && quitter.activeGameID == nil
+              && quitter.leaveRequestID == nil && quitter.returnToThemes && quitAdCompletions == 0,
+              "A confirmed leave returns to topic selection without counting a completed game for ads")
+        try quitReceive(["type":"game_start", "gameId":"next-match", "opponents":[], "totalRounds":6])
+        quitter.stage = .roundIntro
+        try quitReceive(["type":"left_game", "requestId":quitRequest, "gameId":"owned-match"])
+        check(quitter.activeGameID == "next-match" && quitter.stage == .roundIntro,
+              "A late duplicate leave acknowledgement cannot interrupt a new match")
+        quitter.leaveCurrentGame(); quitter.resetForSignOut()
+        check(quitter.stage == .authGate && quitter.leaveRequestID == nil && quitter.activeGameID == nil,
+              "Signing out clears another account's pending leave intent")
         let savedLanguage = UserDefaults.standard.string(forKey: "quizzup.lang")
         defer {
             if let savedLanguage { UserDefaults.standard.set(savedLanguage, forKey: "quizzup.lang") }

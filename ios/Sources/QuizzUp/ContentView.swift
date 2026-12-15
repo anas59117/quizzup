@@ -38,6 +38,11 @@ struct ContentView: View {
         }
         .foregroundColor(game.stage == .home ? nil : Theme.text)
         .preferredColorScheme(appearanceScheme)
+        .overlay(alignment: .topLeading) {
+            if game.stage == .roundIntro {
+                NativeLeaveGameButton().padding(.leading, 16).padding(.top, 6)
+            }
+        }
         .overlay(alignment: .topTrailing) {
             if game.stage == .waiting || game.stage == .roundIntro {
                 NativeAudioToggle().padding(.trailing, 16).padding(.top, 6)
