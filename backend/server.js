@@ -1157,6 +1157,29 @@ function startGameGuarded(players, categoryKey, options = {}) {
 function handleGameplay(ws, data, state) {
   const { playerId } = state;
 
+  if (data.type === 'leave' && (data.gameId !== undefined || data.requestId !== undefined)) {
+    const gameId = typeof data.gameId === 'string' ? data.gameId.slice(0, 128) : '';
+    const requestId = typeof data.requestId === 'string' ? data.requestId.slice(0, 80) : '';
+    const fail = code => game.send(ws, { type: 'leave_failed', gameId, requestId, code });
+    if (!state.clientId) { fail('AUTH_REQUIRED'); return true; }
+    if (!gameId || !requestId || data.gameId !== gameId || data.requestId !== requestId) {
+      fail('INVALID_LEAVE_REQUEST'); return true;
+    }
+    // Resolve only the requested game and canonical owner. A delayed request
+    // must never fall back to the player's newer session on another socket.
+    const target = game.activeGames.get(gameId);
+    if (target) {
+      const owner = target.players.find(p => p.clientId === state.clientId && !p.isBot);
+      const departed = target.departedPlayers?.some(p => p.clientId === state.clientId && !p.isBot);
+      if (!owner && !departed) { fail('GAME_NOT_OWNED'); return true; }
+      if (target.status === 'active' && owner) game.removePlayer(target, owner.id);
+    }
+    // An expired/already-left match is an idempotent success. Never touch any
+    // other active match, even if its identity is the same account.
+    game.send(ws, { type: 'left_game', gameId, requestId, stats: fullStats(state.clientId) });
+    return true;
+  }
+
   const gameplayTypes = new Set([
     'game_chat', 'solo', 'join', 'cancel_queue', 'answer', 'create_room', 'join_room',
     'start_room', 'leave_room', 'rematch', 'cancel_rematch', 'report', 'leave',
