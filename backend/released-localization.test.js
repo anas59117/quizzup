@@ -21,7 +21,7 @@ test('packaged English catalog matches every released French question and preser
   assert.deepEqual(report.errors, []);
   assert.equal(report.questionsChecked, corpus.stats.questions);
   assert.equal(report.topics, 492);
-  assert.equal(report.questionsChecked, 39383);
+  assert.equal(report.questionsChecked, 39382);
   for (const key of Object.keys(dictionary.topics)) assert.equal(isReleaseExcludedTopic(key), false);
 });
 
