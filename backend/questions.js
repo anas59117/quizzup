@@ -1497,12 +1497,7 @@ function difficultyForRound(index, count) {
 }
 
 function difficultyScore(question, index, total) {
-  const explicit = normalizedDifficulty(question.difficulty);
-  if (explicit !== null) return explicit;
-  // Every curated bank is editorially ordered from broadly recognizable
-  // material toward specialist details. Preserve that signal instead of
-  // destroying it with a global shuffle.
-  return total <= 1 ? 0.5 : index / (total - 1);
+  return require('./question-difficulty').get(question).score;
 }
 
 function categoryPool(categoryKey) {
@@ -1524,6 +1519,7 @@ function categoryPool(categoryKey) {
       const rankAmongLegacyQuestions = legacyCount && question.difficulty == null;
       pool.push({
         ...question,
+        difficultyEvidence: normalizedDifficulty(question.difficulty),
         category: cat.label,
         icon: cat.icon,
         _categoryKey: key,
@@ -1578,7 +1574,10 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety,
 
   for (let round = 0; round < Math.min(count, available.length); round++) {
     const difficulty = difficultyForRound(round, count);
-    const [min, max] = DIFFICULTY_BANDS[difficulty];
+    let [min, max] = DIFFICULTY_BANDS[difficulty];
+    const targetSkill = exposure?.targetSkill;
+    const target = targetSkill == null ? DIFFICULTY_SCORE[difficulty] : Math.max(.05,Math.min(.95,targetSkill+(round/Math.max(1,count-1)-.5)*.4));
+    if(targetSkill != null){min=Math.max(0,target-.18);max=Math.min(1,target+.18);}
     const unused = available.filter(q =>
       !usedQuestions.has(questionKey(q)) && (!variety || !q.fact || !usedFacts.has(q.fact))
     );
@@ -1586,13 +1585,16 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety,
     const eligible = variety ? preferVariety(cooled, selected, variety) : cooled;
     let candidates = eligible.filter(q => q._difficultyScore >= min && q._difficultyScore <= max);
 
-    if (difficulty === 'expert' && variety?.mixLegacyDifficulty && candidates.length < 4) {
+    if (targetSkill == null && difficulty === 'expert' && variety?.mixLegacyDifficulty && candidates.length < 4) {
       candidates = eligible.filter(q => q._difficultyScore >= DIFFICULTY_SCORE.hard);
+      // An undersized authored hard pool must not make one final question
+      // inevitable. Uncalibrated material stays medium evidence internally.
+      if(candidates.length<4)candidates=eligible.filter(q=>q._difficultyScore>=.5);
     }
 
     // Prefer questions whose expert level was checked editorially over the
     // positional estimate when an expert round can offer one.
-    if (difficulty === 'expert' && !variety?.mixLegacyDifficulty) {
+    if (targetSkill == null && difficulty === 'expert' && !variety?.mixLegacyDifficulty) {
       const editorialExperts = candidates.filter((q) => q.difficulty === 'expert');
       if (editorialExperts.length) candidates = editorialExperts;
     }
@@ -1606,7 +1608,6 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety,
     // A small or heavily quarantined bank may not fill every ideal band.
     // Pick the closest remaining question rather than shortening the match.
     if (!candidates.length) {
-      const target = DIFFICULTY_SCORE[difficulty];
       candidates = eligible
         .slice()
         .sort((a, b) => Math.abs(a._difficultyScore - target) - Math.abs(b._difficultyScore - target));
@@ -1621,7 +1622,9 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety,
     if (!candidates.length) break;
     if (exposure) candidates = exposure.prefer(candidates);
     const chosen = candidates[Math.floor(random() * candidates.length)];
-    selected.push({ ...chosen, difficulty });
+    const evidence=require('./question-difficulty').get(chosen);
+    const label=evidence.score>=.85?'expert':evidence.score>=.65?'hard':evidence.score>=.35?'medium':'easy';
+    selected.push({ ...chosen, difficulty: targetSkill == null ? difficulty : evidence.qualified ? label : 'medium', difficultyQualified:evidence.qualified });
     usedQuestions.add(questionKey(chosen));
     if (variety && chosen.fact) usedFacts.add(chosen.fact);
     usedAnswers.add(answerKey(chosen));
@@ -1667,7 +1670,7 @@ async function getMixedQuestions(count, categoryKey, { allowExternal = true, par
     for (const q of trivia.takeFromCache((count - questions.length) * 2, categoryKey, cat.label, cat.icon)) {
       if (questions.length >= count) break;
       if (!seen.has(questionKey(q)) && !reports.isQuarantined(questionKey(q))) {
-        questions.push({ ...q, difficulty: difficultyForRound(questions.length, count), id: questions.length });
+        questions.push({ ...q, difficultyEvidence: null, difficulty: 'medium', difficultyQualified: false, id: questions.length });
         seen.add(questionKey(q));
       }
     }

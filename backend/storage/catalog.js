@@ -14,11 +14,12 @@ const CATALOG = {
   social: { root: 'object', groups: { profiles: 'map', friends: 'map', requests: 'map' }, empty: { profiles: {}, friends: {}, requests: {} } },
   stats: { root: 'map', empty: {} },
   'topic-stats': { root: 'map', empty: {} },
+  'question-difficulty': { root: 'map', empty: {} },
   'user-reports': { root: 'object', groups: { reports: 'array', blocks: 'map', flaggedNames: 'map' }, empty: { reports: [], blocks: {}, flaggedNames: {} } },
 };
 const STORE_NAMES = Object.freeze(Object.keys(CATALOG));
 // Only stores introduced after the initial dataset may be initialized empty.
-const ADDITIVE_STORES = Object.freeze(['user-reports', 'deleted-identities']);
+const ADDITIVE_STORES = Object.freeze(['user-reports', 'deleted-identities', 'question-difficulty']);
 function definition(name) {
   if (!Object.hasOwn(CATALOG, name)) throw Object.assign(new Error('UNKNOWN_STORE'), { code: 'UNKNOWN_STORE' });
   return CATALOG[name];

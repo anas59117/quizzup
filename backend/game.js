@@ -753,6 +753,7 @@ function endGame(game, reason) {
     .sort((x, y) => y.score - x.score);
 
   game.players.filter((p) => !p.isBot).forEach((p) => {
+    let topicProgression;
     const won = !isSolo && !isTie && p.score === topScore;
     const finishBonus = 40;
     const winBonus = isSolo ? 0 : won ? 100 : isTie ? 50 : 0;
@@ -773,6 +774,20 @@ function endGame(game, reason) {
     try {
       const beforeXp = p.clientId && game.categoryKey ? topicStats.getTopic(p.clientId, game.categoryKey).xp : 0;
       topicStats.record(p.clientId, game.categoryKey, { won, xp: xpTotal, answers: (game.roundResults || []).flatMap(round => (round || []).filter(answer => answer.clientId === p.clientId)) });
+      if(!reason || reason==='complete') {
+        const answers=(game.roundResults||[]).flatMap(round=>(round||[]).filter(answer=>answer.clientId===p.clientId));
+        const byTheme = new Map();
+        for (const answer of answers) {
+          const key = answer.question?._categoryKey || game.categoryKey;
+          if (!key) continue;
+          if (!byTheme.has(key)) byTheme.set(key, []);
+          byTheme.get(key).push(answer);
+        }
+        for (const [key, themeAnswers] of byTheme) {
+          const progress = topicStats.recordMastery(p.clientId,key,game.id,themeAnswers);
+          if (byTheme.size === 1) topicProgression = progress;
+        }
+      }
       if (topicProgressListener && p.clientId && game.categoryKey) {
         const afterXp = topicStats.getTopic(p.clientId, game.categoryKey).xp;
         if (afterXp > beforeXp) {
@@ -792,7 +807,8 @@ function endGame(game, reason) {
       xp: xpTotal,
       xpBreakdown: { matchScore: p.score, finishBonus, winBonus, xpTotal },
       progressionBefore,
-      stats: { ...stats.getStats(p.clientId), topics: topicStats.getPlayerTopics(p.clientId, 12) },
+      stats: { ...stats.getStats(p.clientId), topics: topicStats.getPlayerTopics(p.clientId, 12),masteryTopics:topicStats.getMasteryTopics(p.clientId),masterySummary:topicStats.masterySummary(p.clientId) },
+      ...(topicProgression?{topicProgression}:{}),
       topic: game.categoryKey ? topicStats.getTopic(p.clientId, game.categoryKey) : null,
       dayStreak: day.dayStreak,
       dayStreakUp: day.increased,

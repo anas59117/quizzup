@@ -15,9 +15,11 @@ function selection(clientIds, categoryKey) {
   const all = new Set(histories.flatMap(h => h.map(e => e.key)));
   const recent = new Set(histories.flatMap(h => h.slice(0, COOLDOWN).map(e => e.key)));
   const latest = new Map();
+  const ratings = [...new Set((clientIds || []).filter(id => typeof id === 'string' && id))].map(id=>topicStats.masteryRating(id,categoryKey));
   histories.flat().forEach(e => latest.set(e.key, Math.max(latest.get(e.key) || 0,e.seenAt)));
   const tier = q => !all.has(keyOf(q)) ? 0 : recent.has(keyOf(q)) ? 2 : 1;
   return {
+    targetSkill:ratings.length ? .25+.65*(ratings.reduce((a,b)=>a+b,0)/ratings.length) : null,
     avoidRecent(items, remaining) {
       const cooled = items.filter(q => tier(q) < 2);
       return cooled.length >= remaining ? cooled : items;

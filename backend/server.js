@@ -342,7 +342,7 @@ function handleLeaderboard(ws, data, state) {
 
   const category = validCategoryKey(data.category);
   const board = category
-    ? topicStats.getTopicLeaderboard(category, 50, state.clientId)
+    ? topicStats.getTopicLeaderboard(category, 50, state.clientId, data.ranking === 'mastery' ? 'mastery' : 'xp')
     : stats.getLeaderboard(50, state.clientId);
   const entries = board.entries.map((entry) => {
     const profile = social.profileOf(entry.clientId);
@@ -356,6 +356,7 @@ function handleLeaderboard(ws, data, state) {
       streak: entry.streak,
       xp: entry.xp,
       level: entry.level,
+      ...(category && data.ranking === 'mastery' ? { mastery: entry.mastery } : {}),
       winRate: entry.winRate,
       isYou: !!state.clientId && entry.clientId === state.clientId,
     };
@@ -628,6 +629,8 @@ function fullStats(clientId) {
   return {
     ...stats.getStats(clientId),
     topics: topicStats.getPlayerTopics(clientId, 12),
+    masteryTopics: topicStats.getMasteryTopics(clientId),
+    masterySummary: topicStats.masterySummary(clientId),
     followedThemes: messaging.getFollowedThemes(clientId),
     recentThemes: topicStats.getRecentTopics(clientId),
     ...follows.counts(clientId),
@@ -788,6 +791,7 @@ async function handleMessaging(ws, data, state) {
       game.send(ws, {
         type: 'async_challenge_state',
         ...result,
+        ...(result.topicProgression ? { stats: fullStats(uid) } : {}),
         requestId: typeof data.requestId === 'string'
           ? data.requestId.slice(0, 80) : undefined,
       });
@@ -1653,7 +1657,7 @@ async function eraseAccount(record) {
     for (const firebaseId of record.firebaseIds) revokeFirebaseIdentity(firebaseId);
     for (const identity of new Set([uid, ...record.firebaseIds])) {
       cancelIdentitySessions(identity);
-      for (const store of [social, stats, topicStats, notifications, follows, matchHistory, posts, messaging, challenges, asyncChallenges, userReports]) store.deleteUser(identity);
+      for (const store of [social, stats, topicStats, notifications, follows, matchHistory, posts, messaging, challenges, asyncChallenges, userReports, require('./question-difficulty')]) store.deleteUser(identity);
       await require('./erase-account-files').eraseUploads(identity);
     }
     unlinkByCanonical(uid);

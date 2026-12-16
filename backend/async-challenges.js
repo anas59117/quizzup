@@ -129,6 +129,11 @@ function createAsyncChallenges({
     persist();
   }
   function state(run, p, feedback) {
+    if (p.round === ROUNDS && !p.topicProgression) {
+      p.topicProgression = require('./topic-stats').recordMastery(p.id, run.category, run.id,
+        p.feedback.map((f, i) => ({question: run.questions[i], correct: f.correct === true})), now());
+      persist();
+    }
     const completed = run.players.every((p) => p.round === ROUNDS);
     if (completed && !run.recorded) {
       onComplete(run);
@@ -144,6 +149,7 @@ function createAsyncChallenges({
           : 'playing',
       round: p.round,
       score: p.score,
+      ...(p.topicProgression ? { topicProgression: p.topicProgression } : {}),
     };
     if (feedback) response.feedback = feedback;
     if (completed)
