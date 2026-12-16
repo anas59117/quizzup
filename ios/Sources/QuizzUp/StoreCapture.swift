@@ -95,6 +95,8 @@ enum StoreCaptureConfiguration {
             game.messages["store-demo-camille"] = [message, NativeMessage(id: "store-reply", fromId: "store-demo-alex", toId: "store-demo-camille", kind: "text", text: options.language == "fr" ? "Avec plaisir, on joue sur quel thème ?" : "Absolutely! Which topic?", createdAt: 1793920060000)]
         }
         if options.screen.hasPrefix("thread-") {
+            // Confirmed account/connection fixtures; capture builds never send.
+            game.connected = true
             let mine = "store-demo-alex", peer = "store-demo-camille"
             let now = Date().timeIntervalSince1970 * 1000
             var invitation = NativeChallenge(id: "store-duel-invite", fromId: peer, toId: mine,

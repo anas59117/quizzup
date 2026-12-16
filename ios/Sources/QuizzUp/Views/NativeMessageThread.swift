@@ -10,6 +10,7 @@ struct NativeMessageThread: View {
     @State private var submittedDraft = ""
     @State private var showQuizPicker = false
     private var fr: Bool { game.lang == "fr" }
+    private var peer: NativeFriend { game.friends.first { $0.id == friend.id } ?? friend }
     private var messages: [NativeMessage] { game.messages[friend.id] ?? [] }
 
     var body: some View {
@@ -61,7 +62,7 @@ struct NativeMessageThread: View {
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { composer }
         .sheet(isPresented: $showQuizPicker) {
-            NativeDuelTopicPicker(friend: friend, preferredCategory: preferredCategory)
+            NativeDuelTopicPicker(friend: peer, preferredCategory: preferredCategory)
         }
         .onAppear { game.conversationOpen = true; game.openConversation(friend.id) }
         .onDisappear { game.conversationOpen = false; game.activeConversation = nil }
@@ -75,10 +76,10 @@ struct NativeMessageThread: View {
 
     private var peerHeading: some View {
         HStack(spacing: 8) {
-            NativePlayerPortrait(avatar: friend.avatar, size: 32).accessibilityHidden(true)
+            NativePlayerPortrait(avatar: peer.avatar, size: 32).accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 1) {
-                Text(friend.name).font(.headline).lineLimit(1)
-                Text(friend.online == true ? (fr ? "En ligne" : "Online") : (fr ? "Hors ligne" : "Offline"))
+                Text(peer.name).font(.headline).lineLimit(1)
+                Text(peer.online == true ? (fr ? "En ligne" : "Online") : (fr ? "Hors ligne" : "Offline"))
                     .font(.caption2).foregroundColor(Theme.muted)
             }
         }.accessibilityElement(children: .combine)
@@ -88,9 +89,9 @@ struct NativeMessageThread: View {
         let own = message.fromId == game.clientId
         return VStack(alignment: own ? .trailing : .leading, spacing: 6) {
             if let challenge = message.challenge {
-                NativeDuelInvitationCard(challenge: challenge, friend: friend)
+                NativeDuelInvitationCard(challenge: challenge, friend: peer)
             } else if let result = message.result, message.kind == "result" {
-                NativeDuelResultCard(result: result, friend: friend)
+                NativeDuelResultCard(result: result, friend: peer)
             } else {
                 Text(message.text.isEmpty ? (fr ? "Résultat du duel" : "Duel result") : message.text)
                     .font(.body).textSelection(.enabled)

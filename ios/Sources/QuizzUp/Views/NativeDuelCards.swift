@@ -175,7 +175,10 @@ struct NativeDuelResultCard: View {
                 Text(fr ? "Duel terminé par forfait." : "Duel ended by forfeit.")
                     .font(.caption).foregroundColor(Theme.muted)
             }
-            if available {
+            if game.categories.isEmpty {
+                Text(fr ? "Chargement des quiz…" : "Loading quizzes…")
+                    .font(.caption).foregroundColor(Theme.muted)
+            } else if available {
                 Button {
                     if let category = result.category {
                         game.challengeFriend(friend.id, category: category)
