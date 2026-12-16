@@ -91,7 +91,7 @@ struct HomeView: View {
             case "settings", "settings-live": showSettings = true
             case "room": roomMode = .join; showRoom = true
             case "play": showPlay = true
-            case let screen where screen.hasPrefix("thread"):
+            case let screen? where screen.hasPrefix("thread"):
                 tab = .messages
                 if let friend = game.friends.first { path = [.message(friend, preferredCategory: nil)] }
             case "detail", "detail-scrolled":

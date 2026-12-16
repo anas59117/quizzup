@@ -362,6 +362,7 @@ final class GameSocket: ObservableObject {
             stage = .waiting
             isStarting = false
         case "game_start":
+            if duelOwnsLaunchGate { failDuelAction() }
             activeGameID = obj["gameId"] as? String
             adsMatchID = obj["gameId"] as? String ?? UUID().uuidString
             completeWelcomeAfterRealGame()
@@ -578,6 +579,7 @@ final class GameSocket: ObservableObject {
     }
 
     func playAgain() {
+        if duelOwnsLaunchGate { failDuelAction() }
         activeGameID = nil
         recoverGameOnIdentify = false
         isStarting = false
