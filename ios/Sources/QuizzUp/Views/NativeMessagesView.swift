@@ -212,7 +212,25 @@ struct NativeMessagesView: View {
 
     private func preview(for conversation: NativeConversation?) -> String {
         guard let last = conversation?.lastMessage else { return fr ? "Commencer un échange" : "Start a conversation" }
-        return last.kind == "text" ? last.text : (fr ? "Un duel vous attend" : "A duel is waiting")
+        if last.kind == "text" { return last.text }
+        if let result = last.result {
+            switch result.outcomes?.first(where: { $0.id == game.clientId })?.outcome {
+            case "win": return fr ? "Victoire ! Voir le résultat du duel" : "Victory! View the duel result"
+            case "loss": return fr ? "Défaite · Voir le résultat du duel" : "Defeat · View the duel result"
+            case "tie": return fr ? "Égalité · Voir le résultat du duel" : "Draw · View the duel result"
+            default: return fr ? "Résultat du duel" : "Duel result"
+            }
+        }
+        if let challenge = last.challenge {
+            switch challenge.status {
+            case "completed": return fr ? "Duel terminé" : "Duel finished"
+            case "expired": return fr ? "Invitation expirée" : "Invitation expired"
+            case "declined": return fr ? "Invitation déclinée" : "Invitation declined"
+            case "accepted": return fr ? "Invitation acceptée" : "Invitation accepted"
+            default: return fr ? "Invitation à jouer" : "Invitation to play"
+            }
+        }
+        return fr ? "Résultat du duel" : "Duel result"
     }
 }
 
@@ -241,111 +259,5 @@ struct NativeFriendInviteButtons: View {
                 .background(filled ? fill : Color.clear, in: RoundedRectangle(cornerRadius: 15))
                 .overlay(RoundedRectangle(cornerRadius: 15).strokeBorder(line))
         }.buttonStyle(.plain)
-    }
-}
-
-struct NativeMessageThread: View {
-    @EnvironmentObject var game: GameSocket
-    let friend: NativeFriend
-    var preferredCategory: Category?
-    @State private var draft = ""
-    @State private var pendingDraftID: String?
-    @State private var submittedDraft = ""
-    private var fr: Bool { game.lang == "fr" }
-    private var messages: [NativeMessage] { game.messages[friend.id] ?? [] }
-    private var challengeCategories: [Category] {
-        let starterKeys = ["spider_man", "harry_potter", "minecraft", "rap_fr", "ligue_champions"]
-        let starters = starterKeys.compactMap { key in game.categories.first { $0.key == key && $0.key != preferredCategory?.key } }
-        return (preferredCategory.map { [$0] } ?? []) + starters
-    }
-    private func topicTitle(_ key: String) -> String {
-        let entry = NativeCatalog.entry(for: key)
-        return NativeQuizLanguage.catalogTitle(key: key, categories: game.categories,
-                                               french: entry?.label ?? key, english: entry?.englishLabel,
-                                               language: game.lang)
-    }
-
-    var body: some View {
-        ScrollViewReader { proxy in
-            ScrollView {
-                LazyVStack(spacing: 14) {
-                    if game.historyHasMore[friend.id] == true {
-                        Button(fr ? "Messages précédents" : "Earlier messages") { game.loadEarlierMessages(friend.id) }
-                            .frame(minHeight: 44).disabled(game.historyLoading)
-                    }
-                    if game.historyLoading { ProgressView() }
-                    if let error = game.socialError { Text(error).font(.subheadline).foregroundColor(Theme.accent) }
-                    ForEach(messages) { message in messageRow(message).id(message.id) }
-                }.padding(16)
-            }
-            .onChange(of: messages.last?.id) { id in if let id { proxy.scrollTo(id, anchor: .bottom) } }
-            .onChange(of: game.lastSentMessageID) { id in
-                if id == pendingDraftID { if draft == submittedDraft { draft = "" }; pendingDraftID = nil }
-            }
-        }
-        .background(Theme.paper).foregroundColor(Theme.ink)
-        .navigationTitle(friend.name).navigationBarTitleDisplayMode(.inline)
-        .toolbar(.visible, for: .navigationBar)
-        .toolbarBackground(Theme.paper, for: .navigationBar).toolbarBackground(.visible, for: .navigationBar)
-        .toolbar {
-            ToolbarItem(placement: .navigationBarTrailing) {
-                HStack(spacing: 0) {
-                    Menu {
-                        ForEach(challengeCategories) { category in
-                            Button(topicTitle(category.key)) { game.challengeFriend(friend.id, category: category.key) }
-                        }
-                    } label: { Image(systemName: "bolt.fill").frame(width: 44, height: 44) }
-                    .accessibilityLabel(fr ? "Défier cet ami" : "Challenge this friend")
-                    ReportBlockButton(targetId: friend.id, targetName: friend.name, foreground: Theme.muted)
-                }
-            }
-        }
-        .safeAreaInset(edge: .bottom, spacing: 0) { composer }
-        .onAppear { game.conversationOpen = true; game.openConversation(friend.id) }
-        .onDisappear { game.conversationOpen = false; game.activeConversation = nil }
-    }
-
-    private func messageRow(_ message: NativeMessage) -> some View {
-        let own = message.fromId == game.clientId
-        return VStack(alignment: own ? .trailing : .leading, spacing: 6) {
-            if let challenge = message.challenge {
-                VStack(alignment: .leading, spacing: 10) {
-                    Label(fr ? "Défi en duel" : "Duel challenge", systemImage: "bolt.fill").font(.headline)
-                    Text(topicTitle(challenge.category)).font(.subheadline)
-                    if challenge.status == "pending" && challenge.toId == game.clientId {
-                        if challenge.mode == "async" {
-                            Link(fr ? "Ouvrir ce défi sur le site" : "Open this challenge on the website", destination: URL(string: "https://\(GameSocket.frontendHost)/")!)
-                        } else {
-                            HStack {
-                                Button(fr ? "Accepter" : "Accept") { game.respondToChallenge(challenge.id, accept: true) }
-                                Button(fr ? "Refuser" : "Decline") { game.respondToChallenge(challenge.id, accept: false) }
-                            }.buttonStyle(.bordered).controlSize(.large)
-                        }
-                    } else { Text(challenge.status == "pending" ? (fr ? "En attente de réponse" : "Waiting for a reply") : (fr ? "Défi terminé ou accepté" : "Challenge accepted or finished")).font(.caption) }
-                }.padding(14).background(Theme.challengeBackground).cornerRadius(16)
-            } else {
-                Text(message.text.isEmpty ? (fr ? "Résultat du duel" : "Duel result") : message.text)
-                    .padding(14).background(own ? Theme.brand : Theme.field).foregroundColor(own ? .white : Theme.ink).cornerRadius(16)
-            }
-            Text(message.date.formatted(date: .omitted, time: .shortened)).font(.system(size: 12)).foregroundColor(Theme.muted)
-        }.frame(maxWidth: .infinity, alignment: own ? .trailing : .leading)
-    }
-
-    private var composer: some View {
-        HStack(alignment: .bottom, spacing: 10) {
-            TextField(fr ? "Votre message…" : "Your message…", text: $draft, axis: .vertical)
-                .lineLimit(1...4).padding(12).background(Theme.field).cornerRadius(14)
-                .onChange(of: draft) { value in if value.count > 300 { draft = String(value.prefix(300)) } }
-            Button {
-                let retryID = draft == submittedDraft ? pendingDraftID : nil
-                submittedDraft = draft
-                pendingDraftID = game.sendMessage(to: friend.id, text: draft, clientMessageID: retryID)
-            } label: {
-                if game.pendingMessageID != nil { ProgressView().frame(width: 46, height: 46) }
-                else { Image(systemName: "paperplane.fill").frame(width: 46, height: 46) }
-            }.background(Theme.gold).foregroundColor(Theme.onGold).clipShape(Circle())
-                .disabled(!game.connected || game.pendingMessageID != nil || draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                .accessibilityLabel(fr ? "Envoyer le message" : "Send message")
-        }.padding(12).background(Theme.paper)
     }
 }
