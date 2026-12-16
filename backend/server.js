@@ -752,6 +752,7 @@ async function handleMessaging(ws, data, state) {
     if (data.type === 'match_history')
       game.send(ws, { type: 'match_history', matches: matchHistory.list(uid) });
     if (data.type === 'challenge_create') {
+      const requestId = challenges.validateRequestId(data.requestId);
       const category = validCategoryKey(data.category);
       if (!category) throw Error('INVALID_CATEGORY');
       if (data.mode && !['live', 'async'].includes(data.mode))
@@ -763,17 +764,18 @@ async function handleMessaging(ws, data, state) {
       if (fixedQuestions && fixedQuestions.length !== 6)
         throw Error('INSUFFICIENT_QUESTIONS');
       if (fixedQuestions) prepareQuestionDisplays(fixedQuestions, ws.questionLanguage, category);
-      const challenge = challenges.create(uid, targetId, category, data.mode);
+      const challenge = challenges.create(uid, targetId, category, data.mode, requestId);
       if (fixedQuestions) asyncChallenges.create(challenge, fixedQuestions);
       const message = messaging.send(uid, targetId, '', {
         kind: 'challenge',
         challenge,
+        clientMessageId: `challenge:${challenge.id}`,
       });
       await Promise.all([
         messaging.flush(), challenges.flush(), asyncChallenges.flush(),
       ]);
       if (deleted.isDeleted(uid) || deleted.isDeleted(targetId)) return true;
-      game.send(ws, { type: 'dm_sent', message });
+      game.send(ws, { type: 'dm_sent', message, requestId });
       game.send(social.getWs(targetId), { type: 'dm', message });
       for (const id of [uid, targetId])
         game.send(social.getWs(id), { type: 'challenge_updated', challenge });
@@ -797,9 +799,11 @@ async function handleMessaging(ws, data, state) {
       });
     }
     if (data.type === 'challenge_respond') {
+      const requestId = challenges.validateRequestId(data.requestId);
       if (typeof data.accept !== 'boolean') throw Error('INVALID_RESPONSE');
       if (data.accept) assertReleaseTopicAllowed(challenges.get(data.challengeId)?.category);
-      await challenges.respond(uid, data.challengeId, data.accept, {
+      const challenge = await challenges.respond(uid, data.challengeId, data.accept, {
+        requestId,
         available: (c) =>
           (c.mode === 'async' ? [c.toId] : [c.fromId, c.toId]).every((id) => {
             const peer = social.getWs(id),
@@ -831,6 +835,9 @@ async function handleMessaging(ws, data, state) {
           }).then(() => game.findActiveSessionByClientId(c.fromId)?.game);
         },
       });
+      await Promise.all([challenges.flush(), messaging.flush()]);
+      if (deleted.isDeleted(uid) || deleted.isDeleted(challenge.fromId)) return true;
+      if (requestId) game.send(ws, { type: 'challenge_action_confirmed', requestId, challenge });
     }
   } catch (err) {
     game.send(ws, {
