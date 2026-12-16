@@ -44,12 +44,16 @@ on:
         description: 'Review quit actions, confirmation and image credits in French and English'
         type: boolean
         default: false
+      mastery_review:
+        description: 'Review automatic topic mastery and credits in both languages and appearances'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 env:
-  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || inputs.feedback_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
+  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || inputs.feedback_review || inputs.mastery_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
 
 concurrency:
   group: quizzup-store-captures-${{ github.ref }}
@@ -127,6 +131,9 @@ jobs:
         if: env.VISUAL_REVIEW == 'true'
         run: |
           CAPTURE_ARGS=(--visual-review)
+          if [[ "${{ inputs.mastery_review }}" == 'true' ]]; then
+            CAPTURE_ARGS+=(--mastery-review)
+          fi
           if [[ "${{ inputs.feedback_review }}" == 'true' ]]; then
             CAPTURE_ARGS+=(--feedback-review)
           fi
