@@ -158,6 +158,12 @@ enum StoreCaptureConfiguration { static let enabled = true }
         duel.handle(try JSONSerialization.data(withJSONObject: ["type":"challenge_action_confirmed", "requestId":"decline-current", "challenge":invitation]))
         check(duel.duelAction == nil && duel.lastConfirmedDuelRequestID == "decline-current",
               "A refusal is shown only after the matching response receipt")
+        duel.duelAction = NativeDuelAction(id: "accept-retry", peerID: "bob", category: "science", challengeID: "duel-c2", accept: true)
+        duel.isStarting = true; duel.duelOwnsLaunchGate = true
+        invitation["status"] = "accepted"
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"challenge_action_confirmed", "requestId":"accept-retry", "challenge":invitation]))
+        check(duel.duelAction == nil && !duel.isStarting && !duel.duelOwnsLaunchGate,
+              "A delayed confirmed acceptance releases its own retry gate before an ad callback resumes")
         duel.challengeFriend("bob", category: "science")
         duel.resetForSignOut()
         check(duel.duelAction == nil && duel.duelActionError == nil && duel.lastConfirmedDuelRequestID == nil,

@@ -110,6 +110,7 @@ extension GameSocket {
             guard challenge.fromId == clientId, challenge.toId == action.peerID, challenge.category == action.category else { return }
         }
         lastConfirmedDuelRequestID = action.id
+        if duelOwnsLaunchGate { isStarting = false; duelOwnsLaunchGate = false }
         duelAttempt = UUID()
         duelAction = nil; duelActionError = nil
     }
