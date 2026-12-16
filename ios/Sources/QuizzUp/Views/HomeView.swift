@@ -344,7 +344,7 @@ private struct NativeHomeContent: View {
                                 NavigationLink(value: NativeBrowseRoute.topic(category)) {
                                     NativeTopicTile(
                                         category: category,
-                                        level: game.topicProgress.first { $0.key == category.key }?.level
+                                        level: game.topicProgress.first { $0.key == category.key }?.mastery?.level
                                     )
                                 }
                                 .buttonStyle(.plain)

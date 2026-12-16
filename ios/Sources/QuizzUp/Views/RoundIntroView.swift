@@ -43,7 +43,6 @@ struct RoundIntroView: View {
         let portraitSize: CGFloat = screenHeight >= 800 ? 115 : screenHeight <= 680 ? 72 : 94
         let panelHeight: CGFloat = screenHeight >= 800 ? 245 : screenHeight <= 680 ? 175 : 208
         let you = game.lang == "fr" ? "Toi" : "You"
-        let level = game.lang == "fr" ? "Niveau" : "Level"
         let opponentLabel = game.lang == "fr" ? "Adversaire" : "Opponent"
 
         return VStack(spacing: 18) {
@@ -54,7 +53,7 @@ struct RoundIntroView: View {
             }
             VStack(spacing: 0) {
                 faceoffPlayer(avatar: game.avatar, name: game.name, caption: you,
-                              subtitle: "\(level) \(game.stats?.level ?? 1)", mine: true,
+                              subtitle: game.lang == "fr" ? "Joueur" : "Player", mine: true,
                               portraitSize: portraitSize, panelHeight: panelHeight)
                     .overlay(alignment: .bottom) { faceoffDivider }
                     .zIndex(1)

@@ -115,6 +115,7 @@ struct NativeTopicTile: View {
     var suggested = false
     private var fr: Bool { game.lang == "fr" }
     private var title: String { NativeCatalog.title(for: category, lang: game.lang) }
+    private var masteryLevel: Int? { game.topicProgress.first { $0.key == category.key }?.mastery?.level ?? level }
 
     var body: some View {
         NativeTopicArt(category: category, ratio: landscape ? 1.65 : 1, landscape: landscape)
@@ -126,8 +127,10 @@ struct NativeTopicTile: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(title).font(.system(size: landscape ? 13 : 15, weight: .bold))
                         .lineLimit(3).fixedSize(horizontal: false, vertical: true)
-                    if let level {
+                    if let level = masteryLevel {
                         Text("\(fr ? "Niveau" : "Level") \(level)").font(.system(size: 12, weight: .medium))
+                    } else {
+                        Text(fr ? "À découvrir" : "Not explored yet").font(.system(size: 12, weight: .medium))
                     }
                 }
                 .foregroundColor(.white).padding(12)
@@ -145,7 +148,7 @@ struct NativeTopicTile: View {
             .contentShape(RoundedRectangle(cornerRadius: 19))
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(title)
-            .accessibilityValue(level.map { "\(fr ? "Niveau" : "Level") \($0)" } ?? (suggested ? (fr ? "Suggestion" : "Suggested") : ""))
+            .accessibilityValue(masteryLevel.map { "\(fr ? "Niveau" : "Level") \($0)" } ?? (fr ? "À découvrir" : "Not explored yet"))
     }
 }
 
