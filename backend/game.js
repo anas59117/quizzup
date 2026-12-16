@@ -29,6 +29,17 @@ const RECONNECT_GRACE_MS = 15000;
 const FINISHED_RETENTION_MS = 60 * 1000;
 const rid = (prefix) => randomId(prefix);
 const { send } = require('./transport');
+const questionExposure = require('./question-exposure');
+function sendQuestion(game, player, payload) {
+  if (!send(player.ws, payload)) return false;
+  if (player.clientId && !player.isBot) {
+    game.exposureTimes ||= {};
+    game.exposureTimes[game.currentRound] ||= Date.now();
+    questionExposure.record(player.clientId, game.categoryKey, game.questions[game.currentRound],
+      `${game.id}:${game.currentRound}`, game.exposureTimes[game.currentRound]);
+  }
+  return true;
+}
 
 function pickRandomCategory(language = 'fr') {
   const cats = language === 'en' ? listQuestionCategories('en') : listCategories();
@@ -204,7 +215,7 @@ async function startGame(rawPlayers, categoryKey, { withBot = false } = {}) {
     if (hasEnglish) assertQuestionLanguageAvailable('en', categoryKey);
     const gameId = rid('game_');
     const resolvedCategory = categoryKey || pickRandomCategory(hasEnglish ? 'en' : 'fr');
-    const questions = await getMixedQuestions(GAME_CONFIG.ROUNDS, resolvedCategory, { allowExternal: !hasEnglish });
+    const questions = await getMixedQuestions(GAME_CONFIG.ROUNDS, resolvedCategory, { allowExternal: !hasEnglish, participantIds: rawPlayers.filter(p => !p.isBot).map(p => p.clientId) });
     if (hasEnglish && questions.length !== GAME_CONFIG.ROUNDS) throw Error('INSUFFICIENT_QUESTIONS');
     const englishDisplays = hasEnglish ? prepareQuestionDisplays(questions, 'en', resolvedCategory) : undefined;
 
@@ -322,7 +333,7 @@ function nextQuestion(game) {
     game.timeLimit = timeLimitFor(q);
     activePlayers(game).forEach((p) => {
       const view = questionView(game, p);
-      send(p.ws, {
+      sendQuestion(game, p, {
         type: 'question', round: nextRound + 1,
         totalRounds: game.questions.length,
         question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
@@ -559,7 +570,7 @@ function sendCurrentState(game, player) {
     const timeLimit = game.presentationVersion !== 1 && player.ws.presentationVersion !== 1
       ? Math.max(1, Math.ceil(timing.remainingMs / 1000))
       : game.timeLimit || timeLimitFor(q);
-    send(player.ws, {
+    sendQuestion(game, player, {
       type: 'question', round: game.currentRound + 1,
       totalRounds: game.questions.length,
       question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
@@ -576,7 +587,7 @@ function sendCurrentState(game, player) {
     const mine = game.roundAnswers[player.id];
     // A full page refresh has no local question state. Rehydrate the
     // question first, then immediately overlay the already-computed result.
-    send(player.ws, {
+    sendQuestion(game, player, {
       type: 'question', round: game.currentRound + 1,
       totalRounds: game.questions.length,
       question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,

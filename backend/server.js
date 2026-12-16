@@ -755,7 +755,7 @@ async function handleMessaging(ws, data, state) {
         throw Error('INVALID_MODE');
       assertQuestionLanguageAvailable(ws.questionLanguage, category);
       const fixedQuestions = data.mode === 'async'
-        ? require('./questions').getQuestions(6, category)
+        ? require('./questions').getQuestions(6, category, Math.random, { participantIds: [uid, targetId] })
         : null;
       if (fixedQuestions && fixedQuestions.length !== 6)
         throw Error('INSUFFICIENT_QUESTIONS');

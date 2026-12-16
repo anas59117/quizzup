@@ -1471,6 +1471,12 @@ function shuffleQuestions(items, random = Math.random) {
 // tagged with its category label + icon and a stable per-match id.
 const DIFFICULTY_SEQUENCE = ['easy', 'easy', 'medium', 'medium', 'hard', 'expert'];
 const DIFFICULTY_SCORE = { easy: 0.15, medium: 0.5, hard: 0.75, expert: 0.95 };
+function normalizedDifficulty(value) {
+  if (typeof value === 'number' && Number.isFinite(value)) return Math.max(0,Math.min(1,value));
+  const aliases = {facile:'easy',moyen:'medium',difficile:'hard'};
+  const key = typeof value === 'string' ? value.trim().toLowerCase() : '';
+  return DIFFICULTY_SCORE[aliases[key] || key] ?? null;
+}
 const DIFFICULTY_BANDS = {
   easy: [0, 0.36],
   medium: [0.24, 0.7],
@@ -1491,11 +1497,8 @@ function difficultyForRound(index, count) {
 }
 
 function difficultyScore(question, index, total) {
-  const explicit = question.difficulty;
-  if (typeof explicit === 'number' && Number.isFinite(explicit)) {
-    return Math.max(0, Math.min(1, explicit));
-  }
-  if (DIFFICULTY_SCORE[explicit] != null) return DIFFICULTY_SCORE[explicit];
+  const explicit = normalizedDifficulty(question.difficulty);
+  if (explicit !== null) return explicit;
   // Every curated bank is editorially ordered from broadly recognizable
   // material toward specialist details. Preserve that signal instead of
   // destroying it with a global shuffle.
@@ -1566,7 +1569,7 @@ function preferVariety(unused, selected, variety) {
   return newAngles.length ? newAngles : eligible;
 }
 
-function selectProgressiveQuestions(items, count, random = Math.random, variety) {
+function selectProgressiveQuestions(items, count, random = Math.random, variety, exposure) {
   const available = items.slice();
   const selected = [];
   const usedQuestions = new Set();
@@ -1579,7 +1582,8 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety)
     const unused = available.filter(q =>
       !usedQuestions.has(questionKey(q)) && (!variety || !q.fact || !usedFacts.has(q.fact))
     );
-    const eligible = variety ? preferVariety(unused, selected, variety) : unused;
+    const cooled = exposure ? exposure.avoidRecent(unused, Math.min(count, available.length) - round) : unused;
+    const eligible = variety ? preferVariety(cooled, selected, variety) : cooled;
     let candidates = eligible.filter(q => q._difficultyScore >= min && q._difficultyScore <= max);
 
     if (difficulty === 'expert' && variety?.mixLegacyDifficulty && candidates.length < 4) {
@@ -1615,6 +1619,7 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety)
     }
 
     if (!candidates.length) break;
+    if (exposure) candidates = exposure.prefer(candidates);
     const chosen = candidates[Math.floor(random() * candidates.length)];
     selected.push({ ...chosen, difficulty });
     usedQuestions.add(questionKey(chosen));
@@ -1641,18 +1646,20 @@ function shuffleAnswers(question, random = Math.random) {
   return { ...question, answers: order.map((index) => answers[index]), correct: order.indexOf(question.correct) };
 }
 
-function getQuestions(count, categoryKey, random = Math.random) {
-  return selectProgressiveQuestions(categoryPool(categoryKey), count, random, CATEGORIES[categoryKey]?.variety)
+function getQuestions(count, categoryKey, random = Math.random, {participantIds = []} = {}) {
+  const exposure = require('./question-exposure').selection(participantIds,categoryKey);
+  return selectProgressiveQuestions(categoryPool(categoryKey), count, random, CATEGORIES[categoryKey]?.variety,exposure)
     .map((question) => shuffleAnswers(question, random));
 }
 
 // Curated French content is authoritative. OpenTDB remains an emergency fallback for
 // an unexpectedly undersized bank, but it no longer overrides the difficulty
 // curve or injects random English questions into normal matches.
-async function getMixedQuestions(count, categoryKey, { allowExternal = true } = {}) {
+async function getMixedQuestions(count, categoryKey, { allowExternal = true, participantIds = [] } = {}) {
   const localPool = categoryPool(categoryKey)
     .filter((q) => !reports.isQuarantined(questionKey(q)));
-  const questions = selectProgressiveQuestions(localPool, count, Math.random, CATEGORIES[categoryKey]?.variety);
+  const exposure = require('./question-exposure').selection(participantIds,categoryKey);
+  const questions = selectProgressiveQuestions(localPool, count, Math.random, CATEGORIES[categoryKey]?.variety,exposure);
 
   if (allowExternal && questions.length < count && categoryKey && CATEGORIES[categoryKey] && trivia.isSupported(categoryKey)) {
     const cat = CATEGORIES[categoryKey];
@@ -1698,6 +1705,7 @@ module.exports = {
   questionKey,
   difficultyForRound,
   selectProgressiveQuestions,
+  normalizedDifficulty,
   shuffleQuestions,
 };
 

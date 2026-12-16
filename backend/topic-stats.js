@@ -10,6 +10,15 @@ const { levelFromXp, normalizeProgression, newProgression } = require('./progres
 const STORE = getStorePath('topic-stats.json');
 const MAX_TOPICS_PER_PLAYER = 400;
 const MAX_QUESTION_KEYS = 10000;
+const MAX_EXPOSURES = 256;
+function exposures(raw) {
+  if (!Array.isArray(raw)) return [];
+  const seen = new Set();
+  return raw.filter(e => e && typeof e.key === 'string' && /^[a-f0-9]{64}$/.test(e.key) && typeof e.deliveryId === 'string'
+    && e.deliveryId.length > 0 && e.deliveryId.length <= 160 && Number.isSafeInteger(e.seenAt) && e.seenAt > 0)
+    .sort((a,b) => b.seenAt - a.seenAt).filter(e => !seen.has(e.key) && seen.add(e.key))
+    .slice(0, MAX_EXPOSURES).map(({key,deliveryId,seenAt}) => ({key,deliveryId,seenAt}));
+}
 function bankKeys(key) {
   const { CATEGORIES, questionKey } = require('./questions');
   return new Set((CATEGORIES[key]?.questions || []).map(questionKey).filter(k => typeof k === 'string'));
@@ -35,7 +44,7 @@ function normalize(raw) {
     for (const [key, t] of Object.entries(topics)) {
       if (!KEY_RE.test(key) || !isPlainObject(t) || n >= MAX_TOPICS_PER_PLAYER) continue;
       const games = toCount(t.games, 1e9);
-      clean[key] = { games, wins: Math.min(games, toCount(t.wins, 1e9)), xp: toCount(t.xp), ...normalizeProgression(t, toCount(t.xp)), ...progress(t) };
+      clean[key] = { games, wins: Math.min(games, toCount(t.wins, 1e9)), xp: toCount(t.xp), ...normalizeProgression(t, toCount(t.xp)), ...progress(t), questionExposure: exposures(t.questionExposure) };
       n += 1;
     }
     out[clientId] = clean;
@@ -121,4 +130,18 @@ function getRecentTopics(clientId, limit = 12) {
 
 function deleteUser(clientId) { delete store[clientId]; leaderboardCache.invalidate(); persist(); }
 
-module.exports = { deleteUser, getRecentTopics, record, getPlayerTopics, getTopic, getTopicLeaderboard, normalize };
+function recordExposure(clientId, categoryKey, entry) {
+  if (typeof clientId !== 'string' || !clientId || clientId.length > 128 || typeof categoryKey !== 'string' || !KEY_RE.test(categoryKey) || require('./deleted-identities').isDeleted(clientId)) return;
+  const valid = exposures([entry]); if (!valid.length) return;
+  const topics = store[clientId] || (store[clientId] = Object.create(null));
+  if (!topics[categoryKey] && Object.keys(topics).length >= MAX_TOPICS_PER_PLAYER) return;
+  const t = topics[categoryKey] || (topics[categoryKey] = { games:0,wins:0,xp:0,...newProgression(),...progress() });
+  const previous = (t.questionExposure || []).find(e => e.key === entry.key);
+  if (previous && (previous.deliveryId === entry.deliveryId || previous.seenAt >= entry.seenAt)) return;
+  t.questionExposure = exposures([entry,...(t.questionExposure || [])]); persist();
+}
+function exposureHistory(clientId, categoryKey) {
+  return exposures(store[clientId]?.[categoryKey]?.questionExposure);
+}
+
+module.exports = { deleteUser, getRecentTopics, record, getPlayerTopics, getTopic, getTopicLeaderboard, normalize, recordExposure, exposureHistory };

@@ -159,6 +159,7 @@ function createAsyncChallenges({
       }
       const q = run.questions[p.round];
       const view = p.questionDisplays?.[p.round] || q;
+      require('./question-exposure').record(p.id, run.category, q, `${run.id}:${p.round}`, Math.max(1,p.opensAt - PRESENTATION_MS));
       response.question = {
         question: view.text || view.question,
         answers: [...view.answers],
