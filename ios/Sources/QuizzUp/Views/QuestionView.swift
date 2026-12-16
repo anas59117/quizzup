@@ -4,13 +4,16 @@ import UIKit
 // Answer visibility and selection are driven by the server timeline. The arena
 // reserves the choices' layout during reading so the prompt never moves.
 struct QuestionView: View {
+    private struct ImageCredit: Identifiable {
+        let id = UUID()
+        let text: String
+    }
     @EnvironmentObject var game: GameSocket
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @ScaledMetric(relativeTo: .title2) private var questionSize: CGFloat = 24
     @State private var questionArtwork: (url: URL, image: UIImage)?
     @State private var failedImageURL: URL?
-    @State private var showImageCredit = false
-    @State private var imageCreditText = ""
+    @State private var imageCredit: ImageCredit?
 
     var body: some View {
         GeometryReader { geometry in
@@ -37,20 +40,22 @@ struct QuestionView: View {
         .onAppear {
             if StoreCaptureConfiguration.options?.screen == "question-credit-details" {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
-                    imageCreditText = game.question?.credit ?? ""
-                    showImageCredit = true
+                    imageCredit = ImageCredit(text: game.question?.credit ?? "")
                 }
             }
         }
         #endif
-        .sheet(isPresented: $showImageCredit) {
+        .sheet(item: $imageCredit) { credit in
             NavigationStack {
-                ScrollView { Text(imageCreditText).textSelection(.enabled).padding(24) }
+                ScrollView {
+                    Text(credit.text).textSelection(.enabled)
+                        .foregroundColor(Theme.ink).frame(maxWidth: .infinity, alignment: .leading).padding(24)
+                }
                     .navigationTitle(copy("Source de l’image", "Image source"))
                     .navigationBarTitleDisplayMode(.inline)
                     .toolbar {
                         ToolbarItem(placement: .confirmationAction) {
-                            Button(copy("Fermer", "Done")) { showImageCredit = false }.frame(minHeight: 44)
+                            Button(copy("Fermer", "Done")) { imageCredit = nil }.frame(minHeight: 44)
                         }
                     }
             }.presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
@@ -188,7 +193,7 @@ struct QuestionView: View {
             }
             .overlay(alignment: .bottomTrailing) {
                 if let credit, !credit.isEmpty {
-                    Button { imageCreditText = credit; showImageCredit = true } label: {
+                    Button { imageCredit = ImageCredit(text: credit) } label: {
                         Image(systemName: "info.circle").font(.body)
                             .frame(width: 44, height: 44).foregroundColor(.white)
                             .background(Color.black.opacity(0.72), in: RoundedRectangle(cornerRadius: 10))
