@@ -107,6 +107,23 @@ enum StoreCaptureConfiguration { static let enabled = true }
         quitter.leaveCurrentGame(); quitter.resetForSignOut()
         check(quitter.stage == .authGate && quitter.leaveRequestID == nil && quitter.activeGameID == nil,
               "Signing out clears another account's pending leave intent")
+        let mastered = GameSocket()
+        let masteredTopic: [String: Any] = ["key":"science", "level":40, "mastery":[
+            "level":3, "tier":"intermediate", "provisional":false,
+            "accuracy":78, "distinctAnswered":24, "progressToNext":0.4]]
+        let masteredStats: [String: Any] = ["games":20, "wins":12, "streak":2, "xp":9000,
+            "level":40, "xpIntoLevel":12, "xpForLevel":600,
+            "topics":[["key":"football", "level":40]], "masteryTopics":[masteredTopic],
+            "masterySummary":["topicsPlayed":1, "mastered":0, "bestTopicLevel":3]]
+        mastered.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":masteredStats]))
+        check(mastered.topicProgress.count == 1 && mastered.topicProgress[0].key == "science"
+              && mastered.topicProgress[0].mastery?.level == 3 && mastered.stats?.masterySummary?.bestTopicLevel == 3,
+              "Current mastery summaries take precedence over the historical XP topic list")
+        mastered.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":[
+            "games":20, "wins":12, "streak":2, "xp":9000, "level":40, "xpIntoLevel":12, "xpForLevel":600,
+            "topics":[["key":"football", "level":40]]]]))
+        check(mastered.topicProgress[0].key == "football" && mastered.topicProgress[0].mastery == nil,
+              "An older server remains readable without inventing skill from historical XP")
         let savedLanguage = UserDefaults.standard.string(forKey: "quizzup.lang")
         defer {
             if let savedLanguage { UserDefaults.standard.set(savedLanguage, forKey: "quizzup.lang") }

@@ -73,8 +73,14 @@ enum StoreCaptureConfiguration {
             return Category(key: key, label: label, icon: entry.icon ?? "", count: 0)
         }
         game.followedThemes = ["ligue_champions", "rap_fr", "harry_potter", "minecraft"]
-        game.topicProgress = [.init(key: "ligue_champions", level: 8), .init(key: "rap_fr", level: 5), .init(key: "harry_potter", level: 3), .init(key: "minecraft", level: 2)]
-        game.stats = PlayerStats(games: 27, wins: 16, streak: 2, xp: 4860, level: 4, xpIntoLevel: 1260, xpForLevel: 2400)
+        game.topicProgress = [
+            .init(key: "ligue_champions", level: 8, mastery: .init(level: 9, tier: "expert", provisional: false, accuracy: 91, distinctAnswered: 82, progressToNext: 0.4)),
+            .init(key: "rap_fr", level: 5, mastery: .init(level: 6, tier: "advanced", provisional: false, accuracy: 84, distinctAnswered: 45, progressToNext: 0.6)),
+            .init(key: "harry_potter", level: 3, mastery: .init(level: 4, tier: "intermediate", provisional: false, accuracy: 78, distinctAnswered: 28, progressToNext: 0.3)),
+            .init(key: "minecraft", level: 2, mastery: .init(level: 2, tier: "discovery", provisional: true, accuracy: 67, distinctAnswered: 9, progressToNext: 0.5))
+        ]
+        game.stats = PlayerStats(games: 27, wins: 16, streak: 2, xp: 4860, level: 4, xpIntoLevel: 1260, xpForLevel: 2400,
+                                 masterySummary: .init(topicsPlayed: 4, mastered: 1, bestTopicLevel: 9))
         game.friends = [
             NativeFriend(id: "store-demo-camille", name: "Camille", avatar: "owl", online: true),
             NativeFriend(id: "store-demo-sam", name: "Sam", avatar: "astronaut", online: false),
@@ -151,7 +157,11 @@ enum StoreCaptureConfiguration {
                 : PlayerStats(games: 27, wins: 16, streak: 2, xp: 4860, level: 4, xpIntoLevel: 1260, xpForLevel: 2400),
             progressionBefore: levelUp
                 ? NativeProgressionSnapshot(level: 4, xpIntoLevel: 2232, xpForLevel: 2400)
-                : NativeProgressionSnapshot(level: 4, xpIntoLevel: 1002, xpForLevel: 2400)
+                : NativeProgressionSnapshot(level: 4, xpIntoLevel: 1002, xpForLevel: 2400),
+            topicProgression: .init(categoryKey: "harry_potter",
+                before: .init(level: levelUp ? 3 : 4, tier: "intermediate", provisional: false, accuracy: 76, distinctAnswered: 22, progressToNext: 0.8),
+                after: .init(level: 4, tier: "intermediate", provisional: false, accuracy: 78, distinctAnswered: 28, progressToNext: 0.3),
+                correctAnswers: 5, totalQuestions: 6)
         )
         if options.screen.hasPrefix("onboarding-") {
             let state = NativeOnboardingState(version: 1, status: options.screen == "onboarding-home" ? .pending : .completed,

@@ -4,7 +4,8 @@ import Foundation
 extension GameSocket {
     func updateStats(_ raw: [String: Any]) {
         stats = decode(raw, as: PlayerStats.self) ?? stats
-        topicProgress = decode(raw["topics"], as: [NativeTopicProgress].self) ?? []
+        topicProgress = decode(raw["masteryTopics"], as: [NativeTopicProgress].self)
+            ?? decode(raw["topics"], as: [NativeTopicProgress].self) ?? []
         followedThemes = raw["followedThemes"] as? [String] ?? []
     }
 

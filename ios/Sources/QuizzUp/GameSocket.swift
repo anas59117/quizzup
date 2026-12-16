@@ -640,7 +640,7 @@ final class GameSocket: ObservableObject {
         connect(["type": "theme_follow", "category": category, "following": following])
     }
     func requestTopicLeaderboard(_ category: String) {
-        connect(["type": "leaderboard_list", "category": category])
+        connect(["type": "leaderboard_list", "category": category, "ranking": "mastery"])
     }
     func openPrivateRoom(category: String?, code: String? = nil) {
         if code != nil {
