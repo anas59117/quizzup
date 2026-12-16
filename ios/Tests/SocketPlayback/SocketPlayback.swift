@@ -152,8 +152,9 @@ enum StoreCaptureConfiguration { static let enabled = true }
               "Server confirmation resolves the matching picker and repeated receipts keep one message")
         duel.duelAction = NativeDuelAction(id: "decline-current", peerID: "bob", category: "science", challengeID: "duel-c2", accept: false)
         invitation["id"] = "duel-c2"; invitation["fromId"] = "bob"; invitation["toId"] = "alice"; invitation["status"] = "declined"
-        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"social_error", "requestId":"old-request", "code":"PLAYERS_UNAVAILABLE"]))
-        check(duel.duelActionError == nil, "An old action failure cannot fail a current duel request")
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"social_error", "action":"challenge_create", "requestId":"old-request", "code":"PLAYERS_UNAVAILABLE"]))
+        check(duel.duelActionError == nil && duel.socialError == nil,
+              "An old action failure cannot fail a current duel request or show a false chat error")
         duel.handle(try JSONSerialization.data(withJSONObject: ["type":"challenge_action_confirmed", "requestId":"decline-current", "challenge":invitation]))
         check(duel.duelAction == nil && duel.lastConfirmedDuelRequestID == "decline-current",
               "A refusal is shown only after the matching response receipt")

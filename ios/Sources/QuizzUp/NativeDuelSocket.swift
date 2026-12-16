@@ -94,6 +94,10 @@ extension GameSocket {
             failDuelAction(code: object["code"] as? String)
             return true
         }
+        if type == "social_error", object["requestId"] is String,
+           ["challenge_create", "challenge_respond"].contains(object["action"] as? String ?? "") {
+            return true
+        }
         return false
     }
 
