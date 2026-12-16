@@ -802,6 +802,7 @@ struct NativeTopicRankingEntry: Decodable, Identifiable {
     let name: String
     let avatar: String
     let xp: Int
+    var mastery: NativeTopicMastery? = nil
     var score: Int { xp }
 }
 

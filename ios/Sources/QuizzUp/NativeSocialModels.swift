@@ -5,7 +5,31 @@ struct NativeTopicProgress: Codable, Identifiable {
     let level: Int
     var completion: Int?
     var bestStreak: Int?
+    var mastery: NativeTopicMastery? = nil
     var id: String { key }
+}
+
+struct NativeTopicMastery: Codable, Equatable, Hashable {
+    let level: Int
+    let tier: String
+    let provisional: Bool
+    let accuracy: Double
+    let distinctAnswered: Int
+    let progressToNext: Double
+}
+
+struct NativeMasterySummary: Codable, Equatable {
+    let topicsPlayed: Int
+    let mastered: Int
+    let bestTopicLevel: Int
+}
+
+struct NativeTopicProgression: Codable, Equatable {
+    let categoryKey: String
+    let before: NativeTopicMastery
+    let after: NativeTopicMastery
+    var correctAnswers: Int?
+    var totalQuestions: Int?
 }
 
 struct NativeFriend: Codable, Identifiable, Hashable {

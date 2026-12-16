@@ -105,6 +105,7 @@ struct PlayerStats: Codable {
     let xpForLevel: Int
     var following: Int?
     var ownedItems: [String]?
+    var masterySummary: NativeMasterySummary? = nil
 }
 
 struct NativeProgressionSnapshot: Codable, Equatable, Hashable {
@@ -130,6 +131,7 @@ struct GameEnd: Codable {
     let xpBreakdown: XpBreakdown
     let stats: PlayerStats?
     var progressionBefore: NativeProgressionSnapshot? = nil
+    var topicProgression: NativeTopicProgression? = nil
 }
 
 struct OpponentFinal: Codable, Hashable {
