@@ -128,6 +128,34 @@ enum StoreCaptureConfiguration { static let enabled = true }
         check(mastered.topicProgress[0].key == "football" && mastered.topicProgress[0].mastery == nil,
               "An older server remains readable without inventing skill from historical XP")
         let savedLanguage = UserDefaults.standard.string(forKey: "quizzup.lang")
+        let duel = GameSocket()
+        duel.clientId = "alice"
+        duel.challengeFriend("bob", category: "science")
+        let invitationRequest = duel.duelAction!.id
+        check(duel.duelActionError != nil && !duel.isStarting,
+              "Unavailable transport preserves an invitation for retry without showing sent success")
+        duel.retryDuelAction()
+        check(duel.duelAction?.id == invitationRequest,
+              "Retry reuses the same idempotent invitation request")
+        var invitation: [String: Any] = ["id":"duel-c1", "fromId":"alice", "toId":"bob", "category":"science", "status":"pending", "mode":"live"]
+        let invitationMessage: [String: Any] = ["id":"duel-m1", "fromId":"alice", "toId":"bob", "kind":"challenge", "text":"", "createdAt":1, "challenge":invitation]
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"dm_sent", "requestId":"old-request", "message":invitationMessage]))
+        check(duel.duelAction?.id == invitationRequest,
+              "A stale creation acknowledgement cannot close the current picker")
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"dm_sent", "requestId":invitationRequest, "message":invitationMessage]))
+        check(duel.duelAction == nil && duel.lastConfirmedDuelRequestID == invitationRequest && duel.messages["bob"]?.count == 1,
+              "Server confirmation resolves the matching picker and repeated receipts keep one message")
+        duel.duelAction = NativeDuelAction(id: "decline-current", peerID: "bob", category: "science", challengeID: "duel-c2", accept: false)
+        invitation["id"] = "duel-c2"; invitation["fromId"] = "bob"; invitation["toId"] = "alice"; invitation["status"] = "declined"
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"social_error", "requestId":"old-request", "code":"PLAYERS_UNAVAILABLE"]))
+        check(duel.duelActionError == nil, "An old action failure cannot fail a current duel request")
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"challenge_action_confirmed", "requestId":"decline-current", "challenge":invitation]))
+        check(duel.duelAction == nil && duel.lastConfirmedDuelRequestID == "decline-current",
+              "A refusal is shown only after the matching response receipt")
+        duel.challengeFriend("bob", category: "science")
+        duel.resetForSignOut()
+        check(duel.duelAction == nil && duel.duelActionError == nil && duel.lastConfirmedDuelRequestID == nil,
+              "Signing out clears another account's duel action and confirmation")
         defer {
             if let savedLanguage { UserDefaults.standard.set(savedLanguage, forKey: "quizzup.lang") }
             else { UserDefaults.standard.removeObject(forKey: "quizzup.lang") }

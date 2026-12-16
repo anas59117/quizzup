@@ -98,6 +98,10 @@ final class GameSocket: ObservableObject {
     @Published var activeConversation: String?
     @Published var pendingMessageID: String?
     @Published var lastSentMessageID: String?
+    @Published var duelAction: NativeDuelAction?
+    @Published var duelActionError: String?
+    @Published var lastConfirmedDuelRequestID: String?
+    var duelAttempt = UUID()
     @Published var inboxLoading = false
     @Published var historyLoading = false
     @Published var historyHasMore: [String: Bool] = [:]
@@ -234,6 +238,7 @@ final class GameSocket: ObservableObject {
         let payload = NativeQuizLanguage.payload(payload, language: lang)
         let profileAttempt = payload["type"] as? String == "profile_update" ? profileSaveAttempt : nil
         let leavingAttempt = payload["type"] as? String == "leave" ? leaveAttempt : nil
+        let pendingDuelAttempt = ["challenge_create", "challenge_respond"].contains(payload["type"] as? String ?? "") ? duelAttempt : nil
         guard !StoreCaptureConfiguration.enabled, let task,
               connected || payload["type"] as? String == "identify",
               let data = try? JSONSerialization.data(withJSONObject: payload) else {
@@ -247,6 +252,10 @@ final class GameSocket: ObservableObject {
                 guard let self, self.generation == key else { return }
                 if let profileAttempt { self.failProfileSave(attempt: profileAttempt); return }
                 if let leavingAttempt { self.failLeaveRequest(attempt: leavingAttempt); return }
+                if let pendingDuelAttempt {
+                    if self.duelAttempt == pendingDuelAttempt { self.failDuelAction() }
+                    return
+                }
                 self.socialError = self.t("serverUnreachable")
             } }
         }
@@ -742,6 +751,7 @@ final class GameSocket: ObservableObject {
     }
 
     func disconnect() {
+        if duelAction != nil { failDuelAction() }
         if stage == .join, let clientId {
             profileDraft = (clientId, name, avatar)
         }
@@ -777,6 +787,7 @@ final class GameSocket: ObservableObject {
         UserDefaults.standard.removeObject(forKey: "quizzup.name")
         UserDefaults.standard.removeObject(forKey: "quizzup.avatar")
         socialError = nil; socialNotice = nil
+        duelAction = nil; duelActionError = nil; lastConfirmedDuelRequestID = nil
         idToken = nil
         authManager = nil
         awaitingInitialProfile = false

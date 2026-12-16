@@ -28,6 +28,7 @@ enum StoreCaptureConfiguration {
             "auth", "auth-restoring", "auth-email", "auth-email-keyboard", "auth-email-create", "auth-email-reset",
             "question-muted", "question-credit-details", "question-leave", "community-suggestion", "community-discussion", "community-empty",
             "thread", "play", "join",
+            "thread-picker", "thread-invitation", "thread-sent", "thread-result-win", "thread-result-loss", "thread-result-tie", "thread-expired", "thread-declined", "thread-large",
             "room", "profile-edit", "settings-live",
             "profile-help", "profile-friends", "personal-posts", "result-level-up",
             "onboarding-home", "onboarding-rules", "onboarding-trial", "onboarding-help", "onboarding-progression",
@@ -92,6 +93,28 @@ enum StoreCaptureConfiguration {
         game.conversations = [NativeConversation(peer: game.friends[0], lastMessage: message, unread: 1)]
         if options.screen == "thread" {
             game.messages["store-demo-camille"] = [message, NativeMessage(id: "store-reply", fromId: "store-demo-alex", toId: "store-demo-camille", kind: "text", text: options.language == "fr" ? "Avec plaisir, on joue sur quel thème ?" : "Absolutely! Which topic?", createdAt: 1793920060000)]
+        }
+        if options.screen.hasPrefix("thread-") {
+            let mine = "store-demo-alex", peer = "store-demo-camille"
+            let now = Date().timeIntervalSince1970 * 1000
+            var invitation = NativeChallenge(id: "store-duel-invite", fromId: peer, toId: mine,
+                category: "harry_potter", status: "pending", mode: "live", expiresAt: now + 3_600_000)
+            if options.screen == "thread-sent" { invitation = NativeChallenge(id: "store-duel-sent", fromId: mine, toId: peer, category: "harry_potter", status: "pending", mode: "live", expiresAt: now + 3_600_000) }
+            if options.screen == "thread-expired" { invitation.status = "expired"; invitation.expiresAt = now - 1_000 }
+            if options.screen == "thread-declined" { invitation.status = "declined" }
+            let invitationMessage = NativeMessage(id: "store-duel-message", fromId: invitation.fromId, toId: invitation.toId,
+                kind: "challenge", text: "", createdAt: now - 60_000, challenge: invitation)
+            var rows = [NativeMessage(id: "store-duel-text", fromId: peer, toId: mine, kind: "text",
+                text: options.language == "fr" ? "Une revanche sur Harry Potter ?" : "A Harry Potter rematch?", createdAt: now - 120_000)]
+            if options.screen.hasPrefix("thread-result") {
+                let tie = options.screen == "thread-result-tie", lost = options.screen == "thread-result-loss"
+                let scores: [NativeDuelScore] = [.init(id: mine, score: lost ? 96 : 118), .init(id: peer, score: tie || lost ? 118 : 96)]
+                let receipt = NativeDuelResult(gameId: "store-duel-result", category: "harry_potter", scores: scores,
+                    outcomes: [.init(id: mine, outcome: tie ? "tie" : lost ? "loss" : "win"), .init(id: peer, outcome: tie ? "tie" : lost ? "win" : "loss")])
+                rows.append(NativeMessage(id: "store-duel-result-message", fromId: mine, toId: peer, kind: "result", text: "", createdAt: now - 30_000, result: receipt))
+            } else if options.screen != "thread-picker" { rows.append(invitationMessage) }
+            game.messages[peer] = rows
+            game.conversations = [NativeConversation(peer: game.friends[0], lastMessage: rows.last!, unread: 0)]
         }
         if options.screen.hasPrefix("community") || options.screen == "personal-posts", options.screen != "community-empty" {
             let personal = options.screen == "personal-posts"
@@ -188,7 +211,7 @@ enum StoreCaptureConfiguration {
     @MainActor
     static func markReady() {
         guard let options else { return }
-        let delay = options.screen == "settings-live" ? 4.0 : options.screen.hasPrefix("community") || options.screen.hasPrefix("friend-search") || ["home-return", "question-photo", "auth-email-keyboard", "personal-posts", "profile-help", "profile-friends", "result", "result-level-up"].contains(options.screen) ? 3.0 : 1.0
+        let delay = options.screen == "settings-live" ? 4.0 : options.screen.hasPrefix("thread") || options.screen.hasPrefix("community") || options.screen.hasPrefix("friend-search") || ["home-return", "question-photo", "auth-email-keyboard", "personal-posts", "profile-help", "profile-friends", "result", "result-level-up"].contains(options.screen) ? 3.0 : 1.0
         DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
             let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
             let receipt: [String: String] = ["screen": options.screen, "language": options.language, "appearance": options.appearance.rawValue, "storedAppearance": NativeAppearance.stored(UserDefaults.standard.string(forKey: NativeAppearance.storageKey)).rawValue]

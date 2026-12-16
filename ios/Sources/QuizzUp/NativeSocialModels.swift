@@ -68,6 +68,8 @@ struct NativeChallenge: Codable {
     let category: String
     var status: String
     var mode: String?
+    var expiresAt: Double? = nil
+    var gameId: String? = nil
 }
 
 struct NativeMessage: Codable, Identifiable {
@@ -79,12 +81,13 @@ struct NativeMessage: Codable, Identifiable {
     let createdAt: Double
     var challenge: NativeChallenge?
     var clientMessageId: String?
+    var result: NativeDuelResult? = nil
     var date: Date { Date(timeIntervalSince1970: createdAt / 1000) }
 }
 
 struct NativeConversation: Codable, Identifiable {
     let peer: NativeFriend
-    let lastMessage: NativeMessage
+    var lastMessage: NativeMessage
     var unread: Int
     var id: String { peer.id }
 }

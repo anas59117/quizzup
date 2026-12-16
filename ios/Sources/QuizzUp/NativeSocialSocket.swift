@@ -10,6 +10,7 @@ extension GameSocket {
     }
 
     func handleSocial(_ type: String, object: [String: Any]) -> Bool {
+        if handleDuelEvent(type, object: object) { return true }
         if handleCommunity(type, object: object) { return true }
         switch type {
         case "friend_search_results":
@@ -106,6 +107,9 @@ extension GameSocket {
                         if updated.challenge?.id == challenge.id { updated.challenge = challenge }
                         return updated
                     }
+                }
+                for index in conversations.indices where conversations[index].lastMessage.challenge?.id == challenge.id {
+                    conversations[index].lastMessage.challenge = challenge
                 }
             }
         case "social_error", "dm_unavailable", "rate_limited":
@@ -222,19 +226,6 @@ extension GameSocket {
         if refresh { searchFriends(friendSearch.query) }
     }
     func respondToFriend(_ id: String, accept: Bool) { _ = send(["type": accept ? "friend_accept" : "friend_decline", "requesterId": id]) }
-    func challengeFriend(_ id: String, category: String) {
-        beginMatch { [self] in
-            _ = send(["type": "challenge_create", "targetId": id, "category": category, "mode": "live"])
-            isStarting = false
-        }
-    }
-    func respondToChallenge(_ id: String, accept: Bool) {
-        let respond = { [self] in
-            _ = send(["type": "challenge_respond", "challengeId": id, "accept": accept])
-            if accept { isStarting = false }
-        }
-        if accept { beginMatch(respond) } else { respond() }
-    }
 }
 
 @MainActor
