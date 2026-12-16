@@ -102,6 +102,7 @@ final class GameSocket: ObservableObject {
     @Published var duelActionError: String?
     @Published var lastConfirmedDuelRequestID: String?
     var duelAttempt = UUID()
+    var duelOwnsLaunchGate = false
     @Published var inboxLoading = false
     @Published var historyLoading = false
     @Published var historyHasMore: [String: Bool] = [:]

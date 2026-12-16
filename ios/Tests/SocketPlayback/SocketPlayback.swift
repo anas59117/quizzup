@@ -129,6 +129,11 @@ enum StoreCaptureConfiguration { static let enabled = true }
               "An older server remains readable without inventing skill from historical XP")
         let savedLanguage = UserDefaults.standard.string(forKey: "quizzup.lang")
         let duel = GameSocket()
+        let unrelatedLaunch = GameSocket()
+        unrelatedLaunch.isStarting = true
+        unrelatedLaunch.challengeFriend("bob", category: "science")
+        check(unrelatedLaunch.isStarting,
+              "A failed chat invitation cannot release an unrelated quick-play launch gate")
         duel.clientId = "alice"
         duel.challengeFriend("bob", category: "science")
         let invitationRequest = duel.duelAction!.id

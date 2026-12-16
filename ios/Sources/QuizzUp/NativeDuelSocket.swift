@@ -34,9 +34,12 @@ extension GameSocket {
         let attempt = duelAttempt
         duelActionError = nil; socialError = nil
         guard connected, clientId != nil else { failDuelAction(); return }
+        guard !isStarting else { failDuelAction(); return }
         let deliver = { [weak self] in
             guard let self, self.duelAction?.id == action.id, self.duelAttempt == attempt else { return }
-            self.isStarting = false
+            if self.duelOwnsLaunchGate {
+                self.isStarting = false; self.duelOwnsLaunchGate = false
+            }
             var payload: [String: Any] = ["requestId": action.id]
             if let challenge = action.challengeID, let accept = action.accept {
                 payload.merge(["type": "challenge_respond", "challengeId": challenge, "accept": accept]) { _, new in new }
@@ -51,7 +54,7 @@ extension GameSocket {
             }
         }
         if action.accept == true {
-            guard !isStarting else { failDuelAction(); return }
+            duelOwnsLaunchGate = true
             beginMatch(deliver)
         } else { deliver() }
     }
@@ -59,7 +62,7 @@ extension GameSocket {
     func failDuelAction(code: String? = nil) {
         guard duelAction != nil else { return }
         duelAttempt = UUID()
-        isStarting = false
+        if duelOwnsLaunchGate { isStarting = false; duelOwnsLaunchGate = false }
         switch code {
         case "CHALLENGE_PENDING":
             duelActionError = lang == "fr" ? "Une invitation est déjà en attente dans cette conversation." : "An invitation is already waiting in this conversation."
