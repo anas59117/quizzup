@@ -108,6 +108,7 @@ enum StoreCaptureConfiguration { static let enabled = true }
         check(quitter.stage == .authGate && quitter.leaveRequestID == nil && quitter.activeGameID == nil,
               "Signing out clears another account's pending leave intent")
         let mastered = GameSocket()
+        mastered.followedThemes = ["science"]
         let masteredTopic: [String: Any] = ["key":"science", "level":40, "mastery":[
             "level":3, "tier":"intermediate", "provisional":false,
             "accuracy":78, "distinctAnswered":24, "progressToNext":0.4]]
@@ -119,6 +120,8 @@ enum StoreCaptureConfiguration { static let enabled = true }
         check(mastered.topicProgress.count == 1 && mastered.topicProgress[0].key == "science"
               && mastered.topicProgress[0].mastery?.level == 3 && mastered.stats?.masterySummary?.bestTopicLevel == 3,
               "Current mastery summaries take precedence over the historical XP topic list")
+        check(mastered.followedThemes == ["science"],
+              "A result statistics snapshot cannot erase followed themes when the field is omitted")
         mastered.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":[
             "games":20, "wins":12, "streak":2, "xp":9000, "level":40, "xpIntoLevel":12, "xpForLevel":600,
             "topics":[["key":"football", "level":40]]]]))

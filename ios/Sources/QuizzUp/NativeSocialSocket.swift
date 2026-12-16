@@ -6,7 +6,7 @@ extension GameSocket {
         stats = decode(raw, as: PlayerStats.self) ?? stats
         topicProgress = decode(raw["masteryTopics"], as: [NativeTopicProgress].self)
             ?? decode(raw["topics"], as: [NativeTopicProgress].self) ?? []
-        followedThemes = raw["followedThemes"] as? [String] ?? []
+        if let followed = raw["followedThemes"] as? [String] { followedThemes = followed }
     }
 
     func handleSocial(_ type: String, object: [String: Any]) -> Bool {

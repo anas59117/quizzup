@@ -109,7 +109,7 @@ struct NativeProfileView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(fr ? "Ta maîtrise des quiz" : "Your topic mastery").font(.subheadline.bold())
                     if let summary = game.stats?.masterySummary {
-                        Text(fr ? "\(summary.topicsPlayed) thèmes joués · \(summary.mastered) maîtrisés" : "\(summary.topicsPlayed) topics played · \(summary.mastered) mastered")
+                        Text(fr ? "\(summary.topicsPlayed) \(summary.topicsPlayed == 1 ? "thème joué" : "thèmes joués") · \(summary.mastered) \(summary.mastered == 1 ? "maîtrisé" : "maîtrisés")" : "\(summary.topicsPlayed) \(summary.topicsPlayed == 1 ? "topic played" : "topics played") · \(summary.mastered) mastered")
                             .font(.subheadline).foregroundColor(Theme.muted)
                     } else {
                         Text(fr ? "Joue pour découvrir ton niveau dans chaque thème." : "Play to discover your level in each topic.")
