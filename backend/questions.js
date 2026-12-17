@@ -1471,6 +1471,12 @@ function shuffleQuestions(items, random = Math.random) {
 // tagged with its category label + icon and a stable per-match id.
 const DIFFICULTY_SEQUENCE = ['easy', 'easy', 'medium', 'medium', 'hard', 'expert'];
 const DIFFICULTY_SCORE = { easy: 0.15, medium: 0.5, hard: 0.75, expert: 0.95 };
+function normalizedDifficulty(value) {
+  if (typeof value === 'number' && Number.isFinite(value)) return Math.max(0,Math.min(1,value));
+  const aliases = {facile:'easy',moyen:'medium',difficile:'hard'};
+  const key = typeof value === 'string' ? value.trim().toLowerCase() : '';
+  return DIFFICULTY_SCORE[aliases[key] || key] ?? null;
+}
 const DIFFICULTY_BANDS = {
   easy: [0, 0.36],
   medium: [0.24, 0.7],
@@ -1491,15 +1497,7 @@ function difficultyForRound(index, count) {
 }
 
 function difficultyScore(question, index, total) {
-  const explicit = question.difficulty;
-  if (typeof explicit === 'number' && Number.isFinite(explicit)) {
-    return Math.max(0, Math.min(1, explicit));
-  }
-  if (DIFFICULTY_SCORE[explicit] != null) return DIFFICULTY_SCORE[explicit];
-  // Every curated bank is editorially ordered from broadly recognizable
-  // material toward specialist details. Preserve that signal instead of
-  // destroying it with a global shuffle.
-  return total <= 1 ? 0.5 : index / (total - 1);
+  return require('./question-difficulty').get(question).score;
 }
 
 function categoryPool(categoryKey) {
@@ -1521,6 +1519,7 @@ function categoryPool(categoryKey) {
       const rankAmongLegacyQuestions = legacyCount && question.difficulty == null;
       pool.push({
         ...question,
+        difficultyEvidence: normalizedDifficulty(question.difficulty),
         category: cat.label,
         icon: cat.icon,
         _categoryKey: key,
@@ -1566,7 +1565,7 @@ function preferVariety(unused, selected, variety) {
   return newAngles.length ? newAngles : eligible;
 }
 
-function selectProgressiveQuestions(items, count, random = Math.random, variety) {
+function selectProgressiveQuestions(items, count, random = Math.random, variety, exposure) {
   const available = items.slice();
   const selected = [];
   const usedQuestions = new Set();
@@ -1575,20 +1574,27 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety)
 
   for (let round = 0; round < Math.min(count, available.length); round++) {
     const difficulty = difficultyForRound(round, count);
-    const [min, max] = DIFFICULTY_BANDS[difficulty];
+    let [min, max] = DIFFICULTY_BANDS[difficulty];
+    const targetSkill = exposure?.targetSkill;
+    const target = targetSkill == null ? DIFFICULTY_SCORE[difficulty] : Math.max(.05,Math.min(.95,targetSkill+(round/Math.max(1,count-1)-.5)*.4));
+    if(targetSkill != null){min=Math.max(0,target-.18);max=Math.min(1,target+.18);}
     const unused = available.filter(q =>
       !usedQuestions.has(questionKey(q)) && (!variety || !q.fact || !usedFacts.has(q.fact))
     );
-    const eligible = variety ? preferVariety(unused, selected, variety) : unused;
+    const cooled = exposure ? exposure.avoidRecent(unused, Math.min(count, available.length) - round) : unused;
+    const eligible = variety ? preferVariety(cooled, selected, variety) : cooled;
     let candidates = eligible.filter(q => q._difficultyScore >= min && q._difficultyScore <= max);
 
-    if (difficulty === 'expert' && variety?.mixLegacyDifficulty && candidates.length < 4) {
+    if (targetSkill == null && difficulty === 'expert' && variety?.mixLegacyDifficulty && candidates.length < 4) {
       candidates = eligible.filter(q => q._difficultyScore >= DIFFICULTY_SCORE.hard);
+      // An undersized authored hard pool must not make one final question
+      // inevitable. Uncalibrated material stays medium evidence internally.
+      if(candidates.length<4)candidates=eligible.filter(q=>q._difficultyScore>=.5);
     }
 
     // Prefer questions whose expert level was checked editorially over the
     // positional estimate when an expert round can offer one.
-    if (difficulty === 'expert' && !variety?.mixLegacyDifficulty) {
+    if (targetSkill == null && difficulty === 'expert' && !variety?.mixLegacyDifficulty) {
       const editorialExperts = candidates.filter((q) => q.difficulty === 'expert');
       if (editorialExperts.length) candidates = editorialExperts;
     }
@@ -1602,7 +1608,6 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety)
     // A small or heavily quarantined bank may not fill every ideal band.
     // Pick the closest remaining question rather than shortening the match.
     if (!candidates.length) {
-      const target = DIFFICULTY_SCORE[difficulty];
       candidates = eligible
         .slice()
         .sort((a, b) => Math.abs(a._difficultyScore - target) - Math.abs(b._difficultyScore - target));
@@ -1615,8 +1620,11 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety)
     }
 
     if (!candidates.length) break;
+    if (exposure) candidates = exposure.prefer(candidates);
     const chosen = candidates[Math.floor(random() * candidates.length)];
-    selected.push({ ...chosen, difficulty });
+    const evidence=require('./question-difficulty').get(chosen);
+    const label=evidence.score>=.85?'expert':evidence.score>=.65?'hard':evidence.score>=.35?'medium':'easy';
+    selected.push({ ...chosen, difficulty: targetSkill == null ? difficulty : evidence.qualified ? label : 'medium', difficultyQualified:evidence.qualified });
     usedQuestions.add(questionKey(chosen));
     if (variety && chosen.fact) usedFacts.add(chosen.fact);
     usedAnswers.add(answerKey(chosen));
@@ -1641,18 +1649,20 @@ function shuffleAnswers(question, random = Math.random) {
   return { ...question, answers: order.map((index) => answers[index]), correct: order.indexOf(question.correct) };
 }
 
-function getQuestions(count, categoryKey, random = Math.random) {
-  return selectProgressiveQuestions(categoryPool(categoryKey), count, random, CATEGORIES[categoryKey]?.variety)
+function getQuestions(count, categoryKey, random = Math.random, {participantIds = []} = {}) {
+  const exposure = require('./question-exposure').selection(participantIds,categoryKey);
+  return selectProgressiveQuestions(categoryPool(categoryKey), count, random, CATEGORIES[categoryKey]?.variety,exposure)
     .map((question) => shuffleAnswers(question, random));
 }
 
 // Curated French content is authoritative. OpenTDB remains an emergency fallback for
 // an unexpectedly undersized bank, but it no longer overrides the difficulty
 // curve or injects random English questions into normal matches.
-async function getMixedQuestions(count, categoryKey, { allowExternal = true } = {}) {
+async function getMixedQuestions(count, categoryKey, { allowExternal = true, participantIds = [] } = {}) {
   const localPool = categoryPool(categoryKey)
     .filter((q) => !reports.isQuarantined(questionKey(q)));
-  const questions = selectProgressiveQuestions(localPool, count, Math.random, CATEGORIES[categoryKey]?.variety);
+  const exposure = require('./question-exposure').selection(participantIds,categoryKey);
+  const questions = selectProgressiveQuestions(localPool, count, Math.random, CATEGORIES[categoryKey]?.variety,exposure);
 
   if (allowExternal && questions.length < count && categoryKey && CATEGORIES[categoryKey] && trivia.isSupported(categoryKey)) {
     const cat = CATEGORIES[categoryKey];
@@ -1660,7 +1670,7 @@ async function getMixedQuestions(count, categoryKey, { allowExternal = true } = 
     for (const q of trivia.takeFromCache((count - questions.length) * 2, categoryKey, cat.label, cat.icon)) {
       if (questions.length >= count) break;
       if (!seen.has(questionKey(q)) && !reports.isQuarantined(questionKey(q))) {
-        questions.push({ ...q, difficulty: difficultyForRound(questions.length, count), id: questions.length });
+        questions.push({ ...q, difficultyEvidence: null, difficulty: 'medium', difficultyQualified: false, id: questions.length });
         seen.add(questionKey(q));
       }
     }
@@ -1698,6 +1708,7 @@ module.exports = {
   questionKey,
   difficultyForRound,
   selectProgressiveQuestions,
+  normalizedDifficulty,
   shuffleQuestions,
 };
 

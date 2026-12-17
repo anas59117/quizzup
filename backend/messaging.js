@@ -66,7 +66,8 @@ function createMessaging({
         : null;
     if (clientMessageId) {
       const old = t.messages.find(
-        (m) => m.fromId === a && m.clientMessageId === clientMessageId,
+        (m) => m.clientMessageId === clientMessageId && m.kind === (extra.kind || 'text')
+          && (m.fromId === a || extra.kind === 'result'),
       );
       if (old) return old;
     }
@@ -156,11 +157,14 @@ function createMessaging({
 }
 const store = createMessaging();
 function recordMatchResults(g, results) {
-  const players = Array.isArray(results)
+  const participants = Array.isArray(results)
     ? results
         .filter((r) => r.clientId)
         .map((r) => ({ clientId: r.clientId, id: r.playerId, score: r.score }))
     : g.players.filter((p) => p.clientId && !p.isBot);
+  // Keep the existing score order, while avoiding duplicate identities in a pair.
+  // System result retry IDs are scoped to the thread rather than its sender.
+  const players = [...new Map(participants.map(p => [p.clientId, p])).values()];
   for (let i = 0; i < players.length; i++)
     for (let j = i + 1; j < players.length; j++) {
       const a = players[i],

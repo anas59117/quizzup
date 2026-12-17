@@ -89,7 +89,7 @@ struct WaitingView: View {
                 Text(game.name).font(.headline).multilineTextAlignment(.center)
                     .padding(.horizontal, 9).padding(.vertical, 3)
                     .background(Color(hex: 0x0C1118).opacity(0.8), in: RoundedRectangle(cornerRadius: 5))
-                Text("\(game.lang == "fr" ? "Niveau" : "Level") \(game.stats?.level ?? 1)")
+                Text(game.lang == "fr" ? "Prêt à jouer" : "Ready to play")
                     .font(.caption2).foregroundColor(Color(hex: 0xC4C9CD))
                     .padding(.horizontal, 8).padding(.vertical, 2)
                     .background(Color(hex: 0x0C1118).opacity(0.72), in: RoundedRectangle(cornerRadius: 3))

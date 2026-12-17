@@ -21,8 +21,23 @@ test('packaged English catalog matches every released French question and preser
   assert.deepEqual(report.errors, []);
   assert.equal(report.questionsChecked, corpus.stats.questions);
   assert.equal(report.topics, 492);
-  assert.equal(report.questionsChecked, 39384);
+  assert.equal(report.questionsChecked, 39382);
   for (const key of Object.keys(dictionary.topics)) assert.equal(isReleaseExcludedTopic(key), false);
+});
+
+test('flag bank and English displays omit the removed territory without changing answer validity', () => {
+  const bank = require('./data/drapeaux.json');
+  const localizer = loadQuestionLocalizer();
+  const removed = /western.?sahara|sahara.?occidental|الصحراء الغربية/iu;
+  for (const question of bank) {
+    assert.ok(!removed.test(JSON.stringify(question)));
+    assert.equal(new Set(question.answers).size, 4);
+    assert.ok(Number.isInteger(question.correct) && question.correct >= 0 && question.correct < 4);
+    const english = localizer.localizeQuestion(question, 'en', 'drapeaux');
+    assert.ok(!removed.test(JSON.stringify(english)));
+    assert.equal(new Set(english.answers).size, 4);
+  }
+  assert.equal(fs.existsSync(require('node:path').join(__dirname, '../frontend/public/images/quizphotos/drapeaux/western_sahara.png')), false);
 });
 
 test('actual production loader serves reviewed English and preserves original music titles', () => {

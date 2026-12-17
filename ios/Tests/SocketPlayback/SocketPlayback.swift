@@ -68,7 +68,114 @@ enum StoreCaptureConfiguration { static let enabled = true }
             precondition(condition, message)
             print("PASS " + message)
         }
+        let quitter = GameSocket()
+        func quitReceive(_ object: [String: Any]) throws {
+            quitter.handle(try JSONSerialization.data(withJSONObject: object))
+        }
+        try quitReceive(["type":"game_start", "gameId":"owned-match", "opponents":[], "totalRounds":6])
+        quitter.stage = .roundIntro
+        var quitAdCompletions = 0
+        quitter.onCompletedMatch = { _ in quitAdCompletions += 1 }
+        quitter.leaveCurrentGame()
+        let quitRequest = quitter.leaveRequestID!
+        let expiredQuitAttempt = quitter.leaveAttempt
+        check(quitter.leavingGame && quitter.stage == .roundIntro && !quitter.recoverGameOnIdentify,
+              "Leaving waits for server acknowledgement instead of pretending the game ended")
+        try quitReceive(["type":"left_game", "requestId":quitRequest, "gameId":"someone-else"])
+        check(quitter.leavingGame && quitter.stage == .roundIntro,
+              "An acknowledgement for another game cannot close this match")
+        try quitReceive(["type":"game_reconnected", "gameId":"owned-match", "score":999])
+        check(quitter.score == 0 && !quitter.recoverGameOnIdentify,
+              "Delayed recovery cannot undo an explicit pending leave")
+        quitter.failLeaveRequest(attempt: expiredQuitAttempt)
+        check(quitter.stage == .error && !quitter.leavingGame && quitter.leaveRequestID == quitRequest,
+              "A missing leave acknowledgement offers retry and preserves the exact intended game")
+        quitter.retryConnection()
+        check(quitter.leavingGame && quitter.leaveRequestID == quitRequest,
+              "Retry resends the same idempotent leave instead of resuming the abandoned match")
+        quitter.failLeaveRequest(attempt: expiredQuitAttempt)
+        check(quitter.leavingGame, "An old leave timeout cannot cancel a newer attempt")
+        try quitReceive(["type":"left_game", "requestId":quitRequest, "gameId":"owned-match"])
+        check(quitter.stage == .home && !quitter.leavingGame && quitter.activeGameID == nil
+              && quitter.leaveRequestID == nil && quitter.returnToThemes && quitAdCompletions == 0,
+              "A confirmed leave returns to topic selection without counting a completed game for ads")
+        try quitReceive(["type":"game_start", "gameId":"next-match", "opponents":[], "totalRounds":6])
+        quitter.stage = .roundIntro
+        try quitReceive(["type":"left_game", "requestId":quitRequest, "gameId":"owned-match"])
+        check(quitter.activeGameID == "next-match" && quitter.stage == .roundIntro,
+              "A late duplicate leave acknowledgement cannot interrupt a new match")
+        quitter.leaveCurrentGame(); quitter.resetForSignOut()
+        check(quitter.stage == .authGate && quitter.leaveRequestID == nil && quitter.activeGameID == nil,
+              "Signing out clears another account's pending leave intent")
+        let mastered = GameSocket()
+        mastered.followedThemes = ["science"]
+        let masteredTopic: [String: Any] = ["key":"science", "level":40, "mastery":[
+            "level":3, "tier":"intermediate", "provisional":false,
+            "accuracy":78, "distinctAnswered":24, "progressToNext":0.4]]
+        let masteredStats: [String: Any] = ["games":20, "wins":12, "streak":2, "xp":9000,
+            "level":40, "xpIntoLevel":12, "xpForLevel":600,
+            "topics":[["key":"football", "level":40]], "masteryTopics":[masteredTopic],
+            "masterySummary":["topicsPlayed":1, "mastered":0, "bestTopicLevel":3]]
+        mastered.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":masteredStats]))
+        check(mastered.topicProgress.count == 1 && mastered.topicProgress[0].key == "science"
+              && mastered.topicProgress[0].mastery?.level == 3 && mastered.stats?.masterySummary?.bestTopicLevel == 3,
+              "Current mastery summaries take precedence over the historical XP topic list")
+        check(mastered.followedThemes == ["science"],
+              "A result statistics snapshot cannot erase followed themes when the field is omitted")
+        mastered.handle(try JSONSerialization.data(withJSONObject: ["type":"stats", "stats":[
+            "games":20, "wins":12, "streak":2, "xp":9000, "level":40, "xpIntoLevel":12, "xpForLevel":600,
+            "topics":[["key":"football", "level":40]]]]))
+        check(mastered.topicProgress[0].key == "football" && mastered.topicProgress[0].mastery == nil,
+              "An older server remains readable without inventing skill from historical XP")
         let savedLanguage = UserDefaults.standard.string(forKey: "quizzup.lang")
+        let duel = GameSocket()
+        let unrelatedLaunch = GameSocket()
+        unrelatedLaunch.isStarting = true
+        unrelatedLaunch.challengeFriend("bob", category: "science")
+        check(unrelatedLaunch.isStarting,
+              "A failed chat invitation cannot release an unrelated quick-play launch gate")
+        duel.clientId = "alice"
+        duel.challengeFriend("bob", category: "science")
+        let invitationRequest = duel.duelAction!.id
+        check(duel.duelActionError != nil && !duel.isStarting,
+              "Unavailable transport preserves an invitation for retry without showing sent success")
+        duel.retryDuelAction()
+        check(duel.duelAction?.id == invitationRequest,
+              "Retry reuses the same idempotent invitation request")
+        var invitation: [String: Any] = ["id":"duel-c1", "fromId":"alice", "toId":"bob", "category":"science", "status":"pending", "mode":"live"]
+        let invitationMessage: [String: Any] = ["id":"duel-m1", "fromId":"alice", "toId":"bob", "kind":"challenge", "text":"", "createdAt":1, "challenge":invitation]
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"dm_sent", "requestId":"old-request", "message":invitationMessage]))
+        check(duel.duelAction?.id == invitationRequest,
+              "A stale creation acknowledgement cannot close the current picker")
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"dm_sent", "requestId":invitationRequest, "message":invitationMessage]))
+        check(duel.duelAction == nil && duel.lastConfirmedDuelRequestID == invitationRequest && duel.messages["bob"]?.count == 1,
+              "Server confirmation resolves the matching picker and repeated receipts keep one message")
+        duel.duelAction = NativeDuelAction(id: "decline-current", peerID: "bob", category: "science", challengeID: "duel-c2", accept: false)
+        invitation["id"] = "duel-c2"; invitation["fromId"] = "bob"; invitation["toId"] = "alice"; invitation["status"] = "declined"
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"social_error", "action":"challenge_create", "requestId":"old-request", "code":"PLAYERS_UNAVAILABLE"]))
+        check(duel.duelActionError == nil && duel.socialError == nil,
+              "An old action failure cannot fail a current duel request or show a false chat error")
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"challenge_action_confirmed", "requestId":"decline-current", "challenge":invitation]))
+        check(duel.duelAction == nil && duel.lastConfirmedDuelRequestID == "decline-current",
+              "A refusal is shown only after the matching response receipt")
+        duel.duelAction = NativeDuelAction(id: "accept-retry", peerID: "bob", category: "science", challengeID: "duel-c2", accept: true)
+        duel.isStarting = true; duel.duelOwnsLaunchGate = true
+        invitation["status"] = "accepted"
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"challenge_action_confirmed", "requestId":"accept-retry", "challenge":invitation]))
+        check(duel.duelAction == nil && !duel.isStarting && !duel.duelOwnsLaunchGate,
+              "A delayed confirmed acceptance releases its own retry gate before an ad callback resumes")
+        duel.duelAction = NativeDuelAction(id: "cancelled-gate", peerID: "bob", category: "science", challengeID: "duel-c2", accept: true)
+        duel.isStarting = true; duel.duelOwnsLaunchGate = true
+        duel.playAgain()
+        duel.isStarting = true
+        duel.handle(try JSONSerialization.data(withJSONObject: ["type":"challenge_action_confirmed", "requestId":"cancelled-gate", "challenge":invitation]))
+        check(duel.isStarting && !duel.duelOwnsLaunchGate,
+              "A result dismissal invalidates duel gate ownership before a later launch or receipt")
+        duel.isStarting = false
+        duel.challengeFriend("bob", category: "science")
+        duel.resetForSignOut()
+        check(duel.duelAction == nil && duel.duelActionError == nil && duel.lastConfirmedDuelRequestID == nil,
+              "Signing out clears another account's duel action and confirmation")
         defer {
             if let savedLanguage { UserDefaults.standard.set(savedLanguage, forKey: "quizzup.lang") }
             else { UserDefaults.standard.removeObject(forKey: "quizzup.lang") }

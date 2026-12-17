@@ -177,24 +177,15 @@ struct NativeTopicDetail: View {
     }
 
     private var progressRow: some View {
-        let level = progress?.level ?? 1
-        return HStack(spacing: 0) {
-            Label {
-                Text("\(fr ? "Niveau" : "Level") \(level)")
-                    .font(.system(size: 12, weight: .bold)).foregroundColor(ink)
-            } icon: {
-                Image(systemName: "trophy").font(.system(size: 14)).foregroundColor(accent)
+        VStack(alignment: .leading, spacing: 10) {
+            NativeMasteryStatus(mastery: progress?.mastery, french: fr)
+            if let completion = progress?.completion {
+                Text(fr ? "Questions maîtrisées : \(completion) %" : "Questions mastered: \(completion)%")
+                    .font(.caption).foregroundColor(muted)
             }
-            Spacer(minLength: 4)
-            statistic(fr ? "Progression" : "Progress", progress?.completion.map { "\($0)%" } ?? "—")
-            Spacer(minLength: 4)
-            statistic(fr ? "Série" : "Streak", progress?.bestStreak.map(String.init) ?? "—")
         }
-        .padding(.vertical, 17)
+        .padding(.vertical, 17).frame(maxWidth: .infinity, alignment: .leading)
         .overlay(alignment: .bottom) { line.frame(height: 1) }
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel(fr ? "Ta progression" : "Your progress")
-        .accessibilityValue("\(fr ? "Niveau" : "Level") \(level), \(fr ? "Progression" : "Progress") \(progress?.completion.map { "\($0)%" } ?? "—"), \(fr ? "Série" : "Streak") \(progress?.bestStreak.map(String.init) ?? "—")")
     }
 
     private func statistic(_ label: String, _ value: String) -> some View {
@@ -287,7 +278,7 @@ private struct NativeTopicRankingSheet: View {
                             NativePlayerPortrait(avatar: player.avatar, size: 36)
                             Text(player.name).font(.subheadline.bold())
                             Spacer(minLength: 4)
-                            Text("\(player.score) XP").font(.subheadline).monospacedDigit()
+                            Text(NativeMasteryCopy.level(player.mastery, french: fr)).font(.caption).multilineTextAlignment(.trailing)
                         }
                         .padding(12)
                         .background(Theme.ink.opacity(0.045), in: RoundedRectangle(cornerRadius: 14))

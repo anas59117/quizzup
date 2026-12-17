@@ -342,7 +342,7 @@ function handleLeaderboard(ws, data, state) {
 
   const category = validCategoryKey(data.category);
   const board = category
-    ? topicStats.getTopicLeaderboard(category, 50, state.clientId)
+    ? topicStats.getTopicLeaderboard(category, 50, state.clientId, data.ranking === 'mastery' ? 'mastery' : 'xp')
     : stats.getLeaderboard(50, state.clientId);
   const entries = board.entries.map((entry) => {
     const profile = social.profileOf(entry.clientId);
@@ -356,6 +356,7 @@ function handleLeaderboard(ws, data, state) {
       streak: entry.streak,
       xp: entry.xp,
       level: entry.level,
+      ...(category && data.ranking === 'mastery' ? { mastery: entry.mastery } : {}),
       winRate: entry.winRate,
       isYou: !!state.clientId && entry.clientId === state.clientId,
     };
@@ -628,6 +629,8 @@ function fullStats(clientId) {
   return {
     ...stats.getStats(clientId),
     topics: topicStats.getPlayerTopics(clientId, 12),
+    masteryTopics: topicStats.getMasteryTopics(clientId),
+    masterySummary: topicStats.masterySummary(clientId),
     followedThemes: messaging.getFollowedThemes(clientId),
     recentThemes: topicStats.getRecentTopics(clientId),
     ...follows.counts(clientId),
@@ -749,28 +752,30 @@ async function handleMessaging(ws, data, state) {
     if (data.type === 'match_history')
       game.send(ws, { type: 'match_history', matches: matchHistory.list(uid) });
     if (data.type === 'challenge_create') {
+      const requestId = challenges.validateRequestId(data.requestId);
       const category = validCategoryKey(data.category);
       if (!category) throw Error('INVALID_CATEGORY');
       if (data.mode && !['live', 'async'].includes(data.mode))
         throw Error('INVALID_MODE');
       assertQuestionLanguageAvailable(ws.questionLanguage, category);
       const fixedQuestions = data.mode === 'async'
-        ? require('./questions').getQuestions(6, category)
+        ? require('./questions').getQuestions(6, category, Math.random, { participantIds: [uid, targetId] })
         : null;
       if (fixedQuestions && fixedQuestions.length !== 6)
         throw Error('INSUFFICIENT_QUESTIONS');
       if (fixedQuestions) prepareQuestionDisplays(fixedQuestions, ws.questionLanguage, category);
-      const challenge = challenges.create(uid, targetId, category, data.mode);
+      const challenge = challenges.create(uid, targetId, category, data.mode, requestId);
       if (fixedQuestions) asyncChallenges.create(challenge, fixedQuestions);
       const message = messaging.send(uid, targetId, '', {
         kind: 'challenge',
         challenge,
+        clientMessageId: `challenge:${challenge.id}`,
       });
       await Promise.all([
         messaging.flush(), challenges.flush(), asyncChallenges.flush(),
       ]);
       if (deleted.isDeleted(uid) || deleted.isDeleted(targetId)) return true;
-      game.send(ws, { type: 'dm_sent', message });
+      game.send(ws, { type: 'dm_sent', message, requestId });
       game.send(social.getWs(targetId), { type: 'dm', message });
       for (const id of [uid, targetId])
         game.send(social.getWs(id), { type: 'challenge_updated', challenge });
@@ -788,14 +793,17 @@ async function handleMessaging(ws, data, state) {
       game.send(ws, {
         type: 'async_challenge_state',
         ...result,
+        ...(result.topicProgression ? { stats: fullStats(uid) } : {}),
         requestId: typeof data.requestId === 'string'
           ? data.requestId.slice(0, 80) : undefined,
       });
     }
     if (data.type === 'challenge_respond') {
+      const requestId = challenges.validateRequestId(data.requestId);
       if (typeof data.accept !== 'boolean') throw Error('INVALID_RESPONSE');
       if (data.accept) assertReleaseTopicAllowed(challenges.get(data.challengeId)?.category);
-      await challenges.respond(uid, data.challengeId, data.accept, {
+      const challenge = await challenges.respond(uid, data.challengeId, data.accept, {
+        requestId,
         available: (c) =>
           (c.mode === 'async' ? [c.toId] : [c.fromId, c.toId]).every((id) => {
             const peer = social.getWs(id),
@@ -827,6 +835,9 @@ async function handleMessaging(ws, data, state) {
           }).then(() => game.findActiveSessionByClientId(c.fromId)?.game);
         },
       });
+      await Promise.all([challenges.flush(), messaging.flush()]);
+      if (deleted.isDeleted(uid) || deleted.isDeleted(challenge.fromId)) return true;
+      if (requestId) game.send(ws, { type: 'challenge_action_confirmed', requestId, challenge });
     }
   } catch (err) {
     game.send(ws, {
@@ -1156,6 +1167,29 @@ function startGameGuarded(players, categoryKey, options = {}) {
 
 function handleGameplay(ws, data, state) {
   const { playerId } = state;
+
+  if (data.type === 'leave' && (data.gameId !== undefined || data.requestId !== undefined)) {
+    const gameId = typeof data.gameId === 'string' ? data.gameId.slice(0, 128) : '';
+    const requestId = typeof data.requestId === 'string' ? data.requestId.slice(0, 80) : '';
+    const fail = code => game.send(ws, { type: 'leave_failed', gameId, requestId, code });
+    if (!state.clientId) { fail('AUTH_REQUIRED'); return true; }
+    if (!gameId || !requestId || data.gameId !== gameId || data.requestId !== requestId) {
+      fail('INVALID_LEAVE_REQUEST'); return true;
+    }
+    // Resolve only the requested game and canonical owner. A delayed request
+    // must never fall back to the player's newer session on another socket.
+    const target = game.activeGames.get(gameId);
+    if (target) {
+      const owner = target.players.find(p => p.clientId === state.clientId && !p.isBot);
+      const departed = target.departedPlayers?.some(p => p.clientId === state.clientId && !p.isBot);
+      if (!owner && !departed) { fail('GAME_NOT_OWNED'); return true; }
+      if (target.status === 'active' && owner) game.removePlayer(target, owner.id);
+    }
+    // An expired/already-left match is an idempotent success. Never touch any
+    // other active match, even if its identity is the same account.
+    game.send(ws, { type: 'left_game', gameId, requestId, stats: fullStats(state.clientId) });
+    return true;
+  }
 
   const gameplayTypes = new Set([
     'game_chat', 'solo', 'join', 'cancel_queue', 'answer', 'create_room', 'join_room',
@@ -1630,7 +1664,7 @@ async function eraseAccount(record) {
     for (const firebaseId of record.firebaseIds) revokeFirebaseIdentity(firebaseId);
     for (const identity of new Set([uid, ...record.firebaseIds])) {
       cancelIdentitySessions(identity);
-      for (const store of [social, stats, topicStats, notifications, follows, matchHistory, posts, messaging, challenges, asyncChallenges, userReports]) store.deleteUser(identity);
+      for (const store of [social, stats, topicStats, notifications, follows, matchHistory, posts, messaging, challenges, asyncChallenges, userReports, require('./question-difficulty')]) store.deleteUser(identity);
       await require('./erase-account-files').eraseUploads(identity);
     }
     unlinkByCanonical(uid);

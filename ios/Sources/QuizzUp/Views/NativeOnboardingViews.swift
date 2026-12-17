@@ -138,12 +138,12 @@ struct NativeOnboardingGuide: View {
             }
             Button(copy("Essayer une question", "Try a question"), action: beginPractice)
                 .font(.body.bold()).frame(minHeight: 44).foregroundColor(Theme.accent)
-            Text(copy("Entraînement facultatif, sans adversaire, XP ni statistiques.", "Optional practice, with no opponent, XP or statistics."))
+            Text(copy("Entraînement facultatif, sans adversaire ni statistiques.", "Optional practice, with no opponent or statistics."))
                 .font(.footnote).foregroundColor(Theme.muted)
             if manual {
                 Divider()
                 Text(copy("Score et niveaux", "Score and levels")).font(.title2.bold())
-                Text(copy("Le score sert à départager la partie. Le niveau global progresse avec l’XP de tes parties. Chaque quiz a aussi son propre niveau, visible sur sa fiche.", "Your score decides the match. Your global level grows with XP from games. Each quiz also has its own level, shown on its page."))
+                Text(copy("Le score sert à départager la partie. Ton niveau dans chaque thème évolue automatiquement avec tes réponses et la difficulté des questions.", "Your score decides the match. Your level in each topic follows your answers and question difficulty automatically."))
                 Label(copy("Communauté", "Community"), systemImage: "person.2").font(.title2.bold())
                 Text(copy("Depuis l’icône aux deux personnes en haut de l’accueil, retrouve les discussions et partage avec les joueurs de tes thèmes.", "Use the two-person icon at the top of Home to find discussions and share with players of your topics."))
             }
@@ -153,7 +153,7 @@ struct NativeOnboardingGuide: View {
     private var trial: some View {
         VStack(alignment: .leading, spacing: 16) {
             Text(copy("Entraînement", "Practice")).font(.title.bold()).accessibilityAddTraits(.isHeader)
-            Text(copy("Sans adversaire · sans XP · sans statistiques", "No opponent · no XP · no statistics"))
+            Text(copy("Sans adversaire · sans statistiques", "No opponent · no statistics"))
                 .font(.subheadline).foregroundColor(Theme.muted)
             HStack {
                 Image(systemName: "timer")
@@ -202,10 +202,10 @@ struct NativeOnboardingProgression: View {
             Text(fr ? "Ton score, tes niveaux" : "Your score, your levels").font(.title2.bold())
                 .accessibilityAddTraits(.isHeader)
             Text(fr ? "\(result.finalScore) points : le score de cette partie. En duel, il détermine le gagnant." : "\(result.finalScore) points: this game’s score. In a duel it decides the winner.")
-            if let stats = result.stats {
-                Text(fr ? "Niveau global \(stats.level) : tu as gagné \(result.xp) XP dans cette partie." : "Global level \(stats.level): you earned \(result.xp) XP in this game.")
+            if let progression = result.topicProgression {
+                Text(NativeMasteryCopy.level(progression.after, french: fr)).font(.headline)
             }
-            Text(fr ? "Le niveau du quiz suit ta progression dans ce thème. Retrouve-le sur la fiche du quiz." : "A quiz’s level tracks your progress in that topic. Find it on the quiz’s page.")
+            Text(fr ? "Ton niveau évolue pendant les parties normales, selon tes réponses, la difficulté et la variété des questions. Retrouve-le sur la fiche du quiz." : "Your level evolves during regular games, based on your answers, question difficulty and variety. Find it on the quiz’s page.")
             Button(fr ? "Compris" : "Got it") {
                 game.updateOnboarding(.progression); game.onboardingProgressionVisible = false
             }.buttonStyle(PrimaryButtonStyle())

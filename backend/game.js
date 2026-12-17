@@ -29,6 +29,17 @@ const RECONNECT_GRACE_MS = 15000;
 const FINISHED_RETENTION_MS = 60 * 1000;
 const rid = (prefix) => randomId(prefix);
 const { send } = require('./transport');
+const questionExposure = require('./question-exposure');
+function sendQuestion(game, player, payload) {
+  if (!send(player.ws, payload)) return false;
+  if (player.clientId && !player.isBot) {
+    game.exposureTimes ||= {};
+    game.exposureTimes[game.currentRound] ||= Date.now();
+    questionExposure.record(player.clientId, game.categoryKey, game.questions[game.currentRound],
+      `${game.id}:${game.currentRound}`, game.exposureTimes[game.currentRound]);
+  }
+  return true;
+}
 
 function pickRandomCategory(language = 'fr') {
   const cats = language === 'en' ? listQuestionCategories('en') : listCategories();
@@ -204,7 +215,7 @@ async function startGame(rawPlayers, categoryKey, { withBot = false } = {}) {
     if (hasEnglish) assertQuestionLanguageAvailable('en', categoryKey);
     const gameId = rid('game_');
     const resolvedCategory = categoryKey || pickRandomCategory(hasEnglish ? 'en' : 'fr');
-    const questions = await getMixedQuestions(GAME_CONFIG.ROUNDS, resolvedCategory, { allowExternal: !hasEnglish });
+    const questions = await getMixedQuestions(GAME_CONFIG.ROUNDS, resolvedCategory, { allowExternal: !hasEnglish, participantIds: rawPlayers.filter(p => !p.isBot).map(p => p.clientId) });
     if (hasEnglish && questions.length !== GAME_CONFIG.ROUNDS) throw Error('INSUFFICIENT_QUESTIONS');
     const englishDisplays = hasEnglish ? prepareQuestionDisplays(questions, 'en', resolvedCategory) : undefined;
 
@@ -322,7 +333,7 @@ function nextQuestion(game) {
     game.timeLimit = timeLimitFor(q);
     activePlayers(game).forEach((p) => {
       const view = questionView(game, p);
-      send(p.ws, {
+      sendQuestion(game, p, {
         type: 'question', round: nextRound + 1,
         totalRounds: game.questions.length,
         question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
@@ -559,7 +570,7 @@ function sendCurrentState(game, player) {
     const timeLimit = game.presentationVersion !== 1 && player.ws.presentationVersion !== 1
       ? Math.max(1, Math.ceil(timing.remainingMs / 1000))
       : game.timeLimit || timeLimitFor(q);
-    send(player.ws, {
+    sendQuestion(game, player, {
       type: 'question', round: game.currentRound + 1,
       totalRounds: game.questions.length,
       question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
@@ -576,7 +587,7 @@ function sendCurrentState(game, player) {
     const mine = game.roundAnswers[player.id];
     // A full page refresh has no local question state. Rehydrate the
     // question first, then immediately overlay the already-computed result.
-    send(player.ws, {
+    sendQuestion(game, player, {
       type: 'question', round: game.currentRound + 1,
       totalRounds: game.questions.length,
       question: view.text, category: view.category, icon: q.icon, difficulty: q.difficulty,
@@ -742,6 +753,7 @@ function endGame(game, reason) {
     .sort((x, y) => y.score - x.score);
 
   game.players.filter((p) => !p.isBot).forEach((p) => {
+    let topicProgression;
     const won = !isSolo && !isTie && p.score === topScore;
     const finishBonus = 40;
     const winBonus = isSolo ? 0 : won ? 100 : isTie ? 50 : 0;
@@ -762,6 +774,20 @@ function endGame(game, reason) {
     try {
       const beforeXp = p.clientId && game.categoryKey ? topicStats.getTopic(p.clientId, game.categoryKey).xp : 0;
       topicStats.record(p.clientId, game.categoryKey, { won, xp: xpTotal, answers: (game.roundResults || []).flatMap(round => (round || []).filter(answer => answer.clientId === p.clientId)) });
+      if(!reason || reason==='complete') {
+        const answers=(game.roundResults||[]).flatMap(round=>(round||[]).filter(answer=>answer.clientId===p.clientId));
+        const byTheme = new Map();
+        for (const answer of answers) {
+          const key = answer.question?._categoryKey || game.categoryKey;
+          if (!key) continue;
+          if (!byTheme.has(key)) byTheme.set(key, []);
+          byTheme.get(key).push(answer);
+        }
+        for (const [key, themeAnswers] of byTheme) {
+          const progress = topicStats.recordMastery(p.clientId,key,game.id,themeAnswers);
+          if (byTheme.size === 1) topicProgression = progress;
+        }
+      }
       if (topicProgressListener && p.clientId && game.categoryKey) {
         const afterXp = topicStats.getTopic(p.clientId, game.categoryKey).xp;
         if (afterXp > beforeXp) {
@@ -781,7 +807,8 @@ function endGame(game, reason) {
       xp: xpTotal,
       xpBreakdown: { matchScore: p.score, finishBonus, winBonus, xpTotal },
       progressionBefore,
-      stats: { ...stats.getStats(p.clientId), topics: topicStats.getPlayerTopics(p.clientId, 12) },
+      stats: { ...stats.getStats(p.clientId), topics: topicStats.getPlayerTopics(p.clientId, 12),masteryTopics:topicStats.getMasteryTopics(p.clientId),masterySummary:topicStats.masterySummary(p.clientId) },
+      ...(topicProgression?{topicProgression}:{}),
       topic: game.categoryKey ? topicStats.getTopic(p.clientId, game.categoryKey) : null,
       dayStreak: day.dayStreak,
       dayStreakUp: day.increased,

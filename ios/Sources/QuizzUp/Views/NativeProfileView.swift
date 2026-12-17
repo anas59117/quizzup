@@ -22,16 +22,13 @@ struct NativeProfileView: View {
     private let line = Theme.separator
     private let soft = Theme.field
     private var fr: Bool { game.lang == "fr" }
-    private var level: Int { game.stats?.level ?? 1 }
-    private var xpGoal: Int { max(0, game.stats?.xpForLevel ?? 0) }
-    private var xp: Int { max(0, min(xpGoal, game.stats?.xpIntoLevel ?? 0)) }
     private var newPlayer: Bool { (game.stats?.games ?? 0) == 0 && specialties.isEmpty }
     private var specialties: [Specialty] {
         let categories = Dictionary(game.categories.map { ($0.key, $0) }, uniquingKeysWith: { first, _ in first })
         return game.topicProgress.compactMap { topic in
             categories[topic.key].map { Specialty(topic: topic, category: $0) }
         }.sorted {
-            if $0.topic.level != $1.topic.level { return $0.topic.level > $1.topic.level }
+            if ($0.topic.mastery?.level ?? 0) != ($1.topic.mastery?.level ?? 0) { return ($0.topic.mastery?.level ?? 0) > ($1.topic.mastery?.level ?? 0) }
             if ($0.topic.completion ?? 0) != ($1.topic.completion ?? 0) { return ($0.topic.completion ?? 0) > ($1.topic.completion ?? 0) }
             return $0.id < $1.id
         }
@@ -108,21 +105,22 @@ struct NativeProfileView: View {
                 }.buttonStyle(.plain).accessibilityLabel(fr ? "Modifier le profil" : "Edit profile")
             }
             Rectangle().fill(line).frame(height: 1)
-            VStack(alignment: .leading, spacing: 5) {
-                HStack(spacing: 6) {
-                    Text("\(fr ? "Niveau QuizzUp" : "QuizzUp level") \(level)").font(.subheadline.bold())
-                    Spacer(minLength: 0)
-                    Button { showProgressHelp = true } label: {
-                        Image(systemName: "info.circle").font(.body).frame(width: 44, height: 44)
-                    }.buttonStyle(.plain).foregroundColor(Theme.accent)
-                        .accessibilityLabel(fr ? "Comprendre les niveaux et l’XP" : "About levels and XP")
+            HStack(alignment: .top) {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(fr ? "Ta maîtrise des quiz" : "Your topic mastery").font(.subheadline.bold())
+                    if let summary = game.stats?.masterySummary {
+                        Text(fr ? "\(summary.topicsPlayed) \(summary.topicsPlayed == 1 ? "thème joué" : "thèmes joués") · \(summary.mastered) \(summary.mastered == 1 ? "maîtrisé" : "maîtrisés")" : "\(summary.topicsPlayed) \(summary.topicsPlayed == 1 ? "topic played" : "topics played") · \(summary.mastered) mastered")
+                            .font(.subheadline).foregroundColor(Theme.muted)
+                    } else {
+                        Text(fr ? "Joue pour découvrir ton niveau dans chaque thème." : "Play to discover your level in each topic.")
+                            .font(.subheadline).foregroundColor(Theme.muted)
+                    }
                 }
-                ProgressView(value: Double(xp), total: Double(max(1, xpGoal)))
-                    .tint(Theme.accent)
-                    .accessibilityLabel(fr ? "Progression vers le niveau \(level + 1)" : "Progress to level \(level + 1)")
-                    .accessibilityValue("\(Int(Double(xp) / Double(max(1, xpGoal)) * 100)) %")
-                Text(fr ? "Prochain niveau · \(level + 1)" : "Next level · \(level + 1)")
-                    .font(.caption).foregroundColor(Theme.muted)
+                Spacer(minLength: 4)
+                Button { showProgressHelp = true } label: {
+                    Image(systemName: "info.circle").frame(width: 44, height: 44)
+                }.buttonStyle(.plain).foregroundColor(Theme.accent)
+                    .accessibilityLabel(fr ? "Comprendre les niveaux" : "About topic levels")
             }
         }
         .padding(16).frame(maxWidth: .infinity, alignment: .leading)
@@ -134,27 +132,14 @@ struct NativeProfileView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 22) {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(fr ? "Niveau QuizzUp \(level)" : "QuizzUp level \(level)").font(.title2.bold())
-                        Text(fr ? "Ton niveau QuizzUp reflète l’XP gagnée dans l’ensemble de tes parties, tous thèmes confondus. Le score et les bonus de partie font progresser cette expérience." : "Your QuizzUp level reflects the XP earned across all your games and topics. Match scores and bonuses contribute to this experience.")
-                        if let stats = game.stats {
-                            Text(fr ? "\(stats.xp.formatted()) XP au total" : "\(stats.xp.formatted()) total XP").font(.headline)
-                        }
-                        if xpGoal > 0 {
-                            ProgressView(value: Double(xp), total: Double(xpGoal)).tint(Theme.accent)
-                            Text("\(xp.formatted()) / \(xpGoal.formatted()) XP").monospacedDigit()
-                            Text(fr ? "Encore \((xpGoal - xp).formatted()) XP pour atteindre le niveau \(level + 1)." : "\((xpGoal - xp).formatted()) XP to reach level \(level + 1).")
-                        }
-                    }
-                    Divider()
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(fr ? "Le niveau dans un thème" : "Your level in a topic").font(.headline)
-                        Text(fr ? "Chaque spécialité a son propre niveau. Il indique ta progression dans ce thème précis et se distingue de ton niveau QuizzUp global." : "Every specialty has its own level. It tracks your progress in that specific topic, separately from your overall QuizzUp level.")
-                    }
+                    Text(fr ? "Un niveau dans chaque thème" : "A level in each topic").font(.title2.bold())
+                    Text(fr ? "Le niveau évolue avec tes réponses, la difficulté et la variété des questions. Les parties habituelles suffisent : tu n’as aucune épreuve supplémentaire à passer." : "Your level follows your answers, question difficulty and variety. Your regular games are enough: there is no extra test to pass.")
+                    Text(fr ? "Au début, ton niveau se précise en jouant. Les bonnes réponses à des questions plus exigeantes montrent tes progrès ; répéter les mêmes réponses ne suffit pas." : "At first, your level becomes clearer as you play. Correct answers to more demanding questions show progress; repeating the same answers is not enough.")
+                    Text(fr ? "Un mauvais match n’efface pas ton niveau acquis. La difficulté des prochaines questions tient compte de tes réponses." : "One poor game does not erase your earned level. Upcoming question difficulty takes your answers into account.")
                 }.font(.body).padding(20).frame(maxWidth: 600).frame(maxWidth: .infinity)
             }
             .foregroundColor(Theme.ink).background(Theme.paper.ignoresSafeArea())
-            .navigationTitle(fr ? "Niveaux et expérience" : "Levels and experience")
+            .navigationTitle(fr ? "Les niveaux par thème" : "Topic levels")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .navigationBarTrailing) {
                 Button(fr ? "Fermer" : "Close") { showProgressHelp = false }.frame(minHeight: 44)
@@ -192,9 +177,9 @@ struct NativeProfileView: View {
                             VStack(alignment: .leading, spacing: 5) {
                                 Text(NativeCatalog.title(for: item.category, lang: game.lang))
                                     .font(.caption.weight(.bold)).lineLimit(2, reservesSpace: true)
-                                Text("\(fr ? "Niveau" : "Level") \(item.topic.level)")
+                                Text(NativeMasteryCopy.level(item.topic.mastery, french: fr))
                                     .font(.caption.weight(.semibold)).foregroundColor(Theme.accent)
-                                    .accessibilityLabel(fr ? "Niveau dans ce thème \(item.topic.level)" : "Level in this topic \(item.topic.level)")
+                                    .accessibilityLabel(NativeMasteryCopy.level(item.topic.mastery, french: fr))
                             }.padding(9).frame(maxWidth: .infinity, alignment: .topLeading)
                         }.foregroundColor(Theme.ink).background(Theme.paper)
                             .clipShape(RoundedRectangle(cornerRadius: 12))
@@ -208,7 +193,7 @@ struct NativeProfileView: View {
                             HStack {
                                 Text(NativeCatalog.title(for: item.category, lang: game.lang)).font(.subheadline.weight(.semibold))
                                 Spacer()
-                                Text("\(fr ? "Niveau du thème" : "Topic level") \(item.topic.level)").font(.caption)
+                                Text(NativeMasteryCopy.level(item.topic.mastery, french: fr)).font(.caption)
                             }.padding(.horizontal, 12).frame(minHeight: 44)
                                 .foregroundColor(Theme.ink).background(Theme.paper, in: RoundedRectangle(cornerRadius: 10))
                         }.buttonStyle(.plain)

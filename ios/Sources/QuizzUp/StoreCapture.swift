@@ -26,8 +26,9 @@ enum StoreCaptureConfiguration {
             "themes", "family", "detail", "detail-scrolled", "community", "community-compose", "settings",
             "messages", "messages-empty", "friend-search", "friend-search-empty", "friend-search-large", "profile", "profile-empty",
             "auth", "auth-restoring", "auth-email", "auth-email-keyboard", "auth-email-create", "auth-email-reset",
-            "question-muted", "community-suggestion", "community-discussion", "community-empty",
+            "question-muted", "question-credit-details", "question-leave", "community-suggestion", "community-discussion", "community-empty",
             "thread", "play", "join",
+            "thread-picker", "thread-invitation", "thread-sent", "thread-result-win", "thread-result-loss", "thread-result-tie", "thread-expired", "thread-declined", "thread-large",
             "room", "profile-edit", "settings-live",
             "profile-help", "profile-friends", "personal-posts", "result-level-up",
             "onboarding-home", "onboarding-rules", "onboarding-trial", "onboarding-help", "onboarding-progression",
@@ -73,8 +74,14 @@ enum StoreCaptureConfiguration {
             return Category(key: key, label: label, icon: entry.icon ?? "", count: 0)
         }
         game.followedThemes = ["ligue_champions", "rap_fr", "harry_potter", "minecraft"]
-        game.topicProgress = [.init(key: "ligue_champions", level: 8), .init(key: "rap_fr", level: 5), .init(key: "harry_potter", level: 3), .init(key: "minecraft", level: 2)]
-        game.stats = PlayerStats(games: 27, wins: 16, streak: 2, xp: 4860, level: 4, xpIntoLevel: 1260, xpForLevel: 2400)
+        game.topicProgress = [
+            .init(key: "ligue_champions", level: 8, mastery: .init(level: 9, tier: "expert", provisional: false, accuracy: 91, distinctAnswered: 82, progressToNext: 0.4)),
+            .init(key: "rap_fr", level: 5, mastery: .init(level: 6, tier: "advanced", provisional: false, accuracy: 84, distinctAnswered: 45, progressToNext: 0.6)),
+            .init(key: "harry_potter", level: 3, mastery: .init(level: 4, tier: "intermediate", provisional: false, accuracy: 78, distinctAnswered: 28, progressToNext: 0.3)),
+            .init(key: "minecraft", level: 2, mastery: .init(level: 2, tier: "discovery", provisional: true, accuracy: 67, distinctAnswered: 9, progressToNext: 0.5))
+        ]
+        game.stats = PlayerStats(games: 27, wins: 16, streak: 2, xp: 4860, level: 4, xpIntoLevel: 1260, xpForLevel: 2400,
+                                 masterySummary: .init(topicsPlayed: 4, mastered: 1, bestTopicLevel: 9))
         game.friends = [
             NativeFriend(id: "store-demo-camille", name: "Camille", avatar: "owl", online: true),
             NativeFriend(id: "store-demo-sam", name: "Sam", avatar: "astronaut", online: false),
@@ -86,6 +93,30 @@ enum StoreCaptureConfiguration {
         game.conversations = [NativeConversation(peer: game.friends[0], lastMessage: message, unread: 1)]
         if options.screen == "thread" {
             game.messages["store-demo-camille"] = [message, NativeMessage(id: "store-reply", fromId: "store-demo-alex", toId: "store-demo-camille", kind: "text", text: options.language == "fr" ? "Avec plaisir, on joue sur quel thème ?" : "Absolutely! Which topic?", createdAt: 1793920060000)]
+        }
+        if options.screen.hasPrefix("thread-") {
+            // Confirmed account/connection fixtures; capture builds never send.
+            game.connected = true
+            let mine = "store-demo-alex", peer = "store-demo-camille"
+            let now = Date().timeIntervalSince1970 * 1000
+            var invitation = NativeChallenge(id: "store-duel-invite", fromId: peer, toId: mine,
+                category: "harry_potter", status: "pending", mode: "live", expiresAt: now + 3_600_000)
+            if options.screen == "thread-sent" { invitation = NativeChallenge(id: "store-duel-sent", fromId: mine, toId: peer, category: "harry_potter", status: "pending", mode: "live", expiresAt: now + 3_600_000) }
+            if options.screen == "thread-expired" { invitation.status = "expired"; invitation.expiresAt = now - 1_000 }
+            if options.screen == "thread-declined" { invitation.status = "declined" }
+            let invitationMessage = NativeMessage(id: "store-duel-message", fromId: invitation.fromId, toId: invitation.toId,
+                kind: "challenge", text: "", createdAt: now - 60_000, challenge: invitation)
+            var rows = [NativeMessage(id: "store-duel-text", fromId: peer, toId: mine, kind: "text",
+                text: options.language == "fr" ? "Une revanche sur Harry Potter ?" : "A Harry Potter rematch?", createdAt: now - 120_000)]
+            if options.screen.hasPrefix("thread-result") {
+                let tie = options.screen == "thread-result-tie", lost = options.screen == "thread-result-loss"
+                let scores: [NativeDuelScore] = [.init(id: mine, score: lost ? 96 : 118), .init(id: peer, score: tie || lost ? 118 : 96)]
+                let receipt = NativeDuelResult(gameId: "store-duel-result", category: "harry_potter", scores: scores,
+                    outcomes: [.init(id: mine, outcome: tie ? "tie" : lost ? "loss" : "win"), .init(id: peer, outcome: tie ? "tie" : lost ? "win" : "loss")])
+                rows.append(NativeMessage(id: "store-duel-result-message", fromId: mine, toId: peer, kind: "result", text: "", createdAt: now - 30_000, result: receipt))
+            } else if options.screen != "thread-picker" { rows.append(invitationMessage) }
+            game.messages[peer] = rows
+            game.conversations = [NativeConversation(peer: game.friends[0], lastMessage: rows.last!, unread: 0)]
         }
         if options.screen.hasPrefix("community") || options.screen == "personal-posts", options.screen != "community-empty" {
             let personal = options.screen == "personal-posts"
@@ -126,13 +157,13 @@ enum StoreCaptureConfiguration {
             category: "Science", icon: "🧬", answers: ["7", "8", "9", "10"],
             timeLimit: 10, isBonus: false, image: nil, credit: nil
         )
-        if options.screen == "question-photo" {
-            let source = NativeCatalog.entry(for: "spider_man")?.src
+        if ["question-photo", "question-credit-details", "question-leave"].contains(options.screen) {
+            let source: String? = "/images/quizphotos/drapeaux/andorra.png"
             game.question = Question(
                 round: 2, totalRounds: 6,
-                question: options.language == "fr" ? "Quel personnage est représenté ?" : "Which character is pictured?",
-                category: "Marvel", icon: "", answers: ["Spider-Man", "Batman", "Thor", "Superman"],
-                timeLimit: 10, isBonus: false, image: source, credit: nil
+                question: options.language == "fr" ? "Quel drapeau est représenté ?" : "Which flag is pictured?",
+                category: options.language == "fr" ? "Drapeaux" : "Flags", icon: "", answers: ["Congo", "Iran", options.language == "fr" ? "Andorre" : "Andorra", "Guadeloupe"],
+                timeLimit: 10, isBonus: false, image: source, credit: "Source : flagcdn.com (domaine public, symbole officiel d’État)"
             )
             if let source, let url = GameSocket.absoluteImageURL(source) { NativeImageCache.shared.prefetch([url]) }
         }
@@ -151,7 +182,11 @@ enum StoreCaptureConfiguration {
                 : PlayerStats(games: 27, wins: 16, streak: 2, xp: 4860, level: 4, xpIntoLevel: 1260, xpForLevel: 2400),
             progressionBefore: levelUp
                 ? NativeProgressionSnapshot(level: 4, xpIntoLevel: 2232, xpForLevel: 2400)
-                : NativeProgressionSnapshot(level: 4, xpIntoLevel: 1002, xpForLevel: 2400)
+                : NativeProgressionSnapshot(level: 4, xpIntoLevel: 1002, xpForLevel: 2400),
+            topicProgression: .init(categoryKey: "harry_potter",
+                before: .init(level: levelUp ? 3 : 4, tier: "intermediate", provisional: false, accuracy: 76, distinctAnswered: 22, progressToNext: 0.8),
+                after: .init(level: 4, tier: "intermediate", provisional: false, accuracy: 78, distinctAnswered: 28, progressToNext: 0.3),
+                correctAnswers: 5, totalQuestions: 6)
         )
         if options.screen.hasPrefix("onboarding-") {
             let state = NativeOnboardingState(version: 1, status: options.screen == "onboarding-home" ? .pending : .completed,
@@ -169,7 +204,7 @@ enum StoreCaptureConfiguration {
         case let screen where screen.hasPrefix("auth"): game.stage = .authGate
         case "waiting": game.stage = .waiting
         case "faceoff": game.stage = .roundIntro
-        case "question", "question-photo", "question-muted", "answer": game.stage = .question
+        case "question", "question-photo", "question-muted", "question-credit-details", "question-leave", "answer": game.stage = .question
         case "result", "result-level-up": game.stage = .finished
         default: game.stage = .home
         }
@@ -178,7 +213,7 @@ enum StoreCaptureConfiguration {
     @MainActor
     static func markReady() {
         guard let options else { return }
-        let delay = options.screen == "settings-live" ? 4.0 : options.screen.hasPrefix("community") || options.screen.hasPrefix("friend-search") || ["home-return", "question-photo", "auth-email-keyboard", "personal-posts", "profile-help", "profile-friends", "result", "result-level-up"].contains(options.screen) ? 3.0 : 1.0
+        let delay = options.screen == "settings-live" ? 4.0 : options.screen.hasPrefix("thread") || options.screen.hasPrefix("community") || options.screen.hasPrefix("friend-search") || ["home-return", "question-photo", "auth-email-keyboard", "personal-posts", "profile-help", "profile-friends", "result", "result-level-up"].contains(options.screen) ? 3.0 : 1.0
         DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
             let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
             let receipt: [String: String] = ["screen": options.screen, "language": options.language, "appearance": options.appearance.rawValue, "storedAppearance": NativeAppearance.stored(UserDefaults.standard.string(forKey: NativeAppearance.storageKey)).rawValue]

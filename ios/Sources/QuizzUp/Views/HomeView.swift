@@ -80,6 +80,7 @@ struct HomeView: View {
             }
         }
         .onAppear {
+            if game.returnToThemes { tab = .themes; game.returnToThemes = false }
             #if DEBUG && STORE_CAPTURE
             switch StoreCaptureConfiguration.options?.screen {
             case "themes", "family": tab = .themes
@@ -90,7 +91,7 @@ struct HomeView: View {
             case "settings", "settings-live": showSettings = true
             case "room": roomMode = .join; showRoom = true
             case "play": showPlay = true
-            case "thread":
+            case let screen? where screen.hasPrefix("thread"):
                 tab = .messages
                 if let friend = game.friends.first { path = [.message(friend, preferredCategory: nil)] }
             case "detail", "detail-scrolled":
@@ -163,6 +164,9 @@ struct HomeView: View {
                         .toolbar(.hidden, for: .navigationBar)
                 case let .message(friend, preferredCategory):
                     NativeMessageThread(friend: friend, preferredCategory: preferredCategory)
+                        #if DEBUG && STORE_CAPTURE
+                        .dynamicTypeSize(StoreCaptureConfiguration.options?.screen == "thread-large" ? .accessibility3 : .large)
+                        #endif
                 }
             }
         }
@@ -343,7 +347,7 @@ private struct NativeHomeContent: View {
                                 NavigationLink(value: NativeBrowseRoute.topic(category)) {
                                     NativeTopicTile(
                                         category: category,
-                                        level: game.topicProgress.first { $0.key == category.key }?.level
+                                        level: game.topicProgress.first { $0.key == category.key }?.mastery?.level
                                     )
                                 }
                                 .buttonStyle(.plain)

@@ -40,12 +40,28 @@ on:
         description: 'Review nickname friend search in French and English, light, dark and large text'
         type: boolean
         default: false
+      feedback_review:
+        description: 'Review quit actions, confirmation and image credits in French and English'
+        type: boolean
+        default: false
+      mastery_review:
+        description: 'Review automatic topic mastery and credits in both languages and appearances'
+        type: boolean
+        default: false
+      duel_thread_review:
+        description: 'Review chat quiz picker, invitation states and perspective-correct results'
+        type: boolean
+        default: false
+      duel_thread_large_review:
+        description: 'Capture only chat accessibility text in both languages and appearances'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 env:
-  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
+  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || inputs.feedback_review || inputs.mastery_review || inputs.duel_thread_review || inputs.duel_thread_large_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
 
 concurrency:
   group: quizzup-store-captures-${{ github.ref }}
@@ -78,7 +94,7 @@ jobs:
       - name: Replay native receiver and reconnect contracts
         run: |
           swiftc -parse-as-library \
-            Sources/QuizzUp/{Models,NativeRoundTimeline,NativeAudioPolicy,NativeSocialModels,NativeOnboarding,NativeQuizLanguage,Localization,GameSocket,NativeSocialSocket,NativeOnboardingSocket}.swift \
+            Sources/QuizzUp/{Models,NativeRoundTimeline,NativeAudioPolicy,NativeSocialModels,NativeDuelModels,NativeDuelSocket,NativeOnboarding,NativeQuizLanguage,Localization,GameSocket,NativeSocialSocket,NativeOnboardingSocket}.swift \
             Tests/SocketPlayback/SocketPlayback.swift -o "$RUNNER_TEMP/native-socket-playback"
           "$RUNNER_TEMP/native-socket-playback"
       - name: Install XcodeGen
@@ -123,6 +139,18 @@ jobs:
         if: env.VISUAL_REVIEW == 'true'
         run: |
           CAPTURE_ARGS=(--visual-review)
+          if [[ "${{ inputs.duel_thread_large_review }}" == 'true' ]]; then
+            CAPTURE_ARGS+=(--duel-thread-review --duel-thread-large-review)
+          fi
+          if [[ "${{ inputs.duel_thread_review }}" == 'true' ]]; then
+            CAPTURE_ARGS+=(--duel-thread-review)
+          fi
+          if [[ "${{ inputs.mastery_review }}" == 'true' ]]; then
+            CAPTURE_ARGS+=(--mastery-review)
+          fi
+          if [[ "${{ inputs.feedback_review }}" == 'true' ]]; then
+            CAPTURE_ARGS+=(--feedback-review)
+          fi
           if [[ "${{ inputs.friend_search_review }}" == 'true' ]]; then
             CAPTURE_ARGS+=(--friend-search-review)
           fi

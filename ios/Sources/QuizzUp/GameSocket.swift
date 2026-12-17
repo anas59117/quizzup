@@ -39,6 +39,12 @@ final class GameSocket: ObservableObject {
     // against a double-tap firing two start requests before the server's
     // own re-entrancy check (isInActiveGame in server.js) can see the first.
     @Published var isStarting = false
+    @Published var leavingGame = false
+    @Published var returnToThemes = false
+    private(set) var activeGameID: String?
+    private(set) var leaveRequestID: String?
+    private var leaveGameID: String?
+    private(set) var leaveAttempt = UUID()
     // Injected by the app. Portable receiver tests run without the ads SDK.
     var beforeStartingMatch: (@escaping () -> Void) -> Void = { $0() }
     var onCompletedMatch: (String) -> Void = { _ in }
@@ -92,6 +98,11 @@ final class GameSocket: ObservableObject {
     @Published var activeConversation: String?
     @Published var pendingMessageID: String?
     @Published var lastSentMessageID: String?
+    @Published var duelAction: NativeDuelAction?
+    @Published var duelActionError: String?
+    @Published var lastConfirmedDuelRequestID: String?
+    var duelAttempt = UUID()
+    var duelOwnsLaunchGate = false
     @Published var inboxLoading = false
     @Published var historyLoading = false
     @Published var historyHasMore: [String: Bool] = [:]
@@ -227,10 +238,13 @@ final class GameSocket: ObservableObject {
     func send(_ payload: [String: Any]) -> Bool {
         let payload = NativeQuizLanguage.payload(payload, language: lang)
         let profileAttempt = payload["type"] as? String == "profile_update" ? profileSaveAttempt : nil
+        let leavingAttempt = payload["type"] as? String == "leave" ? leaveAttempt : nil
+        let pendingDuelAttempt = ["challenge_create", "challenge_respond"].contains(payload["type"] as? String ?? "") ? duelAttempt : nil
         guard !StoreCaptureConfiguration.enabled, let task,
               connected || payload["type"] as? String == "identify",
               let data = try? JSONSerialization.data(withJSONObject: payload) else {
             if let profileAttempt { failProfileSave(attempt: profileAttempt) }
+            if let leavingAttempt { failLeaveRequest(attempt: leavingAttempt) }
             return false
         }
         let key = generation
@@ -238,6 +252,11 @@ final class GameSocket: ObservableObject {
             if error != nil { Task { @MainActor in
                 guard let self, self.generation == key else { return }
                 if let profileAttempt { self.failProfileSave(attempt: profileAttempt); return }
+                if let leavingAttempt { self.failLeaveRequest(attempt: leavingAttempt); return }
+                if let pendingDuelAttempt {
+                    if self.duelAttempt == pendingDuelAttempt { self.failDuelAction() }
+                    return
+                }
                 self.socialError = self.t("serverUnreachable")
             } }
         }
@@ -264,6 +283,10 @@ final class GameSocket: ObservableObject {
         guard let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
               let type = obj["type"] as? String else { return }
         let decoder = JSONDecoder()
+        if leaveRequestID != nil,
+           ["game_start", "game_reconnected", "round_intro", "question", "answer_ack", "round_result", "game_end", "match_aborted", "queue_cancelled"].contains(type) {
+            return
+        }
         if type == "rate_limited", obj["code"] as? String == "ROOM_JOIN_RATE_LIMITED" {
             roomPending = false
             roomError = lang == "fr" ? "Réessaie dans un instant." : "Try again in a moment."
@@ -272,6 +295,21 @@ final class GameSocket: ObservableObject {
         if handleSocial(type, object: obj) { return }
 
         switch type {
+        case "left_game":
+            guard let requestID = obj["requestId"] as? String, requestID == leaveRequestID,
+                  obj["gameId"] as? String == leaveGameID else { return }
+            if let raw = obj["stats"] as? [String: Any] { updateStats(raw) }
+            leaveRequestID = nil; leaveGameID = nil; leavingGame = false
+            leaveAttempt = UUID(); pendingAction = nil; socialError = nil
+            stopTimer(); opponents = []; score = 0
+            answerAccepted = false; answerFeedback = nil; answerInputOpen = false
+            roomScreenOpen = false; privateRoom = nil; roomPending = false
+            playAgain()
+            returnToThemes = true
+        case "leave_failed":
+            guard obj["requestId"] as? String == leaveRequestID,
+                  obj["gameId"] as? String == leaveGameID else { return }
+            failLeaveRequest(attempt: leaveAttempt)
         case "room_created", "room_update":
             guard roomScreenOpen else { _ = send(["type": "leave_room"]); return }
             privateRoom = try? decoder.decode(NativePrivateRoom.self, from: data)
@@ -324,6 +362,8 @@ final class GameSocket: ObservableObject {
             stage = .waiting
             isStarting = false
         case "game_start":
+            if duelOwnsLaunchGate { failDuelAction() }
+            activeGameID = obj["gameId"] as? String
             adsMatchID = obj["gameId"] as? String ?? UUID().uuidString
             completeWelcomeAfterRealGame()
             recoverGameOnIdentify = true
@@ -338,6 +378,7 @@ final class GameSocket: ObservableObject {
             // No stage change here — the server always sends round_intro
             // immediately after game_start, which drives the transition.
         case "game_reconnected":
+            activeGameID = obj["gameId"] as? String
             adsMatchID = obj["gameId"] as? String ?? adsMatchID
             recoverGameOnIdentify = true
             isStarting = false
@@ -532,12 +573,14 @@ final class GameSocket: ObservableObject {
     }
 
     func answer(_ index: Int) {
-        guard answerInputOpen, selectedAnswer == nil, reveal == nil,
+        guard leaveRequestID == nil, answerInputOpen, selectedAnswer == nil, reveal == nil,
               let question, question.answers.indices.contains(index) else { return }
         if send(["type": "answer", "answerIndex": index]) { selectedAnswer = index; answerInputOpen = false }
     }
 
     func playAgain() {
+        if duelOwnsLaunchGate { failDuelAction() }
+        activeGameID = nil
         recoverGameOnIdentify = false
         isStarting = false
         result = nil
@@ -546,6 +589,27 @@ final class GameSocket: ObservableObject {
         reveal = nil
         selectedAnswer = nil
         stage = .home
+    }
+
+    func leaveCurrentGame() {
+        guard !leavingGame, let gameID = leaveGameID ?? activeGameID else { return }
+        if leaveRequestID == nil { leaveRequestID = UUID().uuidString; leaveGameID = gameID }
+        guard let requestID = leaveRequestID else { return }
+        leavingGame = true; leaveAttempt = UUID(); socialError = nil
+        let attempt = leaveAttempt
+        recoverGameOnIdentify = false; answerInputOpen = false; stopTimer()
+        connect(["type": "leave", "gameId": gameID, "requestId": requestID])
+        Task { [weak self] in
+            try? await Task.sleep(nanoseconds: 12_000_000_000)
+            self?.failLeaveRequest(attempt: attempt)
+        }
+    }
+
+    func failLeaveRequest(attempt: UUID) {
+        guard leavingGame, leaveAttempt == attempt else { return }
+        disconnect()
+        if pendingAction?["type"] as? String == "leave" { pendingAction = nil }
+        socialError = t("serverUnreachable"); stage = .error
     }
 
     func completeProfile(avatar: String) {
@@ -588,7 +652,7 @@ final class GameSocket: ObservableObject {
         connect(["type": "theme_follow", "category": category, "following": following])
     }
     func requestTopicLeaderboard(_ category: String) {
-        connect(["type": "leaderboard_list", "category": category])
+        connect(["type": "leaderboard_list", "category": category, "ranking": "mastery"])
     }
     func openPrivateRoom(category: String?, code: String? = nil) {
         if code != nil {
@@ -642,6 +706,11 @@ final class GameSocket: ObservableObject {
         }
     }
     func retryConnection() {
+        if leaveRequestID != nil {
+            stage = question == nil ? .roundIntro : .question
+            leaveCurrentGame()
+            return
+        }
         if awaitingInitialProfile {
             disconnect()
             stage = .authGate
@@ -685,6 +754,7 @@ final class GameSocket: ObservableObject {
     }
 
     func disconnect() {
+        if duelAction != nil { failDuelAction() }
         if stage == .join, let clientId {
             profileDraft = (clientId, name, avatar)
         }
@@ -695,6 +765,7 @@ final class GameSocket: ObservableObject {
         task = nil
         isStarting = false
         connected = false; cancelPending = false; profileSaving = false
+        leavingGame = false
         onboardingLaunch = nil; onboardingProgressionVisible = false
         pendingPlaySheetLaunch = nil
         restoringSession = false
@@ -713,10 +784,13 @@ final class GameSocket: ObservableObject {
     func resetForSignOut() {
         disconnect()
         name = ""; avatar = "robot"
+        activeGameID = nil; leaveRequestID = nil; leaveGameID = nil; leaveAttempt = UUID()
+        returnToThemes = false
         profileDraft = nil
         UserDefaults.standard.removeObject(forKey: "quizzup.name")
         UserDefaults.standard.removeObject(forKey: "quizzup.avatar")
         socialError = nil; socialNotice = nil
+        duelAction = nil; duelActionError = nil; lastConfirmedDuelRequestID = nil
         idToken = nil
         authManager = nil
         awaitingInitialProfile = false
@@ -742,6 +816,7 @@ struct NativeTopicRankingEntry: Decodable, Identifiable {
     let name: String
     let avatar: String
     let xp: Int
+    var mastery: NativeTopicMastery? = nil
     var score: Int { xp }
 }
 

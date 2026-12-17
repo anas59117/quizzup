@@ -6,10 +6,20 @@
 const { createJsonWriter, readJsonFileSync } = require('./json-writer');
 const { getStorePath } = require('./store-path');
 const { levelFromXp, normalizeProgression, newProgression } = require('./progression');
+const mastery = require('./mastery');
 
 const STORE = getStorePath('topic-stats.json');
 const MAX_TOPICS_PER_PLAYER = 400;
 const MAX_QUESTION_KEYS = 10000;
+const MAX_EXPOSURES = 256;
+function exposures(raw) {
+  if (!Array.isArray(raw)) return [];
+  const seen = new Set();
+  return raw.filter(e => e && typeof e.key === 'string' && /^[a-f0-9]{64}$/.test(e.key) && typeof e.deliveryId === 'string'
+    && e.deliveryId.length > 0 && e.deliveryId.length <= 160 && Number.isSafeInteger(e.seenAt) && e.seenAt > 0)
+    .sort((a,b) => b.seenAt - a.seenAt).filter(e => !seen.has(e.key) && seen.add(e.key))
+    .slice(0, MAX_EXPOSURES).map(({key,deliveryId,seenAt}) => ({key,deliveryId,seenAt}));
+}
 function bankKeys(key) {
   const { CATEGORIES, questionKey } = require('./questions');
   return new Set((CATEGORIES[key]?.questions || []).map(questionKey).filter(k => typeof k === 'string'));
@@ -35,7 +45,7 @@ function normalize(raw) {
     for (const [key, t] of Object.entries(topics)) {
       if (!KEY_RE.test(key) || !isPlainObject(t) || n >= MAX_TOPICS_PER_PLAYER) continue;
       const games = toCount(t.games, 1e9);
-      clean[key] = { games, wins: Math.min(games, toCount(t.wins, 1e9)), xp: toCount(t.xp), ...normalizeProgression(t, toCount(t.xp)), ...progress(t) };
+      clean[key] = { games, wins: Math.min(games, toCount(t.wins, 1e9)), xp: toCount(t.xp), ...normalizeProgression(t, toCount(t.xp)), ...progress(t), questionExposure: exposures(t.questionExposure), ...(t.masteryState?{masteryState:mastery.normalize(t.masteryState)}:{}) };
       n += 1;
     }
     out[clientId] = clean;
@@ -80,7 +90,7 @@ function withLevel(key, t) {
   const bank = bankKeys(key);
   const correctCount = p.correctlyAnswered === null ? null : p.correctlyAnswered.filter(k => bank.has(k)).length;
   const questionCount = bank.size && bank.size <= MAX_QUESTION_KEYS ? bank.size : null;
-  return { key, games: t.games, wins: t.wins, xp: t.xp, level, xpIntoLevel, xpForLevel, updatedAt:p.updatedAt || null, bestStreak:p.bestStreak, correctCount, questionCount, completion:correctCount === null || !questionCount ? null : Math.round(correctCount / questionCount * 100) };
+  return { key, games: t.games, wins: t.wins, xp: t.xp, level, xpIntoLevel, xpForLevel, mastery:mastery.snapshot(t.masteryState), updatedAt:p.updatedAt || null, bestStreak:p.bestStreak, correctCount, questionCount, completion:correctCount === null || !questionCount ? null : Math.round(correctCount / questionCount * 100) };
 }
 
 // A player's themes, best first.
@@ -97,11 +107,11 @@ function getTopic(clientId, categoryKey) {
   return withLevel(categoryKey, t || { games: 0, wins: 0, xp: 0 });
 }
 
-function rankTopicRows(categoryKey) {
+function rankTopicRows(categoryKey, includeMastery = false) {
   const rows = [];
   for (const [id, topics] of Object.entries(store)) {
     const t = topics[categoryKey];
-    if (t && t.games > 0) rows.push({ clientId: id, ...withLevel(categoryKey, t) });
+    if (t && (t.games > 0 || (includeMastery && t.masteryState?.evidence?.length))) rows.push({ clientId: id, ...withLevel(categoryKey, t) });
   }
   rows.sort((a, b) => b.xp - a.xp || b.wins - a.wins || a.games - b.games || a.clientId.localeCompare(b.clientId));
   rows.forEach((r, i) => {
@@ -111,7 +121,16 @@ function rankTopicRows(categoryKey) {
   return rows;
 }
 
-function getTopicLeaderboard(categoryKey, limit = 50, clientId = null) {
+function getTopicLeaderboard(categoryKey, limit = 50, clientId = null, ranking = 'xp') {
+  if(ranking==='mastery'){
+    const rows=rankTopicRows(categoryKey,true).filter(row=>row.mastery.distinctAnswered>0).sort((a,b)=>{
+      const x=mastery.normalize(store[a.clientId]?.[categoryKey]?.masteryState),y=mastery.normalize(store[b.clientId]?.[categoryKey]?.masteryState);
+      return y.level-x.level || y.rating-x.rating || b.mastery.accuracy-a.mastery.accuracy || b.mastery.distinctAnswered-a.mastery.distinctAnswered || a.clientId.localeCompare(b.clientId);
+    });
+    rows.forEach((row,index)=>row.rank=index+1);
+    const own=rows.find(row=>row.clientId===clientId);
+    return {entries:rows.slice(0,Math.max(1,Math.min(50,limit))),total:rows.length,yourRank:own?.rank??null};
+  }
   return leaderboardCache.get(categoryKey, limit, clientId);
 }
 
@@ -121,4 +140,38 @@ function getRecentTopics(clientId, limit = 12) {
 
 function deleteUser(clientId) { delete store[clientId]; leaderboardCache.invalidate(); persist(); }
 
-module.exports = { deleteUser, getRecentTopics, record, getPlayerTopics, getTopic, getTopicLeaderboard, normalize };
+function recordExposure(clientId, categoryKey, entry) {
+  if (typeof clientId !== 'string' || !clientId || clientId.length > 128 || typeof categoryKey !== 'string' || !KEY_RE.test(categoryKey) || require('./deleted-identities').isDeleted(clientId)) return;
+  const valid = exposures([entry]); if (!valid.length) return;
+  const topics = store[clientId] || (store[clientId] = Object.create(null));
+  if (!topics[categoryKey] && Object.keys(topics).length >= MAX_TOPICS_PER_PLAYER) return;
+  const t = topics[categoryKey] || (topics[categoryKey] = { games:0,wins:0,xp:0,...newProgression(),...progress() });
+  const previous = (t.questionExposure || []).find(e => e.key === entry.key);
+  if (previous && (previous.deliveryId === entry.deliveryId || previous.seenAt >= entry.seenAt)) return;
+  t.questionExposure = exposures([entry,...(t.questionExposure || [])]); persist();
+}
+function exposureHistory(clientId, categoryKey) {
+  return exposures(store[clientId]?.[categoryKey]?.questionExposure);
+}
+function recordMastery(clientId,categoryKey,matchId,answers,now=Date.now()) {
+  if(typeof clientId!=='string'||!clientId||clientId.length>128||typeof categoryKey!=='string'||!KEY_RE.test(categoryKey)||require('./deleted-identities').isDeleted(clientId))return null;
+  const topics=store[clientId]||(store[clientId]=Object.create(null));
+  if(!topics[categoryKey]&&Object.keys(topics).length>=MAX_TOPICS_PER_PLAYER)return null;
+  const t=topics[categoryKey]||(topics[categoryKey]={games:0,wins:0,xp:0,...newProgression(),...progress()});
+  const result=mastery.finish(t.masteryState,clientId,matchId,answers,now);
+  if(!result.duplicate){t.masteryState=result.state;persist();leaderboardCache.invalidate(categoryKey);}
+  return {categoryKey,before:result.before,after:result.after,correctAnswers:answers.filter(a=>a.correct===true).length,totalQuestions:answers.length};
+}
+function masterySummary(clientId) {
+  const rows=Object.values(store[clientId]||{}).map(t=>mastery.snapshot(t.masteryState)).filter(m=>m.distinctAnswered>0);
+  return {topicsPlayed:rows.length,mastered:rows.filter(m=>m.level>=9).length,bestTopicLevel:Math.max(1,...rows.map(m=>m.level))};
+}
+function masteryRating(clientId,key){return mastery.normalize(store[clientId]?.[key]?.masteryState).rating;}
+function getMasteryTopics(clientId) {
+  return Object.entries(store[clientId]||{}).map(([key,t])=>{
+    const row=withLevel(key,t);
+    return {key,level:row.level,mastery:row.mastery.distinctAnswered?row.mastery:null,completion:row.completion,bestStreak:row.bestStreak};
+  }).sort((a,b)=>(b.mastery?.level||0)-(a.mastery?.level||0)||(b.mastery?.distinctAnswered||0)-(a.mastery?.distinctAnswered||0)||a.key.localeCompare(b.key));
+}
+
+module.exports = { deleteUser, getRecentTopics, record, getPlayerTopics, getTopic, getTopicLeaderboard, normalize, recordExposure, exposureHistory,recordMastery,masterySummary,masteryRating,getMasteryTopics };
