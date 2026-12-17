@@ -164,6 +164,9 @@ struct HomeView: View {
                         .toolbar(.hidden, for: .navigationBar)
                 case let .message(friend, preferredCategory):
                     NativeMessageThread(friend: friend, preferredCategory: preferredCategory)
+                        #if DEBUG && STORE_CAPTURE
+                        .dynamicTypeSize(StoreCaptureConfiguration.options?.screen == "thread-large" ? .accessibility3 : .large)
+                        #endif
                 }
             }
         }

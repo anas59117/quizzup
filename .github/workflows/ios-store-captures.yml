@@ -52,12 +52,16 @@ on:
         description: 'Review chat quiz picker, invitation states and perspective-correct results'
         type: boolean
         default: false
+      duel_thread_large_review:
+        description: 'Capture only chat accessibility text in both languages and appearances'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 env:
-  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || inputs.feedback_review || inputs.mastery_review || inputs.duel_thread_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
+  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || inputs.feedback_review || inputs.mastery_review || inputs.duel_thread_review || inputs.duel_thread_large_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
 
 concurrency:
   group: quizzup-store-captures-${{ github.ref }}
@@ -135,6 +139,9 @@ jobs:
         if: env.VISUAL_REVIEW == 'true'
         run: |
           CAPTURE_ARGS=(--visual-review)
+          if [[ "${{ inputs.duel_thread_large_review }}" == 'true' ]]; then
+            CAPTURE_ARGS+=(--duel-thread-review --duel-thread-large-review)
+          fi
           if [[ "${{ inputs.duel_thread_review }}" == 'true' ]]; then
             CAPTURE_ARGS+=(--duel-thread-review)
           fi

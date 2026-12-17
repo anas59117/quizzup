@@ -70,7 +70,6 @@ struct NativeMessageThread: View {
         .onAppear {
             if StoreCaptureConfiguration.options?.screen == "thread-picker" { showQuizPicker = true }
         }
-        .dynamicTypeSize(StoreCaptureConfiguration.options?.screen == "thread-large" ? .accessibility3 : .large)
         #endif
     }
 
