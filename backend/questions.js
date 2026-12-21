@@ -1458,6 +1458,13 @@ const CATEGORIES = {
   qui_suis_je_youtubeurs: { label: "Qui suis-je ? Youtubeurs", icon: "🕵️", questions: [...require('./data/qui_suis_je_youtubeurs.json')] },
 };
 
+// Append advanced material without changing the identity or order of any
+// existing question, including questions retained in asynchronous matches.
+for (const [key, records] of Object.entries(require('./advanced-question-content'))) {
+  assertReleaseTopicAllowed(key);
+  CATEGORIES[key].questions.push(...records.map(record => record.fr));
+}
+
 function shuffleQuestions(items, random = Math.random) {
   const shuffled = items.slice();
   for (let i = shuffled.length - 1; i > 0; i--) {

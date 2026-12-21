@@ -1,0 +1,112 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'quizzup-advanced-content-'));
+process.env.DATA_DIR = dir;
+const packs = require('./advanced-question-content');
+const { CATEGORIES, categoryPool, getQuestions, selectProgressiveQuestions, isReleaseExcludedTopic } = require('./questions');
+const { validateQuestions } = require('./content-validator');
+const difficulty = require('./question-difficulty');
+const { loadQuestionLocalizer, fingerprintQuestion } = require('./question-localization');
+const { buildTranslationCorpus } = require('./scripts/quiz-translation-corpus.cjs');
+const localizer = loadQuestionLocalizer();
+const normalize = text => text.normalize('NFC').trim().replace(/\s+/gu, ' ').toLowerCase();
+
+test.after(async () => {
+  await require('./json-writer').flushAllJsonWriters();
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+for (const [key, rows] of Object.entries(packs)) {
+  test(`${key}: forty distinct sourced advanced questions are loaded with explicit difficulty`, () => {
+    assert.equal(rows.length, 40);
+    assert.equal(rows.filter(row => row.fr.difficulty === 'hard').length, 20);
+    assert.equal(rows.filter(row => row.fr.difficulty === 'expert').length, 20);
+    assert.deepEqual(validateQuestions(CATEGORIES[key].questions, { key }), []);
+    assert.equal(new Set(rows.map(row => row.fr.fact)).size, rows.length);
+    assert.ok(new Set(rows.map(row => row.fr.angle)).size >= 4);
+    const pool = categoryPool(key);
+    for (const row of rows) {
+      assert.deepEqual(CATEGORIES[key].questions.find(q => q.text === row.fr.text), row.fr);
+      assert.match(row.fr.fact, /^adv-20261218-/);
+      assert.equal(new URL(row.fr.source).protocol, 'https:');
+      assert.equal(row.evidence.url, row.fr.source);
+      assert.ok(row.evidence.claim.trim().length >= 20);
+      const loaded = pool.find(q => q.text === row.fr.text);
+      assert.deepEqual(difficulty.get(loaded), {
+        score: row.fr.difficulty === 'expert' ? .95 : .75, qualified: true,
+      });
+    }
+  });
+
+  test(`${key}: real English loader preserves every answer and shuffled scoring`, () => {
+    for (const { fr, en } of rows) {
+      assert.equal(en.answers.length, 4);
+      assert.equal(new Set(en.answers.map(normalize)).size, 4);
+      assert.ok(!/\b(?:quelle?|combien|pourquoi)\b/iu.test(en.text));
+      for (let shift = 0; shift < 4; shift++) {
+        const q = { ...fr, answers: [...fr.answers.slice(shift), ...fr.answers.slice(0, shift)],
+          correct: (fr.correct + 4 - shift) % 4, category: CATEGORIES[key].label };
+        assert.equal(fingerprintQuestion(q), fingerprintQuestion(fr));
+        const view = localizer.localizeQuestion(q, 'en', key);
+        assert.equal(view.text, en.text);
+        assert.deepEqual(view.answers, [...en.answers.slice(shift), ...en.answers.slice(0, shift)]);
+        assert.equal(view.answers[view.correct], en.answers[fr.correct]);
+        const display = localizer.questionDisplay(q, 'en', key);
+        assert.equal(Object.hasOwn(display, 'correct'), false);
+        assert.equal(Object.hasOwn(display, 'evidence'), false);
+      }
+    }
+  });
+
+  test(`${key}: advanced players actually receive new hard and expert material`, () => {
+    const pool = categoryPool(key);
+    const added = new Set(rows.map(row => row.fr.text));
+    const seen = new Set();
+    for (let seed = 1; seed <= 40; seed++) {
+      let state = seed;
+      const random = () => ((state = (Math.imul(state, 1664525) + 1013904223) >>> 0) / 4294967296);
+      const selected = selectProgressiveQuestions(pool, 6, random, CATEGORIES[key].variety, {
+        targetSkill: .9, avoidRecent: items => items, prefer: items => items,
+      });
+      assert.equal(selected.length, 6);
+      assert.equal(new Set(selected.map(q => q.image || q.text)).size, 6);
+      assert.ok(selected.some(q => q.difficulty === 'expert'));
+      for (const q of selected) if (added.has(q.text)) seen.add(q.text);
+    }
+    assert.ok(seen.size >= 15, `${key}: too few added questions reached advanced matches: ${seen.size}`);
+    assert.ok(rows.some(row => row.fr.difficulty === 'hard' && seen.has(row.fr.text)));
+    assert.ok(rows.some(row => row.fr.difficulty === 'expert' && seen.has(row.fr.text)));
+  });
+
+  test(`${key}: persisted mastery drives the real game selector towards harder questions`, () => {
+    const topics = require('./topic-stats');
+    const player = `advanced-content-${key}`;
+    topics.recordMastery(player, key, `advanced-evidence-${key}`,
+      rows.map(row => ({ question: row.fr, correct: true })), 100000);
+    assert.ok(topics.masteryRating(player, key) > .7);
+    const advanced = [], beginner = [];
+    const seeded = seed => () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
+    // New questions join the existing pool; no individual random match is
+    // required to contain an addition rather than an older expert question.
+    for (let seed = 1; seed <= 20; seed++) {
+      advanced.push(...getQuestions(6, key, seeded(seed), { participantIds: [player] }));
+      beginner.push(...getQuestions(6, key, seeded(seed), { participantIds: [`new-content-${key}`] }));
+    }
+    const average = questions => questions.reduce((n, q) => n + difficulty.get(q).score, 0) / questions.length;
+    assert.ok(average(advanced) > average(beginner), `${key}: stored mastery did not increase difficulty`);
+    assert.ok(advanced.some(q => q.difficulty === 'expert' && rows.some(row => row.fr.text === q.text)));
+  });
+}
+
+test('all pre-existing canonical content remains identical to main f747114', () => {
+  const legacy = Object.fromEntries(Object.entries(CATEGORIES).map(([key, category]) => [key, {
+    ...category, questions: packs[key] ? category.questions.slice(0, -packs[key].length) : category.questions,
+  }]));
+  const corpus = buildTranslationCorpus(legacy, { fingerprintQuestion,
+    excludedTopicKeys: Object.keys(legacy).filter(isReleaseExcludedTopic) });
+  assert.equal(corpus.sourceDigest, 'd5473f778dfd2f7a3c8e94938c804e96ee3040563ccfc916d3a66c63e94de3a6');
+  assert.equal(corpus.stats.questions, 39382);
+});
