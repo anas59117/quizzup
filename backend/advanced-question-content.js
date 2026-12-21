@@ -19,4 +19,9 @@ module.exports = {
   dragon_ball: require('./data/advanced/dragon_ball.json'),
   capitales_du_monde: require('./data/advanced/capitales_du_monde.json'),
   mathematiques_logique: require('./data/advanced/mathematiques_logique.json'),
+  friends: require('./data/advanced/friends.json'),
+  bollywood: require('./data/advanced/bollywood.json'),
+  geography: require('./data/advanced/geography.json'),
+  pokemon: require('./data/advanced/pokemon.json'),
+  fast_food: require('./data/advanced/fast_food.json'),
 };
