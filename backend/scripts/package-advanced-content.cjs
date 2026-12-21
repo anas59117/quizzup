@@ -11,6 +11,7 @@ if (process.argv[2] !== '--reviewed' || !process.argv[3]) {
 }
 const reportFile = path.resolve(process.argv[3]);
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'quizzup-package-advanced-'));
+const reviewDate = new Date().toISOString().slice(0, 10);
 process.env.DATA_DIR = temp;
 try {
   const packs = require('../advanced-question-content');
@@ -44,10 +45,10 @@ try {
   const { review: previousReview, ...content } = dictionary;
   dictionary.review = { ...previousReview, sourceDigest: corpus.sourceDigest,
     dictionaryDigest: crypto.createHash('sha256').update(JSON.stringify(content)).digest('hex'),
-    date: '2026-12-18', integrity: { ...previousReview.integrity,
+    date: reviewDate, integrity: { ...previousReview.integrity,
       topics: report.topics, questions: report.questionsChecked },
     advancedContentReview: {
-      date: '2026-12-18', topics: Object.keys(packs), addedQuestions: added,
+      date: reviewDate, topics: Object.keys(packs), addedQuestions: added,
       method: 'Source-linked bilingual authoring, independent editorial review and automated display/scoring validation',
       difficulty: 'Editorial hard/expert estimates; not empirical calibration',
       scopeLimit: 'Review applies to this added batch; legacy factual accuracy is not re-certified',

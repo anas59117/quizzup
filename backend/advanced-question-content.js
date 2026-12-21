@@ -7,4 +7,8 @@ module.exports = {
   corps_humain: require('./data/advanced/corps_humain.json'),
   rap_fr: require('./data/advanced/rap_fr.json'),
   ligue_1: require('./data/advanced/ligue_1.json'),
+  spider_man: require('./data/advanced/spider_man.json'),
+  qui_suis_je_disney: require('./data/advanced/qui_suis_je_disney.json'),
+  logos_grandes_marques: require('./data/advanced/logos_grandes_marques.json'),
+  ligue_champions: require('./data/advanced/ligue_champions.json'),
 };
