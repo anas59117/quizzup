@@ -11,4 +11,12 @@ module.exports = {
   qui_suis_je_disney: require('./data/advanced/qui_suis_je_disney.json'),
   logos_grandes_marques: require('./data/advanced/logos_grandes_marques.json'),
   ligue_champions: require('./data/advanced/ligue_champions.json'),
+  films_pixar: require('./data/advanced/films_pixar.json'),
+  grey_s_anatomy: require('./data/advanced/grey_s_anatomy.json'),
+  harry_potter: require('./data/advanced/harry_potter.json'),
+  automobile: require('./data/advanced/automobile.json'),
+  comedies_francaises: require('./data/advanced/comedies_francaises.json'),
+  dragon_ball: require('./data/advanced/dragon_ball.json'),
+  capitales_du_monde: require('./data/advanced/capitales_du_monde.json'),
+  mathematiques_logique: require('./data/advanced/mathematiques_logique.json'),
 };
