@@ -76,7 +76,7 @@ test('English category endpoint exposes covered localized topics while default s
   const english = await (await fetch(`http://127.0.0.1:${port}/categories?lang=en`)).json();
   assert.equal(french.find(c => c.key === 'movies').label, 'Cinéma');
   assert.ok(french.length > 400);
-  assert.deepEqual(english, [{ key: 'movies', label: 'Cinema', icon: '🎬', count: 50 }]);
+  assert.deepEqual(english, [{ key: 'movies', label: 'Cinema', icon: '🎬', count: CATEGORIES.movies.questions.length }]);
   const unsupported = await (await fetch(`http://127.0.0.1:${port}/categories?lang=es`)).json();
   assert.deepEqual(unsupported, french);
 });
