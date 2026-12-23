@@ -24,4 +24,7 @@ module.exports = {
   geography: require('./data/advanced/geography.json'),
   pokemon: require('./data/advanced/pokemon.json'),
   fast_food: require('./data/advanced/fast_food.json'),
+  movies: require('./data/advanced/movies.json'),
+  qui_suis_je_superheros: require('./data/advanced/qui_suis_je_superheros.json'),
+  science: require('./data/advanced/science.json'),
 };
