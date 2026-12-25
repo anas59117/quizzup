@@ -30,4 +30,11 @@ module.exports = {
   litterature_mondiale: require('./data/advanced/litterature_mondiale.json'),
   qui_suis_je_influenceurs: require('./data/advanced/qui_suis_je_influenceurs.json'),
   beach_volley: require('./data/advanced/beach_volley.json'),
+  manchester_united: require('./data/advanced/manchester_united.json'),
+  roblox: require('./data/advanced/roblox.json'),
+  the_sims: require('./data/advanced/the_sims.json'),
+  qui_suis_je_nba: require('./data/advanced/qui_suis_je_nba.json'),
+  jojo: require('./data/advanced/jojo.json'),
+  playstation: require('./data/advanced/playstation.json'),
+  mode_defiles: require('./data/advanced/mode_defiles.json'),
 };
