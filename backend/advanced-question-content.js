@@ -27,4 +27,6 @@ module.exports = {
   movies: require('./data/advanced/movies.json'),
   qui_suis_je_superheros: require('./data/advanced/qui_suis_je_superheros.json'),
   science: require('./data/advanced/science.json'),
+  litterature_mondiale: require('./data/advanced/litterature_mondiale.json'),
+  qui_suis_je_influenceurs: require('./data/advanced/qui_suis_je_influenceurs.json'),
 };
