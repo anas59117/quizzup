@@ -29,4 +29,5 @@ module.exports = {
   science: require('./data/advanced/science.json'),
   litterature_mondiale: require('./data/advanced/litterature_mondiale.json'),
   qui_suis_je_influenceurs: require('./data/advanced/qui_suis_je_influenceurs.json'),
+  beach_volley: require('./data/advanced/beach_volley.json'),
 };
