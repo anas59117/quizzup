@@ -651,6 +651,8 @@ function publicProfile(viewerId, targetId) {
     wins: s.wins,
     ...follows.counts(targetId),
     topics: topicStats.getPlayerTopics(targetId, 6),
+    masteryTopics: topicStats.getMasteryTopics(targetId).slice(0, 6),
+    masterySummary: topicStats.masterySummary(targetId),
     isYou: viewerId === targetId,
     isFollowing: !!viewerId && follows.isFollowing(viewerId, targetId),
     isFriend: !!viewerId && social.areFriends(viewerId, targetId),

@@ -8,6 +8,7 @@ const releaseExcludedTopicKeys = new Set(releaseExcludedTopics);
 import topicPopularity from './topicPopularity.json';
 import { FREE_AVATAR_IDS, PlayerAvatar } from './PlayerAvatar';
 import { BrandLogo, BrandMark } from './Brand';
+import { LeaveGameButton } from './LeaveGame';
 
 
 export const Icon = memo(function Icon({ name, size = 20, className = '' }) {
@@ -661,7 +662,7 @@ export function BrowseHeader({ controls }) {
   </header>;
 }
 
-export const TopControls = memo(function TopControls({ muted, toggleMute, theme, toggleTheme, playing = false, home = false, onCommunity }) {
+export const TopControls = memo(function TopControls({ muted, toggleMute, theme, toggleTheme, playing = false, home = false, onCommunity, onLeave, leaving, leaveError, solo }) {
   const { lang, toggleLang, t } = useI18n();
   const [open, setOpen] = useState(false);
   const rootRef = useRef(null);
@@ -690,6 +691,7 @@ export const TopControls = memo(function TopControls({ muted, toggleMute, theme,
   const nextLang = { fr: 'EN', en: 'ES', es: 'FR' }[lang] || 'FR';
   return (
     <div ref={rootRef} className={`top-controls mobile-controls${playing ? ' mobile-controls--playing' : ''}`}>
+      {playing && onLeave && <LeaveGameButton onLeave={onLeave} pending={leaving} error={leaveError} solo={solo} />}
       {!home && <button type="button" className="ctrl-btn" onClick={toggleMute}
         aria-label={muted ? t('enableSound') : t('muteSound')}>
         <Icon name={muted ? 'mute' : 'volume'} size={18} />

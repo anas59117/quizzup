@@ -1,3 +1,4 @@
+import { masteryLevel, profileCopy } from './PlayerProgress';
 import React, { useState, useCallback, useEffect } from "react";
 import { CATEGORIES, Icon } from "./ui";
 import { useI18n } from "./i18n";
@@ -24,46 +25,18 @@ export function topicLabel(key) {
 }
 
 export function TopicLevelList({ topics, onSelect, compact = false }) {
-  const { t } = useI18n();
-  if (!topics || !topics.length)
-    return <div className="friends-empty">{t("noTopicsYet")}</div>;
-  return (
-    <div className={`topic-levels ${compact ? "compact" : ""}`}>
-      {topics.map((topic) => {
-        const pct = topic.xpForLevel
-          ? Math.min(
-              100,
-              Math.round((topic.xpIntoLevel / topic.xpForLevel) * 100),
-            )
-          : 0;
-        const Tag = onSelect ? "button" : "div";
-        return (
-          <Tag
-            key={topic.key}
-            className="topic-level-row"
-            onClick={onSelect ? () => onSelect(topic.key) : undefined}
-          >
-            <span className="topic-level-badge">{topic.level}</span>
-            <span className="topic-level-body">
-              <strong>{topicLabel(topic.key)}</strong>
-              <small>
-                {t(topicTitleKey(topic.level))} ·{" "}
-                {t("topicGames", { n: topic.games })}
-              </small>
-              {!compact && (
-                <span className="topic-level-bar" aria-hidden="true">
-                  <span style={{ width: `${pct}%` }} />
-                </span>
-              )}
-            </span>
-          </Tag>
-        );
-      })}
-    </div>
-  );
+  const { t, lang } = useI18n();
+  if (!topics?.length) return <div className="friends-empty">{t('noTopicsYet')}</div>;
+  return <div className={`topic-levels ${compact ? 'compact' : ''}`}>
+    {topics.map(topic => {
+      const Tag = onSelect ? 'button' : 'div';
+      return <Tag key={topic.key} type={onSelect ? 'button' : undefined} className="topic-level-row" onClick={onSelect ? () => onSelect(topic.key) : undefined}>
+        <span className="topic-level-badge">{topic.mastery?.level || '—'}</span>
+        <span className="topic-level-body"><strong>{topicLabel(topic.key)}</strong><small>{masteryLevel(topic.mastery, lang)}</small></span>
+      </Tag>;
+    })}
+  </div>;
 }
-
-// ---- Viewing other players + following ------------------------------------
 
 export function usePlayers(wsRef) {
   const [viewing, setViewing] = useState(null); // { id, loading, profile, unavailable }
@@ -222,7 +195,7 @@ export function PlayerSheet({ players, social, onSelectTopic, onMessage, onChall
               </div>
               <div className="profile-name">{p.name}</div>
               <div className="profile-sub">
-                {t("level")} {p.level} · {p.online ? t("online") : t("offline")}
+                {p.online ? t("online") : t("offline")}{p.masterySummary ? ` · ${p.masterySummary.topicsPlayed} ${profileCopy(lang).explored.toLocaleLowerCase()}` : ''}
               </div>
             </div>
             {!p.isYou && (
@@ -292,7 +265,7 @@ export function PlayerSheet({ players, social, onSelectTopic, onMessage, onChall
             )}
             <div className="section-title">{t("topicsLabel")}</div>
             <TopicLevelList
-              topics={p.topics}
+              topics={p.masteryTopics || p.topics}
               compact
               onSelect={
                 onSelectTopic

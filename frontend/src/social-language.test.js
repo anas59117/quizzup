@@ -25,11 +25,24 @@ afterEach(() => {
 
 test('English challenges are created, accepted and opened with the selected question language', () => {
   act(() => social.createChallenge('peer', 'science', 'async'));
-  expect(messages.at(-1)).toEqual({ type: 'challenge_create', targetId: 'peer', category: 'science', mode: 'async', lang: 'en' });
+  expect(messages.at(-1)).toMatchObject({ type: 'challenge_create', targetId: 'peer', category: 'science', mode: 'async', lang: 'en', requestId: expect.any(String) });
   act(() => social.respondChallenge('challenge', true));
-  expect(messages.at(-1)).toEqual({ type: 'challenge_respond', challengeId: 'challenge', accept: true, lang: 'en' });
+  expect(messages.at(-1)).toMatchObject({ type: 'challenge_respond', challengeId: 'challenge', accept: true, lang: 'en', requestId: expect.any(String) });
   act(() => social.playAsyncChallenge('challenge'));
   expect(messages.at(-1)).toMatchObject({ type: 'async_challenge_play', challengeId: 'challenge', lang: 'en' });
+});
+
+test('duel retries reuse their request ID and unrelated acknowledgements cannot confirm them', () => {
+  act(() => social.createChallenge('peer', 'science', 'live'));
+  const first = messages.at(-1);
+  act(() => social.handleMessage({ type: 'dm_sent', requestId: 'stale', message: { id: 'old', fromId: 'me', toId: 'peer' } }));
+  expect(social.duelAction.status).toBe('pending');
+  act(() => jest.advanceTimersByTime(12000));
+  expect(social.duelAction.status).toBe('error');
+  act(() => social.createChallenge('peer', 'science', 'live'));
+  expect(messages.at(-1).requestId).toBe(first.requestId);
+  act(() => social.handleMessage({ type: 'dm_sent', requestId: first.requestId, message: { id: 'confirmed', fromId: 'me', toId: 'peer' } }));
+  expect(social.duelAction.status).toBe('confirmed');
 });
 
 test('language changes leave the active async question and deadline unchanged while new requests use the latest preference', () => {

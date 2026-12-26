@@ -4,6 +4,7 @@ import { useI18n } from './i18n';
 import { Icon } from './ui';
 import { PlayerAvatar } from './PlayerAvatar';
 import { FriendInviteActions } from './FriendInviteActions';
+import { friendSearchReducer, initialFriendSearch, normalizeFriendQuery } from './friend-search-data';
 
 const QUESTION_ACTIONS = new Set(['challenge_create', 'challenge_respond', 'async_challenge_play', 'async_challenge_answer']);
 
@@ -14,6 +15,11 @@ export function useSocial(wsRef, clientId, lang = 'fr') {
   const [requests, setRequests] = useState([]);
   const [outgoingRequests, setOutgoingRequests] = useState(() => new Set());
   const [friendRequestError,setFriendRequestError]=useState(null);
+  const [friendSearch, searchDispatch] = useReducer(friendSearchReducer, initialFriendSearch);
+  const searchSequence = useRef(0);
+  const searchQuery = useRef('');
+  const [duelAction, setDuelAction] = useState(null);
+  const duelRequest = useRef(null);
   const [legacyDms, setDms] = useState({});
   const [dataState, dispatch] = useReducer(socialDataReducer, initialSocialData);
   const [activeConversationId, setActiveConversationId] = useState(null);
@@ -37,6 +43,16 @@ export function useSocial(wsRef, clientId, lang = 'fr') {
   );
 
   const handleMessage = useCallback((data) => {
+    if (data.requestId && data.requestId === duelRequest.current?.requestId && ['dm_sent', 'challenge_updated', 'social_error', 'rate_limited'].includes(data.type)) {
+      const failed = ['social_error', 'rate_limited'].includes(data.type);
+      setDuelAction({ ...duelRequest.current, status: failed ? 'error' : 'confirmed', code: data.code });
+      duelRequest.current = failed ? { ...duelRequest.current, status: 'error' } : null;
+    }
+    if (data.type === 'friend_search_results' || data.type === 'friend_search_failed') searchDispatch(data);
+    if (data.type === 'friend_request_sent') searchDispatch({ type: 'confirmed', id: data.targetId, relationship: 'outgoing' });
+    if (data.type === 'friend_added') searchDispatch({ type: 'confirmed', id: data.friend.id, relationship: 'friends' });
+    if (data.type === 'friend_request_rejected') searchDispatch({ type: 'action_failed', id: data.targetId, code: data.reason });
+    if ((data.type === 'social_error' && ['friend_request', 'friend_accept'].includes(data.action)) || (data.type === 'rate_limited' && ['FRIEND_REQUEST_RATE_LIMITED', 'FRIEND_ACTION_RATE_LIMITED'].includes(data.code))) searchDispatch({ type: 'action_failed', id: data.targetId, code: data.code });
     if(data.type==='social_error' && data.action==='friend_request')setFriendRequestError({targetId:data.targetId || null});
     if(data.type==='rate_limited' && data.code==='FRIEND_REQUEST_RATE_LIMITED')setFriendRequestError({targetId:null,rateLimited:true});
     if (data.type === 'async_challenge_state' || (data.type === 'social_error' && data.challengeId)) {
@@ -113,6 +129,38 @@ export function useSocial(wsRef, clientId, lang = 'fr') {
   const acceptFriend = (id) => send({ type: 'friend_accept', requesterId: id });
   const declineFriend = (id) => send({ type: 'friend_decline', requesterId: id });
   const removeFriend = (id) => send({ type: 'friend_remove', targetId: id });
+  const prepareFriendSearch = useCallback(value => {
+    searchQuery.current = normalizeFriendQuery(value);
+    searchDispatch({ type: 'prepare', query: searchQuery.current });
+  }, []);
+  const clearFriendSearch = useCallback(() => { searchQuery.current = ''; searchDispatch({ type: 'clear' }); }, []);
+  const searchFriends = useCallback(value => {
+    const query = normalizeFriendQuery(value);
+    if (!query || query !== searchQuery.current) return false;
+    const requestId = `friend-${++searchSequence.current}`;
+    searchDispatch({ type: 'search', query, requestId });
+    const sent = send({ type: 'friend_search', query, requestId });
+    if (!sent) searchDispatch({ type: 'friend_search_failed', query, requestId, code: 'unavailable' });
+    return sent;
+  }, [send]);
+  const sendFriendSearchRequest = id => {
+    const player = friendSearch.players.find(row => row.id === id);
+    if (!player || friendSearch.pending[id] || !['none', 'incoming'].includes(player.relationship)) return false;
+    const sent = player.relationship === 'incoming' ? acceptFriend(id) : addFriend(id);
+    if (sent) searchDispatch({ type: 'sending', id });
+    else searchDispatch({ type: 'action_failed', id });
+    return sent;
+  };
+  useEffect(() => {
+    if (!friendSearch.loading || !friendSearch.requestId) return undefined;
+    const timer = setTimeout(() => searchDispatch({ type: 'friend_search_failed', query: friendSearch.query, requestId: friendSearch.requestId, code: 'unavailable' }), 10000);
+    return () => clearTimeout(timer);
+  }, [friendSearch.loading, friendSearch.query, friendSearch.requestId]);
+  useEffect(() => {
+    if (!Object.keys(friendSearch.pending).length) return undefined;
+    const timer = setTimeout(() => searchDispatch({ type: 'action_failed', code: 'unavailable' }), 10000);
+    return () => clearTimeout(timer);
+  }, [friendSearch.pending]);
   const sendDM = (targetId, text) => {
     if (!text.trim()) return false;
     const sent = send({ type: 'dm', targetId, text: text.trim(), clientMessageId: globalThis.crypto?.randomUUID?.() || String(Date.now()) });
@@ -150,7 +198,15 @@ export function useSocial(wsRef, clientId, lang = 'fr') {
   }, [requestHistory, markRead]);
   const closeConversation = useCallback(() => { activeRef.current = null; setActiveConversationId(null); }, []);
   const createChallenge = (targetId, category, mode = 'live') => {
-    const sent = send({ type: 'challenge_create', targetId, category, mode });
+    if (duelRequest.current?.status === 'pending') return false;
+    const retry = duelRequest.current;
+    const requestId = retry && retry.targetId === targetId && retry.category === category && retry.mode === mode
+      ? retry.requestId : globalThis.crypto?.randomUUID?.() || `duel-${Date.now()}-${++asyncSequence.current}`;
+    const action = { requestId, targetId, category, mode, status: 'pending' };
+    duelRequest.current = action;
+    const sent = send({ type: 'challenge_create', targetId, category, mode, requestId });
+    setDuelAction({ ...action, status: sent ? 'pending' : 'error' });
+    if (!sent) duelRequest.current = { ...action, status: 'error' };
     if (sent) dispatch({ type: 'pending', key: `challenge:${targetId}` });
     return sent;
   };
@@ -173,10 +229,19 @@ export function useSocial(wsRef, clientId, lang = 'fr') {
   };
   const closeAsyncChallenge = () => { activeAsyncRef.current = null; setActiveAsyncChallengeId(null); if (activeRef.current) markRead(activeRef.current); };
   const respondChallenge = (challengeId, accept) => {
-    const sent = send({ type: 'challenge_respond', challengeId, accept });
+    const sent = send({ type: 'challenge_respond', challengeId, accept, requestId: globalThis.crypto?.randomUUID?.() || `duel-response-${Date.now()}-${++asyncSequence.current}` });
     if (sent) dispatch({ type: 'pending', key: challengeId });
     return sent;
   };
+  useEffect(() => {
+    if (duelAction?.status !== 'pending') return undefined;
+    const timer = setTimeout(() => {
+      if (duelRequest.current?.requestId !== duelAction.requestId) return;
+      duelRequest.current = { ...duelRequest.current, status: 'error' };
+      setDuelAction({ ...duelRequest.current, code: 'timeout' });
+    }, 12000);
+    return () => clearTimeout(timer);
+  }, [duelAction]);
   useEffect(() => {
     let previous;
     const refresh = () => {
@@ -206,7 +271,7 @@ export function useSocial(wsRef, clientId, lang = 'fr') {
   return {
     ...dataState, clientId, connected, activeAsyncChallengeId, playAsyncChallenge, answerAsyncChallenge, closeAsyncChallenge, activeConversationId, requestConversations, requestHistory,
     openConversation, closeConversation, markRead, createChallenge, respondChallenge,
-    friends, requests, outgoingRequests, friendRequestError, dms, gameChat, gameChatSeenRef,
+    friends, requests, outgoingRequests, friendRequestError, friendSearch, prepareFriendSearch, clearFriendSearch, searchFriends, sendFriendSearchRequest, duelAction, dms, gameChat, gameChatSeenRef,
     handleMessage, addFriend, acceptFriend, declineFriend, removeFriend,
     sendDM, sendGameChat, clearGameChat,
   };

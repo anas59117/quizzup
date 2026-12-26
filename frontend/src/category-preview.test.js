@@ -25,7 +25,7 @@ test('cover leads the page and playing is offered before secondary statistics', 
   const title = container.querySelector('#quiz-title');
   const play = container.querySelector('.cp-play');
   expect(image.compareDocumentPosition(title) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-  expect(play.compareDocumentPosition(container.querySelector('.cp-stats')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(play.compareDocumentPosition(container.querySelector('.cp-mastery')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
 });
 
 test('existing editorial photographs also appear on the quiz detail', () => {
@@ -47,9 +47,9 @@ test('an unavailable cover preserves the themed hero, title and working play act
 
 test('real progress and existing play, friend, follow and navigation callbacks remain wired', () => {
   const onPlay = jest.fn(), onChallenge = jest.fn(), onToggleFollow = jest.fn(), onBack = jest.fn();
-  render('foot_fr', { stats: { topics: [{ key: 'foot_fr', completion: 60, bestStreak: 8, level: 3 }] }, onPlay, onChallenge, onToggleFollow, onBack, following: true });
-  expect(container.querySelector('.cp-stats').textContent).toContain('60%');
-  expect(container.querySelector('.cp-stats').textContent).toContain('Niveau 3');
+  render('foot_fr', { stats: { masteryTopics: [{ key: 'foot_fr', mastery: { level: 3, tier: 'intermediate', accuracy: 60, distinctAnswered: 20 } }] }, onPlay, onChallenge, onToggleFollow, onBack, following: true });
+  expect(container.querySelector('.cp-mastery').textContent).toContain('60%');
+  expect(container.querySelector('.cp-mastery').textContent).toContain('Niveau 3');
   act(() => container.querySelector('.cp-play').click());
   choose('Duel rapide');
   for (const selector of ['.cp-ghost', '.cp-icon-btn[aria-pressed]', '.cp-back']) act(() => container.querySelector(selector).click());
@@ -118,7 +118,7 @@ test('English featured pitch and compact progress do not retain French labels', 
   localStorage.setItem('quizzup-lang', 'en');
   render();
   expect(container.querySelector('.cp-info').textContent).toContain('From Peter Parker to Miles Morales.');
-  expect(container.querySelector('.cp-stats').textContent).toContain('Level 1');
+  expect(container.querySelector('.cp-mastery').textContent).toContain('Not explored yet');
   expect(container.querySelector('.cp-friends').textContent).toContain('Challenge your friends');
 });
 

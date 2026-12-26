@@ -1,6 +1,6 @@
 // Editorial player card in QuizzUp red and ivory.
-// Show identity and XP first, with artwork reserved for earned specialties.
-// The XP line ties player progress to the identity card.
+// Show identity and topic mastery first, with artwork reserved for earned specialties.
+// The mastery summary reflects server-confirmed topic progress.
 import React, { useEffect, useRef, useState } from 'react';
 import { BrowseHeader, CATEGORIES, Icon } from './ui';
 import { useI18n } from './i18n';
@@ -10,7 +10,7 @@ import { ProfileStats } from './stats';
 import { StreakCalendar } from './DailyStreak';
 import { getTopicCover } from './topicCovers';
 import { localizedTopicTitle } from './topicTitles';
-import {PlayerProgress, profileCopy} from './PlayerProgress';
+import {PlayerProgress, profileCopy, masteryLevel} from './PlayerProgress';
 import {ProfileFriends} from './ProfileFriends';
 
 const categoriesByKey = new Map(CATEGORIES.map(category => [category.key, category]));
@@ -82,7 +82,7 @@ export function ProfileContent({
     } finally { setUploading(false); }
   };
 
-  const topics = stats.topics || [];
+  const topics = [...(stats.masteryTopics || stats.topics || [])].sort((a,b) => (b.mastery?.level || 0) - (a.mastery?.level || 0) || (b.mastery?.distinctAnswered || 0) - (a.mastery?.distinctAnswered || 0));
   const friendCount = social?.friends?.length || 0;
   const hasPlayed = stats.games > 0 || topics.length > 0;
   const hasLeagueActivity = league && (league.wins > 0 || league.losses > 0 || league.lp > 0);
@@ -256,7 +256,7 @@ function Specialty({ topic, lang, levelLabel, onSelect, compact = false }) {
       </span>}
       <span className="pf-theme-copy">
         <strong className="pf-theme-name">{title}</strong>
-        <span className="pf-theme-level">{levelLabel} {topic.level}</span>
+        <span className="pf-theme-level">{masteryLevel(topic.mastery, lang)}</span>
       </span>
       {compact && <Icon name="arrow" size={16} />}
     </button>

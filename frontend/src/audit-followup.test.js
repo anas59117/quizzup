@@ -11,12 +11,12 @@ beforeEach(()=>{global.IS_REACT_ACT_ENVIRONMENT=true;localStorage.setItem('quizz
 afterEach(()=>{act(()=>root.unmount());container.remove();});
 const render=element=>act(()=>root.render(<I18nProvider>{element}</I18nProvider>));
 const social={friends:[],requests:[],outgoingRequests:new Set()};
-const profileProps={name:'Alex',avatar:'robot',clientId:'self',stats:{level:4,topics:[{key:'rap_fr',level:3},{key:'minecraft',level:2}]},social};
+const profileProps={name:'Alex',avatar:'robot',clientId:'self',stats:{level:4,masterySummary:{topicsPlayed:2,mastered:0},masteryTopics:[{key:'rap_fr',mastery:{level:3,distinctAnswered:28}},{key:'minecraft',mastery:{level:2,distinctAnswered:12}}]},social};
 
-test('profile exposes own publications and a clearly named global level without XP clutter',()=>{
+test('profile exposes own publications and server-confirmed topic mastery without XP clutter',()=>{
  const open=jest.fn();render(<ProfileContent {...profileProps} onOpenOwnPosts={open} stats={{...profileProps.stats,games:12,xpIntoLevel:1260,xpForLevel:2400}} />);
- expect(container.querySelector('.profile-player-progress').textContent).toContain('Niveau QuizzUp 4');
- expect(container.querySelector('.progression-main').textContent).not.toContain('1260');
+ expect(container.querySelector('.profile-player-progress').textContent).toContain('2Thèmes explorés');
+ expect(container.querySelector('.mastery-summary').textContent).not.toContain('1260');
  const posts=container.querySelector('.profile-own-posts');expect(posts).not.toBeNull();
  act(()=>posts.click());expect(open).toHaveBeenCalledTimes(1);
  expect([...container.querySelectorAll('button')].some(b=>b.textContent.includes('Modifier'))).toBe(true);

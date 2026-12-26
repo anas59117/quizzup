@@ -1,6 +1,6 @@
 // Direction: warm editorial — ivory paper, charcoal ink, QuizzUp red.
 // Rules: clear type, quiet hairlines, honest presence and persistent conversations.
-// Signature: gold duel invitations embedded in the personal conversation.
+// Signature: rose duel invitations embedded in the personal conversation.
 import React, { useState, useEffect, useRef } from 'react';
 import { useI18n } from './i18n';
 import { Icon, CATEGORIES } from './ui';
@@ -9,13 +9,21 @@ import { FriendInviteActions } from './FriendInviteActions';
 import { SOCIAL_COPY } from './social-copy';
 import './messenger.css';
 import { AsyncChallenge } from './AsyncChallenge';
+import { FriendSearchSheet, FRIEND_SEARCH_COPY } from './FriendSearchSheet';
+import { MessengerDuelInvitation, MessengerDuelResult, DuelTopicHeading } from './MessengerDuelCards';
+import { localizedTopicTitle } from './topicTitles';
+import './messenger-parity.css';
 
-export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoinFriend, pending, initialPeerId, initialChallengePeer, onChallengeOpened }) {
+export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoinFriend, pending, initialPeerId, initialChallengePeer, onChallengeOpened, ownAvatar }) {
   const { lang } = useI18n();
   const c = SOCIAL_COPY[lang] || SOCIAL_COPY.fr;
   const [query, setQuery] = useState('');
   const [drafts, setDrafts] = useState({});
   const [chooser, setChooser] = useState(false);
+  const [addingFriend, setAddingFriend] = useState(false);
+  const [themeQuery, setThemeQuery] = useState('');
+  const chooserRequest = useRef(null);
+  const friendCopy = FRIEND_SEARCH_COPY[lang] || FRIEND_SEARCH_COPY.fr;
   const [mode, setMode] = useState('live');
   const asyncId = social.activeAsyncChallengeId;
   const [sendError, setSendError] = useState(false);
@@ -28,7 +36,7 @@ export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoin
   const peers = [...new Map([...conversations.map(item => item.peer), ...social.friends].filter(Boolean).map(peer => [peer.id, peer])).values()];
   const peer = peers.find(item => item.id === id);
   const draft = drafts[id] || '';
-  const back = () => { if (asyncId) social.closeAsyncChallenge(); else if (chooser) setChooser(false); else if (id) social.closeConversation(); else onBack?.(); };
+  const back = () => { if (asyncId) social.closeAsyncChallenge(); else if (addingFriend) setAddingFriend(false); else if (chooser) setChooser(false); else if (id) social.closeConversation(); else onBack?.(); };
   useEffect(() => {
     social.requestConversations();
     if (initialPeerId) social.openConversation(initialPeerId);
@@ -83,38 +91,18 @@ export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoin
     return Number.isNaN(parsed.getTime()) ? '' : parsed.toLocaleTimeString(lang, { hour: '2-digit', minute: '2-digit' });
   };
   const preview = message => !message ? c.newMessage : message.kind === 'challenge' ? c.invite : message.kind === 'result' ? c.result : message.text;
-  const theme = category => CATEGORIES.find(item => item.key === category)?.label || category;
+  const chooseTheme = category => {
+    if (social.createChallenge(id, category, mode)) chooserRequest.current = { peer: id, category, mode };
+  };
+  useEffect(() => {
+    const request = chooserRequest.current, action = social.duelAction;
+    if (request && action?.status === 'confirmed' && action.targetId === request.peer && action.category === request.category && action.mode === request.mode) { setChooser(false); chooserRequest.current = null; }
+  }, [social.duelAction]);
   const send = event => {
     event.preventDefault();
     if (!draft.trim() || social.pendingActions?.[id]) return;
     if (social.sendDM(id, draft)) { submitted.current[id] = { text: draft.trim(), ids: new Set(messages.map(message => message.id)) }; setSendError(false); }
     else setSendError(true);
-  };
-  const challengeCard = message => {
-    const challenge = message.challenge;
-    if (!challenge) return null;
-    const waiting = challenge.status === 'pending' && new Date(challenge.expiresAt).getTime() > Date.now();
-    const status = challenge.status === 'pending' && !waiting ? 'expired' : challenge.status;
-    return <section className="messenger-duel" aria-label={c.invite}>
-      <span className="messenger-kicker"><Icon name="bolt" size={16} /> {c.invite}</span>
-      <h3>{theme(challenge.category)}</h3>{challenge.mode === 'async' && <small>{c.asyncMode}</small>}
-      <p>{c[status] || status}</p>
-      {waiting && challenge.toId === social.clientId && <div className="messenger-actions">
-        <button disabled={social.pendingActions?.[challenge.id] || !social.connected} onClick={() => social.respondChallenge(challenge.id, true)}>{c.accept}</button>
-        <button className="quiet" disabled={social.pendingActions?.[challenge.id] || !social.connected} onClick={() => social.respondChallenge(challenge.id, false)}>{c.decline}</button>
-      </div>}
-      {challenge.mode === 'async' && (status === 'accepted' || (waiting && challenge.fromId === social.clientId) || status === 'completed') && <button disabled={!social.connected || social.asyncPending?.[challenge.id]} onClick={() => social.playAsyncChallenge(challenge.id)}>{status === 'completed' ? c.result : social.asyncRuns?.[challenge.id]?.status === 'waiting' ? c.asyncWaiting : c.asyncPlay}</button>}
-      {['completed', 'declined', 'expired'].includes(status) && <button disabled={!social.connected || social.pendingActions?.[`challenge:${id}`]} onClick={() => social.createChallenge(id, challenge.category, challenge.mode || 'live')}>{c.rematch}</button>}
-    </section>;
-  };
-  const resultCard = message => {
-    const result = message.result || {};
-    const scores = result.scores || [];
-    const own = scores.find(score => score.id === social.clientId)?.score ?? result.score;
-    const other = scores.find(score => score.id !== social.clientId)?.score ?? result.opponentScore;
-    return <section className="messenger-duel messenger-result"><span className="messenger-kicker"><Icon name="trophy" size={16} />{c.result}</span><h3>{theme(result.category)}</h3>
-      {own != null && other != null && <p className="messenger-score"><span>{c.you}<strong>{own}</strong></span><span aria-hidden="true">:</span><span>{peer?.name}<strong>{other}</strong></span></p>}
-      <button disabled={!result.category || !social.connected || social.pendingActions?.[`challenge:${id}`]} onClick={() => social.createChallenge(id, result.category)}>{c.rematch}</button></section>;
   };
   return <main id="main-content" tabIndex={-1} ref={shellRef} className={`messenger ${id ? 'is-thread' : ''}`} aria-labelledby="messages-title">
     <header className="messenger-header">
@@ -122,6 +110,7 @@ export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoin
       {id ? <button className="messenger-peer" disabled={!onOpenPlayer} onClick={() => onOpenPlayer?.(id)} aria-label={`${c.profile} · ${peer?.name || ''}`}>
         <span className="messenger-avatar"><PlayerAvatar avatar={peer?.avatar} /></span><span><strong>{peer?.name || c.title}</strong><small>{peer?.online ? c.online : c.offline}</small></span>
       </button> : <div><span className="messenger-kicker">{c.eyebrow}</span><h1 id="messages-title" tabIndex={-1}>{c.title}{social.unreadCount > 0 && <span className="messenger-total">{social.unreadCount}</span>}</h1></div>}
+      {!id && <button className="messenger-add-friend" type="button" onClick={() => setAddingFriend(true)}><Icon name="users" size={18}/><span>{friendCopy.title}</span></button>}
       {id && <button className="messenger-challenge" onClick={() => { setMode('live'); setChooser(true); }} aria-label={c.challenge}><Icon name="bolt" size={19} /><span>{c.challenge}</span></button>}
     </header>
     {id && <h1 id="messages-title" tabIndex={-1} className="screen-reader-only">{c.title} · {peer?.name || c.title}</h1>}
@@ -135,7 +124,7 @@ export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoin
         {messages.map((message, index) => <React.Fragment key={message.id}>
           {(index === 0 || date(message.createdAt) !== date(messages[index - 1].createdAt)) && <p className="messenger-date">{date(message.createdAt)}</p>}
           <article className={`messenger-message ${message.fromId === social.clientId ? 'own' : ''}`}>
-            {message.kind === 'challenge' ? challengeCard(message) : message.kind === 'result' ? resultCard(message) : <p className="messenger-bubble">{message.text}</p>}
+            {message.kind === 'challenge' ? <MessengerDuelInvitation message={message} social={social} peer={peer} lang={lang} copy={c}/> : message.kind === 'result' ? <MessengerDuelResult message={message} social={social} peer={peer} lang={lang} copy={c} ownAvatar={ownAvatar}/> : <p className="messenger-bubble">{message.text}</p>}
             <time dateTime={new Date(message.createdAt).toISOString()}>{time(message.createdAt)}</time>
           </article></React.Fragment>)}<div ref={endRef} />
       </div>
@@ -146,7 +135,7 @@ export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoin
       </form>
     </> : <div className={`messenger-inbox${peers.length === 0 ? ' is-empty' : ''}`}>
       <label className="messenger-search"><Icon name="search" size={20} /><input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={c.search} aria-label={c.search} /></label>
-      {social.requests.length > 0 && <details className="messenger-requests"><summary>{c.requests}<span>{social.requests.length}</span></summary>{social.requests.map(request => <div className="messenger-request" key={request.id}><span className="messenger-avatar"><PlayerAvatar avatar={request.avatar} /></span><strong>{request.name}</strong><button onClick={() => social.acceptFriend(request.id)}>{c.accept}</button><button aria-label={`${c.decline} ${request.name}`} onClick={() => social.declineFriend(request.id)}><Icon name="close" size={16} /></button></div>)}</details>}
+      {social.requests.length > 0 && <details className="messenger-requests" open><summary>{c.requests}<span>{social.requests.length}</span></summary>{social.requests.map(request => <div className="messenger-request" key={request.id}><span className="messenger-avatar"><PlayerAvatar avatar={request.avatar} /></span><strong>{request.name}</strong><button onClick={() => social.acceptFriend(request.id)}>{c.accept}</button><button aria-label={`${c.decline} ${request.name}`} onClick={() => social.declineFriend(request.id)}><Icon name="close" size={16} /></button></div>)}</details>}
       {social.loading?.conversations && <p className="messenger-state" role="status">{c.loading}</p>}
       {!social.loading?.conversations && peers.length === 0 && !query && <div className="messenger-empty"><span className="messenger-empty-symbol"><Icon name="chat" size={36} /></span><h2>{c.empty}</h2><p>{c.emptyHelp}</p></div>}
       {query && !peers.some(item => item.name?.toLocaleLowerCase().includes(query.toLocaleLowerCase())) && <p className="messenger-state">{c.noResults}</p>}
@@ -162,7 +151,8 @@ export function Messenger({ social, onBack, onOpenPlayer, onInviteFriend, onJoin
       const first = buttons[0], last = buttons[buttons.length - 1];
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
-    }}><header><h2 id="messenger-choose">{c.choose}</h2><button autoFocus className="messenger-icon" aria-label={c.cancel} onClick={() => setChooser(false)}><Icon name="close" size={20} /></button></header><div className="messenger-modes" role="group" aria-label={c.mode}><button aria-pressed={mode === 'live'} onClick={() => setMode('live')}>{c.liveMode}</button><button aria-pressed={mode === 'async'} onClick={() => setMode('async')}>{c.asyncMode}</button></div><p>{mode === 'async' ? c.asyncHelp : c.chooseHelp}</p><div className="messenger-themes">{CATEGORIES.map(category => <button disabled={!social.connected || social.pendingActions?.[`challenge:${id}`]} key={category.key} onClick={() => { if (social.createChallenge(id, category.key, mode)) setChooser(false); }}><span>{category.label}</span><Icon name="arrow" size={18} /></button>)}</div></div>}
+    }}><header><h2 id="messenger-choose">{c.choose}</h2><button autoFocus className="messenger-icon" aria-label={c.cancel} onClick={() => setChooser(false)}><Icon name="close" size={20} /></button></header><div className="messenger-modes" role="group" aria-label={c.mode}><button aria-pressed={mode === 'live'} onClick={() => setMode('live')}>{c.liveMode}</button><button aria-pressed={mode === 'async'} onClick={() => setMode('async')}>{c.asyncMode}</button></div><p>{mode === 'async' ? c.asyncHelp : c.chooseHelp}</p><label className="messenger-search messenger-theme-search"><Icon name="search" size={18}/><input type="search" value={themeQuery} onChange={event => setThemeQuery(event.target.value)} placeholder={lang === 'fr' ? 'Rechercher un quiz' : lang === 'es' ? 'Buscar un tema' : 'Search topics'} aria-label={lang === 'fr' ? 'Rechercher un quiz' : lang === 'es' ? 'Buscar un tema' : 'Search topics'}/></label>{social.duelAction?.status === 'pending' && <p role="status">{c.sending}</p>}{social.duelAction?.status === 'error' && <p role="alert">{c.error}</p>}<div className="messenger-themes">{CATEGORIES.filter(category => localizedTopicTitle(category, lang).toLocaleLowerCase().includes(themeQuery.toLocaleLowerCase())).map(category => <button disabled={!social.connected || social.pendingActions?.[`challenge:${id}`]} key={category.key} onClick={() => chooseTheme(category.key)}><DuelTopicHeading categoryKey={category.key} lang={lang}/><Icon name="arrow" size={18} /></button>)}</div></div>}
+    {addingFriend && <FriendSearchSheet social={social} onClose={() => setAddingFriend(false)}/>}
     {asyncId && <AsyncChallenge social={social} challengeId={asyncId} onClose={() => { social.closeAsyncChallenge(); shellRef.current?.querySelector('.messenger-challenge')?.focus(); }} />}
   </main>;
 }

@@ -27,6 +27,9 @@ test('thread actions send selected theme; Escape closes chooser then thread', ()
  act(() => container.querySelector('.messenger-challenge').click());
  expect(container.querySelector('[role="dialog"]')).not.toBeNull();
  act(() => container.querySelector('.messenger-themes button').click()); expect(social.createChallenge).toHaveBeenCalledWith('peer','movies','live');
+ expect(container.querySelector('.messenger-sheet')).not.toBeNull();
+ render({...social,duelAction:{targetId:'peer',category:'movies',mode:'live',status:'confirmed'}});
+ expect(container.querySelector('.messenger-sheet')).toBeNull();
  act(() => window.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}))); expect(social.closeConversation).toHaveBeenCalled();
 });
 test('challenge acceptance uses canonical recipient identity and disables duplicate pending actions', () => {

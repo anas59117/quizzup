@@ -4,11 +4,11 @@ import { StreakBadge } from './DailyStreak';
 import { ShareCard } from './ShareCard';
 import { ChallengeButton } from './ChallengeLink';
 import { CATEGORIES, FAMILIES, categoriesInFamily, normalizeForSearch, famLabel, SoloToggle, CategoryTile, FamilyGrid, SearchBar, PlayerPhoto, Icon, BrowseHeader } from './ui';
-import {PlayerProgress} from './PlayerProgress';
+import {TopicMasteryStatus, TopicMasteryResult, masteryLevel, profileCopy} from './PlayerProgress';
 import { CategoryTileV4 } from './CategoryTileV4';
 import { Leaderboard } from './multiplayer';
 import { FriendInviteActions } from './FriendInviteActions';
-import { TopicLevelList, topicTitleKey, topicLabel } from './players';
+import { topicLabel } from './players';
 import { useI18n } from './i18n';
 import { FREE_AVATAR_IDS, PlayerAvatar, avatarId } from './PlayerAvatar';
 import { ShopArt as QV4ShopArt } from './shop-art';
@@ -100,10 +100,7 @@ export function CategoryPreviewContent({ category, stats, onBack, onPlay, onChal
   const family = category.family ? famLabel(t, category.family) : 'Quiz';
   const description = (lang === 'fr' ? presentation.description : presentation.englishDescription) || '';
   const eyebrow = presentation.eyebrow || family;
-  const topicStats = (stats?.topics || []).find(topic => topic.key === category.key) || {};
-  const completion = Number.isFinite(topicStats.completion) ? `${topicStats.completion}%` : '—';
-  const bestStreak = Number.isFinite(topicStats.bestStreak) ? topicStats.bestStreak : '—';
-  const topicLevel = topicStats.level || 1;
+  const topicStats = (stats?.masteryTopics || stats?.topics || []).find(topic => topic.key === category.key) || {};
   const resolvedImage = artwork && loadedCover?.src === artwork.src ? loadedCover.url : null;
   return (
     <main id="main-content" tabIndex={-1} aria-labelledby="quiz-title" className={`container wide category-preview-v4 cp-detail${artwork ? ' cp-has-artwork' : ''}`} data-topic={category.key} data-family={category.family}
@@ -132,11 +129,7 @@ export function CategoryPreviewContent({ category, stats, onBack, onPlay, onChal
         <button className="cp-play" onClick={() => setPlayOpen(true)} disabled={pending} aria-haspopup="dialog" aria-expanded={playOpen}><Icon name="bolt" size={20} />{t('playNow')}</button>
         <button className="cp-ghost" onClick={onChallenge} disabled={pending} aria-label={t('challengeFriend')}><Icon name="users" size={22} /></button>
       </div>
-      <div className="cp-stats" aria-label={t('yourProgress')}>
-        <div className="cp-stat cp-stat-level"><Icon name="trophy" size={16} /><b>{t('level')} {topicLevel}</b></div>
-        <div className="cp-stat"><span>{t('progressLabel')}</span><b>{completion}</b></div>
-        <div className="cp-stat" title={t('bestStreakLabel')}><span>{t('streakLabelShort')}</span><b>{bestStreak}</b></div>
-      </div>
+      <div className="cp-mastery"><TopicMasteryStatus mastery={topicStats.mastery} /></div>
       <section className="cp-friends" aria-labelledby="quiz-friends-title">
         <div className="cp-friends-symbol" aria-hidden="true"><Icon name="users" size={23} /></div>
         <button className="cp-friend-invite" onClick={onChallenge} disabled={pending}>
@@ -275,8 +268,8 @@ export function LeaderboardContent({ board, loading, onBack, category = null, on
                 <div className="podium-rank">#{entry.rank}</div>
                 <div className="podium-avatar"><PlayerAvatar avatar={entry.avatar} /></div>
                 <div className="podium-name">{entry.name}</div>
-                <div className="podium-level">{t('level')} {entry.level}</div>
-                <div className="podium-xp">{entry.xp.toLocaleString()} XP</div>
+                <div className="podium-level">{category ? masteryLevel(entry.mastery, lang) : `${t('level')} ${entry.level}`}</div>
+                <div className="podium-xp">{category ? (entry.mastery ? `${Math.round(entry.mastery.accuracy || 0)}% · ${entry.mastery.distinctAnswered || 0} ${profileCopy(lang).distinct}` : '—') : `${(entry.xp || 0).toLocaleString()} XP`}</div>
               </div>
             ))}
           </div>
@@ -296,9 +289,9 @@ export function LeaderboardContent({ board, loading, onBack, category = null, on
                   <span className="global-avatar"><PlayerAvatar avatar={entry.avatar} /></span>
                   <span className="global-player">
                     <strong>{entry.name}{entry.isYou ? ` · ${t('you')}` : ''}</strong>
-                    <small>{t('level')} {entry.level} · {entry.winRate}% {String(t('wins')).toLowerCase()}</small>
+                    <small>{category ? masteryLevel(entry.mastery, lang) : `${t('level')} ${entry.level}`} · {entry.winRate}% {String(t('wins')).toLowerCase()}</small>
                   </span>
-                  <span className="global-xp">{entry.xp.toLocaleString()}<small>XP</small></span>
+                  <span className="global-xp">{category ? `${Math.round(entry.mastery?.accuracy || 0)}%` : (entry.xp || 0).toLocaleString()}<small>{category ? t('correctAnswers') : 'XP'}</small></span>
                 </div>
               ))}
             </div>
@@ -320,7 +313,7 @@ export { WorldMatchSearch as WaitingContent, DuelRoundIntro as RoundIntroContent
 export const QuestionContent = EnhancedQuestionContent;
 
 export function FinishedContent({ result, opponents, myId, avatar, name, frame, social, addFriend, playAgain, rematch, rematchWaiting, rematchStarting, newMatch, adOffer, onWatchAd, adClaimed, streak, onShowShare, leagueAward, notices = [], onOpenMessages }) {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const [showShare, setShowShare] = useState(false);
   const [showDetails, setShowDetails] = useState(false);
   const { won, tie } = result;
@@ -412,7 +405,7 @@ export function FinishedContent({ result, opponents, myId, avatar, name, frame, 
           )}
         </div>
 
-        {result.stats && <div className="res-level"><PlayerProgress result stats={result.stats} before={result.progressionBefore} earned={result.xp}/></div>}
+        {result.topicProgression && <div className="res-level"><TopicMasteryResult progression={result.topicProgression} title={topicLabel(result.topicProgression.categoryKey)} /></div>}
         <div className="res-cta">
           {!isSolo ? (
             <button className="res-btn-primary" onClick={rematch} disabled={rematchWaiting || rematchStarting}>
@@ -451,24 +444,9 @@ export function FinishedContent({ result, opponents, myId, avatar, name, frame, 
       <div className="res-stats">
         <div className="res-stat"><b>{correctPct === null ? '—' : `${correctPct}%`}</b><span>{t('correctAnswers')}</span></div>
         <div className="res-stat"><b>{avgSec === null ? '—' : `${avgSec.toFixed(1)}s`}</b><span>{t('averageTime')}</span></div>
-        <div className="res-stat"><b>{result.topic ? `N${result.topic.level}` : `+${result.xp}`}</b><span>{result.topic ? t('topicLevel') : t('xpTotal')}</span></div>
+        <div className="res-stat"><b>{masteryLevel(result.topicProgression?.after, lang)}</b><span>{t('topicLevel')}</span></div>
       </div>
       <div className="res-player-identity"><PlayerAvatar avatar={avatar} /><span>{name}</span></div>
-      {result.topic && (
-        <div className="result-topic-level">
-          <span className="topic-level-badge">{result.topic.level}</span>
-          <span>
-            <strong>{t('topicLevelUp', { level: result.topic.level, topic: topicLabel(result.topic.key) })}</strong>
-            <small>{t(topicTitleKey(result.topic.level))}</small>
-          </span>
-        </div>
-      )}
-      <div className="xp-breakdown">
-        <div className="xpb-row"><span>{t('matchScore')}</span><span>{result.finalScore}</span></div>
-        <div className="xpb-row"><span>{t('finishBonus')}</span><span>+{result.xpBreakdown?.finishBonus ?? 0}</span></div>
-        <div className="xpb-row"><span>{t('winBonus')}</span><span>+{result.xpBreakdown?.winBonus ?? 0}</span></div>
-        <div className="xpb-row total"><span>{t('xpTotal')}</span><span>{result.xp}</span></div>
-      </div>
       {!isSolo && <Leaderboard leaderboard={result.leaderboard || []} myId={myId} />}
       <div className="result-streak-row">
         <StreakBadge streak={streak?.streak || 0} />
