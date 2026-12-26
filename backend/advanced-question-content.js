@@ -37,4 +37,7 @@ module.exports = {
   jojo: require('./data/advanced/jojo.json'),
   playstation: require('./data/advanced/playstation.json'),
   mode_defiles: require('./data/advanced/mode_defiles.json'),
+  metal_gear: require('./data/advanced/metal_gear.json'),
+  minecraft: require('./data/advanced/minecraft.json'),
+  traditions_fetes_du_monde: require('./data/advanced/traditions_fetes_du_monde.json'),
 };

@@ -31,8 +31,9 @@ for (const [key, rows] of Object.entries(packs)) {
     for (const row of rows) {
       assert.deepEqual(CATEGORIES[key].questions.find(q => q.text === row.fr.text), row.fr);
       assert.match(row.fr.fact, /^adv-20261218-/);
-      assert.equal(new URL(row.fr.source).protocol, 'https:');
-      assert.equal(row.evidence.url, row.fr.source);
+      assert.equal(new URL(row.fr.editorialSource).protocol, 'https:');
+      assert.equal(row.evidence.url, row.fr.editorialSource);
+      assert.equal(Object.hasOwn(row.fr, 'source'), false, 'Editorial URLs must not use the public image-source field');
       assert.ok(row.evidence.claim.trim().length >= 20);
       const loaded = pool.find(q => q.text === row.fr.text);
       assert.deepEqual(difficulty.get(loaded), {
@@ -54,9 +55,12 @@ for (const [key, rows] of Object.entries(packs)) {
         assert.equal(view.text, en.text);
         assert.deepEqual(view.answers, [...en.answers.slice(shift), ...en.answers.slice(0, shift)]);
         assert.equal(view.answers[view.correct], en.answers[fr.correct]);
-        const display = localizer.questionDisplay(q, 'en', key);
-        assert.equal(Object.hasOwn(display, 'correct'), false);
-        assert.equal(Object.hasOwn(display, 'evidence'), false);
+        for (const language of ['fr', 'en']) {
+          const display = localizer.questionDisplay(q, language, key);
+          for (const field of ['correct', 'evidence', 'source', 'editorialSource', 'fact', 'angle']) {
+            assert.equal(Object.hasOwn(display, field), false, `${key}/${language}: leaked ${field}`);
+          }
+        }
       }
     }
   });
@@ -100,6 +104,24 @@ for (const [key, rows] of Object.entries(packs)) {
     assert.ok(advanced.some(q => q.difficulty === 'expert' && rows.some(row => row.fr.text === q.text)));
   });
 }
+
+test('editorial source URLs never reveal answers in async challenge payloads', async () => {
+  const { createAsyncChallenges } = require('./async-challenges');
+  const challenge = { id: 'editorial-source-privacy', fromId: 'source-a', toId: 'source-b',
+    category: 'qui_suis_je_nba', mode: 'async', status: 'accepted', expiresAt: 999999 };
+  const file = path.join(dir, 'editorial-source-privacy.json');
+  const store = createAsyncChallenges({ file, now: () => 1000, friends: () => true,
+    getChallenge: () => challenge, onComplete() {} });
+  store.create(challenge, packs.qui_suis_je_nba.slice(0, 6).map(row => row.fr));
+  for (const [id, language] of [['source-a', 'fr'], ['source-b', 'en']]) {
+    const payload = store.play(id, challenge.id, language).question;
+    for (const field of ['source', 'editorialSource', 'fact', 'angle', 'correct', 'evidence']) {
+      assert.equal(Object.hasOwn(payload, field), false, `${language}: leaked ${field}`);
+    }
+    assert.equal(JSON.stringify(payload).includes('hoophall.com'), false);
+  }
+  await store.flush();
+});
 
 test('all pre-existing canonical content remains identical to main f747114', () => {
   const legacy = Object.fromEntries(Object.entries(CATEGORIES).map(([key, category]) => [key, {
