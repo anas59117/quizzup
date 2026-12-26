@@ -123,12 +123,14 @@ test('editorial source URLs never reveal answers in async challenge payloads', a
   await store.flush();
 });
 
-test('all pre-existing canonical content remains identical to main f747114', () => {
+test('legacy catalog matches the reviewed Neymar correction without changing the advanced additions', () => {
   const legacy = Object.fromEntries(Object.entries(CATEGORIES).map(([key, category]) => [key, {
     ...category, questions: packs[key] ? category.questions.slice(0, -packs[key].length) : category.questions,
   }]));
   const corpus = buildTranslationCorpus(legacy, { fingerprintQuestion,
     excludedTopicKeys: Object.keys(legacy).filter(isReleaseExcludedTopic) });
-  assert.equal(corpus.sourceDigest, 'd5473f778dfd2f7a3c8e94938c804e96ee3040563ccfc916d3a66c63e94de3a6');
+  // Rebaseline only the intentional 2026-12-26 Neymar editorial repair.
+  // The added advanced packs are still checked separately above.
+  assert.equal(corpus.sourceDigest, 'e496548c97824b564f92bce082e4ac860de93a574bd3c25af4842efd090d4132');
   assert.equal(corpus.stats.questions, 39382);
 });

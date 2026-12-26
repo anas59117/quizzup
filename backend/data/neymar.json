@@ -20,24 +20,28 @@
     "correct": 1
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : club où Neymar remporte la Copa Libertadores ?",
+    "text": "Avec quel club Neymar a-t-il remporté la Copa Libertadores en 2011 ?",
     "answers": [
-      "FC Barcelone",
-      "Ligue des champions 2015",
+      "Flamengo",
+      "Palmeiras",
       "Santos",
-      "Allemagne"
+      "Corinthians"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.santosfc.com.br/memoria-santos-fc-conquistava-o-tricampeonato-da-libertadores-da-america/",
+    "fact": "neymar:libertadores-club"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Santos ?",
+    "text": "En quelle année Neymar a-t-il remporté la Copa Libertadores avec Santos ?",
     "answers": [
-      "club qui le recrute contre un montant record en 2017",
-      "adversaire contre lequel il marque à Berlin en finale",
-      "adversaire contre lequel il marque en prolongation au Qatar",
-      "club où Neymar remporte la Copa Libertadores"
+      "2009",
+      "2013",
+      "2015",
+      "2011"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.santosfc.com.br/memoria-santos-fc-conquistava-o-tricampeonato-da-libertadores-da-america/",
+    "fact": "neymar:libertadores-year"
   },
   {
     "text": "Dans quelle ville de l'État de São Paulo Neymar est-il né ?",
@@ -50,24 +54,28 @@
     "correct": 0
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : club où il forme la MSN avec Messi et Suárez ?",
+    "text": "Dans quel club Neymar formait-il le trio MSN avec Messi et Suárez ?",
     "answers": [
       "Paris Saint-Germain",
       "FC Barcelone",
-      "Juventus",
-      "Croatie"
+      "Santos",
+      "Al-Hilal"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.fcbarcelona.com/en/news/3925551/neymar-da-silva",
+    "fact": "neymar:msn-club"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à FC Barcelone ?",
+    "text": "Quel numéro Neymar portait-il au FC Barcelone en 2013-2014 ?",
     "answers": [
-      "club saoudien rejoint après son départ de Paris",
-      "remontée où il inscrit deux buts et offre la dernière passe",
-      "club où il forme la MSN avec Messi et Suárez",
-      "adversaire du quart de finale où il subit une fracture vertébrale"
+      "7",
+      "9",
+      "11",
+      "10"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.fcbarcelona.com/en/news/1136247/this-seasons-shirt-numbers-confirmed/amp",
+    "fact": "neymar:barca-number"
   },
   {
     "text": "En quelle année Neymar a-t-il rejoint le FC Barcelone ?",
@@ -80,27 +88,31 @@
     "correct": 3
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : club qui le recrute contre un montant record en 2017 ?",
+    "text": "Quel club a recruté Neymar pour 222 millions d’euros en 2017 ?",
     "answers": [
       "Paris Saint-Germain",
-      "Al-Hilal",
-      "Paris 6-1",
-      "Colombie"
+      "FC Barcelone",
+      "Real Madrid",
+      "Manchester City"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://inside.fifa.com/en/news/neymar-moves-to-paris-saint-germain-2902923",
+    "fact": "neymar:paris-club"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Paris Saint-Germain ?",
+    "text": "En quelle année Neymar a-t-il quitté le Barça pour le Paris Saint-Germain ?",
     "answers": [
-      "trophée continental remporté avec Santos",
-      "club qui le recrute contre un montant record en 2017",
-      "premier titre olympique masculin du Brésil",
-      "numéro porté avec la sélection brésilienne"
+      "2015",
+      "2017",
+      "2016",
+      "2018"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://inside.fifa.com/en/news/neymar-moves-to-paris-saint-germain-2902923",
+    "fact": "neymar:paris-year"
   },
   {
-    "text": "Quel trio formait-il au Barça avec Messi et Suárez ?",
+    "text": "Quel surnom portait le trio Neymar-Messi-Suárez au FC Barcelone ?",
     "answers": [
       "La BBC",
       "La MNM",
@@ -110,27 +122,31 @@
     "correct": 2
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : club saoudien rejoint après son départ de Paris ?",
+    "text": "Combien de buts Neymar a-t-il marqués en matchs officiels avec le FC Barcelone ?",
     "answers": [
-      "Copa Libertadores 2011",
-      "Médaille d’or 2016",
-      "Numéro 10",
-      "Al-Hilal"
+      "85",
+      "125",
+      "145",
+      "105"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://players.fcbarcelona.com/en/player/603-neymar-neymar-da-silva-santos-junior",
+    "fact": "neymar:barca-goals"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Al-Hilal ?",
+    "text": "Dans quel pays se trouve Al-Hilal, le club rejoint par Neymar en 2023 ?",
     "answers": [
-      "club saoudien rejoint après son départ de Paris",
-      "trophée européen gagné après un but en finale",
-      "adversaire de la finale olympique décidée aux tirs au but",
-      "ville de naissance de Neymar"
+      "Arabie saoudite",
+      "Qatar",
+      "Émirats arabes unis",
+      "Bahreïn"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://alhilal.com/en/news/neymar-jr-signs-with-al-hilal-until-2025",
+    "fact": "neymar:hilal-country"
   },
   {
-    "text": "Quelle compétition a-t-il remportée avec le Barça en 2015 ?",
+    "text": "Quelle compétition européenne Neymar a-t-il remportée avec le Barça en 2015 ?",
     "answers": [
       "La Ligue Europa",
       "La Ligue des champions",
@@ -140,24 +156,28 @@
     "correct": 1
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : trophée continental remporté avec Santos ?",
+    "text": "Quel club Neymar et Santos ont-ils battu en finale de la Copa Libertadores 2011 ?",
     "answers": [
-      "Ligue des champions 2015",
-      "Allemagne",
-      "Copa Libertadores 2011",
-      "Mogi das Cruzes"
+      "Boca Juniors",
+      "River Plate",
+      "Peñarol",
+      "Nacional"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.santosfc.com.br/memoria-santos-fc-conquistava-o-tricampeonato-da-libertadores-da-america/",
+    "fact": "neymar:libertadores-opponent"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Copa Libertadores 2011 ?",
+    "text": "Dans quel stade Neymar a-t-il marqué lors de la finale retour de la Libertadores 2011 ?",
     "answers": [
-      "adversaire contre lequel il marque à Berlin en finale",
-      "adversaire contre lequel il marque en prolongation au Qatar",
-      "prix reçu pour un but inscrit avec Santos contre Flamengo",
-      "trophée continental remporté avec Santos"
+      "Maracanã",
+      "Morumbi",
+      "Mineirão",
+      "Pacaembu"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.santosfc.com.br/memoria-santos-fc-conquistava-o-tricampeonato-da-libertadores-da-america/",
+    "fact": "neymar:libertadores-stadium"
   },
   {
     "text": "Quel est le montant record du transfert de Neymar au PSG en 2017 ?",
@@ -170,24 +190,28 @@
     "correct": 0
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : trophée européen gagné après un but en finale ?",
+    "text": "En quelle année Neymar a-t-il marqué en finale de Ligue des champions contre la Juventus ?",
     "answers": [
-      "Juventus",
-      "Ligue des champions 2015",
-      "Croatie",
-      "Puskás 2011"
+      "2013",
+      "2015",
+      "2014",
+      "2016"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.fcbarcelona.com/en/news/3925551/neymar-da-silva",
+    "fact": "neymar:ucl-year"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Ligue des champions 2015 ?",
+    "text": "Dans quelle ville Neymar a-t-il remporté la finale de Ligue des champions 2015 ?",
     "answers": [
-      "remontée où il inscrit deux buts et offre la dernière passe",
-      "adversaire du quart de finale où il subit une fracture vertébrale",
-      "trophée européen gagné après un but en finale",
-      "surnom du trio formé avec Messi et Luis Suárez"
+      "Lisbonne",
+      "Londres",
+      "Berlin",
+      "Rome"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.fcbarcelona.com/en/news/3925551/neymar-da-silva",
+    "fact": "neymar:ucl-city"
   },
   {
     "text": "Quel titre Neymar a-t-il remporté avec le Brésil aux JO 2016 ?",
@@ -200,27 +224,31 @@
     "correct": 3
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : adversaire contre lequel il marque à Berlin en finale ?",
+    "text": "Contre quel club Neymar a-t-il marqué en finale de la Ligue des champions 2015 ?",
     "answers": [
       "Juventus",
-      "Paris 6-1",
-      "Colombie",
-      "MSN"
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "Atlético de Madrid"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.fcbarcelona.com/en/news/3925551/neymar-da-silva",
+    "fact": "neymar:ucl-opponent"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Juventus ?",
+    "text": "Sur quel score le Barça de Neymar a-t-il battu la Juventus en finale européenne en 2015 ?",
     "answers": [
-      "premier titre olympique masculin du Brésil",
-      "adversaire contre lequel il marque à Berlin en finale",
-      "numéro porté avec la sélection brésilienne",
-      "club où Neymar remporte la Copa Libertadores"
+      "2-0",
+      "3-1",
+      "2-1",
+      "4-1"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.fcbarcelona.com/en/news/3925551/neymar-da-silva",
+    "fact": "neymar:ucl-score"
   },
   {
-    "text": "Contre quelle équipe le Brésil a-t-il gagné la finale olympique 2016 ?",
+    "text": "Contre quelle équipe Neymar et le Brésil ont-ils gagné la finale olympique 2016 ?",
     "answers": [
       "L'Argentine",
       "Le Mexique",
@@ -230,24 +258,28 @@
     "correct": 2
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : remontée où il inscrit deux buts et offre la dernière passe ?",
+    "text": "Sur quel score le Barça de Neymar a-t-il battu le PSG lors de la remontada de mars 2017 ?",
     "answers": [
-      "Médaille d’or 2016",
-      "Numéro 10",
-      "Santos",
-      "Paris 6-1"
+      "5-0",
+      "4-0",
+      "7-2",
+      "6-1"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0237-0e966c1b69f6-14f87a701fd9-1000--barcelona-make-history-with-stunning-comeback/",
+    "fact": "neymar:remontada-score"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Paris 6-1 ?",
+    "text": "Combien de buts Neymar a-t-il marqués lors du Barça-PSG de la remontada en mars 2017 ?",
     "answers": [
-      "remontée où il inscrit deux buts et offre la dernière passe",
-      "adversaire de la finale olympique décidée aux tirs au but",
-      "ville de naissance de Neymar",
-      "club où il forme la MSN avec Messi et Suárez"
+      "2",
+      "1",
+      "3",
+      "4"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0237-0e966c1b69f6-14f87a701fd9-1000--barcelona-make-history-with-stunning-comeback/",
+    "fact": "neymar:remontada-goals"
   },
   {
     "text": "Quelle blessure Neymar a-t-il subie en quart de finale du Mondial 2014 ?",
@@ -260,24 +292,28 @@
     "correct": 1
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : premier titre olympique masculin du Brésil ?",
+    "text": "Dans quelle ville Neymar a-t-il remporté l’or olympique avec le Brésil en 2016 ?",
     "answers": [
-      "Allemagne",
-      "Mogi das Cruzes",
-      "Médaille d’or 2016",
-      "FC Barcelone"
+      "Londres",
+      "Tokyo",
+      "Rio de Janeiro",
+      "Pékin"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0230-0e94bd68d3b7-aa46e5284e07-1000--neymar-and-brazil-strike-olympic-gold-on-penalties/",
+    "fact": "neymar:olympic-city"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Médaille d’or 2016 ?",
+    "text": "Quel était le score après prolongation de la finale olympique 2016 disputée par Neymar ?",
     "answers": [
-      "adversaire contre lequel il marque en prolongation au Qatar",
-      "prix reçu pour un but inscrit avec Santos contre Flamengo",
-      "club qui le recrute contre un montant record en 2017",
-      "premier titre olympique masculin du Brésil"
+      "0-0",
+      "2-2",
+      "2-1",
+      "1-1"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0230-0e94bd68d3b7-aa46e5284e07-1000--neymar-and-brazil-strike-olympic-gold-on-penalties/",
+    "fact": "neymar:olympic-score"
   },
   {
     "text": "Contre quelle équipe Neymar a-t-il été blessé au Mondial 2014 ?",
@@ -290,54 +326,64 @@
     "correct": 0
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : adversaire de la finale olympique décidée aux tirs au but ?",
+    "text": "Sur quel score aux tirs au but le Brésil de Neymar a-t-il gagné la finale olympique 2016 ?",
     "answers": [
-      "Croatie",
-      "Allemagne",
-      "Puskás 2011",
-      "Paris Saint-Germain"
+      "4-3",
+      "5-4",
+      "3-2",
+      "6-5"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0230-0e94bd68d3b7-aa46e5284e07-1000--neymar-and-brazil-strike-olympic-gold-on-penalties/",
+    "fact": "neymar:olympic-penalties"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Allemagne ?",
+    "text": "Comment Neymar a-t-il marqué pendant le temps réglementaire de la finale olympique 2016 ?",
     "answers": [
-      "adversaire du quart de finale où il subit une fracture vertébrale",
-      "surnom du trio formé avec Messi et Luis Suárez",
-      "adversaire de la finale olympique décidée aux tirs au but",
-      "club saoudien rejoint après son départ de Paris"
+      "Sur penalty",
+      "De la tête",
+      "Sur coup franc direct",
+      "Sur un corner direct"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0230-0e94bd68d3b7-aa46e5284e07-1000--neymar-and-brazil-strike-olympic-gold-on-penalties/",
+    "fact": "neymar:olympic-goal"
   },
   {
-    "text": "Quel record Neymar a-t-il égalé puis battu en sélection brésilienne ?",
+    "text": "En septembre 2023, quel joueur Neymar a-t-il dépassé au nombre de buts en matchs officiels avec le Brésil ?",
     "answers": [
-      "Le record de sélections de Cafu",
-      "Le record de titres de Ronaldo",
-      "Le record de passes de Kaká",
-      "Le record de buts de Pelé"
+      "Cafu",
+      "Ronaldo",
+      "Kaká",
+      "Pelé"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.neymarjr.com/en/football/Brazil-defeats-Bolivia-on-Neymar-Jrs-record-breaking-day",
+    "fact": "neymar:brazil-scoring-record"
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : adversaire contre lequel il marque en prolongation au Qatar ?",
+    "text": "Quel gardien Neymar a-t-il dribblé avant de marquer contre la Croatie au Mondial 2022 ?",
     "answers": [
-      "Croatie",
-      "Colombie",
-      "MSN",
-      "Al-Hilal"
+      "Dominik Livaković",
+      "Danijel Subašić",
+      "Stipe Pletikosa",
+      "Lovre Kalinić"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa.com/pt/articles/neymar-jr-gol-brasil-croacia-2022",
+    "fact": "neymar:croatia-goalkeeper"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Croatie ?",
+    "text": "Qui a donné la dernière passe à Neymar sur son but contre la Croatie au Mondial 2022 ?",
     "answers": [
-      "numéro porté avec la sélection brésilienne",
-      "adversaire contre lequel il marque en prolongation au Qatar",
-      "club où Neymar remporte la Copa Libertadores",
-      "trophée continental remporté avec Santos"
+      "Vinícius Júnior",
+      "Lucas Paquetá",
+      "Richarlison",
+      "Casemiro"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa.com/pt/articles/neymar-jr-gol-brasil-croacia-2022",
+    "fact": "neymar:croatia-assist"
   },
   {
     "text": "Dans quel club saoudien Neymar a-t-il joué à partir de 2023 ?",
@@ -350,24 +396,28 @@
     "correct": 2
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : adversaire du quart de finale où il subit une fracture vertébrale ?",
+    "text": "À quel stade du Mondial 2014 la blessure de Neymar contre la Colombie a-t-elle mis fin à son tournoi ?",
     "answers": [
-      "Numéro 10",
-      "Santos",
-      "Copa Libertadores 2011",
-      "Colombie"
+      "En huitièmes de finale",
+      "En demi-finales",
+      "En phase de groupes",
+      "En quarts de finale"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://inside.fifa.com/es/tournaments/mens/worldcup/2014brazil/news/worldcupathome-colombia-cae-ante-los-anfitriones-en-un-duelo-memorable",
+    "fact": "neymar:2014-stage"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Colombie ?",
+    "text": "Dans quelle ville Neymar s’est-il blessé lors du Brésil-Colombie du Mondial 2014 ?",
     "answers": [
-      "adversaire du quart de finale où il subit une fracture vertébrale",
-      "ville de naissance de Neymar",
-      "club où il forme la MSN avec Messi et Suárez",
-      "trophée européen gagné après un but en finale"
+      "Fortaleza",
+      "Brasília",
+      "Recife",
+      "Salvador"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://inside.fifa.com/es/tournaments/mens/worldcup/2014brazil/news/worldcupathome-colombia-cae-ante-los-anfitriones-en-un-duelo-memorable",
+    "fact": "neymar:2014-city"
   },
   {
     "text": "Quel club Neymar a-t-il retrouvé en 2025 ?",
@@ -380,24 +430,28 @@
     "correct": 1
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : numéro porté avec la sélection brésilienne ?",
+    "text": "Quelle sélection Neymar représentait-il lors de la Coupe du monde 2022 ?",
     "answers": [
-      "Mogi das Cruzes",
-      "FC Barcelone",
-      "Numéro 10",
-      "Ligue des champions 2015"
+      "Argentine",
+      "Portugal",
+      "Brésil",
+      "Colombie"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa.com/pt/articles/neymar-jr-gol-brasil-croacia-2022",
+    "fact": "neymar:brazil-team"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Numéro 10 ?",
+    "text": "Quel est le nom complet de Neymar ?",
     "answers": [
-      "prix reçu pour un but inscrit avec Santos contre Flamengo",
-      "club qui le recrute contre un montant record en 2017",
-      "adversaire contre lequel il marque à Berlin en finale",
-      "numéro porté avec la sélection brésilienne"
+      "Ronaldo de Assis Moreira",
+      "Givanildo Vieira de Sousa",
+      "Robson de Souza",
+      "Neymar da Silva Santos Júnior"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://players.fcbarcelona.com/en/player/603-neymar-neymar-da-silva-santos-junior",
+    "fact": "neymar:full-name"
   },
   {
     "text": "Quel trophée pour le plus beau but Neymar a-t-il remporté en 2011 ?",
@@ -410,24 +464,28 @@
     "correct": 0
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : ville de naissance de Neymar ?",
+    "text": "Quelle est la date de naissance de Neymar ?",
     "answers": [
-      "Puskás 2011",
-      "Mogi das Cruzes",
-      "Paris Saint-Germain",
-      "Juventus"
+      "5 février 1990",
+      "5 février 1992",
+      "5 mars 1992",
+      "15 février 1993"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://players.fcbarcelona.com/en/player/603-neymar-neymar-da-silva-santos-junior",
+    "fact": "neymar:birth-date"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Mogi das Cruzes ?",
+    "text": "Dans quel État brésilien se trouve Mogi das Cruzes, la ville natale de Neymar ?",
     "answers": [
-      "surnom du trio formé avec Messi et Luis Suárez",
-      "club saoudien rejoint après son départ de Paris",
-      "ville de naissance de Neymar",
-      "remontée où il inscrit deux buts et offre la dernière passe"
+      "Rio de Janeiro",
+      "Minas Gerais",
+      "São Paulo",
+      "Bahia"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://players.fcbarcelona.com/en/player/603-neymar-neymar-da-silva-santos-junior",
+    "fact": "neymar:birth-state"
   },
   {
     "text": "Quelle compétition sud-américaine des clubs Neymar a-t-il remportée en 2011 ?",
@@ -440,24 +498,28 @@
     "correct": 3
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : prix reçu pour un but inscrit avec Santos contre Flamengo ?",
+    "text": "Contre quel club Neymar a-t-il marqué le but récompensé par le prix Puskás 2011 ?",
     "answers": [
-      "Puskás 2011",
-      "MSN",
-      "Al-Hilal",
-      "Paris 6-1"
+      "Flamengo",
+      "Palmeiras",
+      "Corinthians",
+      "São Paulo"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.fifa.com/en/member-associations/france/articles/fifa-puskas-award-winners-ronaldo-zlatan-son-neymar-salah-giroud-the-best?searchOverlay=1",
+    "fact": "neymar:puskas-opponent"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à Puskás 2011 ?",
+    "text": "Avec quel club Neymar jouait-il lorsqu’il a marqué son but primé au Puskás 2011 ?",
     "answers": [
-      "club où Neymar remporte la Copa Libertadores",
-      "prix reçu pour un but inscrit avec Santos contre Flamengo",
-      "trophée continental remporté avec Santos",
-      "premier titre olympique masculin du Brésil"
+      "FC Barcelone",
+      "Santos",
+      "Paris Saint-Germain",
+      "Al-Hilal"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.fifa.com/en/member-associations/france/articles/fifa-puskas-award-winners-ronaldo-zlatan-son-neymar-salah-giroud-the-best?searchOverlay=1",
+    "fact": "neymar:puskas-club"
   },
   {
     "text": "Contre quelle équipe le Brésil de Neymar a-t-il été éliminé au Mondial 2022 ?",
@@ -470,27 +532,31 @@
     "correct": 2
   },
   {
-    "text": "Dans « Neymar », quel repère de la carrière de Neymar correspond à cette description : surnom du trio formé avec Messi et Luis Suárez ?",
+    "text": "Quels joueurs composent la MSN avec Neymar au FC Barcelone ?",
     "answers": [
-      "Santos",
-      "Copa Libertadores 2011",
-      "Médaille d’or 2016",
-      "MSN"
+      "Lionel Messi et Antoine Griezmann",
+      "Luis Suárez et Ousmane Dembélé",
+      "Lionel Messi et Robert Lewandowski",
+      "Lionel Messi et Luis Suárez"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.fcbarcelona.com/en/news/3925551/neymar-da-silva",
+    "fact": "neymar:msn-players"
   },
   {
-    "text": "Dans « Neymar », quelle description correspond à MSN ?",
+    "text": "Combien de buts Messi, Suárez et Neymar ont-ils marqués ensemble avec le Barça en 2014-2015 ?",
     "answers": [
-      "surnom du trio formé avec Messi et Luis Suárez",
-      "club où il forme la MSN avec Messi et Suárez",
-      "trophée européen gagné après un but en finale",
-      "adversaire de la finale olympique décidée aux tirs au but"
+      "122",
+      "102",
+      "112",
+      "132"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.uefa.com/news/024e-0e99612f5f48-479aef8e2056-1000--neymar-at-30-how-great-is-he/",
+    "fact": "neymar:msn-goals"
   },
   {
-    "text": "Quel numéro Neymar porte-t-il en équipe du Brésil ?",
+    "text": "Quel numéro Neymar portait-il avec le Brésil à la Coupe du monde 2022 ?",
     "answers": [
       "Le 9",
       "Le 10",
