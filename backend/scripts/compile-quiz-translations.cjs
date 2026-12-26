@@ -107,6 +107,11 @@ function loadReviewedTranslationOverrides(corpus) {
   // packaged production dictionary. Restrict additions to this source corpus.
   const { fingerprintQuestion } = require('../question-localization');
   const included = new Set(corpus.topics.flatMap(topic => topic.questions.map(row => row.fingerprint)));
+  // Keep the Neymar editorial repair when recompiling translations, while
+  // respecting a caller's narrowed source corpus.
+  for (const [fingerprint, translation] of Object.entries(require('../data/localization/en-neymar-reviewed.json').questions)) {
+    if (included.has(fingerprint)) questions[fingerprint] = structuredClone(translation);
+  }
   for (const rows of Object.values(require('../advanced-question-content'))) {
     for (const { fr, en } of rows) {
       const fingerprint = fingerprintQuestion(fr);
