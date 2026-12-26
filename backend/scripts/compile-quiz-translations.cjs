@@ -103,6 +103,20 @@ function loadReviewedTranslationOverrides(corpus) {
         answers: { ...questions[key]?.answers, ...correction.answers } };
     }
   }
+  // Keep the reviewed additions when rebuilding a draft, not only in the
+  // packaged production dictionary. Restrict additions to this source corpus.
+  const { fingerprintQuestion } = require('../question-localization');
+  const included = new Set(corpus.topics.flatMap(topic => topic.questions.map(row => row.fingerprint)));
+  for (const rows of Object.values(require('../advanced-question-content'))) {
+    for (const { fr, en } of rows) {
+      const fingerprint = fingerprintQuestion(fr);
+      if (!included.has(fingerprint)) continue;
+      const translation = { text: en.text,
+        answers: Object.fromEntries(fr.answers.map((answer, i) => [answer, en.answers[i]])) };
+      if (questions[fingerprint]) require('node:assert/strict').deepEqual(questions[fingerprint], translation);
+      questions[fingerprint] = translation;
+    }
+  }
   return { strings: { ...require('../data/localization/en-reviewed-identities.json'),
     ...require('../data/localization/en-reviewed-texts.json'), ...require('../data/localization/en-reviewed-final-prompts-a.json'),
     ...require('../data/localization/en-reviewed-final-prompts-b.json'), ...semantic.strings, ...reviewed.strings },
