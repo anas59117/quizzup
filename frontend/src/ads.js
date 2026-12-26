@@ -7,8 +7,11 @@
 const CLIENT = (process.env.REACT_APP_ADSENSE_CLIENT || '').trim();
 const TEST = process.env.REACT_APP_ADS_TEST === 'on';
 // One interstitial at most every N finished games (Google may show fewer).
-export const GAMES_PER_INTERSTITIAL = 5;
+export const GAMES_PER_INTERSTITIAL = 3;
+const MIN_AD_INTERVAL_MS = 180000;
 const COUNTER_KEY = 'qz_games_since_ad';
+const SHOWN_KEY = 'qz_last_ad_shown_at';
+const MATCHES_KEY = 'qz_completed_ad_matches';
 
 let loaded = false;
 
@@ -28,7 +31,7 @@ export function initAds() {
   script.async = true;
   script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(CLIENT)}`;
   script.crossOrigin = 'anonymous';
-  script.setAttribute('data-ad-frequency-hint', '120s');
+  script.setAttribute('data-ad-frequency-hint', '180s');
   if (TEST) script.setAttribute('data-adbreak-test', 'on');
   document.head.appendChild(script);
   window.adsbygoogle = window.adsbygoogle || [];
@@ -45,20 +48,36 @@ function writeCounter(n) {
 }
 
 // Call once per finished game.
-export function countFinishedGame() {
+export function countFinishedGame(gameId) {
+  if (gameId) {
+    try {
+      const saved = JSON.parse(window.localStorage.getItem(MATCHES_KEY) || '[]');
+      const ids = Array.isArray(saved) ? saved : [];
+      if (ids.includes(gameId)) return;
+      window.localStorage.setItem(MATCHES_KEY, JSON.stringify([...ids, gameId].slice(-100)));
+    } catch { /* Counting still works when storage is unavailable. */ }
+  }
   writeCounter(readCounter() + 1);
 }
 
 // Any ad actually shown (interstitial or rewarded) restarts the count.
 function resetCounter() {
   writeCounter(0);
+  try { window.localStorage.setItem(SHOWN_KEY, String(Date.now())); } catch { /* private mode */ }
+}
+
+function adIntervalElapsed() {
+  try {
+    const last = Number(window.localStorage.getItem(SHOWN_KEY)) || 0;
+    return !last || Date.now() - last >= MIN_AD_INTERVAL_MS;
+  } catch { return true; }
 }
 
 // Interstitial between games: runs `next` right away when no ad is due,
 // otherwise after the ad. If the ad script never answers (blocked, offline),
 // `next` still runs after a short delay so the player is never stuck.
 export function interstitialThen(next, { beforeAd, afterAd } = {}) {
-  if (!adsEnabled() || readCounter() < GAMES_PER_INTERSTITIAL) { next(); return; }
+  if (!adsEnabled() || readCounter() < GAMES_PER_INTERSTITIAL || !adIntervalElapsed()) { next(); return; }
   let finished = false;
   let started = false;
   const finish = () => { if (finished) return; finished = true; next(); };

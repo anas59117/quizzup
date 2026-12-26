@@ -1,3 +1,5 @@
+import { mergeResultOpponents } from './match-result';
+import { useLeaveGame } from './LeaveGame';
 import React, { useState, useEffect, useRef, useCallback, useMemo, Suspense, lazy } from 'react';
 import './design-tokens.css';
 import './App.css';
@@ -249,6 +251,16 @@ function AppContent() {
     onPendingClear: clearPending,
   });
 
+  const leaveGame = useLeaveGame({ send: sendSocket, onLeft: data => {
+    bootSessionRef.current = null; writeLiveSession(null); matchActionRef.current = null;
+    if (tickRef.current) clearInterval(tickRef.current);
+    activeRoundRef.current = 0;
+    setResult(null); setQuestion(null); setIntro(null); setReveal(null); setSelected(null);
+    setRoom(null); setOpponents([]); setScore(0); clearPending();
+    social.clearGameChat(); statsHook.handleStatsMessage(data);
+    setCategoryFamily(null); setStage('categories');
+  } });
+
   const clientId = firebaseUser?.uid || null;
   const social = useSocial(wsRef, clientId, lang);
   const history = useMatchHistory(wsRef);
@@ -364,6 +376,7 @@ function AppContent() {
   }, [question, stage, roundComplete]);
 
   messageHandlerRef.current = (data) => {
+    if (leaveGame.consume(data)) return;
     switch (data.type) {
       case 'session':
         setMyId(data.playerId);
@@ -376,7 +389,7 @@ function AppContent() {
         if (stage === 'feed') {feed.refresh();if(sharedPostId)feed.openPost(sharedPostId);}
         if (stage === 'leaderboard' && !data.queuedActionFlushed) {
           setLeaderboardLoading(true);
-          if (!sendSocket({ type: 'leaderboard_list', category: leaderboardCategoryRef.current || undefined })) setLeaderboardLoading(false);
+          if (!sendSocket({ type: 'leaderboard_list', category: leaderboardCategoryRef.current || undefined, ranking: leaderboardCategoryRef.current ? 'mastery' : undefined })) setLeaderboardLoading(false);
         }
         if (cancelQueueRef.current && stage === 'waiting') {
           if (!data.queuedActionFlushed) sendSocket({ type: 'cancel_queue' });
@@ -635,14 +648,14 @@ function AppContent() {
         bootSessionRef.current = null;
         writeLiveSession(null);
         if (data.won) SFX.victory(); else if (data.tie) SFX.tie(); else SFX.defeat();
-        if (!data.reconnect) countFinishedGame();
+        if (!data.reconnect) countFinishedGame(data.gameId);
         setAdOffer(null);
         setAdClaimed(false);
         dailyStreak.claim();
         setResult({ ...data, matchTally: { ...matchTallyRef.current } });
         setScore(data.finalScore);
         setStage('finished');
-        setOpponents((prev) => data.others.map((upd) => ({ ...prev.find((o) => o.id === upd.id), ...upd })));
+        setOpponents(prev => mergeResultOpponents(prev, data.others));
         statsHook.handleStatsMessage(data);
         dismissToast(); // Result rewards are rendered inline below the headline.
         break;
@@ -828,7 +841,7 @@ function AppContent() {
     setLeaderboard({ entries: [], total: 0, yourRank: null });
     setLeaderboardLoading(true);
     setStage('leaderboard');
-    if (!connect({ type: 'leaderboard_list', category: cat || undefined })) {
+    if (!connect({ type: 'leaderboard_list', category: cat || undefined, ranking: cat ? 'mastery' : undefined })) {
       setLeaderboardLoading(false);
       showToast(t('rankingUnavailable'), 'error');
     }
@@ -900,7 +913,7 @@ function AppContent() {
   const onNav = useCallback((s) => { if (s === 'categories') setCategoryFamily(null); if (s === 'messages') { setMessagePeer(null); clearMessageChallenge(); } setStage(s === 'shop' ? 'home' : s); }, [clearMessageChallenge]);
 
   function answer(index) {
-    if (selected !== null || reveal || reconnecting || !question || !roundTiming(question).canAnswer) return;
+    if (leaveGame.isPending() || selected !== null || reveal || reconnecting || !question || !roundTiming(question).canAnswer) return;
     // Only mark the answer as "selected" once it's actually been sent — the
     // old code called setSelected unconditionally before checking the
     // socket, so if the connection had silently dropped the button would
@@ -1091,7 +1104,7 @@ function AppContent() {
     return () => clearTimeout(timer);
   }, [stage]);
 
-  const topProps = useMemo(() => ({ muted, toggleMute, theme, toggleTheme }), [muted, toggleMute, theme, toggleTheme]);
+  const topProps = useMemo(() => ({ muted, toggleMute, theme, toggleTheme, onLeave: leaveGame.gameId ? leaveGame.request : null, leaving: leaveGame.pending, leaveError: leaveGame.error, solo: leaveGame.solo }), [muted, toggleMute, theme, toggleTheme, leaveGame.gameId, leaveGame.request, leaveGame.pending, leaveGame.error, leaveGame.solo]);
 
   // --- Screens ---------------------------------------------------------------
   if (stage === 'join') {
@@ -1233,7 +1246,7 @@ function AppContent() {
     );
   }
 
-  if (stage === 'messages') return <div className={`app app-top app-messenger${!social.activeConversationId && !social.activeAsyncChallengeId ? ' app-nav messenger-inbox-nav' : ''}`}><Toast toast={toast} onDismiss={dismissToast} /><Suspense fallback={<HomeLoading />}><LazyMessenger social={social} onBack={() => setStage('home')} onOpenPlayer={players.open} onInviteFriend={createRoom} onJoinFriend={openFriendCode} pending={pending} initialPeerId={messagePeer} initialChallengePeer={messageChallengePeer} onChallengeOpened={clearMessageChallenge} /></Suspense>{!social.activeConversationId && !social.activeAsyncChallengeId && <NavBar active="messages" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />}<PlayerSheet players={players} social={social} onSelectTopic={openTopic} onMessage={openMessages} onChallenge={openPlayerChallenge} /></div>;
+  if (stage === 'messages') return <div className={`app app-top app-messenger${!social.activeConversationId && !social.activeAsyncChallengeId ? ' app-nav messenger-inbox-nav' : ''}`}><Toast toast={toast} onDismiss={dismissToast} /><Suspense fallback={<HomeLoading />}><LazyMessenger ownAvatar={avatar} social={social} onBack={() => setStage('home')} onOpenPlayer={players.open} onInviteFriend={createRoom} onJoinFriend={openFriendCode} pending={pending} initialPeerId={messagePeer} initialChallengePeer={messageChallengePeer} onChallengeOpened={clearMessageChallenge} /></Suspense>{!social.activeConversationId && !social.activeAsyncChallengeId && <NavBar active="messages" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />}<PlayerSheet players={players} social={social} onSelectTopic={openTopic} onMessage={openMessages} onChallenge={openPlayerChallenge} /></div>;
   if (stage === 'history') return <div className="app app-nav app-top"><Suspense fallback={<HomeLoading />}><LazyMatchHistory history={history} onBack={() => setStage('profile')} onOpenPlayer={players.open} onMessage={openMessages} friends={social.friends} /></Suspense><PlayerSheet players={players} social={social} onSelectTopic={openTopic} onMessage={openMessages} onChallenge={openPlayerChallenge} /><NavBar active="profile" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} /></div>;
 
   if (stage === 'feed') {

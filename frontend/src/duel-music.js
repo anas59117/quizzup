@@ -165,7 +165,7 @@ export function createDuelMusic({
     if (timer !== null || !wanted() || context?.state !== 'running') return;
     master = context.createGain();
     master.gain.setValueAtTime(0, context.currentTime);
-    master.gain.linearRampToValueAtTime(0.5, context.currentTime + 0.35);
+    master.gain.linearRampToValueAtTime(0.14, context.currentTime + 0.35);
     master.connect(context.destination);
     if (noiseContext !== context) {
       noiseContext = context;

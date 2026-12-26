@@ -1,0 +1,28 @@
+.leave-game-button { gap:5px; width:auto!important; min-width:44px; padding:0 10px!important; font-size:12px; }
+.leave-game-dialog { width:min(440px,calc(100vw - 32px)); padding:24px; border:1px solid var(--border,#ded8d2); border-radius:16px; background:var(--paper,#fffaf4); color:var(--ink,#211e25); box-shadow:0 20px 70px #0005; }
+.leave-game-dialog::backdrop { background:#151218a8; }
+.leave-game-dialog h2 { font-size:22px; margin:0 0 12px; }
+.leave-game-dialog p { line-height:1.55; margin:10px 0 18px; }
+.leave-game-dialog [role=alert] { color:var(--accent,#c52e55); }
+.leave-game-actions { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:10px; }
+.leave-game-actions button { min-height:44px; padding:10px 14px; border:1px solid currentColor; border-radius:10px; font:inherit; background:transparent; color:inherit; cursor:pointer; }
+.leave-game-actions .leave-game-confirm { background:var(--accent,#c52e55); color:#fff; border-color:transparent; }
+.leave-game-actions button:disabled { opacity:.55; cursor:wait; }
+.app-question .duel-premium .game-round-meta { grid-template-columns:minmax(0,1fr) auto; gap:8px; }
+.app-question .duel-round-details { grid-column:1; justify-content:flex-start; flex-wrap:wrap; gap:4px 8px; }
+.app-question .duel-premium .game-round-meta .top-controls { grid-column:2; }
+.app-question .duel-premium .game-round-meta .leave-game-button { min-width:76px; }
+.mastery-summary { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.mastery-summary div { display:flex; flex-direction:column; gap:4px; }
+.mastery-summary strong { font-size:26px; font-variant-numeric:tabular-nums; }
+.mastery-summary span,.mastery-status small { font-size:12px; line-height:1.5; }
+.mastery-status { display:flex; flex-direction:column; gap:8px; text-align:left; }
+.mastery-status strong { font-size:18px; }
+.mastery-status .mastery-tier { color:var(--accent,#c52e55); font-size:14px; font-weight:700; }
+.mastery-status p { margin:0; font-size:13px; line-height:1.5; }
+.mastery-result { padding:18px; border-radius:14px; background:#0002; text-align:left; }
+.mastery-result>p { font-size:13px; margin:0 0 12px; }
+.mastery-result h3 { margin:0 0 12px; font-size:20px; }
+.mastery-result .mastery-tier { color:inherit; }
+.cp-mastery { margin:0 0 20px; padding:18px; background:var(--paper,#fffaf4); border-radius:14px; color:var(--ink,#211e25); }
+@media(max-width:390px) { .leave-game-button { padding:0 7px!important; font-size:11px; }.leave-game-dialog{padding:18px}.leave-game-actions button{flex:1} }

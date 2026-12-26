@@ -4,7 +4,7 @@ import { createDuelMusic } from './duel-music';
 // lifetimes and connections so these tests can catch audible leaks and stacking.
 function audioHarness(initialState = 'running') {
   const listeners = new Map();
-  const parameter = () => ({ value: 0, setValueAtTime(value) { this.value = value; }, linearRampToValueAtTime() {},
+  const parameter = () => ({ value: 0, ramps: [], setValueAtTime(value) { this.value = value; }, linearRampToValueAtTime(value) { this.ramps.push(value); },
     exponentialRampToValueAtTime() {}, cancelScheduledValues() {}, setTargetAtTime() {} });
   const nodes = [];
   const context = {
@@ -175,5 +175,12 @@ test('missing Web Audio support and a closed context remain silent without throw
   h.engine.setActive(true);
   expect(h.sources()).toHaveLength(0);
   expect(h.context.resume).not.toHaveBeenCalled();
+  h.engine.dispose();
+});
+
+test('duel background gain stays at the reduced native volume ceiling', () => {
+  const h = audioHarness(); h.engine.setActive(true);
+  expect(h.nodes[0].gain.ramps[0]).toBeGreaterThan(0);
+  expect(h.nodes[0].gain.ramps[0]).toBeLessThanOrEqual(0.14);
   h.engine.dispose();
 });
