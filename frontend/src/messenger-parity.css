@@ -1,0 +1,46 @@
+/* Rose match records connect messages to the native editorial gaming UI. */
+.messenger { --ms-paper:#fffaf2;--ms-ink:#30272d;--ms-muted:#6b5961;--ms-red:#ae1536;--ms-line:#e8dedb; }
+.messenger .messenger-duel { width:min(100%,340px);padding:18px;border:1px solid var(--ms-line);border-radius:16px;background:var(--ms-paper);color:var(--ms-ink);box-shadow:none; }
+.messenger .messenger-duel .messenger-kicker { color:var(--ms-muted);font-size:10px;letter-spacing:.13em; }
+.messenger-duel-topic { display:flex;align-items:center;gap:12px;min-width:0;margin:16px 0; }
+.messenger-topic-cover { display:grid;place-items:center;flex:0 0 52px;width:52px;height:60px;border-radius:10px;overflow:hidden;background:var(--ms-line);color:var(--ms-red); }
+.messenger-topic-cover img { width:100%;height:100%;object-fit:cover; }
+.messenger-duel-topic>span:last-child { min-width:0; }
+.messenger .messenger-duel-topic h3 { margin:0;font-size:19px;font-weight:700;line-height:1.2;letter-spacing:-.02em;overflow-wrap:anywhere; }
+.messenger .messenger-duel-topic small { display:block;font-size:11px;color:var(--ms-muted);margin-bottom:4px; }
+.messenger .messenger-duel p { font-size:13px;line-height:1.5;margin:12px 0;color:var(--ms-muted); }
+.messenger .messenger-duel button { display:block;width:100%;min-height:44px;background:var(--ms-red);color:#fff;border-radius:10px;padding:10px 14px;font-size:14px; }
+.messenger .messenger-duel button+button { margin-top:8px; }
+.messenger .messenger-duel .quiet { background:transparent;color:var(--ms-ink);box-shadow:none; }
+.messenger .messenger-actions { display:block;margin-top:16px; }
+.messenger-duel-mode { display:block;color:var(--ms-muted);font-size:11px;margin:12px 0; }
+.messenger-outcome { font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.1;letter-spacing:-.04em;margin:20px 0; }
+.messenger-result-players { display:grid;grid-template-columns:minmax(0,1fr) 12px minmax(0,1fr);align-items:center;gap:10px;margin:20px 0; }
+.messenger-result-players>span { display:flex;align-items:center;flex-direction:column;gap:7px;min-width:0;text-align:center; }
+.messenger-result-players>span>.player-avatar { width:40px;height:40px; }
+.messenger-result-players small { font-size:12px;max-width:100%;overflow-wrap:anywhere; }
+.messenger-result-players strong { font-size:30px;font-weight:800;font-variant-numeric:tabular-nums; }
+.messenger-result-players>b { color:var(--ms-muted);font-weight:400; }
+.messenger .messenger-add-friend { display:flex;gap:7px;align-items:center;justify-content:center;min-height:44px;margin-left:auto;border-radius:10px;background:var(--ms-red);color:white;padding:8px 12px;font-size:12px;font-weight:700; }
+.messenger .messenger-header:has(.messenger-add-friend) { flex-wrap:wrap; }
+.messenger .messenger-modes button { border-color:var(--ms-line);background:var(--ms-paper);color:var(--ms-ink);border-radius:10px; }
+.messenger .messenger-modes button[aria-pressed=true] { background:var(--ms-red);color:white; }
+.messenger .messenger-sheet { background:var(--ms-paper);color:var(--ms-ink); }
+.messenger .messenger-theme-search { margin:14px 0; }
+.messenger .messenger-themes>button { min-height:76px;background:transparent;color:var(--ms-ink);border:0;border-bottom:1px solid var(--ms-line);border-radius:0;padding:0 4px; }
+.messenger-themes .messenger-duel-topic { flex:1;margin:10px 0;text-align:left; }
+.messenger .messenger-themes .messenger-duel-topic h3 { font-size:15px; }
+.messenger-themes .messenger-topic-cover { width:40px;height:48px;flex-basis:40px;border-radius:8px; }
+.messenger button:focus-visible,.messenger input:focus-visible,.messenger textarea:focus-visible,.messenger summary:focus-visible { outline:3px solid var(--ms-focus,var(--ms-red));outline-offset:3px; }
+@media(max-width:390px) { .messenger .messenger-duel { padding:15px; }.messenger .messenger-add-friend span { max-width:110px; }.messenger .messenger-header h1 { font-size:28px; } }
+@media(min-width:1000px) { .app-messenger .messenger { max-width:760px; }.messenger-inbox { padding-left:28px;padding-right:28px; }.messenger .messenger-thread { padding-left:28px;padding-right:28px; } }
+
+.app.app-messenger .messenger { --ms-paper:#fffaf2;--ms-ink:#30272d;--ms-muted:#6b5961;--ms-red:#ae1536;--ms-line:#e8dedb; }
+.app.app-messenger .messenger .messenger-challenge { background:var(--ms-red);color:#fff!important;border-radius:10px; }
+:root[data-theme="dark"] .messenger,:root[data-theme="dark"] .app.app-messenger .messenger { --ms-paper:#231f25;--ms-ink:#faf5f7;--ms-muted:#c6b8c2;--ms-red:#b9224b;--ms-line:#4a414b;--ms-focus:#ff98b7; }
+:root[data-theme="dark"] .app.app-messenger:has(.messenger),:root[data-theme="dark"] body:has(.app-messenger) { background:#231f25!important; }
+:root[data-theme="dark"] .messenger .messenger-row:hover,:root[data-theme="dark"] .app.app-messenger .messenger-search { background:#302a32; }
+:root[data-theme="dark"] .app.app-messenger .messenger-bubble { background:#39313a;color:var(--ms-ink); }
+:root[data-theme="dark"] .app.app-messenger .messenger-message.own .messenger-bubble { background:var(--ms-red);color:#fff; }
+:root[data-theme="dark"] .app.app-messenger .messenger-composer textarea { background:#302a32!important;color:#faf5f7!important;border-color:#4a414b!important; }
+:root[data-theme="dark"] .app.app-messenger .messenger-composer textarea::placeholder { color:#c6b8c2!important; }
