@@ -131,6 +131,6 @@ test('legacy catalog matches the reviewed Neymar correction without changing the
     excludedTopicKeys: Object.keys(legacy).filter(isReleaseExcludedTopic) });
   // Rebaseline only the intentional 2026-12-26 Neymar editorial repair.
   // The added advanced packs are still checked separately above.
-  assert.equal(corpus.sourceDigest, 'e496548c97824b564f92bce082e4ac860de93a574bd3c25af4842efd090d4132');
+  assert.equal(corpus.sourceDigest, 'b1c0ed09403f3e17b75d43cb5835533c0846f22b585f516d96766a8a84d882d4');
   assert.equal(corpus.stats.questions, 39382);
 });

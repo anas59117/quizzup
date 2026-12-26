@@ -43,3 +43,19 @@ test('Neymar English questions preserve the answer when choices are shuffled and
     for (const privateField of ['correct', 'fact', 'editorialSource']) assert(!Object.hasOwn(display, privateField));
   }
 });
+
+test('translation rebuilds keep the reviewed Neymar repairs and respect a narrowed corpus', () => {
+  const { loadReviewedTranslationOverrides } = require('./scripts/compile-quiz-translations.cjs');
+  const reviewed = require('./data/localization/en-neymar-reviewed.json').questions;
+  const overrides = loadReviewedTranslationOverrides();
+  const dictionary = require('./data/localization/en.json');
+  assert.equal(Object.keys(reviewed).length, 38);
+  for (const [key, translation] of Object.entries(reviewed)) {
+    assert.deepEqual(overrides.questions[key], translation);
+    assert.deepEqual(dictionary.questions[key], translation);
+  }
+  const q = questions[2], key = fingerprintQuestion(q);
+  const limited = loadReviewedTranslationOverrides({ topics: [{ key: 'neymar', questions: [{ source: q, fingerprint: key }] }] });
+  assert.deepEqual(limited.questions[key], reviewed[key]);
+  assert.equal(limited.questions[fingerprintQuestion(questions[3])], undefined);
+});
