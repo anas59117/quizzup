@@ -41,11 +41,13 @@ test('explicit automatic appearance stays live until the player makes a manual c
   act(() => { media.matches = true; listeners.forEach(fn => fn({ matches: true })); });
   expect(container.textContent).toBe('light');
 });
-test('a first visit stays light on a dark device until the player chooses dark', () => {
+test('a first visit follows the device live until the player makes a manual choice', () => {
   media.matches = true;
   act(() => root.render(<ThemeHarness />));
-  expect(container.textContent).toBe('light');
+  expect(container.textContent).toBe('dark');
   expect(localStorage.getItem('quizzup-theme')).toBeNull();
+  act(() => { media.matches = false; listeners.forEach(fn => fn({ matches: false })); });
+  expect(container.textContent).toBe('light');
   act(() => container.querySelector('button').click());
   expect(container.textContent).toBe('dark');
   expect(localStorage.getItem('quizzup-theme')).toBe('dark');
@@ -53,14 +55,14 @@ test('a first visit stays light on a dark device until the player chooses dark',
   expect(container.textContent).toBe('dark');
 });
 
-test('invalid saved appearance falls back to light', () => {
+test('invalid saved appearance falls back to the device setting', () => {
   localStorage.setItem('quizzup-theme', 'broken');
   media.matches = true;
   act(() => root.render(<ThemeHarness />));
-  expect(document.documentElement.getAttribute('data-theme')).toBe('light');
+  expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
 });
 
-test.each([[null, 'light'], ['light', 'light'], ['dark', 'dark'], ['system', 'dark'], ['broken', 'light']])(
+test.each([[null, 'dark'], ['light', 'light'], ['dark', 'dark'], ['system', 'dark'], ['broken', 'dark']])(
   'the HTML bootstrap respects stored choice %s before React mounts', (saved, expected) => {
     media.matches = true;
     if (saved !== null) localStorage.setItem('quizzup-theme', saved);
@@ -73,15 +75,15 @@ test.each([[null, 'light'], ['light', 'light'], ['dark', 'dark'], ['system', 'da
     expect(localStorage.getItem('quizzup-theme')).toBe(saved);
   },
 );
-test('the HTML bootstrap stays light when browser storage is unavailable', () => {
+test('the HTML bootstrap follows the device when browser storage is unavailable', () => {
   media.matches = true;
   document.documentElement.dataset.theme = 'light';
   const html = fs.readFileSync(path.resolve(__dirname, '../public/index.html'), 'utf8');
   const script = html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
   const run = new Function('window', 'document', 'localStorage', script);
   expect(() => run(window, document, { getItem() { throw new Error('Storage blocked'); } })).not.toThrow();
-  expect(document.documentElement.dataset.theme).toBe('light');
-  expect(document.documentElement.style.colorScheme).toBe('light');
+  expect(document.documentElement.dataset.theme).toBe('dark');
+  expect(document.documentElement.style.colorScheme).toBe('dark');
 });
 
 test('a failed cover keeps a recognisable graphic and working quiz action', () => {

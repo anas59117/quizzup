@@ -631,8 +631,8 @@ export function useTheme() {
   const [preference, setPreference] = useState(() => {
     try {
       const saved = localStorage.getItem('quizzup-theme');
-      return saved === 'dark' || saved === 'light' || saved === 'system' ? saved : 'light';
-    } catch { return 'light'; }
+      return saved === 'dark' || saved === 'light' || saved === 'system' ? saved : 'system';
+    } catch { return 'system'; }
   });
   const [systemTheme, setSystemTheme] = useState(() => window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   useEffect(() => {
