@@ -1,0 +1,749 @@
+{
+  "topic": "shrek",
+  "edits": [
+    {
+      "index": 3,
+      "originalText": "Dans « Shrek », quelle description correspond à Shrek ?",
+      "fr": {
+        "text": "Quel duo a réalisé le premier Shrek ?",
+        "answers": [
+          "Chris Buck et Jennifer Lee",
+          "Pete Docter et Bob Peterson",
+          "Ron Clements et John Musker",
+          "Andrew Adamson et Vicky Jenson"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek"
+      },
+      "en": {
+        "text": "Which pair directed the first Shrek film?",
+        "answers": [
+          "Chris Buck and Jennifer Lee",
+          "Pete Docter and Bob Peterson",
+          "Ron Clements and John Musker",
+          "Andrew Adamson and Vicky Jenson"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : princesse frappée par une malédiction qui la transforme chaque nuit ?",
+      "fr": {
+        "text": "Qui Shrek doit-il sauver pour Lord Farquaad dans le premier film ?",
+        "answers": [
+          "La reine Lillian",
+          "La princesse Fiona",
+          "Cendrillon",
+          "Blanche-Neige"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek"
+      },
+      "en": {
+        "text": "Whom must Shrek rescue for Lord Farquaad in the first film?",
+        "answers": [
+          "Queen Lillian",
+          "Princess Fiona",
+          "Cinderella",
+          "Snow White"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Shrek », quelle description correspond à Princesse Fiona ?",
+      "fr": {
+        "text": "Quel Oscar le premier Shrek a-t-il remporté en 2002 ?",
+        "answers": [
+          "Meilleur montage",
+          "Meilleurs effets visuels",
+          "Meilleur film d'animation",
+          "Meilleurs costumes"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.oscars.org/oscars/ceremonies/2002"
+      },
+      "en": {
+        "text": "Which Oscar did the first Shrek win in 2002?",
+        "answers": [
+          "Best Film Editing",
+          "Best Visual Effects",
+          "Best Animated Feature",
+          "Best Costume Design"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : compagnon bavard de Shrek qui tombe amoureux d’une dragonne ?",
+      "fr": {
+        "text": "Qui a chassé les créatures de contes qui envahissent le marais de Shrek ?",
+        "answers": [
+          "Lord Farquaad",
+          "Le roi Harold",
+          "Le Prince Charmant",
+          "Merlin"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.youtube.com/watch?v=HobeWN9DnsY"
+      },
+      "en": {
+        "text": "Who banished the fairy-tale creatures that invade Shrek's swamp?",
+        "answers": [
+          "Lord Farquaad",
+          "King Harold",
+          "Prince Charming",
+          "Merlin"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Shrek », quelle description correspond à L’Âne ?",
+      "fr": {
+        "text": "Dans quel film de Shrek les jeunes mariés rendent-ils visite aux parents de Fiona ?",
+        "answers": [
+          "Shrek",
+          "Shrek 2",
+          "Shrek le troisième",
+          "Shrek 4 : Il était une fin"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-2"
+      },
+      "en": {
+        "text": "In which Shrek film do the newlyweds visit Fiona's parents?",
+        "answers": [
+          "Shrek",
+          "Shrek 2",
+          "Shrek the Third",
+          "Shrek Forever After"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : dirigeant de Duloc qui veut épouser Fiona pour devenir roi ?",
+      "fr": {
+        "text": "Quel animal Shrek découvre-t-il dans son lit au début du premier film ?",
+        "answers": [
+          "Un ours",
+          "Un cerf",
+          "Un renard",
+          "Le Grand Méchant Loup"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.youtube.com/watch?v=HobeWN9DnsY"
+      },
+      "en": {
+        "text": "Which animal does Shrek discover in his bed early in the first film?",
+        "answers": [
+          "A bear",
+          "A deer",
+          "A fox",
+          "The Big Bad Wolf"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Shrek », quelle description correspond à Lord Farquaad ?",
+      "fr": {
+        "text": "Qui prête sa voix originale à Lord Farquaad ?",
+        "answers": [
+          "John Lithgow",
+          "John Goodman",
+          "Steve Martin",
+          "Robin Williams"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek"
+      },
+      "en": {
+        "text": "Who provides Lord Farquaad's original voice?",
+        "answers": [
+          "John Lithgow",
+          "John Goodman",
+          "Steve Martin",
+          "Robin Williams"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : félin escrimeur engagé d’abord pour capturer Shrek ?",
+      "fr": {
+        "text": "Quelles créatures de conte se retrouvent dans la nourriture de Shrek au début du premier film ?",
+        "answers": [
+          "Les trois petits cochons",
+          "Les sept nains",
+          "Les trois souris aveugles",
+          "Les trois ours"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.youtube.com/watch?v=HobeWN9DnsY"
+      },
+      "en": {
+        "text": "Which fairy-tale creatures end up in Shrek's food early in the first film?",
+        "answers": [
+          "The Three Little Pigs",
+          "The Seven Dwarfs",
+          "The Three Blind Mice",
+          "The Three Bears"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Shrek », quelle description correspond au Chat Potté ?",
+      "fr": {
+        "text": "Quel personnage de Shrek le troisième est doublé par Justin Timberlake en version originale ?",
+        "answers": [
+          "Pinocchio",
+          "Merlin",
+          "Prince Charmant",
+          "Artie"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.dreamworks.com/movies/shrek-the-third"
+      },
+      "en": {
+        "text": "Which Shrek the Third character is voiced by Justin Timberlake?",
+        "answers": [
+          "Pinocchio",
+          "Merlin",
+          "Prince Charming",
+          "Artie"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : magicienne qui veut imposer le Prince Charmant à Fiona ?",
+      "fr": {
+        "text": "Quel compagnon accompagne Shrek pour sauver Fiona dans le premier film ?",
+        "answers": [
+          "Le Chat Potté",
+          "L'Âne",
+          "Artie",
+          "Merlin"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek"
+      },
+      "en": {
+        "text": "Which companion accompanies Shrek to rescue Fiona in the first film?",
+        "answers": [
+          "Puss in Boots",
+          "Donkey",
+          "Artie",
+          "Merlin"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Shrek », quelle description correspond à La Marraine la Bonne Fée ?",
+      "fr": {
+        "text": "Qui prête sa voix originale à la Marraine la Bonne Fée ?",
+        "answers": [
+          "Emma Thompson",
+          "Julie Andrews",
+          "Jennifer Saunders",
+          "Maggie Smith"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-2"
+      },
+      "en": {
+        "text": "Who provides the Fairy Godmother's original voice?",
+        "answers": [
+          "Emma Thompson",
+          "Julie Andrews",
+          "Jennifer Saunders",
+          "Maggie Smith"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : fils vaniteux de la Marraine la Bonne Fée ?",
+      "fr": {
+        "text": "Quelle créature garde le lieu où Fiona est prisonnière dans le premier Shrek ?",
+        "answers": [
+          "Une dragonne",
+          "Un géant",
+          "Un troll",
+          "Un griffon"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.youtube.com/watch?v=HobeWN9DnsY"
+      },
+      "en": {
+        "text": "Which creature guards the place where Fiona is imprisoned in the first Shrek?",
+        "answers": [
+          "A dragon",
+          "A giant",
+          "A troll",
+          "A griffin"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Shrek », quelle description correspond à Prince Charmant ?",
+      "fr": {
+        "text": "Qui prête sa voix originale au Prince Charmant ?",
+        "answers": [
+          "Hugh Grant",
+          "Rupert Everett",
+          "Colin Firth",
+          "Jude Law"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-2"
+      },
+      "en": {
+        "text": "Who provides Prince Charming's original voice?",
+        "answers": [
+          "Hugh Grant",
+          "Rupert Everett",
+          "Colin Firth",
+          "Jude Law"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : père de Fiona autrefois transformé en grenouille ?",
+      "fr": {
+        "text": "Qui engage le Chat Potté pour éliminer Shrek dans Shrek 2 ?",
+        "answers": [
+          "La reine Lillian",
+          "L'Âne",
+          "Fiona",
+          "Le roi Harold"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.youtube.com/watch?v=iuNghO1XsHI"
+      },
+      "en": {
+        "text": "Who hires Puss in Boots to kill Shrek in Shrek 2?",
+        "answers": [
+          "Queen Lillian",
+          "Donkey",
+          "Fiona",
+          "King Harold"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Shrek », quelle description correspond au roi Harold ?",
+      "fr": {
+        "text": "Dans quel film Shrek rencontre-t-il Merlin pendant sa recherche d'un héritier ?",
+        "answers": [
+          "Shrek le troisième",
+          "Shrek",
+          "Shrek 2",
+          "Shrek 4 : Il était une fin"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.dreamworks.com/movies/shrek-the-third"
+      },
+      "en": {
+        "text": "In which film does Shrek meet Merlin while searching for an heir?",
+        "answers": [
+          "Shrek the Third",
+          "Shrek",
+          "Shrek 2",
+          "Shrek Forever After"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : cousin adolescent de Fiona appelé à régner sur Fort Fort Lointain ?",
+      "fr": {
+        "text": "Quelle adversaire de Shrek fabrique des potions dans Shrek 2 ?",
+        "answers": [
+          "La reine Lillian",
+          "Raiponce",
+          "La Marraine la Bonne Fée",
+          "Cendrillon"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.dreamworks.com/movies/shrek-2"
+      },
+      "en": {
+        "text": "Which of Shrek's opponents brews potions in Shrek 2?",
+        "answers": [
+          "Queen Lillian",
+          "Rapunzel",
+          "Fairy Godmother",
+          "Cinderella"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Shrek », quelle description correspond à Artie Pendragon ?",
+      "fr": {
+        "text": "Quel membre des Monty Python double Merlin dans Shrek le troisième ?",
+        "answers": [
+          "Terry Jones",
+          "Michael Palin",
+          "Terry Gilliam",
+          "Eric Idle"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.dreamworks.com/movies/shrek-the-third"
+      },
+      "en": {
+        "text": "Which Monty Python member voices Merlin in Shrek the Third?",
+        "answers": [
+          "Terry Jones",
+          "Michael Palin",
+          "Terry Gilliam",
+          "Eric Idle"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : négociateur magique qui piège Shrek avec un contrat ?",
+      "fr": {
+        "text": "Dans quel film de la saga le Chat Potté apparaît-il pour la première fois ?",
+        "answers": [
+          "Shrek",
+          "Shrek 2",
+          "Shrek le troisième",
+          "Shrek 4 : Il était une fin"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.dreamworks.com/movies/shrek-2"
+      },
+      "en": {
+        "text": "In which film in the series does Puss in Boots first appear?",
+        "answers": [
+          "Shrek",
+          "Shrek 2",
+          "Shrek the Third",
+          "Shrek Forever After"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Shrek », quelle description correspond à Rumpelstiltskin ?",
+      "fr": {
+        "text": "Combien de temps Shrek et ses amis ont-ils pour annuler le contrat dans Shrek 4 ?",
+        "answers": [
+          "Trois jours",
+          "Une semaine",
+          "24 heures",
+          "Un mois"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-forever-after"
+      },
+      "en": {
+        "text": "How long do Shrek and his friends have to undo the contract in Shrek Forever After?",
+        "answers": [
+          "Three days",
+          "One week",
+          "24 hours",
+          "One month"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : gardienne du donjon qui devient la compagne de L’Âne ?",
+      "fr": {
+        "text": "Qui a réalisé Shrek 2 avec Andrew Adamson et Conrad Vernon ?",
+        "answers": [
+          "Kelly Asbury",
+          "Mike Mitchell",
+          "Chris Miller",
+          "Joel Crawford"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-2"
+      },
+      "en": {
+        "text": "Who directed Shrek 2 alongside Andrew Adamson and Conrad Vernon?",
+        "answers": [
+          "Kelly Asbury",
+          "Mike Mitchell",
+          "Chris Miller",
+          "Joel Crawford"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Shrek », quelle description correspond à Dragonne ?",
+      "fr": {
+        "text": "Dans Shrek 4, quel ami de Shrek ne se souvient plus de lui ?",
+        "answers": [
+          "Le roi Harold",
+          "L'Âne",
+          "Artie",
+          "Merlin"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-forever-after"
+      },
+      "en": {
+        "text": "In Shrek Forever After, which friend no longer remembers Shrek?",
+        "answers": [
+          "King Harold",
+          "Donkey",
+          "Artie",
+          "Merlin"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : bonhomme en pain d’épices géant créé pour attaquer le château ?",
+      "fr": {
+        "text": "Dans Shrek 4, quelle vie Shrek veut-il retrouver lorsqu'il accepte le marché magique ?",
+        "answers": [
+          "Sa vie de prince humain",
+          "Sa vie de chevalier royal",
+          "Sa vie de magicien",
+          "Sa vie d'ogre effrayant"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.dreamworks.com/movies/shrek-forever-after"
+      },
+      "en": {
+        "text": "In Shrek Forever After, what life does Shrek want back when he accepts the magical deal?",
+        "answers": [
+          "His life as a human prince",
+          "His life as a royal knight",
+          "His life as a wizard",
+          "His life as a feared ogre"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Shrek », quelle description correspond à Mongo ?",
+      "fr": {
+        "text": "Qui a réalisé Shrek 4 : Il était une fin ?",
+        "answers": [
+          "Mike Mitchell",
+          "Andrew Stanton",
+          "Brad Bird",
+          "Henry Selick"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-forever-after"
+      },
+      "en": {
+        "text": "Who directed Shrek Forever After?",
+        "answers": [
+          "Mike Mitchell",
+          "Andrew Stanton",
+          "Brad Bird",
+          "Henry Selick"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : princesse qui trahit le groupe de Fiona au profit de Charmant ?",
+      "fr": {
+        "text": "Quel personnage de Shrek est le héros de son propre film sorti en 2011 ?",
+        "answers": [
+          "L'Âne",
+          "Pinocchio",
+          "Le Chat Potté",
+          "Le Prince Charmant"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.dreamworks.com/movies/puss-in-boots"
+      },
+      "en": {
+        "text": "Which Shrek character stars in his own film released in 2011?",
+        "answers": [
+          "Donkey",
+          "Pinocchio",
+          "Puss in Boots",
+          "Prince Charming"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Shrek », quelle description correspond à Raiponce ?",
+      "fr": {
+        "text": "Dans la réalité alternative de Shrek 4, quel personnage est devenu très gros ?",
+        "answers": [
+          "Prince Charmant",
+          "L'Âne",
+          "Pinocchio",
+          "Le Chat Potté"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-forever-after"
+      },
+      "en": {
+        "text": "In Shrek Forever After's alternate reality, which character has become very fat?",
+        "answers": [
+          "Prince Charming",
+          "Donkey",
+          "Pinocchio",
+          "Puss in Boots"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : demi-sœur de Cendrillon qui travaille dans une taverne ?",
+      "fr": {
+        "text": "Quelle partenaire fait équipe avec le Chat Potté dans son film de 2011 ?",
+        "answers": [
+          "Fiona",
+          "Kitty Pattes de velours",
+          "Doris",
+          "Raiponce"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.dreamworks.com/movies/puss-in-boots"
+      },
+      "en": {
+        "text": "Which female partner teams up with Puss in Boots in his 2011 film?",
+        "answers": [
+          "Fiona",
+          "Kitty Softpaws",
+          "Doris",
+          "Rapunzel"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Shrek », quelle description correspond à Doris ?",
+      "fr": {
+        "text": "Dans Shrek 4, quel rôle Fiona occupe-t-elle dans la réalité alternative ?",
+        "answers": [
+          "Une reine des fées",
+          "Une marchande de potions",
+          "Une guerrière",
+          "Une chanteuse de taverne"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek-forever-after"
+      },
+      "en": {
+        "text": "In Shrek Forever After's alternate reality, what is Fiona?",
+        "answers": [
+          "A fairy queen",
+          "A potion merchant",
+          "A warrior",
+          "A tavern singer"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : chasseur capable de contrôler ses victimes par la musique ?",
+      "fr": {
+        "text": "Quel personnage en forme d'œuf accompagne le Chat Potté dans son film de 2011 ?",
+        "answers": [
+          "Humpty Dumpty",
+          "Pinocchio",
+          "Mongo",
+          "Artie"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.dreamworks.com/movies/puss-in-boots"
+      },
+      "en": {
+        "text": "Which egg-shaped character accompanies Puss in Boots in his 2011 film?",
+        "answers": [
+          "Humpty Dumpty",
+          "Pinocchio",
+          "Mongo",
+          "Artie"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Shrek », quelle description correspond au joueur de flûte ?",
+      "fr": {
+        "text": "Dans le premier Shrek, que Lord Farquaad doit-il rendre à Shrek en échange du sauvetage de Fiona ?",
+        "answers": [
+          "Son château",
+          "Son marais",
+          "Sa couronne",
+          "Son cheval"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/shrek"
+      },
+      "en": {
+        "text": "In the first Shrek, what must Lord Farquaad return in exchange for Fiona's rescue?",
+        "answers": [
+          "His castle",
+          "His swamp",
+          "His crown",
+          "His horse"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Shrek », quel personnage correspond à cette description : ogre résistant qui combat le régime de Rumpelstiltskin ?",
+      "fr": {
+        "text": "Quel duo le Chat Potté affronte-t-il dans son film de 2011 ?",
+        "answers": [
+          "Hansel et Gretel",
+          "Shrek et Fiona",
+          "Harold et Lillian",
+          "Jack et Jill"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.dreamworks.com/movies/puss-in-boots"
+      },
+      "en": {
+        "text": "Which duo does Puss in Boots face in his 2011 film?",
+        "answers": [
+          "Hansel and Gretel",
+          "Shrek and Fiona",
+          "Harold and Lillian",
+          "Jack and Jill"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Shrek », quelle description correspond à Brogan ?",
+      "fr": {
+        "text": "Quel film était aussi nommé face à Shrek pour l'Oscar du film d'animation de 2002 ?",
+        "answers": [
+          "Monstres et Cie",
+          "L'Âge de glace",
+          "Le Monde de Nemo",
+          "Les Indestructibles"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.oscars.org/oscars/ceremonies/2002"
+      },
+      "en": {
+        "text": "Which film competed with Shrek for the 2002 Animated Feature Oscar?",
+        "answers": [
+          "Monsters, Inc.",
+          "Ice Age",
+          "Finding Nemo",
+          "The Incredibles"
+        ]
+      }
+    }
+  ]
+}

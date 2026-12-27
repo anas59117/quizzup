@@ -20,24 +20,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne américaine dont le logo représente deux arches dorées ?",
+    "text": "Quelle chaîne de restauration utilise les « arches dorées » comme emblème ?",
     "answers": [
+      "Wendy's",
       "Burger King",
-      "Pizza Hut",
-      "McDonald’s",
-      "O’Tacos"
+      "McDonald's",
+      "Five Guys"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à McDonald’s ?",
+    "text": "Dans quelle ville de l'Illinois Ray Kroc a-t-il ouvert son restaurant McDonald's en 1955 ?",
     "answers": [
-      "chaîne de poulet frit associée au colonel Harland Sanders",
-      "enseigne américaine inspirée de la cuisine tex-mex",
-      "chaîne philippine dont la mascotte est une abeille",
-      "chaîne américaine dont le logo représente deux arches dorées"
+      "Peoria",
+      "Chicago",
+      "Springfield",
+      "Des Plaines"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité McDonald’s est-elle surtout associée ?",
@@ -50,24 +52,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne connue pour le Whopper et la cuisson à la flamme ?",
+    "text": "Quelle chaîne commercialise le Whopper ?",
     "answers": [
-      "KFC",
+      "McDonald's",
       "Burger King",
-      "Taco Bell",
-      "Jollibee"
+      "Quick",
+      "Wendy's"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.bk.com/prepared-to-order"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Burger King ?",
+    "text": "En quelle année Burger King a-t-il lancé le Whopper ?",
     "answers": [
-      "enseigne spécialisée dans les sandwichs longs personnalisables",
-      "chaîne de burgers née en Virginie et connue pour ses cacahuètes en libre-service",
-      "chaîne connue pour le Whopper et la cuisson à la flamme",
-      "chaîne de la côte ouest américaine au menu volontairement court"
+      "1965",
+      "1950",
+      "1957",
+      "1971"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.bk.com/prepared-to-order"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Burger King est-elle surtout associée ?",
@@ -80,24 +84,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne de poulet frit associée au colonel Harland Sanders ?",
+    "text": "Quelle chaîne a été développée par le colonel Harland Sanders ?",
     "answers": [
       "KFC",
-      "Subway",
-      "Five Guys",
-      "In-N-Out Burger"
+      "Popeyes",
+      "Chick-fil-A",
+      "Jollibee"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://global.kfc.com/our-history"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à KFC ?",
+    "text": "Combien d'herbes et d'épices composent la recette Original de KFC ?",
     "answers": [
-      "chaîne de livraison dont le logo reprend une tuile de domino",
-      "chaîne de poulet frit associée au colonel Harland Sanders",
-      "chaîne de restauration rapide d’origine belge connue pour le Giant",
-      "chaîne américaine utilisant une fillette rousse comme emblème"
+      "7",
+      "11",
+      "9",
+      "13"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://global.kfc.com/our-history"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité KFC est-elle surtout associée ?",
@@ -110,24 +116,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : enseigne spécialisée dans les sandwichs longs personnalisables ?",
+    "text": "Quelle chaîne Fred DeLuca et Peter Buck ont-ils créée en 1965 ?",
     "answers": [
-      "Domino’s Pizza",
-      "Quick",
-      "Wendy’s",
+      "Jimmy John's",
+      "Quiznos",
+      "Jersey Mike's",
       "Subway"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.subway.com/en-us/aboutus/history"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Subway ?",
+    "text": "Dans quelle ville du Connecticut le premier restaurant à l'origine de Subway a-t-il ouvert ?",
     "answers": [
-      "enseigne spécialisée dans les sandwichs longs personnalisables",
-      "chaîne de pizzerias reconnaissable à son toit rouge stylisé",
-      "enseigne française popularisant le tacos français gratiné",
-      "chaîne américaine spécialisée dans le poulet frit de style louisianais"
+      "Bridgeport",
+      "Hartford",
+      "New Haven",
+      "Stamford"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.subway.com/en-us/aboutus/history"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Subway est-elle surtout associée ?",
@@ -140,24 +148,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne de livraison dont le logo reprend une tuile de domino ?",
+    "text": "Quelle chaîne de pizzas utilise une tuile de domino dans son logo ?",
     "answers": [
+      "Papa Johns",
       "Pizza Hut",
-      "O’Tacos",
-      "Domino’s Pizza",
-      "Popeyes"
+      "Domino's",
+      "Little Caesars"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.dominos.com/about-pizza/pizza-restaurant"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Domino’s Pizza ?",
+    "text": "Quel était le nom du restaurant acheté par les frères Monaghan avant de devenir Domino's ?",
     "answers": [
-      "enseigne américaine inspirée de la cuisine tex-mex",
-      "chaîne philippine dont la mascotte est une abeille",
-      "chaîne spécialisée dans les burritos préparés devant le client",
-      "chaîne de livraison dont le logo reprend une tuile de domino"
+      "Pizza Corner",
+      "Pizza Palace",
+      "Tom's Pizza",
+      "DomiNick's"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.dominos.com/about-pizza/pizza-restaurant"
   },
   {
     "text": "Dans « Fast-food », de quel pays est originaire la chaîne Domino’s Pizza ?",
@@ -170,24 +180,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne de pizzerias reconnaissable à son toit rouge stylisé ?",
+    "text": "Quelle chaîne de pizzas est reconnaissable à son logo en forme de toit rouge ?",
     "answers": [
-      "Taco Bell",
+      "Domino's",
       "Pizza Hut",
-      "Jollibee",
-      "Chipotle Mexican Grill"
+      "Papa Johns",
+      "Little Caesars"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.kansashistory.gov/kansapedia/dan-and-frank-carney/12003"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Pizza Hut ?",
+    "text": "Quels frères ont fondé Pizza Hut ?",
     "answers": [
-      "chaîne de burgers née en Virginie et connue pour ses cacahuètes en libre-service",
-      "chaîne de la côte ouest américaine au menu volontairement court",
-      "chaîne de pizzerias reconnaissable à son toit rouge stylisé",
-      "chaîne japonaise ayant popularisé des burgers utilisant du riz à la place du pain"
+      "Richard et Maurice McDonald",
+      "Tom et James Monaghan",
+      "Dan et Frank Carney",
+      "Rich et Guy Snyder"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.kansashistory.gov/kansapedia/dan-and-frank-carney/12003"
   },
   {
     "text": "Dans « Fast-food », quelle chaîne de pizzerias a été fondée en 1958 à Wichita, au Kansas ?",
@@ -200,24 +212,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : enseigne américaine inspirée de la cuisine tex-mex ?",
+    "text": "Quelle chaîne de restauration Glen Bell a-t-il fondée ?",
     "answers": [
       "Taco Bell",
-      "Five Guys",
-      "In-N-Out Burger",
-      "MOS Burger"
+      "Chipotle",
+      "Del Taco",
+      "Qdoba"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.tacobell.com/history"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Taco Bell ?",
+    "text": "Dans quelle ville californienne le premier Taco Bell a-t-il ouvert en 1962 ?",
     "answers": [
-      "chaîne de restauration rapide d’origine belge connue pour le Giant",
-      "enseigne américaine inspirée de la cuisine tex-mex",
-      "chaîne américaine utilisant une fillette rousse comme emblème",
-      "chaîne américaine dont le logo représente deux arches dorées"
+      "San Diego",
+      "Downey",
+      "Fresno",
+      "Sacramento"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.tacobell.com/history"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Taco Bell est-elle surtout associée ?",
@@ -230,24 +244,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne de burgers née en Virginie et connue pour ses cacahuètes en libre-service ?",
+    "text": "Dans quel État américain Five Guys a-t-il ouvert son premier restaurant en 1986 ?",
     "answers": [
-      "Quick",
-      "Wendy’s",
-      "McDonald’s",
-      "Five Guys"
+      "Floride",
+      "Californie",
+      "Texas",
+      "Virginie"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.fiveguys.com/our-story/"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Five Guys ?",
+    "text": "Quelle famille a fondé Five Guys ?",
     "answers": [
-      "chaîne de burgers née en Virginie et connue pour ses cacahuètes en libre-service",
-      "enseigne française popularisant le tacos français gratiné",
-      "chaîne américaine spécialisée dans le poulet frit de style louisianais",
-      "chaîne connue pour le Whopper et la cuisson à la flamme"
+      "Murrell",
+      "Carney",
+      "Monaghan",
+      "Snyder"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.fiveguys.com/our-story/"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Five Guys est-elle surtout associée ?",
@@ -260,24 +276,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne de restauration rapide d’origine belge connue pour le Giant ?",
+    "text": "Dans quel pays le premier restaurant Quick a-t-il ouvert en 1971 ?",
     "answers": [
-      "O’Tacos",
-      "Popeyes",
-      "Quick",
-      "Burger King"
+      "Pays-Bas",
+      "France",
+      "Belgique",
+      "Allemagne"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.quick.be/fr/notre-histoire"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Quick ?",
+    "text": "Quelle chaîne commercialise le hamburger Giant ?",
     "answers": [
-      "chaîne philippine dont la mascotte est une abeille",
-      "chaîne spécialisée dans les burritos préparés devant le client",
-      "chaîne de poulet frit associée au colonel Harland Sanders",
-      "chaîne de restauration rapide d’origine belge connue pour le Giant"
+      "Five Guys",
+      "Burger King",
+      "McDonald's",
+      "Quick"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.quick.be/fr/produits/burgers"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Quick est-elle surtout associée ?",
@@ -290,24 +308,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : enseigne française popularisant le tacos français gratiné ?",
+    "text": "Dans quelle ville française O'Tacos est-il né en 2007 ?",
     "answers": [
-      "Jollibee",
-      "O’Tacos",
-      "Chipotle Mexican Grill",
-      "KFC"
+      "Lyon",
+      "Grenoble",
+      "Marseille",
+      "Toulouse"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://o-tacos.com/gp/franchise"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à O’Tacos ?",
+    "text": "Quelle sauce est emblématique du tacos proposé par O'Tacos ?",
     "answers": [
-      "chaîne de la côte ouest américaine au menu volontairement court",
-      "chaîne japonaise ayant popularisé des burgers utilisant du riz à la place du pain",
-      "enseigne française popularisant le tacos français gratiné",
-      "enseigne spécialisée dans les sandwichs longs personnalisables"
+      "Sauce pesto",
+      "Sauce soja",
+      "Sauce fromagère",
+      "Sauce tzatziki"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://o-tacos.com/gp/franchise"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité O’Tacos est-elle surtout associée ?",
@@ -320,24 +340,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne philippine dont la mascotte est une abeille ?",
+    "text": "De quel pays Jollibee est-il originaire ?",
     "answers": [
-      "Jollibee",
-      "In-N-Out Burger",
-      "MOS Burger",
-      "Subway"
+      "Philippines",
+      "Japon",
+      "Thaïlande",
+      "Indonésie"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://links.sgx.com/FileOpen/Jollibee%20Worldwide%20Pte.%20Ltd.%20-%202026%20Notes%20and%202030%20Notes%20Offering%20Circular%20dated%2018%20June%202020.ashx?App=Prospectus&FileID=45738#page=142"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Jollibee ?",
+    "text": "Quelle chaîne a lancé le poulet Chickenjoy en 1980 ?",
     "answers": [
-      "chaîne américaine utilisant une fillette rousse comme emblème",
-      "chaîne philippine dont la mascotte est une abeille",
-      "chaîne américaine dont le logo représente deux arches dorées",
-      "chaîne de livraison dont le logo reprend une tuile de domino"
+      "KFC",
+      "Jollibee",
+      "Popeyes",
+      "Chick-fil-A"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://links.sgx.com/FileOpen/Jollibee%20Worldwide%20Pte.%20Ltd.%20-%202026%20Notes%20and%202030%20Notes%20Offering%20Circular%20dated%2018%20June%202020.ashx?App=Prospectus&FileID=45738#page=142"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Jollibee est-elle surtout associée ?",
@@ -350,24 +372,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne de la côte ouest américaine au menu volontairement court ?",
+    "text": "Dans quelle ville californienne le premier In-N-Out a-t-il ouvert en 1948 ?",
     "answers": [
-      "Wendy’s",
-      "McDonald’s",
-      "Domino’s Pizza",
-      "In-N-Out Burger"
+      "Santa Barbara",
+      "San Francisco",
+      "San Diego",
+      "Baldwin Park"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.in-n-out.com/history"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à In-N-Out Burger ?",
+    "text": "Quel couple a fondé In-N-Out Burger ?",
     "answers": [
-      "chaîne de la côte ouest américaine au menu volontairement court",
-      "chaîne américaine spécialisée dans le poulet frit de style louisianais",
-      "chaîne connue pour le Whopper et la cuisson à la flamme",
-      "chaîne de pizzerias reconnaissable à son toit rouge stylisé"
+      "Harry et Esther Snyder",
+      "Jerry et Janie Murrell",
+      "Richard et Mary McDonald",
+      "Dave et Lorraine Thomas"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.in-n-out.com/history"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité In-N-Out Burger est-elle surtout associée ?",
@@ -380,24 +404,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne américaine utilisant une fillette rousse comme emblème ?",
+    "text": "Quelle chaîne de burgers a pour emblème une fillette rousse ?",
     "answers": [
-      "Popeyes",
-      "Burger King",
-      "Wendy’s",
-      "Pizza Hut"
+      "In-N-Out",
+      "Five Guys",
+      "Wendy's",
+      "Burger King"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.wendys.com/who-we-are-daves-legacy-founding-wendys/"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Wendy’s ?",
+    "text": "Dans quelle ville de l'Ohio Dave Thomas a-t-il ouvert le premier Wendy's en 1969 ?",
     "answers": [
-      "chaîne spécialisée dans les burritos préparés devant le client",
-      "chaîne de poulet frit associée au colonel Harland Sanders",
-      "enseigne américaine inspirée de la cuisine tex-mex",
-      "chaîne américaine utilisant une fillette rousse comme emblème"
+      "Toledo",
+      "Cleveland",
+      "Cincinnati",
+      "Columbus"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.wendys.com/who-we-are-daves-legacy-founding-wendys/"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Wendy’s est-elle surtout associée ?",
@@ -410,24 +436,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne américaine spécialisée dans le poulet frit de style louisianais ?",
+    "text": "Quelle chaîne de poulet Al Copeland a-t-il fondée en 1972 ?",
     "answers": [
-      "Chipotle Mexican Grill",
-      "Popeyes",
       "KFC",
-      "Taco Bell"
+      "Popeyes",
+      "Chick-fil-A",
+      "Jollibee"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://news.popeyes.com/blog-posts/the-history-of-popeyes-louisiana-kitchen"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Popeyes ?",
+    "text": "Sous quel nom le restaurant à l'origine de Popeyes a-t-il d'abord ouvert ?",
     "answers": [
-      "chaîne japonaise ayant popularisé des burgers utilisant du riz à la place du pain",
-      "enseigne spécialisée dans les sandwichs longs personnalisables",
-      "chaîne américaine spécialisée dans le poulet frit de style louisianais",
-      "chaîne de burgers née en Virginie et connue pour ses cacahuètes en libre-service"
+      "Southern Chicken",
+      "Chicken Shack",
+      "Chicken on the Run",
+      "Louisiana Fried Chicken"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://news.popeyes.com/blog-posts/the-history-of-popeyes-louisiana-kitchen"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Popeyes est-elle surtout associée ?",
@@ -440,24 +468,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne spécialisée dans les burritos préparés devant le client ?",
+    "text": "Qui a fondé Chipotle Mexican Grill en 1993 ?",
     "answers": [
-      "Chipotle Mexican Grill",
-      "MOS Burger",
-      "Subway",
-      "Five Guys"
+      "Steve Ells",
+      "Glen Bell",
+      "Dave Thomas",
+      "Fred DeLuca"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://newsroomeu.chipotle.com/2017-09-07-chipotle-reopens-doors-to-restaurant-no-1-following-first-renovation-in-24-years"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à Chipotle Mexican Grill ?",
+    "text": "Dans quelle ville américaine le premier Chipotle a-t-il ouvert en 1993 ?",
     "answers": [
-      "chaîne américaine dont le logo représente deux arches dorées",
-      "chaîne spécialisée dans les burritos préparés devant le client",
-      "chaîne de livraison dont le logo reprend une tuile de domino",
-      "chaîne de restauration rapide d’origine belge connue pour le Giant"
+      "Austin",
+      "Denver",
+      "Phoenix",
+      "San Diego"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://newsroomeu.chipotle.com/2017-09-07-chipotle-reopens-doors-to-restaurant-no-1-following-first-renovation-in-24-years"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité Chipotle Mexican Grill est-elle surtout associée ?",
@@ -470,24 +500,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Fast-food », quelle enseigne correspond à cette description : chaîne japonaise ayant popularisé des burgers utilisant du riz à la place du pain ?",
+    "text": "Quel ingrédient remplace le pain dans le « Rice Burger » de MOS Burger ?",
     "answers": [
-      "McDonald’s",
-      "Domino’s Pizza",
-      "Quick",
-      "MOS Burger"
+      "Patate douce",
+      "Pomme de terre",
+      "Maïs",
+      "Riz"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.mos.co.jp/global/corporateinfo/history/"
   },
   {
-    "text": "Dans « Fast-food », quelle description correspond à MOS Burger ?",
+    "text": "Dans quelle ville japonaise le premier MOS Burger a-t-il ouvert en 1972 ?",
     "answers": [
-      "chaîne japonaise ayant popularisé des burgers utilisant du riz à la place du pain",
-      "chaîne connue pour le Whopper et la cuisson à la flamme",
-      "chaîne de pizzerias reconnaissable à son toit rouge stylisé",
-      "enseigne française popularisant le tacos français gratiné"
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Nagoya"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.mos.co.jp/global/corporateinfo/history/"
   },
   {
     "text": "Dans « Fast-food », à quelle spécialité MOS Burger est-elle surtout associée ?",

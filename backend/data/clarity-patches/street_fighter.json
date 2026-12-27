@@ -1,0 +1,773 @@
+{
+  "topic": "street_fighter",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : karatéka japonais errant qui cherche à maîtriser son art ?",
+      "fr": {
+        "text": "Quel combattant de Street Fighter porte traditionnellement un gi blanc et un bandeau rouge ?",
+        "answers": [
+          "Guile",
+          "Ken Masters",
+          "Ryu",
+          "Zangief"
+        ],
+        "correct": 2,
+        "editorialSource": "https://static.capcom.com/streetfighter/downloads/04P_sf_Ryu.pdf"
+      },
+      "en": {
+        "text": "Which Street Fighter character traditionally wears a white gi and a red headband?",
+        "answers": [
+          "Guile",
+          "Ken Masters",
+          "Ryu",
+          "Zangief"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Ryu ?",
+      "fr": {
+        "text": "Quel maître a enseigné les arts martiaux à Ryu ?",
+        "answers": [
+          "Dhalsim",
+          "Gen",
+          "Oro",
+          "Gouken"
+        ],
+        "correct": 3,
+        "editorialSource": "https://static.capcom.com/streetfighter/downloads/04P_sf_Ryu.pdf"
+      },
+      "en": {
+        "text": "Which master taught Ryu martial arts?",
+        "answers": [
+          "Dhalsim",
+          "Gen",
+          "Oro",
+          "Gouken"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : combattant américain riche et ami de Ryu ?",
+      "fr": {
+        "text": "Quel combattant de Street Fighter est le père de Mel Masters ?",
+        "answers": [
+          "Guile",
+          "Ken Masters",
+          "Zangief",
+          "Dhalsim"
+        ],
+        "correct": 1,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/112434?lang=en"
+      },
+      "en": {
+        "text": "Which Street Fighter fighter is Mel Masters's father?",
+        "answers": [
+          "Guile",
+          "Ken Masters",
+          "Zangief",
+          "Dhalsim"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Ken Masters ?",
+      "fr": {
+        "text": "En quelle année Street Fighter II: The World Warrior est-il sorti en arcade ?",
+        "answers": [
+          "1994",
+          "1987",
+          "1991",
+          "1997"
+        ],
+        "correct": 2,
+        "editorialSource": "https://static.capcom.com/streetfighter/manuals/SFIV_TM_SE_02252009_SML.pdf"
+      },
+      "en": {
+        "text": "In what year did Street Fighter II: The World Warrior launch in arcades?",
+        "answers": [
+          "1994",
+          "1987",
+          "1991",
+          "1997"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : agente d’Interpol chinoise utilisant de rapides coups de pied ?",
+      "fr": {
+        "text": "Quelle combattante de Street Fighter est une ancienne agente d'Interpol ?",
+        "answers": [
+          "Chun-Li",
+          "Sakura",
+          "Makoto",
+          "Rose"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/130435"
+      },
+      "en": {
+        "text": "Which Street Fighter fighter is a former Interpol officer?",
+        "answers": [
+          "Chun-Li",
+          "Sakura",
+          "Makoto",
+          "Rose"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Chun-Li ?",
+      "fr": {
+        "text": "Quel mode de Street Fighter 6 propose une histoire solo avec un avatar créé par le joueur ?",
+        "answers": [
+          "Battle Hub",
+          "World Tour",
+          "Arcade",
+          "Versus"
+        ],
+        "correct": 1,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/1/2"
+      },
+      "en": {
+        "text": "Which Street Fighter 6 mode offers a solo story with a player-created avatar?",
+        "answers": [
+          "Battle Hub",
+          "World Tour",
+          "Arcade",
+          "Versus"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : major américain dont l’attaque emblématique est Sonic Boom ?",
+      "fr": {
+        "text": "Quel militaire américain utilise le Sonic Boom dans Street Fighter ?",
+        "answers": [
+          "E. Honda",
+          "Dhalsim",
+          "Blanka",
+          "Guile"
+        ],
+        "correct": 3,
+        "editorialSource": "https://blog.playstation.com/2022/06/09/guile-returns-in-street-fighter-6/"
+      },
+      "en": {
+        "text": "Which American military fighter uses Sonic Boom in Street Fighter?",
+        "answers": [
+          "E. Honda",
+          "Dhalsim",
+          "Blanka",
+          "Guile"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Guile ?",
+      "fr": {
+        "text": "Quel espace de Street Fighter 6 permet de rencontrer d'autres joueurs autour de bornes d'arcade ?",
+        "answers": [
+          "Battle Hub",
+          "World Tour",
+          "Training",
+          "Character Guide"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/5/1"
+      },
+      "en": {
+        "text": "Which Street Fighter 6 space lets players meet others around arcade cabinets?",
+        "answers": [
+          "Battle Hub",
+          "World Tour",
+          "Training",
+          "Character Guide"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : catcheur russe surnommé le Cyclone rouge ?",
+      "fr": {
+        "text": "Quel catcheur de Street Fighter est surnommé le Cyclone rouge ?",
+        "answers": [
+          "E. Honda",
+          "Blanka",
+          "Zangief",
+          "M. Bison"
+        ],
+        "correct": 2,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column-130436?lang=en"
+      },
+      "en": {
+        "text": "Which Street Fighter wrestler is nicknamed the Red Cyclone?",
+        "answers": [
+          "E. Honda",
+          "Blanka",
+          "Zangief",
+          "M. Bison"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Zangief ?",
+      "fr": {
+        "text": "Quel ensemble de modes de Street Fighter 6 regroupe Arcade, Entraînement et les matchs classés ?",
+        "answers": [
+          "Game Center",
+          "World Tour",
+          "Battle Hub",
+          "Fighting Ground"
+        ],
+        "correct": 3,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/1/2"
+      },
+      "en": {
+        "text": "Which Street Fighter 6 mode group includes Arcade, Training and ranked matches?",
+        "answers": [
+          "Game Center",
+          "World Tour",
+          "Battle Hub",
+          "Fighting Ground"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : yogi indien capable d’étirer ses membres ?",
+      "fr": {
+        "text": "Quel yogi de Street Fighter peut étirer ses bras et ses jambes ?",
+        "answers": [
+          "E. Honda",
+          "Dhalsim",
+          "M. Bison",
+          "Sagat"
+        ],
+        "correct": 1,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/130438?lang=en"
+      },
+      "en": {
+        "text": "Which Street Fighter yogi can stretch his arms and legs?",
+        "answers": [
+          "E. Honda",
+          "Dhalsim",
+          "M. Bison",
+          "Sagat"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Dhalsim ?",
+      "fr": {
+        "text": "Quel type de commandes de Street Fighter 6 simplifie l'exécution des coups spéciaux avec un bouton dédié ?",
+        "answers": [
+          "Dynamiques",
+          "Classiques",
+          "Modernes",
+          "Inversées"
+        ],
+        "correct": 2,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
+      },
+      "en": {
+        "text": "Which Street Fighter 6 control type simplifies special moves with a dedicated button?",
+        "answers": [
+          "Dynamic",
+          "Classic",
+          "Modern",
+          "Reversed"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : combattant sauvage brésilien produisant de l’électricité ?",
+      "fr": {
+        "text": "Quel combattant vert de Street Fighter produit des décharges électriques ?",
+        "answers": [
+          "Blanka",
+          "M. Bison",
+          "Sagat",
+          "Vega"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/130301"
+      },
+      "en": {
+        "text": "Which green Street Fighter fighter produces electrical discharges?",
+        "answers": [
+          "Blanka",
+          "M. Bison",
+          "Sagat",
+          "Vega"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Blanka ?",
+      "fr": {
+        "text": "Combien de boutons d'attaque comporte le schéma classique de Street Fighter 6 ?",
+        "answers": [
+          "Quatre",
+          "Six",
+          "Huit",
+          "Dix"
+        ],
+        "correct": 1,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
+      },
+      "en": {
+        "text": "How many attack buttons does Street Fighter 6's Classic layout use?",
+        "answers": [
+          "Four",
+          "Six",
+          "Eight",
+          "Ten"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : sumotori japonais utilisant le Hundred Hand Slap ?",
+      "fr": {
+        "text": "Quel sumotori de Street Fighter exécute le Hundred Hand Slap ?",
+        "answers": [
+          "Balrog",
+          "Sagat",
+          "Vega",
+          "E. Honda"
+        ],
+        "correct": 3,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/character/ehonda"
+      },
+      "en": {
+        "text": "Which Street Fighter sumo wrestler performs the Hundred Hand Slap?",
+        "answers": [
+          "Balrog",
+          "Sagat",
+          "Vega",
+          "E. Honda"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Street Fighter », quelle description correspond à E. Honda ?",
+      "fr": {
+        "text": "Quel type de commandes de Street Fighter 6 utilise l'IA pour choisir des attaques selon la distance ?",
+        "answers": [
+          "Dynamiques",
+          "Modernes",
+          "Classiques",
+          "Personnalisées"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
+      },
+      "en": {
+        "text": "Which Street Fighter 6 control type uses AI to choose attacks based on distance?",
+        "answers": [
+          "Dynamic",
+          "Modern",
+          "Classic",
+          "Custom"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : agente britannique autrefois manipulée par Shadaloo ?",
+      "fr": {
+        "text": "Quelle combattante britannique de Street Fighter a autrefois servi Shadaloo sous le nom de Killer Bee ?",
+        "answers": [
+          "Rose",
+          "Makoto",
+          "Cammy",
+          "Chun-Li"
+        ],
+        "correct": 2,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/130984?lang=en"
+      },
+      "en": {
+        "text": "Which British Street Fighter fighter once served Shadaloo as Killer Bee?",
+        "answers": [
+          "Rose",
+          "Makoto",
+          "Cammy",
+          "Chun-Li"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Cammy ?",
+      "fr": {
+        "text": "Quel type de commandes de Street Fighter 6 est réservé à certains modes hors ligne ?",
+        "answers": [
+          "Classiques avec boutons réattribués",
+          "Modernes",
+          "Classiques",
+          "Dynamiques"
+        ],
+        "correct": 3,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
+      },
+      "en": {
+        "text": "Which Street Fighter 6 control type is restricted to certain offline modes?",
+        "answers": [
+          "Classic with remapped buttons",
+          "Modern",
+          "Classic",
+          "Dynamic"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : dictateur doté du Psycho Power et chef de Shadaloo ?",
+      "fr": {
+        "text": "Quel chef de Shadaloo utilise le Psycho Power dans Street Fighter ?",
+        "answers": [
+          "Balrog",
+          "M. Bison",
+          "Akuma",
+          "T. Hawk"
+        ],
+        "correct": 1,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/130516?lang=en"
+      },
+      "en": {
+        "text": "Which Shadaloo leader uses Psycho Power in Street Fighter?",
+        "answers": [
+          "Balrog",
+          "M. Bison",
+          "Akuma",
+          "T. Hawk"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Street Fighter », quelle description correspond à M. Bison ?",
+      "fr": {
+        "text": "Quel état survient lorsque la jauge Drive est vide dans Street Fighter 6 ?",
+        "answers": [
+          "Overdrive",
+          "Rage",
+          "Burnout",
+          "Hypercharge"
+        ],
+        "correct": 2,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
+      },
+      "en": {
+        "text": "Which state occurs when the Drive Gauge is empty in Street Fighter 6?",
+        "answers": [
+          "Overdrive",
+          "Rage",
+          "Burnout",
+          "Hypercharge"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : géant thaïlandais ancien empereur du Muay Thai ?",
+      "fr": {
+        "text": "Quel grand combattant au bandeau sur l'œil est un maître du Muay Thai ?",
+        "answers": [
+          "Sagat",
+          "Akuma",
+          "T. Hawk",
+          "Ryu"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column-112579?lang=en"
+      },
+      "en": {
+        "text": "Which tall, eyepatch-wearing fighter is a Muay Thai master?",
+        "answers": [
+          "Sagat",
+          "Akuma",
+          "T. Hawk",
+          "Ryu"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Sagat ?",
+      "fr": {
+        "text": "Combien de niveaux la jauge de Super Art peut-elle stocker dans Street Fighter 6 ?",
+        "answers": [
+          "Deux",
+          "Trois",
+          "Quatre",
+          "Cinq"
+        ],
+        "correct": 1,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
+      },
+      "en": {
+        "text": "How many stocks can Street Fighter 6's Super Art Gauge hold?",
+        "answers": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : narcissique espagnol masqué utilisant une griffe ?",
+      "fr": {
+        "text": "Quel combattant espagnol de Street Fighter porte un masque et une griffe ?",
+        "answers": [
+          "Ken Masters",
+          "T. Hawk",
+          "Ryu",
+          "Vega"
+        ],
+        "correct": 3,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/130515"
+      },
+      "en": {
+        "text": "Which Spanish Street Fighter fighter wears a mask and claw?",
+        "answers": [
+          "Ken Masters",
+          "T. Hawk",
+          "Ryu",
+          "Vega"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Vega ?",
+      "fr": {
+        "text": "Que devient l'énergie de Super Art non utilisée à la fin d'une manche de Street Fighter 6 ?",
+        "answers": [
+          "Elle est conservée pour la manche suivante",
+          "Elle est toujours remise à zéro",
+          "Elle devient de la vie",
+          "Elle est donnée à l'adversaire"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
+      },
+      "en": {
+        "text": "What happens to unused Super Art energy at the end of a Street Fighter 6 round?",
+        "answers": [
+          "It carries over to the next round",
+          "It always resets to zero",
+          "It becomes health",
+          "It is given to the opponent"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : boxeur américain travaillant pour Shadaloo ?",
+      "fr": {
+        "text": "Quel boxeur de Street Fighter combat pour Shadaloo ?",
+        "answers": [
+          "Ken Masters",
+          "Ryu",
+          "Balrog",
+          "Guile"
+        ],
+        "correct": 2,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/131110"
+      },
+      "en": {
+        "text": "Which Street Fighter boxer fights for Shadaloo?",
+        "answers": [
+          "Ken Masters",
+          "Ryu",
+          "Balrog",
+          "Guile"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Balrog ?",
+      "fr": {
+        "text": "Dans Street Fighter 6, à quel moment sort-on du Burnout ?",
+        "answers": [
+          "Dès que le combattant réussit une projection",
+          "Dès que la jauge Drive est à moitié remplie",
+          "Dès que le prochain coup touche",
+          "Quand la jauge Drive est entièrement rechargée"
+        ],
+        "correct": 3,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
+      },
+      "en": {
+        "text": "In Street Fighter 6, when does Burnout end?",
+        "answers": [
+          "As soon as the fighter lands a throw",
+          "As soon as the Drive Gauge is half full",
+          "As soon as the next attack connects",
+          "When the Drive Gauge has fully recovered"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : maître du Satsui no Hado et frère de Gouken ?",
+      "fr": {
+        "text": "Quel frère de Gouken utilise le Satsui no Hado dans Street Fighter ?",
+        "answers": [
+          "Ken Masters",
+          "Akuma",
+          "Guile",
+          "Zangief"
+        ],
+        "correct": 1,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/122147"
+      },
+      "en": {
+        "text": "Which brother of Gouken uses the Satsui no Hado in Street Fighter?",
+        "answers": [
+          "Ken Masters",
+          "Akuma",
+          "Guile",
+          "Zangief"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Akuma ?",
+      "fr": {
+        "text": "Quel système de Street Fighter IV permet d'absorber une attaque avant de contre-attaquer ?",
+        "answers": [
+          "Drive Rush",
+          "V-Trigger",
+          "Focus Attack",
+          "Parry de Street Fighter III"
+        ],
+        "correct": 2,
+        "editorialSource": "https://static.capcom.com/streetfighter/manuals/SFIV_TM_SE_02252009_SML.pdf"
+      },
+      "en": {
+        "text": "Which Street Fighter IV system allows players to absorb an attack before counterattacking?",
+        "answers": [
+          "Drive Rush",
+          "V-Trigger",
+          "Focus Attack",
+          "Street Fighter III Parry"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : combattante sud-coréenne utilisant le Feng Shui Engine ?",
+      "fr": {
+        "text": "Quelle combattante de Street Fighter possède un œil équipé du Feng Shui Engine ?",
+        "answers": [
+          "Juri",
+          "Rose",
+          "Chun-Li",
+          "Cammy"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/131111?lang=en"
+      },
+      "en": {
+        "text": "Which Street Fighter fighter has an eye fitted with the Feng Shui Engine?",
+        "answers": [
+          "Juri",
+          "Rose",
+          "Chun-Li",
+          "Cammy"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Street Fighter », quelle description correspond à Juri ?",
+      "fr": {
+        "text": "Quel système défensif de Street Fighter III précède le système Focus de Street Fighter IV ?",
+        "answers": [
+          "Le V-Reversal",
+          "Le parry",
+          "Le Drive Impact",
+          "La garde aérienne universelle"
+        ],
+        "correct": 1,
+        "editorialSource": "https://static.capcom.com/streetfighter/manuals/SFIV_TM_SE_02252009_SML.pdf"
+      },
+      "en": {
+        "text": "Which Street Fighter III defensive system preceded Street Fighter IV's Focus system?",
+        "answers": [
+          "V-Reversal",
+          "Parry",
+          "Drive Impact",
+          "Universal air blocking"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Street Fighter », quel combattant correspond à cette description : guerrier autochtone mexicain cherchant sa terre natale ?",
+      "fr": {
+        "text": "Quel guerrier de Street Fighter appartient à la tribu Thunderfoot ?",
+        "answers": [
+          "Blanka",
+          "Zangief",
+          "Dhalsim",
+          "T. Hawk"
+        ],
+        "correct": 3,
+        "editorialSource": "https://game.capcom.com/cfn/sfv/column/130304?lang=en"
+      },
+      "en": {
+        "text": "Which Street Fighter warrior belongs to the Thunderfoot tribe?",
+        "answers": [
+          "Blanka",
+          "Zangief",
+          "Dhalsim",
+          "T. Hawk"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Street Fighter », quelle description correspond à T. Hawk ?",
+      "fr": {
+        "text": "Dans le Battle Hub de Street Fighter 6, où peut-on jouer à des jeux classiques ?",
+        "answers": [
+          "Au Game Center",
+          "Dans le menu Classement",
+          "Dans le créateur d'avatar",
+          "Dans la boutique d'équipement"
+        ],
+        "correct": 0,
+        "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/5/1"
+      },
+      "en": {
+        "text": "Where in Street Fighter 6's Battle Hub can players play classic games?",
+        "answers": [
+          "At the Game Center",
+          "In the Rankings menu",
+          "In the avatar creator",
+          "In the equipment shop"
+        ]
+      }
+    }
+  ]
+}

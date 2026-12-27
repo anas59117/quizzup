@@ -1,0 +1,773 @@
+{
+  "topic": "ac_milan",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : défenseur recordman d’apparitions et capitaine historique ?",
+      "fr": {
+        "text": "Quel défenseur a terminé sa carrière à Milan en 2009 avec 902 matchs officiels au club ?",
+        "answers": [
+          "Alessandro Costacurta",
+          "Franco Baresi",
+          "Paolo Maldini",
+          "Mauro Tassotti"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/MultimediaFiles/Download/Publications/uefaorg/Publications/01/44/79/55/1447955_DOWNLOAD.pdf#page=2"
+      },
+      "en": {
+        "text": "Which defender ended his Milan career in 2009 with 902 official club appearances?",
+        "answers": [
+          "Alessandro Costacurta",
+          "Franco Baresi",
+          "Paolo Maldini",
+          "Mauro Tassotti"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « AC Milan », quelle description correspond à Paolo Maldini ?",
+      "fr": {
+        "text": "Quel était le prénom du père de Paolo Maldini, lui aussi capitaine de Milan ?",
+        "answers": [
+          "Giuseppe",
+          "Giovanni",
+          "Carlo",
+          "Cesare"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame"
+      },
+      "en": {
+        "text": "What was the first name of Paolo Maldini's father, also a Milan captain?",
+        "answers": [
+          "Giuseppe",
+          "Giovanni",
+          "Carlo",
+          "Cesare"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : libéro et capitaine dont le numéro 6 a été retiré ?",
+      "fr": {
+        "text": "Quel numéro Milan a-t-il retiré en hommage à Franco Baresi ?",
+        "answers": [
+          "3",
+          "6",
+          "5",
+          "8"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame"
+      },
+      "en": {
+        "text": "Which number did Milan retire in honour of Franco Baresi?",
+        "answers": [
+          "3",
+          "6",
+          "5",
+          "8"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « AC Milan », quelle description correspond à Franco Baresi ?",
+      "fr": {
+        "text": "Combien de matchs officiels Franco Baresi a-t-il disputés avec Milan ?",
+        "answers": [
+          "819",
+          "619",
+          "719",
+          "902"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame"
+      },
+      "en": {
+        "text": "How many official appearances did Franco Baresi make for Milan?",
+        "answers": [
+          "819",
+          "619",
+          "719",
+          "902"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : avant-centre néerlandais triple Ballon d’Or ?",
+      "fr": {
+        "text": "Quel Néerlandais de Milan a remporté le Ballon d'Or en 1988, 1989 et 1992 ?",
+        "answers": [
+          "Marco van Basten",
+          "Ruud Gullit",
+          "Frank Rijkaard",
+          "Clarence Seedorf"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame"
+      },
+      "en": {
+        "text": "Which Dutch Milan player won the Ballon d'Or in 1988, 1989 and 1992?",
+        "answers": [
+          "Marco van Basten",
+          "Ruud Gullit",
+          "Frank Rijkaard",
+          "Clarence Seedorf"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « AC Milan », quelle description correspond à Marco van Basten ?",
+      "fr": {
+        "text": "Quel club Marco van Basten a-t-il quitté pour Milan en 1987 ?",
+        "answers": [
+          "PSV",
+          "Ajax",
+          "Feyenoord",
+          "AZ"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.acmilan.com/en/club/legends/players/van-basten"
+      },
+      "en": {
+        "text": "Which club did Marco van Basten leave for Milan in 1987?",
+        "answers": [
+          "PSV",
+          "Ajax",
+          "Feyenoord",
+          "AZ"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : milieu néerlandais Ballon d’Or 1987 ?",
+      "fr": {
+        "text": "Quel joueur de Milan a remporté le Ballon d'Or 1987 ?",
+        "answers": [
+          "Roberto Donadoni",
+          "Marco van Basten",
+          "Franco Baresi",
+          "Ruud Gullit"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame"
+      },
+      "en": {
+        "text": "Which Milan player won the 1987 Ballon d'Or?",
+        "answers": [
+          "Roberto Donadoni",
+          "Marco van Basten",
+          "Franco Baresi",
+          "Ruud Gullit"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « AC Milan », quelle description correspond à Ruud Gullit ?",
+      "fr": {
+        "text": "Quel club Ruud Gullit a-t-il quitté pour Milan en 1987 ?",
+        "answers": [
+          "PSV",
+          "Ajax",
+          "Feyenoord",
+          "Twente"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame/inductees/ruud-gullit"
+      },
+      "en": {
+        "text": "Which club did Ruud Gullit leave for Milan in 1987?",
+        "answers": [
+          "PSV",
+          "Ajax",
+          "Feyenoord",
+          "Twente"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : milieu néerlandais buteur en finale européenne 1990 ?",
+      "fr": {
+        "text": "Quel Néerlandais a rejoint Milan en 1988 après un passage à Saragosse ?",
+        "answers": [
+          "Marco van Basten",
+          "Ruud Gullit",
+          "Frank Rijkaard",
+          "Clarence Seedorf"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realzaragoza.com/noticias/31-anos-del-fichaje-de-frank-rijkaard-por-el-real-zaragoza"
+      },
+      "en": {
+        "text": "Which Dutchman joined Milan in 1988 after a spell at Zaragoza?",
+        "answers": [
+          "Marco van Basten",
+          "Ruud Gullit",
+          "Frank Rijkaard",
+          "Clarence Seedorf"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « AC Milan », quelle description correspond à Frank Rijkaard ?",
+      "fr": {
+        "text": "Quel club Milan a-t-il battu en finale de Coupe des coupes 1968 ?",
+        "answers": [
+          "Standard de Liège",
+          "Bayern Munich",
+          "Leeds United",
+          "Hambourg"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1967-68-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "Which club did Milan beat in the 1968 Cup Winners' Cup final?",
+        "answers": [
+          "Standard Liège",
+          "Bayern Munich",
+          "Leeds United",
+          "Hamburg"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : entraîneur du pressing collectif et des deux Coupes d’Europe consécutives ?",
+      "fr": {
+        "text": "Quel entraîneur Milan a-t-il recruté à Parme en 1987 ?",
+        "answers": [
+          "Fabio Capello",
+          "Arrigo Sacchi",
+          "Carlo Ancelotti",
+          "Alberto Zaccheroni"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.acmilan.com/en/roster-archive/men-first-team-archive/acmilan-1987-roster"
+      },
+      "en": {
+        "text": "Which coach did Milan recruit from Parma in 1987?",
+        "answers": [
+          "Fabio Capello",
+          "Arrigo Sacchi",
+          "Carlo Ancelotti",
+          "Alberto Zaccheroni"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « AC Milan », quelle description correspond à Arrigo Sacchi ?",
+      "fr": {
+        "text": "Qui a inscrit les deux buts de Milan en finale de Coupe des coupes 1968 ?",
+        "answers": [
+          "Pierino Prati",
+          "Gianni Rivera",
+          "Kurt Hamrin",
+          "Angelo Sormani"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1967-68-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "Who scored both Milan goals in the 1968 Cup Winners' Cup final?",
+        "answers": [
+          "Pierino Prati",
+          "Gianni Rivera",
+          "Kurt Hamrin",
+          "Angelo Sormani"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : attaquant ukrainien Ballon d’Or 2004 ?",
+      "fr": {
+        "text": "Quel Ukrainien de Milan a remporté le Ballon d'Or 2004 ?",
+        "answers": [
+          "Andriy Shevchenko",
+          "Serhiy Rebrov",
+          "Anatoliy Tymoshchuk",
+          "Andriy Voronin"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame"
+      },
+      "en": {
+        "text": "Which Ukrainian Milan player won the 2004 Ballon d'Or?",
+        "answers": [
+          "Andriy Shevchenko",
+          "Serhiy Rebrov",
+          "Anatoliy Tymoshchuk",
+          "Andriy Voronin"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « AC Milan », quelle description correspond à Andriy Shevchenko ?",
+      "fr": {
+        "text": "Dans quelle ville Milan a-t-il remporté la Coupe des coupes 1968 ?",
+        "answers": [
+          "Amsterdam",
+          "Rotterdam",
+          "Bruxelles",
+          "Anvers"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1967-68-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "In which city did Milan win the 1968 Cup Winners' Cup?",
+        "answers": [
+          "Amsterdam",
+          "Rotterdam",
+          "Brussels",
+          "Antwerp"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : meneur brésilien Ballon d’Or après le titre européen ?",
+      "fr": {
+        "text": "Combien de buts Kaká a-t-il marqués en Ligue des champions 2006-2007 ?",
+        "answers": [
+          "12",
+          "7",
+          "8",
+          "10"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.acmilan.com/en/hall-of-fame/inductees/ricardo-kaka"
+      },
+      "en": {
+        "text": "How many goals did Kaká score in the 2006-07 Champions League?",
+        "answers": [
+          "12",
+          "7",
+          "8",
+          "10"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « AC Milan », quelle description correspond à Kaká ?",
+      "fr": {
+        "text": "Quel club Milan a-t-il battu en finale de Coupe des coupes 1973 ?",
+        "answers": [
+          "Leeds United",
+          "Liverpool",
+          "Chelsea",
+          "Tottenham"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1972-73-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "Which club did Milan beat in the 1973 Cup Winners' Cup final?",
+        "answers": [
+          "Leeds United",
+          "Liverpool",
+          "Chelsea",
+          "Tottenham"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : ancien milieu devenu entraîneur double champion d’Europe ?",
+      "fr": {
+        "text": "Quel club Carlo Ancelotti a-t-il quitté pour devenir joueur de Milan en 1987 ?",
+        "answers": [
+          "Juventus",
+          "Parma",
+          "Roma",
+          "Napoli"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.acmilan.com/it/club/legends/giocatori/ancelotti"
+      },
+      "en": {
+        "text": "Which club did Carlo Ancelotti leave to become a Milan player in 1987?",
+        "answers": [
+          "Juventus",
+          "Parma",
+          "Roma",
+          "Napoli"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « AC Milan », quelle description correspond à Carlo Ancelotti ?",
+      "fr": {
+        "text": "Qui a marqué l'unique but de la finale de Coupe des coupes 1973 remportée par Milan ?",
+        "answers": [
+          "Romeo Benetti",
+          "Gianni Rivera",
+          "Alberto Bigon",
+          "Luciano Chiarugi"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1972-73-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "Who scored the only goal in Milan's 1973 Cup Winners' Cup final win?",
+        "answers": [
+          "Romeo Benetti",
+          "Gianni Rivera",
+          "Alberto Bigon",
+          "Luciano Chiarugi"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : attaquant auteur d’un doublé en finale à Athènes ?",
+      "fr": {
+        "text": "Qui a inscrit les deux buts de Milan en finale de Ligue des champions 2007 ?",
+        "answers": [
+          "Kaká",
+          "Filippo Inzaghi",
+          "Clarence Seedorf",
+          "Alberto Gilardino"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/2006-07-champions-league"
+      },
+      "en": {
+        "text": "Who scored both Milan goals in the 2007 Champions League final?",
+        "answers": [
+          "Kaká",
+          "Filippo Inzaghi",
+          "Clarence Seedorf",
+          "Alberto Gilardino"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « AC Milan », quelle description correspond à Filippo Inzaghi ?",
+      "fr": {
+        "text": "Dans quelle ville Milan a-t-il remporté la Coupe des coupes 1973 ?",
+        "answers": [
+          "Rome",
+          "Athènes",
+          "Thessalonique",
+          "Rotterdam"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1972-73-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "In which city did Milan win the 1973 Cup Winners' Cup?",
+        "answers": [
+          "Rome",
+          "Athens",
+          "Thessaloniki",
+          "Rotterdam"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : milieu néerlandais vainqueur de la Ligue des champions avec trois clubs ?",
+      "fr": {
+        "text": "Quel club Clarence Seedorf a-t-il quitté pour Milan en 2002 ?",
+        "answers": [
+          "Inter Milan",
+          "Real Madrid",
+          "Ajax",
+          "Sampdoria"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.acmilan.com/en/club/legends/players/seedorf"
+      },
+      "en": {
+        "text": "Which club did Clarence Seedorf leave for Milan in 2002?",
+        "answers": [
+          "Inter Milan",
+          "Real Madrid",
+          "Ajax",
+          "Sampdoria"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « AC Milan », quelle description correspond à Clarence Seedorf ?",
+      "fr": {
+        "text": "Quel gardien de Milan était titulaire en finale de Coupe des coupes 1968 ?",
+        "answers": [
+          "Villiam Vecchi",
+          "Fabio Cudicini",
+          "Enrico Albertosi",
+          "Lorenzo Buffon"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1967-68-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "Which Milan goalkeeper started the 1968 Cup Winners' Cup final?",
+        "answers": [
+          "Villiam Vecchi",
+          "Fabio Cudicini",
+          "Enrico Albertosi",
+          "Lorenzo Buffon"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : regista devenu maître du jeu milanais ?",
+      "fr": {
+        "text": "Quel club Andrea Pirlo a-t-il quitté pour rejoindre Milan en 2001 ?",
+        "answers": [
+          "Parma",
+          "Brescia",
+          "Juventus",
+          "Inter Milan"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0196-0e6a6839c024-c8eb055e9b5e-1000--pirlo-secures-milan-future/"
+      },
+      "en": {
+        "text": "Which club did Andrea Pirlo leave to join Milan in 2001?",
+        "answers": [
+          "Parma",
+          "Brescia",
+          "Juventus",
+          "Inter Milan"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « AC Milan », quelle description correspond à Andrea Pirlo ?",
+      "fr": {
+        "text": "Quel gardien de Milan était titulaire en finale de Coupe des coupes 1973 ?",
+        "answers": [
+          "Villiam Vecchi",
+          "Fabio Cudicini",
+          "Enrico Albertosi",
+          "Lorenzo Buffon"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/1972-73-uefa-cup-winners-cup"
+      },
+      "en": {
+        "text": "Which Milan goalkeeper started the 1973 Cup Winners' Cup final?",
+        "answers": [
+          "Villiam Vecchi",
+          "Fabio Cudicini",
+          "Enrico Albertosi",
+          "Lorenzo Buffon"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : meneur italien Ballon d’Or 1969 ?",
+      "fr": {
+        "text": "Quel joueur de Milan a remporté le Ballon d'Or 1969 ?",
+        "answers": [
+          "José Altafini",
+          "Pierino Prati",
+          "Gianni Rivera",
+          "Giovanni Trapattoni"
+        ],
+        "correct": 2,
+        "editorialSource": "https://ballondor.com/fr/all-rankings?year=1969"
+      },
+      "en": {
+        "text": "Which Milan player won the 1969 Ballon d'Or?",
+        "answers": [
+          "José Altafini",
+          "Pierino Prati",
+          "Gianni Rivera",
+          "Giovanni Trapattoni"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « AC Milan », quelle description correspond à Gianni Rivera ?",
+      "fr": {
+        "text": "Quel club a battu Milan en finale de Coupe des coupes 1974 ?",
+        "answers": [
+          "Anderlecht",
+          "Hambourg",
+          "Leeds United",
+          "Magdebourg"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/news-media/news/019d-0f8fc052b1ca-8673f1409f8c-1000--magdeburg-s-happy-anniversary/"
+      },
+      "en": {
+        "text": "Which club beat Milan in the 1974 Cup Winners' Cup final?",
+        "answers": [
+          "Anderlecht",
+          "Hamburg",
+          "Leeds United",
+          "Magdeburg"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : attaquant italo-brésilien buteur en finale européenne 1963 ?",
+      "fr": {
+        "text": "Quel club José Altafini a-t-il rejoint en quittant Milan en 1965 ?",
+        "answers": [
+          "Juventus",
+          "Napoli",
+          "Roma",
+          "Fiorentina"
+        ],
+        "correct": 1,
+        "editorialSource": "https://sscnapoli.it/en/il-club/storia"
+      },
+      "en": {
+        "text": "Which club did José Altafini join when he left Milan in 1965?",
+        "answers": [
+          "Juventus",
+          "Napoli",
+          "Roma",
+          "Fiorentina"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « AC Milan », quelle description correspond à José Altafini ?",
+      "fr": {
+        "text": "Quel club a battu Milan 6-0 au retour de la Supercoupe UEFA 1973 ?",
+        "answers": [
+          "Liverpool",
+          "Bayern Munich",
+          "Ajax",
+          "Anderlecht"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefasupercup/history/1973/"
+      },
+      "en": {
+        "text": "Which club beat Milan 6-0 in the second leg of the 1973 UEFA Super Cup?",
+        "answers": [
+          "Liverpool",
+          "Bayern Munich",
+          "Ajax",
+          "Anderlecht"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : gardien brésilien décisif aux tirs au but à Manchester ?",
+      "fr": {
+        "text": "Quel était le pays représenté par Dida au Mondial 2006 ?",
+        "answers": [
+          "Brésil",
+          "Italie",
+          "Portugal",
+          "Argentine"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifadata.com/document/fwc/2006/PDF/FWC_2006_SquadLists.pdf#page=5"
+      },
+      "en": {
+        "text": "Which country did Dida represent at the 2006 World Cup?",
+        "answers": [
+          "Brazil",
+          "Italy",
+          "Portugal",
+          "Argentina"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « AC Milan », quelle description correspond à Dida ?",
+      "fr": {
+        "text": "Qui gardait les buts de Milan en finale du Mondial des clubs 2007 ?",
+        "answers": [
+          "Željko Kalac",
+          "Dida",
+          "Marco Storari",
+          "Christian Abbiati"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.acmilan.com/en/club/palmares/2007-fifa-club-world-cup"
+      },
+      "en": {
+        "text": "Who was Milan's goalkeeper in the 2007 Club World Cup final?",
+        "answers": [
+          "Željko Kalac",
+          "Dida",
+          "Marco Storari",
+          "Christian Abbiati"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « AC Milan », quelle légende de l’AC Milan correspond à cette description : milieu et capitaine de la fin des années 2000 ?",
+      "fr": {
+        "text": "Quel milieu a succédé à Paolo Maldini comme capitaine de Milan en 2009 ?",
+        "answers": [
+          "Clarence Seedorf",
+          "Gennaro Gattuso",
+          "Andrea Pirlo",
+          "Massimo Ambrosini"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/01dd-0e72c6a2fe82-58e8c3dfc325-1000--ambrosini-extends-again-at-milan/"
+      },
+      "en": {
+        "text": "Which midfielder succeeded Paolo Maldini as Milan captain in 2009?",
+        "answers": [
+          "Clarence Seedorf",
+          "Gennaro Gattuso",
+          "Andrea Pirlo",
+          "Massimo Ambrosini"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « AC Milan », quelle description correspond à Massimo Ambrosini ?",
+      "fr": {
+        "text": "Quel club japonais Milan a-t-il battu en demi-finale du Mondial des clubs 2007 ?",
+        "answers": [
+          "Urawa Red Diamonds",
+          "Gamba Osaka",
+          "Kashima Antlers",
+          "Yokohama F. Marinos"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/news-media/news/01c8-0f84bd76df87-8ac3c586a18f-1000--milan-march-on-to-face-boca-juniors/"
+      },
+      "en": {
+        "text": "Which Japanese club did Milan beat in the 2007 Club World Cup semi-final?",
+        "answers": [
+          "Urawa Red Diamonds",
+          "Gamba Osaka",
+          "Kashima Antlers",
+          "Yokohama F. Marinos"
+        ]
+      }
+    }
+  ]
+}

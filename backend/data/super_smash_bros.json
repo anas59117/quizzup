@@ -20,24 +20,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : combattant équilibré utilisant boules de feu et cape ?",
+    "text": "Quel combattant de Smash porte une casquette rouge marquée d'un M ?",
     "answers": [
       "Link",
       "Fox",
       "Mario",
       "Marth"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/01.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Mario ?",
+    "text": "Dans Smash Bros. Brawl, que fait le jet d'eau de Mario sans infliger de dégâts ?",
     "answers": [
-      "Pokémon électrique rapide capable d’utiliser Fatal-Foudre",
-      "poids lourd simiesque aux coups puissants",
-      "soldat d’infiltration utilisant explosifs et armes tactiques",
-      "combattant équilibré utilisant boules de feu et cape"
+      "Il les pétrifie",
+      "Il les endort",
+      "Il les empoisonne",
+      "Il repousse les adversaires"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/characters/mario.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Mario est-il originaire ?",
@@ -50,24 +52,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : épéiste hylien utilisant arc, bombes et boomerang ?",
+    "text": "Quel héros hylien manie l'Épée de légende dans Smash ?",
     "answers": [
       "Pikachu",
       "Link",
       "Donkey Kong",
       "Snake"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/03.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Link ?",
+    "text": "Dans Brawl, que crée le boomerang de Link pendant son retour ?",
     "answers": [
-      "combattant rose capable d’aspirer et copier les pouvoirs",
-      "enfant doté de pouvoirs PSI venu d’Onett",
-      "épéiste hylien utilisant arc, bombes et boomerang",
-      "hérisson bleu très rapide invité depuis une franchise Sega"
+      "Un nuage de poison",
+      "Un bouclier de glace",
+      "Une bourrasque qui attire les adversaires",
+      "Un mur de feu"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/characters/link.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Link est-il originaire ?",
@@ -80,24 +84,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : Pokémon électrique rapide capable d’utiliser Fatal-Foudre ?",
+    "text": "Quel Pokémon jaune de Smash peut déclencher Fatal-Foudre ?",
     "answers": [
       "Pikachu",
       "Kirby",
       "Ness",
       "Sonic"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/08.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Pikachu ?",
+    "text": "Quel effet le Réflecteur de Fox a-t-il sur les projectiles dans Brawl ?",
     "answers": [
-      "chasseuse de primes en armure utilisant un canon à énergie",
-      "Pokémon électrique rapide capable d’utiliser Fatal-Foudre",
-      "pilote de course connu pour le Falcon Punch",
-      "sorcière de l’Umbra combattant avec armes et cheveux magiques"
+      "Il les transforme en nourriture",
+      "Il les renvoie",
+      "Il les agrandit",
+      "Il les téléporte au hasard"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/characters/fox.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Pikachu est-il originaire ?",
@@ -110,24 +116,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : combattant rose capable d’aspirer et copier les pouvoirs ?",
+    "text": "Quel combattant de Smash peut aspirer un adversaire et copier son pouvoir spécial ?",
     "answers": [
       "Samus",
       "Captain Falcon",
       "Bayonetta",
       "Kirby"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/06.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Kirby ?",
+    "text": "En quoi les tirs du Blaster de Fox sont-ils particuliers dans Brawl ?",
     "answers": [
-      "combattant rose capable d’aspirer et copier les pouvoirs",
-      "pilote de l’équipe Star Fox spécialisé dans la vitesse",
-      "prince épéiste d’Altea introduit à l’international par Smash",
-      "chef des Voleurs fantômes utilisant la Persona Arsène"
+      "Ils ne font pas tressaillir l'adversaire",
+      "Ils endorment l'adversaire",
+      "Ils gèlent l'adversaire",
+      "Ils paralysent l'adversaire"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/characters/fox.html"
   },
   {
     "text": "Dans « Super Smash Bros. », quel créateur de Kirby dirige aussi la série Smash ?",
@@ -140,24 +148,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : chasseuse de primes en armure utilisant un canon à énergie ?",
+    "text": "Quelle chasseuse de primes de Smash porte une armure et un canon au bras ?",
     "answers": [
       "Fox",
       "Marth",
       "Samus",
       "Joker"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/04.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Samus ?",
+    "text": "En quoi Kirby se transforme-t-il avec son coup spécial bas dans Brawl ?",
     "answers": [
-      "poids lourd simiesque aux coups puissants",
-      "soldat d’infiltration utilisant explosifs et armes tactiques",
-      "constructeur cubique capable de miner et fabriquer des outils",
-      "chasseuse de primes en armure utilisant un canon à énergie"
+      "En tornade",
+      "En flamme",
+      "En nuage",
+      "En pierre"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/characters/kirby.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Samus est-il originaire ?",
@@ -170,24 +180,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : pilote de l’équipe Star Fox spécialisé dans la vitesse ?",
+    "text": "Quel renard pilote de vaisseau combat dans Smash ?",
     "answers": [
       "Donkey Kong",
       "Fox",
       "Snake",
       "Steve"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/07.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Fox ?",
+    "text": "Quel char Fox pilote-t-il pour son Final Smash dans Brawl ?",
     "answers": [
-      "enfant doté de pouvoirs PSI venu d’Onett",
-      "hérisson bleu très rapide invité depuis une franchise Sega",
-      "pilote de l’équipe Star Fox spécialisé dans la vitesse",
-      "combattant plat inspiré des jeux électroniques des années 1980"
+      "Blue Falcon",
+      "Arwing",
+      "Landmaster",
+      "Great Fox"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/characters/fox.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Fox est-il originaire ?",
@@ -200,24 +212,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : poids lourd simiesque aux coups puissants ?",
+    "text": "Quel grand singe de Smash porte une cravate rouge ?",
     "answers": [
       "Donkey Kong",
       "Ness",
       "Sonic",
       "Mr. Game & Watch"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/02.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Donkey Kong ?",
+    "text": "Quel objet de Smash fait apparaître un personnage allié que le joueur ne contrôle pas directement ?",
     "answers": [
-      "pilote de course connu pour le Falcon Punch",
-      "poids lourd simiesque aux coups puissants",
-      "sorcière de l’Umbra combattant avec armes et cheveux magiques",
-      "combattant équilibré utilisant boules de feu et cape"
+      "Une capsule de soin",
+      "Un trophée aide",
+      "Une Balle Smash",
+      "Un champignon poison"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/items/assist/assist01.html"
   },
   {
     "text": "Dans « Super Smash Bros. », quel combattant est le neveu de Donkey Kong ?",
@@ -230,24 +244,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : enfant doté de pouvoirs PSI venu d’Onett ?",
+    "text": "Quel enfant d'Onett utilise les pouvoirs PSI dans Smash ?",
     "answers": [
       "Captain Falcon",
       "Bayonetta",
       "Mario",
       "Ness"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/10.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Ness ?",
+    "text": "Quel objet de Brawl peut-on lancer pour congeler un adversaire ?",
     "answers": [
-      "enfant doté de pouvoirs PSI venu d’Onett",
-      "prince épéiste d’Altea introduit à l’international par Smash",
-      "chef des Voleurs fantômes utilisant la Persona Arsène",
-      "épéiste hylien utilisant arc, bombes et boomerang"
+      "Le Freezie",
+      "Le Bob-omb",
+      "Le ressort",
+      "La peau de banane"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/items/item11.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Ness est-il originaire ?",
@@ -260,24 +276,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : pilote de course connu pour le Falcon Punch ?",
+    "text": "Quel pilote de F-Zero lance le Falcon Punch dans Smash ?",
     "answers": [
       "Marth",
       "Joker",
       "Captain Falcon",
       "Link"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/11.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Captain Falcon ?",
+    "text": "Quel coup utilise-t-on avec la batte de base-ball pour réaliser un home run dans Brawl ?",
     "answers": [
-      "soldat d’infiltration utilisant explosifs et armes tactiques",
-      "constructeur cubique capable de miner et fabriquer des outils",
-      "Pokémon électrique rapide capable d’utiliser Fatal-Foudre",
-      "pilote de course connu pour le Falcon Punch"
+      "Un bouclier",
+      "Une esquive aérienne",
+      "Une prise",
+      "Un smash latéral"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/items/item11.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Captain Falcon est-il originaire ?",
@@ -290,24 +308,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : prince épéiste d’Altea introduit à l’international par Smash ?",
+    "text": "Quel prince d'Altea combat avec l'épée Falchion dans Smash ?",
     "answers": [
       "Snake",
       "Marth",
       "Steve",
       "Pikachu"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/21.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Marth ?",
+    "text": "Quel effet le Super Champignon produit-il sur un combattant dans Brawl ?",
     "answers": [
-      "hérisson bleu très rapide invité depuis une franchise Sega",
-      "combattant plat inspiré des jeux électroniques des années 1980",
-      "prince épéiste d’Altea introduit à l’international par Smash",
-      "combattant rose capable d’aspirer et copier les pouvoirs"
+      "Il le rend invisible",
+      "Il le fait rétrécir",
+      "Il le fait grandir",
+      "Il le change en métal"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/wii/en_us/items/item11.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Marth est-il originaire ?",
@@ -320,24 +340,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : soldat d’infiltration utilisant explosifs et armes tactiques ?",
+    "text": "Quel soldat de Metal Gear utilise des grenades et un lance-missiles dans Smash ?",
     "answers": [
       "Snake",
       "Sonic",
       "Mr. Game & Watch",
       "Kirby"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/31.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Snake ?",
+    "text": "De combien de points le Maxi-tomate réduit-il les dégâts dans Brawl ?",
     "answers": [
-      "sorcière de l’Umbra combattant avec armes et cheveux magiques",
-      "soldat d’infiltration utilisant explosifs et armes tactiques",
-      "combattant équilibré utilisant boules de feu et cape",
-      "chasseuse de primes en armure utilisant un canon à énergie"
+      "10",
+      "50",
+      "25",
+      "100"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Snake est-il originaire ?",
@@ -350,24 +372,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : hérisson bleu très rapide invité depuis une franchise Sega ?",
+    "text": "Quel hérisson bleu de Sega est jouable dans Smash ?",
     "answers": [
       "Bayonetta",
       "Mario",
       "Samus",
       "Sonic"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/38.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Sonic ?",
+    "text": "Hors exception du mode All-Star, de combien de points un réceptacle de cœur réduit-il les dégâts dans Brawl ?",
     "answers": [
-      "hérisson bleu très rapide invité depuis une franchise Sega",
-      "chef des Voleurs fantômes utilisant la Persona Arsène",
-      "épéiste hylien utilisant arc, bombes et boomerang",
-      "pilote de l’équipe Star Fox spécialisé dans la vitesse"
+      "100",
+      "20",
+      "50",
+      "75"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
   },
   {
     "text": "Dans « Super Smash Bros. », quel éditeur a créé Sonic ?",
@@ -380,24 +404,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : sorcière de l’Umbra combattant avec armes et cheveux magiques ?",
+    "text": "Quelle sorcière de l'Umbra utilise le Witch Time dans Smash ?",
     "answers": [
       "Joker",
       "Link",
       "Bayonetta",
       "Fox"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/63.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Bayonetta ?",
+    "text": "Combien de pièces faut-il réunir pour assembler le Dragoon dans Brawl ?",
     "answers": [
-      "constructeur cubique capable de miner et fabriquer des outils",
-      "Pokémon électrique rapide capable d’utiliser Fatal-Foudre",
-      "poids lourd simiesque aux coups puissants",
-      "sorcière de l’Umbra combattant avec armes et cheveux magiques"
+      "Cinq",
+      "Deux",
+      "Quatre",
+      "Trois"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
   },
   {
     "text": "Dans « Super Smash Bros. », quel studio a développé la série Bayonetta ?",
@@ -410,24 +436,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : chef des Voleurs fantômes utilisant la Persona Arsène ?",
+    "text": "Quel chef des Voleurs fantômes peut invoquer Arsène dans Smash Ultimate ?",
     "answers": [
       "Steve",
       "Joker",
       "Pikachu",
       "Donkey Kong"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/71.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Joker ?",
+    "text": "Que fait un Champignon poison à un combattant dans Brawl ?",
     "answers": [
-      "combattant plat inspiré des jeux électroniques des années 1980",
-      "combattant rose capable d’aspirer et copier les pouvoirs",
-      "chef des Voleurs fantômes utilisant la Persona Arsène",
-      "enfant doté de pouvoirs PSI venu d’Onett"
+      "Il augmente sa portée",
+      "Il le fait grandir",
+      "Il le fait rétrécir",
+      "Il lui donne une armure"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Joker est-il originaire ?",
@@ -440,24 +468,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : constructeur cubique capable de miner et fabriquer des outils ?",
+    "text": "Quel personnage de Minecraft peut miner et fabriquer des outils dans Smash Ultimate ?",
     "answers": [
       "Steve",
       "Mr. Game & Watch",
       "Kirby",
       "Ness"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/77.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Steve ?",
+    "text": "Quel stage accompagne Joker dans son pack de Smash Ultimate ?",
     "answers": [
-      "combattant équilibré utilisant boules de feu et cape",
-      "constructeur cubique capable de miner et fabriquer des outils",
-      "chasseuse de primes en armure utilisant un canon à énergie",
-      "pilote de course connu pour le Falcon Punch"
+      "Midgar",
+      "Mementos",
+      "Garreg Mach",
+      "Northern Cave"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.smashbros.com/en_US/blog/index.html?category=cat01_game-series_33"
   },
   {
     "text": "Dans « Super Smash Bros. », de quelle franchise Steve est-il originaire ?",
@@ -470,24 +500,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Super Smash Bros. », quel combattant correspond à cette description : combattant plat inspiré des jeux électroniques des années 1980 ?",
+    "text": "Quel combattant de Smash ressemble à une silhouette plate de jeu LCD ?",
     "answers": [
       "Mario",
       "Samus",
       "Captain Falcon",
       "Mr. Game & Watch"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.smashbros.com/en_US/fighter/26.html"
   },
   {
-    "text": "Dans « Super Smash Bros. », quelle description correspond à Mr. Game & Watch ?",
+    "text": "Quel personnage de Minecraft peut-on choisir comme apparence alternative de Steve dans Smash Ultimate ?",
     "answers": [
-      "combattant plat inspiré des jeux électroniques des années 1980",
-      "épéiste hylien utilisant arc, bombes et boomerang",
-      "pilote de l’équipe Star Fox spécialisé dans la vitesse",
-      "prince épéiste d’Altea introduit à l’international par Smash"
+      "Alex",
+      "Creeper",
+      "Villageois",
+      "Piglin"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/en-gb/DLC/Steve-Alex-Challenger-Pack-1713127.html"
   },
   {
     "text": "Dans « Super Smash Bros. », d'où vient Mr. Game & Watch ?",

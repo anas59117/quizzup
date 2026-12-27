@@ -1,0 +1,773 @@
+{
+  "topic": "michael_jordan",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : franchise où Jordan remporte ses six championnats ?",
+      "fr": {
+        "text": "Quelle franchise a sélectionné Michael Jordan à la draft 1984 ?",
+        "answers": [
+          "Houston Rockets",
+          "Portland Trail Blazers",
+          "Chicago Bulls",
+          "Detroit Pistons"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which franchise selected Michael Jordan in the 1984 draft?",
+        "answers": [
+          "Houston Rockets",
+          "Portland Trail Blazers",
+          "Chicago Bulls",
+          "Detroit Pistons"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Chicago Bulls ?",
+      "fr": {
+        "text": "En quelle année Michael Jordan a-t-il été élu rookie de l'année NBA ?",
+        "answers": [
+          "1987",
+          "1984",
+          "1986",
+          "1985"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "In what year was Michael Jordan named NBA Rookie of the Year?",
+        "answers": [
+          "1987",
+          "1984",
+          "1986",
+          "1985"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : franchise où Jordan termine sa carrière de joueur ?",
+      "fr": {
+        "text": "Dans quelle franchise Michael Jordan a-t-il joué de 2001 à 2003 ?",
+        "answers": [
+          "Chicago Bulls",
+          "Washington Wizards",
+          "Charlotte Hornets",
+          "Philadelphia 76ers"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "For which franchise did Michael Jordan play from 2001 to 2003?",
+        "answers": [
+          "Chicago Bulls",
+          "Washington Wizards",
+          "Charlotte Hornets",
+          "Philadelphia 76ers"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Washington Wizards ?",
+      "fr": {
+        "text": "En quelle année Michael Jordan a-t-il disputé son dernier match NBA ?",
+        "answers": [
+          "2001",
+          "1998",
+          "2003",
+          "2005"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "In what year did Michael Jordan play his final NBA game?",
+        "answers": [
+          "2001",
+          "1998",
+          "2003",
+          "2005"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : université avec laquelle il marque le tir du titre NCAA ?",
+      "fr": {
+        "text": "Avec quelle université Michael Jordan a-t-il remporté le titre NCAA 1982 ?",
+        "answers": [
+          "North Carolina",
+          "Duke",
+          "Georgetown",
+          "UCLA"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.olympics.com/ioc/news/the-player-who-inspired-dreams"
+      },
+      "en": {
+        "text": "With which university did Michael Jordan win the 1982 NCAA title?",
+        "answers": [
+          "North Carolina",
+          "Duke",
+          "Georgetown",
+          "UCLA"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à North Carolina ?",
+      "fr": {
+        "text": "Quelle université Michael Jordan et North Carolina ont-ils battue en finale NCAA 1982 ?",
+        "answers": [
+          "Duke",
+          "Georgetown",
+          "Houston",
+          "Michigan"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.olympics.com/ioc/news/the-player-who-inspired-dreams"
+      },
+      "en": {
+        "text": "Which university did Michael Jordan and North Carolina beat in the 1982 NCAA final?",
+        "answers": [
+          "Duke",
+          "Georgetown",
+          "Houston",
+          "Michigan"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : sélection où il est choisi en troisième position ?",
+      "fr": {
+        "text": "À quelle position Michael Jordan a-t-il été choisi à la draft NBA 1984 ?",
+        "answers": [
+          "4e",
+          "1re",
+          "2e",
+          "3e"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.olympics.com/ioc/news/the-player-who-inspired-dreams"
+      },
+      "en": {
+        "text": "At which position was Michael Jordan selected in the 1984 NBA draft?",
+        "answers": [
+          "4th",
+          "1st",
+          "2nd",
+          "3rd"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Draft 1984 ?",
+      "fr": {
+        "text": "Quel entraîneur a dirigé Michael Jordan à North Carolina ?",
+        "answers": [
+          "Dean Smith",
+          "Mike Krzyzewski",
+          "John Thompson",
+          "Bobby Knight"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.olympics.com/ioc/news/the-player-who-inspired-dreams"
+      },
+      "en": {
+        "text": "Who coached Michael Jordan at North Carolina?",
+        "answers": [
+          "Dean Smith",
+          "Mike Krzyzewski",
+          "John Thompson",
+          "Bobby Knight"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : série de titres remportée de 1991 à 1993 ?",
+      "fr": {
+        "text": "En quelle année Michael Jordan a-t-il remporté son premier titre NBA ?",
+        "answers": [
+          "1990",
+          "1989",
+          "1991",
+          "1992"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "In what year did Michael Jordan win his first NBA title?",
+        "answers": [
+          "1990",
+          "1989",
+          "1991",
+          "1992"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Premier triplé ?",
+      "fr": {
+        "text": "Quelle équipe Michael Jordan a-t-il battue en finale NBA 1996 ?",
+        "answers": [
+          "Phoenix Suns",
+          "Utah Jazz",
+          "Houston Rockets",
+          "Seattle SuperSonics"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which team did Michael Jordan beat in the 1996 NBA Finals?",
+        "answers": [
+          "Phoenix Suns",
+          "Utah Jazz",
+          "Houston Rockets",
+          "Seattle SuperSonics"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : série de titres remportée de 1996 à 1998 ?",
+      "fr": {
+        "text": "Combien de victoires les Bulls de Michael Jordan ont-ils obtenues en saison régulière 1995-1996 ?",
+        "answers": [
+          "67",
+          "72",
+          "69",
+          "73"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "How many regular-season wins did Michael Jordan's Bulls record in 1995-96?",
+        "answers": [
+          "67",
+          "72",
+          "69",
+          "73"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Second triplé ?",
+      "fr": {
+        "text": "Quel joueur a remporté le concours de dunks 1988 face à Dominique Wilkins ?",
+        "answers": [
+          "Clyde Drexler",
+          "Scottie Pippen",
+          "Michael Jordan",
+          "Julius Erving"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which player won the 1988 dunk contest against Dominique Wilkins?",
+        "answers": [
+          "Clyde Drexler",
+          "Scottie Pippen",
+          "Michael Jordan",
+          "Julius Erving"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : adversaire des deux dernières finales gagnées ?",
+      "fr": {
+        "text": "Quelle équipe Michael Jordan a-t-il battue en finale NBA 1997 ?",
+        "answers": [
+          "Utah Jazz",
+          "Seattle SuperSonics",
+          "Phoenix Suns",
+          "Portland Trail Blazers"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which team did Michael Jordan beat in the 1997 NBA Finals?",
+        "answers": [
+          "Utah Jazz",
+          "Seattle SuperSonics",
+          "Phoenix Suns",
+          "Portland Trail Blazers"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Utah Jazz ?",
+      "fr": {
+        "text": "Sur quel défenseur Michael Jordan a-t-il marqué son dernier panier avec les Bulls en finale 1998 ?",
+        "answers": [
+          "John Stockton",
+          "Bryon Russell",
+          "Jeff Hornacek",
+          "Shandon Anderson"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Over which defender did Michael Jordan score his final basket for the Bulls in the 1998 Finals?",
+        "answers": [
+          "John Stockton",
+          "Bryon Russell",
+          "Jeff Hornacek",
+          "Shandon Anderson"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : adversaire de la finale où il tourne à plus de quarante points ?",
+      "fr": {
+        "text": "Quelle équipe Michael Jordan a-t-il affrontée en finale NBA 1993 ?",
+        "answers": [
+          "Houston Rockets",
+          "Utah Jazz",
+          "Los Angeles Lakers",
+          "Phoenix Suns"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which team did Michael Jordan face in the 1993 NBA Finals?",
+        "answers": [
+          "Houston Rockets",
+          "Utah Jazz",
+          "Los Angeles Lakers",
+          "Phoenix Suns"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Phoenix Suns ?",
+      "fr": {
+        "text": "Combien de points Michael Jordan a-t-il marqués contre Boston lors d'un match des playoffs 1986 ?",
+        "answers": [
+          "63",
+          "55",
+          "69",
+          "57"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "How many points did Michael Jordan score against Boston in a 1986 playoff game?",
+        "answers": [
+          "63",
+          "55",
+          "69",
+          "57"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : adversaire de son premier titre NBA ?",
+      "fr": {
+        "text": "Quelle équipe Michael Jordan a-t-il affrontée en finale NBA 1991 ?",
+        "answers": [
+          "Seattle SuperSonics",
+          "Portland Trail Blazers",
+          "Los Angeles Lakers",
+          "Phoenix Suns"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which team did Michael Jordan face in the 1991 NBA Finals?",
+        "answers": [
+          "Seattle SuperSonics",
+          "Portland Trail Blazers",
+          "Los Angeles Lakers",
+          "Phoenix Suns"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Los Angeles Lakers ?",
+      "fr": {
+        "text": "Quel joueur a été choisi juste avant Michael Jordan à la draft 1984 ?",
+        "answers": [
+          "John Stockton",
+          "Hakeem Olajuwon",
+          "Charles Barkley",
+          "Sam Bowie"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which player was selected immediately before Michael Jordan in the 1984 draft?",
+        "answers": [
+          "John Stockton",
+          "Hakeem Olajuwon",
+          "Charles Barkley",
+          "Sam Bowie"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : adversaire de la finale marquée par le shrug game ?",
+      "fr": {
+        "text": "Contre quelle équipe Michael Jordan a-t-il réalisé son célèbre haussement d'épaules en finale 1992 ?",
+        "answers": [
+          "Phoenix Suns",
+          "Portland Trail Blazers",
+          "Utah Jazz",
+          "Seattle SuperSonics"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Against which team did Michael Jordan make his famous shrug in the 1992 Finals?",
+        "answers": [
+          "Phoenix Suns",
+          "Portland Trail Blazers",
+          "Utah Jazz",
+          "Seattle SuperSonics"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Portland Trail Blazers ?",
+      "fr": {
+        "text": "Combien de tirs à trois points Michael Jordan a-t-il réussis en première mi-temps du match 1 des finales 1992 ?",
+        "answers": [
+          "5",
+          "4",
+          "6",
+          "8"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-finals-moments-michael-jordan-shrug-game-1992"
+      },
+      "en": {
+        "text": "How many three-pointers did Michael Jordan make in the first half of Game 1 of the 1992 Finals?",
+        "answers": [
+          "5",
+          "4",
+          "6",
+          "8"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : match célèbre disputé malade à Salt Lake City ?",
+      "fr": {
+        "text": "Dans quelle ville Michael Jordan a-t-il disputé le « Flu Game » de 1997 ?",
+        "answers": [
+          "Salt Lake City",
+          "Chicago",
+          "Seattle",
+          "Phoenix"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/history-finals-moments-jordan-flu-game-1997"
+      },
+      "en": {
+        "text": "In which city did Michael Jordan play the 1997 Flu Game?",
+        "answers": [
+          "Salt Lake City",
+          "Chicago",
+          "Seattle",
+          "Phoenix"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Flu Game ?",
+      "fr": {
+        "text": "Combien de points Michael Jordan a-t-il inscrits lors du « Flu Game » de 1997 ?",
+        "answers": [
+          "28",
+          "38",
+          "45",
+          "51"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/watch/video/this-date-in-history-michael-jordans-flu-game-6-11-1997"
+      },
+      "en": {
+        "text": "How many points did Michael Jordan score in the 1997 Flu Game?",
+        "answers": [
+          "28",
+          "38",
+          "45",
+          "51"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : tir éliminant Cleveland au premier tour des playoffs ?",
+      "fr": {
+        "text": "Quel défenseur Michael Jordan a-t-il battu sur « The Shot » contre Cleveland en 1989 ?",
+        "answers": [
+          "Larry Nance",
+          "Mark Price",
+          "Ron Harper",
+          "Craig Ehlo"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/watch/video/jordan-over-ehlo-the-shot-may-7-1989"
+      },
+      "en": {
+        "text": "Which defender did Michael Jordan beat with The Shot against Cleveland in 1989?",
+        "answers": [
+          "Larry Nance",
+          "Mark Price",
+          "Ron Harper",
+          "Craig Ehlo"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à The Shot ?",
+      "fr": {
+        "text": "Lors de quel match de la série Michael Jordan a-t-il réussi « The Shot » contre Cleveland en 1989 ?",
+        "answers": [
+          "Match 5",
+          "Match 3",
+          "Match 4",
+          "Match 7"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/legendary-moments-history-michael-jordan-shot-cavaliers"
+      },
+      "en": {
+        "text": "In which game of the series did Michael Jordan make The Shot against Cleveland in 1989?",
+        "answers": [
+          "Game 5",
+          "Game 3",
+          "Game 4",
+          "Game 7"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : équipe olympique américaine de Barcelone ?",
+      "fr": {
+        "text": "Dans quelle ville Michael Jordan a-t-il remporté sa première médaille d'or olympique ?",
+        "answers": [
+          "Séoul",
+          "Barcelone",
+          "Los Angeles",
+          "Atlanta"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.olympics.com/ioc/news/the-player-who-inspired-dreams"
+      },
+      "en": {
+        "text": "In which city did Michael Jordan win his first Olympic gold medal?",
+        "answers": [
+          "Seoul",
+          "Barcelona",
+          "Los Angeles",
+          "Atlanta"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Dream Team ?",
+      "fr": {
+        "text": "Quel pays Michael Jordan représentait-il aux Jeux de Barcelone 1992 ?",
+        "answers": [
+          "Espagne",
+          "Canada",
+          "France",
+          "États-Unis"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.olympics.com/ioc/news/the-player-who-inspired-dreams"
+      },
+      "en": {
+        "text": "Which country did Michael Jordan represent at Barcelona 1992?",
+        "answers": [
+          "Spain",
+          "Canada",
+          "France",
+          "United States"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : coéquipier majeur des six titres à Chicago ?",
+      "fr": {
+        "text": "Quel ailier a remporté les six titres des Bulls aux côtés de Michael Jordan ?",
+        "answers": [
+          "Horace Grant",
+          "Scottie Pippen",
+          "Toni Kukoč",
+          "Dennis Rodman"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which forward won all six Bulls titles alongside Michael Jordan?",
+        "answers": [
+          "Horace Grant",
+          "Scottie Pippen",
+          "Toni Kukoč",
+          "Dennis Rodman"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Scottie Pippen ?",
+      "fr": {
+        "text": "Quel coéquipier de Michael Jordan a inscrit le tir victorieux du match 6 des finales 1993 ?",
+        "answers": [
+          "B. J. Armstrong",
+          "Steve Kerr",
+          "John Paxson",
+          "Craig Hodges"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-finals-moments-john-paxson-3-pointer-1993"
+      },
+      "en": {
+        "text": "Which Michael Jordan teammate hit the winning shot in Game 6 of the 1993 Finals?",
+        "answers": [
+          "B. J. Armstrong",
+          "Steve Kerr",
+          "John Paxson",
+          "Craig Hodges"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : entraîneur des deux triplés des Bulls ?",
+      "fr": {
+        "text": "Qui entraînait les Bulls lors du dernier titre de Michael Jordan en 1998 ?",
+        "answers": [
+          "Phil Jackson",
+          "Doug Collins",
+          "Jerry Sloan",
+          "Pat Riley"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Who coached the Bulls during Michael Jordan's final title in 1998?",
+        "answers": [
+          "Phil Jackson",
+          "Doug Collins",
+          "Jerry Sloan",
+          "Pat Riley"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Phil Jackson ?",
+      "fr": {
+        "text": "Quel coéquipier de Michael Jordan a inscrit le tir victorieux du match 6 des finales 1997 ?",
+        "answers": [
+          "John Paxson",
+          "Steve Kerr",
+          "Ron Harper",
+          "Toni Kukoč"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which Michael Jordan teammate hit the winning shot in Game 6 of the 1997 Finals?",
+        "answers": [
+          "John Paxson",
+          "Steve Kerr",
+          "Ron Harper",
+          "Toni Kukoč"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Michael Jordan », quel repère de la carrière de Jordan correspond à cette description : manager général ayant construit l’effectif des Bulls ?",
+      "fr": {
+        "text": "Qui était le manager général des Bulls lors des six titres de Michael Jordan ?",
+        "answers": [
+          "Red Auerbach",
+          "Jerry West",
+          "Pat Riley",
+          "Jerry Krause"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Who was the Bulls' general manager during Michael Jordan's six titles?",
+        "answers": [
+          "Red Auerbach",
+          "Jerry West",
+          "Pat Riley",
+          "Jerry Krause"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Michael Jordan », quelle description correspond à Jerry Krause ?",
+      "fr": {
+        "text": "Quel trophée défensif Michael Jordan a-t-il remporté en 1988 ?",
+        "answers": [
+          "Défenseur de l'année",
+          "Sixième homme de l'année",
+          "MVP des finales",
+          "Joueur ayant le plus progressé"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+      },
+      "en": {
+        "text": "Which defensive award did Michael Jordan win in 1988?",
+        "answers": [
+          "Defensive Player of the Year",
+          "Sixth Man of the Year",
+          "Finals MVP",
+          "Most Improved Player"
+        ]
+      }
+    }
+  ]
+}

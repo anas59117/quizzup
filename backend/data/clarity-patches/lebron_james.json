@@ -1,0 +1,773 @@
+{
+  "topic": "lebron_james",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : franchise qui sélectionne LeBron en premier choix de draft ?",
+      "fr": {
+        "text": "Quelle franchise a drafté LeBron James en 2003 ?",
+        "answers": [
+          "Chicago Bulls",
+          "Miami Heat",
+          "Cleveland Cavaliers",
+          "Denver Nuggets"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which franchise drafted LeBron James in 2003?",
+        "answers": [
+          "Chicago Bulls",
+          "Miami Heat",
+          "Cleveland Cavaliers",
+          "Denver Nuggets"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « LeBron James », quelle description correspond à Cleveland Cavaliers ?",
+      "fr": {
+        "text": "En quelle année LeBron James a-t-il rejoint Miami ?",
+        "answers": [
+          "2012",
+          "2007",
+          "2009",
+          "2010"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "In what year did LeBron James join Miami?",
+        "answers": [
+          "2012",
+          "2007",
+          "2009",
+          "2010"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : équipe avec laquelle il remporte ses deux premiers titres ?",
+      "fr": {
+        "text": "Avec quelle franchise LeBron James a-t-il gagné les titres de 2012 et 2013 ?",
+        "answers": [
+          "Cleveland Cavaliers",
+          "Miami Heat",
+          "Los Angeles Lakers",
+          "Boston Celtics"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "With which franchise did LeBron James win the 2012 and 2013 titles?",
+        "answers": [
+          "Cleveland Cavaliers",
+          "Miami Heat",
+          "Los Angeles Lakers",
+          "Boston Celtics"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « LeBron James », quelle description correspond à Miami Heat ?",
+      "fr": {
+        "text": "Quel entraîneur dirigeait LeBron James à Miami lors du titre de 2012 ?",
+        "answers": [
+          "Tyronn Lue",
+          "Pat Riley",
+          "Erik Spoelstra",
+          "Mike Brown"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Who coached LeBron James in Miami during the 2012 title run?",
+        "answers": [
+          "Tyronn Lue",
+          "Pat Riley",
+          "Erik Spoelstra",
+          "Mike Brown"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : franchise rejointe en 2018 ?",
+      "fr": {
+        "text": "Quelle franchise LeBron James a-t-il rejointe en 2018 ?",
+        "answers": [
+          "Los Angeles Lakers",
+          "Los Angeles Clippers",
+          "Golden State Warriors",
+          "New York Knicks"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which franchise did LeBron James join in 2018?",
+        "answers": [
+          "Los Angeles Lakers",
+          "Los Angeles Clippers",
+          "Golden State Warriors",
+          "New York Knicks"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « LeBron James », quelle description correspond à Los Angeles Lakers ?",
+      "fr": {
+        "text": "Quelle équipe a battu les Cavaliers de LeBron James en finale NBA 2007 ?",
+        "answers": [
+          "Dallas Mavericks",
+          "San Antonio Spurs",
+          "Phoenix Suns",
+          "Utah Jazz"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which team beat LeBron James's Cavaliers in the 2007 NBA Finals?",
+        "answers": [
+          "Dallas Mavericks",
+          "San Antonio Spurs",
+          "Phoenix Suns",
+          "Utah Jazz"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : premier championnat NBA de LeBron ?",
+      "fr": {
+        "text": "En quelle année LeBron James a-t-il remporté son premier titre NBA ?",
+        "answers": [
+          "2014",
+          "2007",
+          "2010",
+          "2012"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "In what year did LeBron James win his first NBA title?",
+        "answers": [
+          "2014",
+          "2007",
+          "2010",
+          "2012"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « LeBron James », quelle description correspond à Titre 2012 ?",
+      "fr": {
+        "text": "Quelle équipe a battu le Miami Heat de LeBron James en finale NBA 2011 ?",
+        "answers": [
+          "Dallas Mavericks",
+          "San Antonio Spurs",
+          "Oklahoma City Thunder",
+          "Los Angeles Lakers"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which team beat LeBron James's Miami Heat in the 2011 NBA Finals?",
+        "answers": [
+          "Dallas Mavericks",
+          "San Antonio Spurs",
+          "Oklahoma City Thunder",
+          "Los Angeles Lakers"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : deuxième championnat NBA consécutif ?",
+      "fr": {
+        "text": "Quelle équipe LeBron James a-t-il battue en finale NBA 2013 ?",
+        "answers": [
+          "Boston Celtics",
+          "Dallas Mavericks",
+          "San Antonio Spurs",
+          "Indiana Pacers"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which team did LeBron James beat in the 2013 NBA Finals?",
+        "answers": [
+          "Boston Celtics",
+          "Dallas Mavericks",
+          "San Antonio Spurs",
+          "Indiana Pacers"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « LeBron James », quelle description correspond à Titre 2013 ?",
+      "fr": {
+        "text": "Quel coéquipier de LeBron James a égalisé à trois points à la fin du match 6 des finales 2013 ?",
+        "answers": [
+          "Mario Chalmers",
+          "Dwyane Wade",
+          "Chris Bosh",
+          "Ray Allen"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/history-finals-moments-ray-allen-3-pointer-game-6"
+      },
+      "en": {
+        "text": "Which of LeBron James's teammates tied Game 6 of the 2013 Finals with a late three-pointer?",
+        "answers": [
+          "Mario Chalmers",
+          "Dwyane Wade",
+          "Chris Bosh",
+          "Ray Allen"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : championnat remporté après avoir été mené 3-1 en finale ?",
+      "fr": {
+        "text": "Quel entraîneur dirigeait Cleveland lors du titre de LeBron James en 2016 ?",
+        "answers": [
+          "David Blatt",
+          "Tyronn Lue",
+          "Mike Brown",
+          "Steve Kerr"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Who coached Cleveland when LeBron James won the 2016 title?",
+        "answers": [
+          "David Blatt",
+          "Tyronn Lue",
+          "Mike Brown",
+          "Steve Kerr"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « LeBron James », quelle description correspond à Titre 2016 ?",
+      "fr": {
+        "text": "Quel joueur LeBron James a-t-il contré en fin de match 7 des finales 2016 ?",
+        "answers": [
+          "Klay Thompson",
+          "Stephen Curry",
+          "Andre Iguodala",
+          "Draymond Green"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/history-finals-moments-lebron-chasedown-block-2016"
+      },
+      "en": {
+        "text": "Which player did LeBron James block late in Game 7 of the 2016 Finals?",
+        "answers": [
+          "Klay Thompson",
+          "Stephen Curry",
+          "Andre Iguodala",
+          "Draymond Green"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : championnat remporté dans la bulle d’Orlando ?",
+      "fr": {
+        "text": "Quelle équipe LeBron James a-t-il battue en finale NBA 2020 ?",
+        "answers": [
+          "Miami Heat",
+          "Boston Celtics",
+          "Toronto Raptors",
+          "Milwaukee Bucks"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which team did LeBron James beat in the 2020 NBA Finals?",
+        "answers": [
+          "Miami Heat",
+          "Boston Celtics",
+          "Toronto Raptors",
+          "Milwaukee Bucks"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « LeBron James », quelle description correspond à Titre 2020 ?",
+      "fr": {
+        "text": "Quel entraîneur dirigeait les Lakers de LeBron James lors du titre de 2020 ?",
+        "answers": [
+          "Darvin Ham",
+          "Frank Vogel",
+          "Luke Walton",
+          "Phil Jackson"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Who coached LeBron James's Lakers during their 2020 championship?",
+        "answers": [
+          "Darvin Ham",
+          "Frank Vogel",
+          "Luke Walton",
+          "Phil Jackson"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : adversaire rencontré lors de quatre finales NBA consécutives ?",
+      "fr": {
+        "text": "De 2015 à 2018, combien de finales consécutives LeBron James a-t-il disputées contre Golden State ?",
+        "answers": [
+          "5",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "From 2015 to 2018, how many consecutive Finals did LeBron James play against Golden State?",
+        "answers": [
+          "5",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « LeBron James », quelle description correspond à Golden State Warriors ?",
+      "fr": {
+        "text": "En quelle année LeBron James est-il revenu à Cleveland après son passage à Miami ?",
+        "answers": [
+          "2014",
+          "2012",
+          "2015",
+          "2016"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "In what year did LeBron James return to Cleveland after his spell in Miami?",
+        "answers": [
+          "2014",
+          "2012",
+          "2015",
+          "2016"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : rival de conférence souvent affronté en playoffs à l’Est ?",
+      "fr": {
+        "text": "Quelle équipe LeBron James a-t-il éliminée en finale de conférence Est 2018 ?",
+        "answers": [
+          "Indiana Pacers",
+          "Toronto Raptors",
+          "Boston Celtics",
+          "Philadelphia 76ers"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which team did LeBron James eliminate in the 2018 Eastern Conference Finals?",
+        "answers": [
+          "Indiana Pacers",
+          "Toronto Raptors",
+          "Boston Celtics",
+          "Philadelphia 76ers"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « LeBron James », quelle description correspond à Boston Celtics ?",
+      "fr": {
+        "text": "Quel pays LeBron James représentait-il aux Jeux olympiques de 2012 ?",
+        "answers": [
+          "Espagne",
+          "Canada",
+          "France",
+          "États-Unis"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.teamusa.com/profiles/lebron-james"
+      },
+      "en": {
+        "text": "Which country did LeBron James represent at the 2012 Olympics?",
+        "answers": [
+          "Spain",
+          "Canada",
+          "France",
+          "United States"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : total de Kareem Abdul-Jabbar dépassé pour devenir recordman NBA ?",
+      "fr": {
+        "text": "À quel joueur LeBron James a-t-il succédé comme MVP de la saison en 2009 ?",
+        "answers": [
+          "Steve Nash",
+          "Kobe Bryant",
+          "Dirk Nowitzki",
+          "Kevin Garnett"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/player/2544/lebron-james/bio"
+      },
+      "en": {
+        "text": "Whom did LeBron James succeed as regular-season MVP in 2009?",
+        "answers": [
+          "Steve Nash",
+          "Kobe Bryant",
+          "Dirk Nowitzki",
+          "Kevin Garnett"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « LeBron James », quelle description correspond à 38 388 points ?",
+      "fr": {
+        "text": "En quelle année LeBron James a-t-il été élu MVP de la saison pour la première fois ?",
+        "answers": [
+          "2008",
+          "2006",
+          "2009",
+          "2011"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/player/2544/lebron-james/bio"
+      },
+      "en": {
+        "text": "In what year was LeBron James first named regular-season MVP?",
+        "answers": [
+          "2008",
+          "2006",
+          "2009",
+          "2011"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : ville de l’Ohio où LeBron est né ?",
+      "fr": {
+        "text": "Dans quel État américain LeBron James est-il né ?",
+        "answers": [
+          "Ohio",
+          "Floride",
+          "Californie",
+          "Illinois"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.teamusa.com/profiles/lebron-james"
+      },
+      "en": {
+        "text": "In which US state was LeBron James born?",
+        "answers": [
+          "Ohio",
+          "Florida",
+          "California",
+          "Illinois"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « LeBron James », quelle description correspond à Akron ?",
+      "fr": {
+        "text": "Quelle médaille LeBron James a-t-il remportée aux Jeux d'Athènes 2004 ?",
+        "answers": [
+          "Or",
+          "Bronze",
+          "Argent",
+          "Aucune médaille"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.teamusa.com/profiles/lebron-james"
+      },
+      "en": {
+        "text": "Which medal did LeBron James win at Athens 2004?",
+        "answers": [
+          "Gold",
+          "Bronze",
+          "Silver",
+          "No medal"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : lycée où il devient une star nationale ?",
+      "fr": {
+        "text": "Quel lycée LeBron James fréquentait-il avant la NBA ?",
+        "answers": [
+          "Montverde Academy",
+          "Oak Hill Academy",
+          "Sierra Canyon",
+          "St. Vincent–St. Mary"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.teamusa.com/profiles/lebron-james"
+      },
+      "en": {
+        "text": "Which high school did LeBron James attend before entering the NBA?",
+        "answers": [
+          "Montverde Academy",
+          "Oak Hill Academy",
+          "Sierra Canyon",
+          "St. Vincent–St. Mary"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « LeBron James », quelle description correspond à St. Vincent–St. Mary ?",
+      "fr": {
+        "text": "Dans quelle ville LeBron James a-t-il remporté son premier titre olympique ?",
+        "answers": [
+          "Pékin",
+          "Athènes",
+          "Londres",
+          "Rio de Janeiro"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.teamusa.com/profiles/lebron-james"
+      },
+      "en": {
+        "text": "In which city did LeBron James win his first Olympic title?",
+        "answers": [
+          "Beijing",
+          "Athens",
+          "London",
+          "Rio de Janeiro"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : numéro emblématique porté à Cleveland et Los Angeles ?",
+      "fr": {
+        "text": "Quel numéro LeBron James portait-il lors du titre des Cavaliers en 2016 ?",
+        "answers": [
+          "8",
+          "6",
+          "23",
+          "24"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which number did LeBron James wear when the Cavaliers won the 2016 title?",
+        "answers": [
+          "8",
+          "6",
+          "23",
+          "24"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « LeBron James », quelle description correspond à Numéro 23 ?",
+      "fr": {
+        "text": "Contre quel pays LeBron James a-t-il joué la finale olympique de 2012 ?",
+        "answers": [
+          "Serbie",
+          "France",
+          "Argentine",
+          "Espagne"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.teamusa.com/profiles/lebron-james"
+      },
+      "en": {
+        "text": "Against which country did LeBron James play the 2012 Olympic final?",
+        "answers": [
+          "Serbia",
+          "France",
+          "Argentina",
+          "Spain"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : coéquipier majeur pendant les titres à Miami ?",
+      "fr": {
+        "text": "Quel intérieur formait le Big Three de Miami avec LeBron James et Dwyane Wade ?",
+        "answers": [
+          "Kevin Love",
+          "Chris Bosh",
+          "Dwight Howard",
+          "Pau Gasol"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which big man formed Miami's Big Three with LeBron James and Dwyane Wade?",
+        "answers": [
+          "Kevin Love",
+          "Chris Bosh",
+          "Dwight Howard",
+          "Pau Gasol"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « LeBron James », quelle description correspond à Dwyane Wade ?",
+      "fr": {
+        "text": "Quelle distinction LeBron James a-t-il reçue après les finales NBA 2020 ?",
+        "answers": [
+          "Sixième homme de l'année",
+          "Défenseur de l'année",
+          "MVP des finales",
+          "Joueur ayant le plus progressé"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which award did LeBron James receive after the 2020 NBA Finals?",
+        "answers": [
+          "Sixth Man of the Year",
+          "Defensive Player of the Year",
+          "Finals MVP",
+          "Most Improved Player"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : coéquipier auteur du tir décisif en finale 2016 ?",
+      "fr": {
+        "text": "Quel meneur a marqué le tir à trois points décisif pour Cleveland au match 7 des finales 2016 ?",
+        "answers": [
+          "Kyrie Irving",
+          "Mo Williams",
+          "Matthew Dellavedova",
+          "Iman Shumpert"
+        ],
+        "correct": 0,
+        "editorialSource": "https://cms.nba.com/pr/wp-content/uploads/sites/46/2021/06/NBA-Game-7-Information-Guide.pdf#page=16"
+      },
+      "en": {
+        "text": "Which point guard hit Cleveland's decisive three-pointer in Game 7 of the 2016 Finals?",
+        "answers": [
+          "Kyrie Irving",
+          "Mo Williams",
+          "Matthew Dellavedova",
+          "Iman Shumpert"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « LeBron James », quelle description correspond à Kyrie Irving ?",
+      "fr": {
+        "text": "Quelle franchise LeBron James affrontait-il lors de son premier match NBA en 2003 ?",
+        "answers": [
+          "Los Angeles Lakers",
+          "Sacramento Kings",
+          "Phoenix Suns",
+          "Portland Trail Blazers"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nba.com/news/lebron-james-debut-games-career-lookback"
+      },
+      "en": {
+        "text": "Which franchise did LeBron James face in his first NBA game in 2003?",
+        "answers": [
+          "Los Angeles Lakers",
+          "Sacramento Kings",
+          "Phoenix Suns",
+          "Portland Trail Blazers"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « LeBron James », quel repère de la carrière de LeBron correspond à cette description : coéquipier intérieur du titre dans la bulle ?",
+      "fr": {
+        "text": "Quel intérieur a remporté le titre NBA 2020 aux côtés de LeBron James ?",
+        "answers": [
+          "LaMarcus Aldridge",
+          "DeMarcus Cousins",
+          "Blake Griffin",
+          "Anthony Davis"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nba.com/news/lebron-james-career-highlights"
+      },
+      "en": {
+        "text": "Which big man won the 2020 NBA title alongside LeBron James?",
+        "answers": [
+          "LaMarcus Aldridge",
+          "DeMarcus Cousins",
+          "Blake Griffin",
+          "Anthony Davis"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « LeBron James », quelle description correspond à Anthony Davis ?",
+      "fr": {
+        "text": "Combien de points LeBron James a-t-il inscrits lors de son premier match NBA ?",
+        "answers": [
+          "25",
+          "18",
+          "32",
+          "41"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nba.com/watch/video/lebron-james-rookie-debut-2003"
+      },
+      "en": {
+        "text": "How many points did LeBron James score in his first NBA game?",
+        "answers": [
+          "25",
+          "18",
+          "32",
+          "41"
+        ]
+      }
+    }
+  ]
+}

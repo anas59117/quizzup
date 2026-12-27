@@ -30,14 +30,15 @@
     "correct": 2
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond au tout premier jeu de la série ?",
+    "text": "Combien de personnages peut-on choisir dans le Super Mario Kart original ?",
     "answers": [
-      "circuit très long et bosselé associé à Wario",
-      "tracé simple servant d’ouverture à plusieurs épisodes",
-      "type de véhicule ajouté à la série dans Mario Kart Wii",
-      "premier épisode de la série sorti sur Super Nintendo sous un titre plus long"
+      "Douze",
+      "Six",
+      "Dix",
+      "Huit"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Mario-Kart-279580.html"
   },
   {
     "text": "Sur quelle console est sorti le premier Mario Kart en 1992 ?",
@@ -50,24 +51,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : technique graphique donnant l’illusion de profondeur au premier épisode ?",
+    "text": "Quel procédé graphique de la Super Nintendo donne une impression de profondeur dans Super Mario Kart ?",
     "answers": [
-      "Wario Stadium",
+      "Ray tracing",
       "Mode 7",
-      "Circuit Luigi",
-      "Moto"
+      "Cel-shading",
+      "Rendu vectoriel"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Mode 7 ?",
+    "text": "Quel membre de la famille Kong est jouable dans Super Mario Kart sur Super Nintendo ?",
     "answers": [
-      "arène de bataille carrée à plusieurs niveaux",
-      "famille de circuits finaux sans barrières dans l’espace",
-      "technique graphique donnant l’illusion de profondeur au premier épisode",
-      "accessoire en plastique accueillant une Wiimote"
+      "Diddy Kong",
+      "Donkey Kong",
+      "Donkey Kong Jr.",
+      "Funky Kong"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Mario-Kart-279580.html"
   },
   {
     "text": "Sur quelle console est sorti Mario Kart 64 ?",
@@ -80,24 +83,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : circuit très long et bosselé associé à Wario ?",
+    "text": "Quel circuit de Mario Kart 64 porte le nom de Wario et se déroule dans un stade bosselé ?",
     "answers": [
       "Wario Stadium",
-      "Bloc Fort",
-      "Route Arc-en-ciel",
-      "Volant Wii"
+      "Stade Waluigi",
+      "Autodrome Mario",
+      "Piste musicale"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Wario Stadium ?",
+    "text": "Combien de coupes de quatre circuits Mario Kart 64 propose-t-il en Grand Prix ?",
     "answers": [
-      "épisode où deux personnages partagent chaque kart",
-      "circuit très long et bosselé associé à Wario",
-      "premier épisode de la série proposant un jeu en ligne Nintendo",
-      "mécanique permettant de rouler sur murs et plafonds"
+      "Trois",
+      "Quatre",
+      "Cinq",
+      "Six"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Kart-64-269558.html"
   },
   {
     "text": "Sur quelle console est sorti Mario Kart: Double Dash!! ?",
@@ -110,24 +115,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : arène de bataille carrée à plusieurs niveaux ?",
+    "text": "Quelle arène de bataille de Mario Kart 64 comporte quatre forts colorés ?",
     "answers": [
-      "Mario Kart: Double Dash!!",
-      "Mario Kart DS",
-      "Antigravité",
+      "Gros Donut",
+      "Gratte-ciel",
+      "Double Deck",
       "Bloc Fort"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Bloc Fort ?",
+    "text": "Quel circuit de Mario Kart 64 oblige à éviter des camions sur une autoroute ?",
     "answers": [
-      "arène de bataille carrée à plusieurs niveaux",
-      "circuit ovale très court situé dans un parc d’attractions",
-      "mode solo à objectifs présent dans Mario Kart DS",
-      "objet capable de détruire une carapace bleue proche"
+      "Autoroute Toad",
+      "Montagne Choco",
+      "Plage Koopa",
+      "Vallée Yoshi"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Kart-64-269558.html"
   },
   {
     "text": "Sur quelle console est sorti Mario Kart 7 ?",
@@ -140,24 +147,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : épisode où deux personnages partagent chaque kart ?",
+    "text": "Quel épisode de Mario Kart place deux personnages sur chaque kart ?",
     "answers": [
-      "Bébé Parc",
-      "Mission",
+      "Mario Kart DS",
+      "Mario Kart 64",
       "Mario Kart: Double Dash!!",
-      "Klaxon Super"
+      "Mario Kart Wii"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-GameCube/Mario-Kart-Double-Dash--268269.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Mario Kart: Double Dash!! ?",
+    "text": "Dans Mario Kart 7, quel est le nombre maximal de pièces conservées par un pilote ?",
     "answers": [
-      "tracé simple servant d’ouverture à plusieurs épisodes",
-      "type de véhicule ajouté à la série dans Mario Kart Wii",
-      "ensemble de vagues ajoutant des circuits à Mario Kart 8 Deluxe",
-      "épisode où deux personnages partagent chaque kart"
+      "20",
+      "5",
+      "15",
+      "10"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
   },
   {
     "text": "Sur quelle console est sorti Mario Kart 8 à l'origine, en 2014 ?",
@@ -170,24 +179,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : circuit ovale très court situé dans un parc d’attractions ?",
+    "text": "Quel petit circuit ovale de Double Dash!! se déroule dans un parc d'attractions ?",
     "answers": [
-      "Circuit Luigi",
+      "Stade Waluigi",
       "Bébé Parc",
-      "Moto",
-      "Booster Course Pass"
+      "Circuit Yoshi",
+      "Croisière Daisy"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Bébé Parc ?",
+    "text": "Dans le Grand Prix de Mario Kart 7, à combien d'adversaires contrôlés par la console fait-on face ?",
     "answers": [
-      "famille de circuits finaux sans barrières dans l’espace",
-      "accessoire en plastique accueillant une Wiimote",
-      "circuit ovale très court situé dans un parc d’attractions",
-      "technique d’enchaînement de mini-turbos sur les lignes droites"
+      "Neuf",
+      "Cinq",
+      "Sept",
+      "Onze"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
   },
   {
     "text": "Quelle version de Mario Kart est sortie sur Nintendo Switch en 2017 ?",
@@ -200,24 +211,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : tracé simple servant d’ouverture à plusieurs épisodes ?",
+    "text": "Quel circuit d'ouverture de Mario Kart Wii porte le nom du frère de Mario ?",
     "answers": [
       "Circuit Luigi",
-      "Route Arc-en-ciel",
-      "Volant Wii",
-      "Snaking"
+      "Circuit Mario",
+      "Circuit Daisy",
+      "Circuit Peach"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Circuit Luigi ?",
+    "text": "Combien de courses composent une coupe de Grand Prix dans Mario Kart 7 ?",
     "answers": [
-      "premier épisode de la série proposant un jeu en ligne Nintendo",
-      "tracé simple servant d’ouverture à plusieurs épisodes",
-      "mécanique permettant de rouler sur murs et plafonds",
-      "premier épisode de la série sorti sur Super Nintendo sous un titre plus long"
+      "Trois",
+      "Quatre",
+      "Cinq",
+      "Six"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
   },
   {
     "text": "Quel Mario Kart est sorti sur Game Boy Advance ?",
@@ -230,24 +243,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : famille de circuits finaux sans barrières dans l’espace ?",
+    "text": "Quel circuit multicolore termine traditionnellement la Coupe spéciale de Mario Kart ?",
     "answers": [
-      "Mario Kart DS",
-      "Antigravité",
-      "Mario Kart",
+      "Vallée Yoshi",
+      "Château de Bowser",
+      "Circuit Mario",
       "Route Arc-en-ciel"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Route Arc-en-ciel ?",
+    "text": "Que perd un pilote qui part en tête-à-queue dans Mario Kart 7, en plus de sa vitesse ?",
     "answers": [
-      "famille de circuits finaux sans barrières dans l’espace",
-      "mode solo à objectifs présent dans Mario Kart DS",
-      "objet capable de détruire une carapace bleue proche",
-      "technique graphique donnant l’illusion de profondeur au premier épisode"
+      "Une partie de ses pièces",
+      "Son permis de conduire",
+      "Son personnage",
+      "Son choix de kart pour la course suivante"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
   },
   {
     "text": "Quel Mario Kart a été lancé en 2019 sur smartphones ?",
@@ -260,24 +275,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : premier épisode de la série proposant un jeu en ligne Nintendo ?",
+    "text": "Quel épisode de Mario Kart a introduit les courses en ligne via la connexion Wi-Fi Nintendo ?",
     "answers": [
-      "Mission",
-      "Klaxon Super",
+      "Mario Kart: Double Dash!!",
+      "Mario Kart 64",
       "Mario Kart DS",
-      "Mode 7"
+      "Mario Kart: Super Circuit"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-DS/Mario-Kart-DS-271518.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Mario Kart DS ?",
+    "text": "Combien d'objets peut-on garder simultanément dans Mario Kart 8 Deluxe ?",
     "answers": [
-      "type de véhicule ajouté à la série dans Mario Kart Wii",
-      "ensemble de vagues ajoutant des circuits à Mario Kart 8 Deluxe",
-      "circuit très long et bosselé associé à Wario",
-      "premier épisode de la série proposant un jeu en ligne Nintendo"
+      "Quatre",
+      "Un",
+      "Trois",
+      "Deux"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/What-Is-the-Difference-Between-the-Wii-U-and-Nintendo-Switch-Versions-Mario-Kart-8-Mario-Kart-8-Deluxe--1515611.html"
   },
   {
     "text": "Quel Mario Kart de 2020 utilise de vrais karts télécommandés et la réalité augmentée ?",
@@ -290,24 +307,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : mode solo à objectifs présent dans Mario Kart DS ?",
+    "text": "Quel mode de Mario Kart DS demande de remplir des objectifs précis plutôt que de gagner un Grand Prix ?",
     "answers": [
-      "Moto",
+      "Grand Prix",
       "Mission",
-      "Booster Course Pass",
-      "Wario Stadium"
+      "Contre-la-montre",
+      "Bataille"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_MarioKartDS_EN.pdf"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Mission ?",
+    "text": "Combien de joueurs peuvent participer au multijoueur sans fil local de Mario Kart 8 Deluxe avec plusieurs consoles ?",
     "answers": [
-      "accessoire en plastique accueillant une Wiimote",
-      "technique d’enchaînement de mini-turbos sur les lignes droites",
-      "mode solo à objectifs présent dans Mario Kart DS",
-      "arène de bataille carrée à plusieurs niveaux"
+      "Douze",
+      "Quatre",
+      "Huit",
+      "Seize"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/What-Is-the-Difference-Between-the-Wii-U-and-Nintendo-Switch-Versions-Mario-Kart-8-Mario-Kart-8-Deluxe--1515611.html"
   },
   {
     "text": "Quel épisode de 2025 a accompagné le lancement de la Nintendo Switch 2 ?",
@@ -320,24 +339,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : type de véhicule ajouté à la série dans Mario Kart Wii ?",
+    "text": "Quel véhicule à deux roues est devenu jouable pour la première fois dans Mario Kart Wii ?",
     "answers": [
       "Moto",
-      "Volant Wii",
-      "Snaking",
-      "Bloc Fort"
+      "Quad",
+      "Kart",
+      "Deltaplane"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Wii/Mario-Kart-Wii-281848.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Moto ?",
+    "text": "Quels personnages de Splatoon ont rejoint le casting de départ de Mario Kart 8 Deluxe ?",
     "answers": [
-      "mécanique permettant de rouler sur murs et plafonds",
-      "type de véhicule ajouté à la série dans Mario Kart Wii",
-      "premier épisode de la série sorti sur Super Nintendo sous un titre plus long",
-      "épisode où deux personnages partagent chaque kart"
+      "Les Octalings",
+      "Les Inklings",
+      "Les Salmonoïdes",
+      "Les Jelletons"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/What-Is-the-Difference-Between-the-Wii-U-and-Nintendo-Switch-Versions-Mario-Kart-8-Mario-Kart-8-Deluxe--1515611.html"
   },
   {
     "text": "Quel épisode a introduit les deltaplanes et les parties sous-marines ?",
@@ -350,24 +371,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : accessoire en plastique accueillant une Wiimote ?",
+    "text": "Quelle manette d'une console Nintendo précédente est compatible avec Mario Kart Wii ?",
     "answers": [
-      "Antigravité",
-      "Mario Kart",
-      "Mario Kart: Double Dash!!",
-      "Volant Wii"
+      "La manette NES",
+      "La manette Nintendo 64",
+      "La manette Super Nintendo",
+      "La manette GameCube"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.nintendo.com/en-gb/News/2008/Mario-races-onto-Wii--250598.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Volant Wii ?",
+    "text": "Quel circuit de Mario Kart 8 Deluxe porte le nom de la cité emblématique de F-Zero ?",
     "answers": [
-      "accessoire en plastique accueillant une Wiimote",
-      "objet capable de détruire une carapace bleue proche",
-      "technique graphique donnant l’illusion de profondeur au premier épisode",
-      "circuit ovale très court situé dans un parc d’attractions"
+      "Mute City",
+      "New Donk City",
+      "Neo Bowser City",
+      "Toad Harbor"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
     "text": "Quel accessoire de conduite était vendu avec Mario Kart Wii ?",
@@ -380,24 +403,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : mécanique permettant de rouler sur murs et plafonds ?",
+    "text": "Quelle mécanique de Mario Kart 8 permet de rouler sur les murs ?",
     "answers": [
-      "Klaxon Super",
-      "Mode 7",
+      "Aspiration",
+      "Dérive",
       "Antigravité",
-      "Bébé Parc"
+      "Mini-turbo"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Antigravité ?",
+    "text": "Quel circuit de Mario Kart 8 Deluxe reprend le royaume de Zelda ?",
     "answers": [
-      "ensemble de vagues ajoutant des circuits à Mario Kart 8 Deluxe",
-      "circuit très long et bosselé associé à Wario",
-      "tracé simple servant d’ouverture à plusieurs épisodes",
-      "mécanique permettant de rouler sur murs et plafonds"
+      "Circuit Animal Crossing",
+      "Circuit Yoshi",
+      "Circuit Mario",
+      "Circuit d'Hyrule"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
     "text": "Quel objet transforme le pilote en projectile géant qui avance automatiquement sur la piste ?",
@@ -410,24 +435,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : objet capable de détruire une carapace bleue proche ?",
+    "text": "Quel objet de Mario Kart 8 Deluxe repousse les projectiles proches avec une onde sonore ?",
     "answers": [
-      "Booster Course Pass",
-      "Klaxon Super",
-      "Wario Stadium",
-      "Circuit Luigi"
+      "Carapace rouge",
+      "Superklaxon",
+      "Bob-omb",
+      "Bloups"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.nintendo.com/ph/switch/aabp/item/index.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Klaxon Super ?",
+    "text": "Quelle série de motocross inspire un circuit de Mario Kart 8 Deluxe ?",
     "answers": [
-      "technique d’enchaînement de mini-turbos sur les lignes droites",
-      "arène de bataille carrée à plusieurs niveaux",
-      "objet capable de détruire une carapace bleue proche",
-      "famille de circuits finaux sans barrières dans l’espace"
+      "1080° Snowboarding",
+      "Wave Race",
+      "Excitebike",
+      "Pilotwings"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
     "text": "Quel personnage lance les courses et sort les pilotes du vide avec sa canne à pêche ?",
@@ -440,24 +467,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : ensemble de vagues ajoutant des circuits à Mario Kart 8 Deluxe ?",
+    "text": "Quel contenu téléchargeable a ajouté six vagues de circuits à Mario Kart 8 Deluxe ?",
     "answers": [
-      "Booster Course Pass",
-      "Snaking",
-      "Bloc Fort",
-      "Route Arc-en-ciel"
+      "Pass circuits additionnels",
+      "Pack de personnages",
+      "Pass de véhicules",
+      "Pack d’arènes"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Booster Course Pass ?",
+    "text": "Quel circuit de Mario Kart 8 Deluxe traverse un aéroport ?",
     "answers": [
-      "premier épisode de la série sorti sur Super Nintendo sous un titre plus long",
-      "ensemble de vagues ajoutant des circuits à Mario Kart 8 Deluxe",
-      "épisode où deux personnages partagent chaque kart",
-      "premier épisode de la série proposant un jeu en ligne Nintendo"
+      "Métro Turbo",
+      "Aéroport Azur",
+      "Port Toad",
+      "Circuit d'Hyrule"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
     "text": "Quelle cylindrée, ajoutée dans Mario Kart 8, est plus rapide que le 150 cc ?",
@@ -470,24 +499,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : technique d’enchaînement de mini-turbos sur les lignes droites ?",
+    "text": "Quels deux modes de Mario Kart DS sont disponibles en multijoueur ?",
     "answers": [
-      "Mario Kart",
-      "Mario Kart: Double Dash!!",
-      "Mario Kart DS",
-      "Snaking"
+      "Grand Prix et Contre-la-montre",
+      "Grand Prix et Missions",
+      "Contre-la-montre et Missions",
+      "VS et Bataille"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_MarioKartDS_EN.pdf"
   },
   {
-    "text": "Dans « Mario Kart », quelle description correspond à Snaking ?",
+    "text": "Quel circuit de Mario Kart 8 Deluxe se déroule dans une boîte de nuit ?",
     "answers": [
-      "technique d’enchaînement de mini-turbos sur les lignes droites",
-      "technique graphique donnant l’illusion de profondeur au premier épisode",
-      "circuit ovale très court situé dans un parc d’attractions",
-      "mode solo à objectifs présent dans Mario Kart DS"
+      "Club Mario",
+      "Piste aux délices",
+      "Manoir trempé",
+      "Désert Toussec"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
   },
   {
     "text": "Quel objet fait perdre des pièces et ralentit tous les adversaires en les rapetissant ?",
@@ -499,54 +530,504 @@
     ],
     "correct": 1
   },
-  {"text":"Dans Mario Kart 8 Deluxe, quel objet projette de l'encre sur l'écran des pilotes devant vous ?","answers":["Le Bloups","Le Boo","Le Bob-omb","Le Super Klaxon"],"correct":0},
-  {"text":"Quel objet de Mario Kart 8 Deluxe revient vers son lanceur et peut être lancé jusqu'à trois fois ?","answers":["La Fleur de feu","La Fleur boomerang","La carapace rouge","La plume"],"correct":1},
-  {"text":"Dans Mario Kart 8 Deluxe, quel objet permet de lancer des boules de feu ?","answers":["La Plante Piranha","Le Bloups","La Fleur de feu","La carapace bleue"],"correct":2},
-  {"text":"Quel champignon permet d'accélérer plusieurs fois pendant une courte durée dans Mario Kart 8 Deluxe ?","answers":["Le Champignon géant","Le Champignon simple","Le Triple champignon","Le Champignon doré"],"correct":3},
-  {"text":"Quel objet fixé à l'avant du kart mord les obstacles et procure une petite accélération ?","answers":["La Plante Piranha","Le Bloups","Le Boo","La banane"],"correct":0},
-  {"text":"Dans Mario Kart 8 Deluxe, que donne immédiatement l'objet « Pièce » ?","answers":["Une étoile","Deux pièces","Un champignon","Trois carapaces"],"correct":1},
-  {"text":"Quel objet fait tourner huit autres objets autour du kart dans Mario Kart 8 Deluxe ?","answers":["Le Triple champignon","Le Boo","Le Grand 8","La Fleur boomerang"],"correct":2},
-  {"text":"Dans Mario Kart 8 Deluxe, quel objet réservé au mode bataille permet de sauter par-dessus des obstacles ?","answers":["La pièce","L'éclair","La Fleur de feu","La plume acrobate"],"correct":3},
-  {"text":"Dans Mario Kart 8 Deluxe, quel objet peut voler un objet à un adversaire ?","answers":["Le Boo","Le Bloups","La banane","Le Bob-omb"],"correct":0},
-  {"text":"Quelle carapace poursuit un adversaire devant soi dans Mario Kart 8 Deluxe ?","answers":["La carapace verte","La carapace rouge","La carapace bleue","La carapace dorée"],"correct":1},
-  {"text":"Quelle carapace de Mario Kart 8 Deluxe avance sans viser automatiquement un adversaire ?","answers":["La carapace rouge","La carapace bleue","La carapace verte","La carapace ailée"],"correct":2},
-  {"text":"Quel objet explose après un délai ou au contact d'un kart dans Mario Kart 8 Deluxe ?","answers":["Le Boo","Le Bloups","Le Champignon doré","Le Bob-omb"],"correct":3},
-  {"text":"Dans Mario Kart 8 Deluxe, quel objet place trois projectiles rouges en orbite autour du kart ?","answers":["Les trois carapaces rouges","Le Grand 8","La Fleur boomerang","Le Triple champignon"],"correct":0},
-  {"text":"Dans Mario Kart 8 Deluxe, quel effet ont les pièces accumulées pendant la course ?","answers":["Elles donnent des tours supplémentaires","Elles augmentent la vitesse du kart","Elles rendent invisible","Elles bloquent les carapaces"],"correct":1},
-  {"text":"Quelle aide de Mario Kart 8 Deluxe empêche les débutants de quitter trop facilement la piste ?","answers":["Le mode miroir","Le dérapage manuel","La conduite assistée","Le contre-la-montre"],"correct":2},
-  {"text":"Dans la bataille de ballons de Mario Kart 8 Deluxe, comment marque-t-on des points ?","answers":["En terminant trois tours","En ramassant des soleils","En franchissant des anneaux","En éclatant les ballons adverses"],"correct":3},
-  {"text":"Dans « Bob-omb à gogo », quel objet est utilisé pour attaquer les autres joueurs ?","answers":["Des Bob-ombs","Des carapaces bleues","Des fleurs de feu","Des plumes"],"correct":0},
-  {"text":"Dans « Traque sur la piste », que tente de faire l'équipe qui capture les autres joueurs ?","answers":["Leur voler des pièces","Les mettre en prison avec des Plantes Piranha","Les pousser hors du circuit","Les transformer en champignons"],"correct":1},
-  {"text":"Dans « Bataille de pièces », quel est l'objectif principal ?","answers":["Garder une étoile vingt secondes","Éclater tous les ballons","Avoir le plus de pièces à la fin","Finir premier sur trois circuits"],"correct":2},
-  {"text":"Dans « Capture du soleil », quel objet faut-il conserver pour gagner ?","answers":["Une carapace bleue","Un drapeau","Une couronne","Le soleil"],"correct":3},
-  {"text":"Quelle arène de Mario Kart 8 Deluxe s'inspire de l'univers de Splatoon ?","answers":["Passage Turbot","Colonie lunaire","Palais du dragon","Île aux délices"],"correct":0},
-  {"text":"Quelle arène de Mario Kart 8 Deluxe se déroule sur la Lune ?","answers":["Stade de bataille","Colonie lunaire","Manoir de Luigi","Ville Wuhu"],"correct":1},
-  {"text":"Dans Mario Kart 8 Deluxe, quelle arène de bataille est remplie de desserts ?","answers":["Palais du dragon","Colonie lunaire","Île aux délices","Passage Turbot"],"correct":2},
-  {"text":"Combien de circuits le Pass circuits additionnels ajoute-t-il à Mario Kart 8 Deluxe ?","answers":["24","32","64","48"],"correct":3},
-  {"text":"Combien de pilotes supplémentaires le Pass circuits additionnels ajoute-t-il à Mario Kart 8 Deluxe ?","answers":["8","4","6","12"],"correct":0},
-  {"text":"De quel épisode provient le circuit Flipper Waluigi repris dans le Pass circuits additionnels ?","answers":["Mario Kart Wii","Mario Kart DS","Mario Kart 7","Mario Kart 64"],"correct":1},
-  {"text":"De quel épisode provient Supermarché Coco, repris dans le Pass circuits additionnels ?","answers":["Mario Kart DS","Mario Kart Tour","Mario Kart Wii","Mario Kart 64"],"correct":2},
-  {"text":"Quel circuit urbain du Pass circuits additionnels traverse Paris ?","answers":["Escapade new-yorkaise","Traversée de Londres","Virée à Berlin","Promenade à Paris"],"correct":3},
-  {"text":"Quel circuit du Pass circuits additionnels s'inspire du jeu Yoshi's Island ?","answers":["Île de Yoshi","Jardin Peach","Montagne DK","Bois Vermeil"],"correct":0},
-  {"text":"Quel personnage en forme de chenille a été ajouté à Mario Kart 8 Deluxe par le Pass circuits additionnels ?","answers":["Birdo","Wiggler","Kamek","Pauline"],"correct":1},
-  {"text":"Quelle chanteuse et maire de New Donk City rejoint Mario Kart 8 Deluxe via le Pass circuits additionnels ?","answers":["Peachette","Birdo","Pauline","Daisy"],"correct":2},
-  {"text":"Quel membre de la famille Kong portant des lunettes de soleil revient avec le Pass circuits additionnels ?","answers":["Diddy Kong","Donkey Kong","Cranky Kong","Funky Kong"],"correct":3},
-  {"text":"Quel personnage rose au museau tubulaire figure parmi les ajouts du Pass circuits additionnels ?","answers":["Birdo","Peachette","Pauline","Harmonie"],"correct":0},
-  {"text":"Quel circuit du Pass circuits additionnels se déroule sur un bateau de croisière ?","answers":["Supermarché Coco","Croisière Daisy","Montagne DK","Jardin Peach"],"correct":1},
-  {"text":"Quel circuit du Pass circuits additionnels est situé dans une salle de bains géante ?","answers":["Flipper Waluigi","Cité sorbet","Course à la propreté","Promenade à Paris"],"correct":2},
-  {"text":"Quel est le nombre maximal de pilotes en course dans Mario Kart World ?","answers":["12","16","32","24"],"correct":3},
-  {"text":"Quel mode de Mario Kart World permet d'explorer librement son monde interconnecté ?","answers":["Balade libre","Grand Prix","Bataille de ballons","Contre-la-montre"],"correct":0},
-  {"text":"Dans la Survie de Mario Kart World, que se passe-t-il aux points de contrôle pour les pilotes trop mal classés ?","answers":["Ils gagnent un tour","Ils sont éliminés","Ils changent de kart","Ils reviennent au départ"],"correct":1},
-  {"text":"Quel phénomène change dans les régions parcourues de Mario Kart World en plus de la météo ?","answers":["La gravité des karts","La taille des circuits","L'alternance jour-nuit","La cylindrée des moteurs"],"correct":2},
-  {"text":"Dans Mario Kart World, quelle technique permet de sauter vers un rail ou un mur ?","answers":["Le mode miroir","Le demi-tour turbo","Le dérapage automatique","Le saut chargé"],"correct":3},
-  {"text":"Dans Mario Kart World, que font les adversaires pendant que vous utilisez le retour arrière ?","answers":["Ils continuent d'avancer normalement","Ils reculent aussi","Ils s'immobilisent","Ils perdent leurs objets"],"correct":0},
-  {"text":"Que peut débloquer le snack turbo de Mario Kart World en plus d'un bonus de vitesse ?","answers":["Une nouvelle coupe","Une tenue pour le pilote","Une carapace bleue","Un kart télécommandé"],"correct":1},
-  {"text":"Quel animal de ferme est jouable dans Mario Kart World ?","answers":["Un mouton","Un cheval","Une vache","Un cochon"],"correct":2},
-  {"text":"Dans Mario Kart World, quel objet peut transformer les pilotes adverses par magie ?","answers":["Le Bloups","Le Boo","La Fleur boomerang","Kamek"],"correct":3},
-  {"text":"Quel nouvel objet de Mario Kart World lance des projectiles gelés ?","answers":["La Fleur de glace","La Fleur de feu","La carapace rouge","Le Champignon doré"],"correct":0},
-  {"text":"Dans Mario Kart World, quel objet peut être lancé pour faire apparaître des pièces sur la piste ?","answers":["La carapace rouge","La carapace à pièces","La carapace verte","La carapace bleue"],"correct":1},
-  {"text":"Quel objet de Mario Kart World projette un marteau sur la route ?","answers":["La plume","Le Bob-omb","Le marteau","La banane"],"correct":2},
-  {"text":"Dans Mario Kart World, quel champignon fait grandir le pilote pour écraser ses rivaux ?","answers":["Le Champignon doré","Le Triple champignon","Le Champignon simple","Le Méga Champignon"],"correct":3},
-  {"text":"Quel interrupteur déclenche des missions en Balade libre dans Mario Kart World ?","answers":["L'interrupteur P","Le bloc POW","Le bloc ?","Le panneau STOP"],"correct":0},
-  {"text":"Dans le Grand Prix de Mario Kart World, où la course continue-t-elle après la ligne du premier circuit ?","answers":["Sur les routes vers le circuit suivant","Dans une arène de bataille","Sur le même circuit en sens inverse","Dans le garage"],"correct":0}
+  {
+    "text": "Dans Mario Kart 8 Deluxe, quel objet projette de l'encre sur l'écran des pilotes devant vous ?",
+    "answers": [
+      "Le Bloups",
+      "Le Boo",
+      "Le Bob-omb",
+      "Le Super Klaxon"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Quel objet de Mario Kart 8 Deluxe revient vers son lanceur et peut être lancé jusqu'à trois fois ?",
+    "answers": [
+      "La Fleur de feu",
+      "La Fleur boomerang",
+      "La carapace rouge",
+      "La plume"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Dans Mario Kart 8 Deluxe, quel objet permet de lancer des boules de feu ?",
+    "answers": [
+      "La Plante Piranha",
+      "Le Bloups",
+      "La Fleur de feu",
+      "La carapace bleue"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Quel champignon permet d'accélérer plusieurs fois pendant une courte durée dans Mario Kart 8 Deluxe ?",
+    "answers": [
+      "Le Champignon géant",
+      "Le Champignon simple",
+      "Le Triple champignon",
+      "Le Champignon doré"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Quel objet fixé à l'avant du kart mord les obstacles et procure une petite accélération ?",
+    "answers": [
+      "La Plante Piranha",
+      "Le Bloups",
+      "Le Boo",
+      "La banane"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Dans Mario Kart 8 Deluxe, que donne immédiatement l'objet « Pièce » ?",
+    "answers": [
+      "Une étoile",
+      "Deux pièces",
+      "Un champignon",
+      "Trois carapaces"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quel objet fait tourner huit autres objets autour du kart dans Mario Kart 8 Deluxe ?",
+    "answers": [
+      "Le Triple champignon",
+      "Le Boo",
+      "Le Grand 8",
+      "La Fleur boomerang"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Dans Mario Kart 8 Deluxe, quel objet réservé au mode bataille permet de sauter par-dessus des obstacles ?",
+    "answers": [
+      "La pièce",
+      "L'éclair",
+      "La Fleur de feu",
+      "La plume acrobate"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Dans Mario Kart 8 Deluxe, quel objet peut voler un objet à un adversaire ?",
+    "answers": [
+      "Le Boo",
+      "Le Bloups",
+      "La banane",
+      "Le Bob-omb"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Quelle carapace poursuit un adversaire devant soi dans Mario Kart 8 Deluxe ?",
+    "answers": [
+      "La carapace verte",
+      "La carapace rouge",
+      "La carapace bleue",
+      "La carapace dorée"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quelle carapace de Mario Kart 8 Deluxe avance sans viser automatiquement un adversaire ?",
+    "answers": [
+      "La carapace rouge",
+      "La carapace bleue",
+      "La carapace verte",
+      "La carapace ailée"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Quel objet explose après un délai ou au contact d'un kart dans Mario Kart 8 Deluxe ?",
+    "answers": [
+      "Le Boo",
+      "Le Bloups",
+      "Le Champignon doré",
+      "Le Bob-omb"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Dans Mario Kart 8 Deluxe, quel objet place trois projectiles rouges en orbite autour du kart ?",
+    "answers": [
+      "Les trois carapaces rouges",
+      "Le Grand 8",
+      "La Fleur boomerang",
+      "Le Triple champignon"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Dans Mario Kart 8 Deluxe, quel effet ont les pièces accumulées pendant la course ?",
+    "answers": [
+      "Elles donnent des tours supplémentaires",
+      "Elles augmentent la vitesse du kart",
+      "Elles rendent invisible",
+      "Elles bloquent les carapaces"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quelle aide de Mario Kart 8 Deluxe empêche les débutants de quitter trop facilement la piste ?",
+    "answers": [
+      "Le mode miroir",
+      "Le dérapage manuel",
+      "La conduite assistée",
+      "Le contre-la-montre"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Dans la bataille de ballons de Mario Kart 8 Deluxe, comment marque-t-on des points ?",
+    "answers": [
+      "En terminant trois tours",
+      "En ramassant des soleils",
+      "En franchissant des anneaux",
+      "En éclatant les ballons adverses"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Dans « Bob-omb à gogo », quel objet est utilisé pour attaquer les autres joueurs ?",
+    "answers": [
+      "Des Bob-ombs",
+      "Des carapaces bleues",
+      "Des fleurs de feu",
+      "Des plumes"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Dans « Traque sur la piste », que tente de faire l'équipe qui capture les autres joueurs ?",
+    "answers": [
+      "Leur voler des pièces",
+      "Les mettre en prison avec des Plantes Piranha",
+      "Les pousser hors du circuit",
+      "Les transformer en champignons"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Dans « Bataille de pièces », quel est l'objectif principal ?",
+    "answers": [
+      "Garder une étoile vingt secondes",
+      "Éclater tous les ballons",
+      "Avoir le plus de pièces à la fin",
+      "Finir premier sur trois circuits"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Dans « Capture du soleil », quel objet faut-il conserver pour gagner ?",
+    "answers": [
+      "Une carapace bleue",
+      "Un drapeau",
+      "Une couronne",
+      "Le soleil"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Quelle arène de Mario Kart 8 Deluxe s'inspire de l'univers de Splatoon ?",
+    "answers": [
+      "Passage Turbot",
+      "Colonie lunaire",
+      "Palais du dragon",
+      "Île aux délices"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Quelle arène de Mario Kart 8 Deluxe se déroule sur la Lune ?",
+    "answers": [
+      "Stade de bataille",
+      "Colonie lunaire",
+      "Manoir de Luigi",
+      "Ville Wuhu"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Dans Mario Kart 8 Deluxe, quelle arène de bataille est remplie de desserts ?",
+    "answers": [
+      "Palais du dragon",
+      "Colonie lunaire",
+      "Île aux délices",
+      "Passage Turbot"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Combien de circuits le Pass circuits additionnels ajoute-t-il à Mario Kart 8 Deluxe ?",
+    "answers": [
+      "24",
+      "32",
+      "64",
+      "48"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Combien de pilotes supplémentaires le Pass circuits additionnels ajoute-t-il à Mario Kart 8 Deluxe ?",
+    "answers": [
+      "8",
+      "4",
+      "6",
+      "12"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "De quel épisode provient le circuit Flipper Waluigi repris dans le Pass circuits additionnels ?",
+    "answers": [
+      "Mario Kart Wii",
+      "Mario Kart DS",
+      "Mario Kart 7",
+      "Mario Kart 64"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "De quel épisode provient Supermarché Coco, repris dans le Pass circuits additionnels ?",
+    "answers": [
+      "Mario Kart DS",
+      "Mario Kart Tour",
+      "Mario Kart Wii",
+      "Mario Kart 64"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Quel circuit urbain du Pass circuits additionnels traverse Paris ?",
+    "answers": [
+      "Escapade new-yorkaise",
+      "Traversée de Londres",
+      "Virée à Berlin",
+      "Promenade à Paris"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Quel circuit du Pass circuits additionnels s'inspire du jeu Yoshi's Island ?",
+    "answers": [
+      "Île de Yoshi",
+      "Jardin Peach",
+      "Montagne DK",
+      "Bois Vermeil"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Quel personnage en forme de chenille a été ajouté à Mario Kart 8 Deluxe par le Pass circuits additionnels ?",
+    "answers": [
+      "Birdo",
+      "Wiggler",
+      "Kamek",
+      "Pauline"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quelle chanteuse et maire de New Donk City rejoint Mario Kart 8 Deluxe via le Pass circuits additionnels ?",
+    "answers": [
+      "Peachette",
+      "Birdo",
+      "Pauline",
+      "Daisy"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Quel membre de la famille Kong portant des lunettes de soleil revient avec le Pass circuits additionnels ?",
+    "answers": [
+      "Diddy Kong",
+      "Donkey Kong",
+      "Cranky Kong",
+      "Funky Kong"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Quel personnage rose au museau tubulaire figure parmi les ajouts du Pass circuits additionnels ?",
+    "answers": [
+      "Birdo",
+      "Peachette",
+      "Pauline",
+      "Harmonie"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Quel circuit du Pass circuits additionnels se déroule sur un bateau de croisière ?",
+    "answers": [
+      "Supermarché Coco",
+      "Croisière Daisy",
+      "Montagne DK",
+      "Jardin Peach"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quel circuit du Pass circuits additionnels est situé dans une salle de bains géante ?",
+    "answers": [
+      "Flipper Waluigi",
+      "Cité sorbet",
+      "Course à la propreté",
+      "Promenade à Paris"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Quel est le nombre maximal de pilotes en course dans Mario Kart World ?",
+    "answers": [
+      "12",
+      "16",
+      "32",
+      "24"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Quel mode de Mario Kart World permet d'explorer librement son monde interconnecté ?",
+    "answers": [
+      "Balade libre",
+      "Grand Prix",
+      "Bataille de ballons",
+      "Contre-la-montre"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Dans la Survie de Mario Kart World, que se passe-t-il aux points de contrôle pour les pilotes trop mal classés ?",
+    "answers": [
+      "Ils gagnent un tour",
+      "Ils sont éliminés",
+      "Ils changent de kart",
+      "Ils reviennent au départ"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quel phénomène change dans les régions parcourues de Mario Kart World en plus de la météo ?",
+    "answers": [
+      "La gravité des karts",
+      "La taille des circuits",
+      "L'alternance jour-nuit",
+      "La cylindrée des moteurs"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Dans Mario Kart World, quelle technique permet de sauter vers un rail ou un mur ?",
+    "answers": [
+      "Le mode miroir",
+      "Le demi-tour turbo",
+      "Le dérapage automatique",
+      "Le saut chargé"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Dans Mario Kart World, que font les adversaires pendant que vous utilisez le retour arrière ?",
+    "answers": [
+      "Ils continuent d'avancer normalement",
+      "Ils reculent aussi",
+      "Ils s'immobilisent",
+      "Ils perdent leurs objets"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Que peut débloquer le snack turbo de Mario Kart World en plus d'un bonus de vitesse ?",
+    "answers": [
+      "Une nouvelle coupe",
+      "Une tenue pour le pilote",
+      "Une carapace bleue",
+      "Un kart télécommandé"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quel animal de ferme est jouable dans Mario Kart World ?",
+    "answers": [
+      "Un mouton",
+      "Un cheval",
+      "Une vache",
+      "Un cochon"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Dans Mario Kart World, quel objet peut transformer les pilotes adverses par magie ?",
+    "answers": [
+      "Le Bloups",
+      "Le Boo",
+      "La Fleur boomerang",
+      "Kamek"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Quel nouvel objet de Mario Kart World lance des projectiles gelés ?",
+    "answers": [
+      "La Fleur de glace",
+      "La Fleur de feu",
+      "La carapace rouge",
+      "Le Champignon doré"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Dans Mario Kart World, quel objet peut être lancé pour faire apparaître des pièces sur la piste ?",
+    "answers": [
+      "La carapace rouge",
+      "La carapace à pièces",
+      "La carapace verte",
+      "La carapace bleue"
+    ],
+    "correct": 1
+  },
+  {
+    "text": "Quel objet de Mario Kart World projette un marteau sur la route ?",
+    "answers": [
+      "La plume",
+      "Le Bob-omb",
+      "Le marteau",
+      "La banane"
+    ],
+    "correct": 2
+  },
+  {
+    "text": "Dans Mario Kart World, quel champignon fait grandir le pilote pour écraser ses rivaux ?",
+    "answers": [
+      "Le Champignon doré",
+      "Le Triple champignon",
+      "Le Champignon simple",
+      "Le Méga Champignon"
+    ],
+    "correct": 3
+  },
+  {
+    "text": "Quel interrupteur déclenche des missions en Balade libre dans Mario Kart World ?",
+    "answers": [
+      "L'interrupteur P",
+      "Le bloc POW",
+      "Le bloc ?",
+      "Le panneau STOP"
+    ],
+    "correct": 0
+  },
+  {
+    "text": "Dans le Grand Prix de Mario Kart World, où la course continue-t-elle après la ligne du premier circuit ?",
+    "answers": [
+      "Sur les routes vers le circuit suivant",
+      "Dans une arène de bataille",
+      "Sur le même circuit en sens inverse",
+      "Dans le garage"
+    ],
+    "correct": 0
+  }
 ]

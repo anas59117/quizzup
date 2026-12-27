@@ -1,0 +1,581 @@
+{
+  "topic": "equipe_de_france_football",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : capitaine champion du monde en 1998 puis sélectionneur champion en 2018 ?",
+      "fr": {
+        "text": "Quel Français a inscrit le premier but de l'histoire de la Coupe du monde en 1930 ?",
+        "answers": [
+          "Marcel Langiller",
+          "André Maschinot",
+          "Lucien Laurent",
+          "Ernest Libérati"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fff.fr/selection/matchs/2511-mexique-france.html"
+      },
+      "en": {
+        "text": "Which Frenchman scored the first goal in World Cup history in 1930?",
+        "answers": [
+          "Marcel Langiller",
+          "André Maschinot",
+          "Lucien Laurent",
+          "Ernest Libérati"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Didier Deschamps ?",
+      "fr": {
+        "text": "Contre quelle sélection Lucien Laurent a-t-il marqué au Mondial 1930 ?",
+        "answers": [
+          "Uruguay",
+          "Argentine",
+          "Chili",
+          "Mexique"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fff.fr/selection/matchs/2511-mexique-france.html"
+      },
+      "en": {
+        "text": "Against which team did Lucien Laurent score at the 1930 World Cup?",
+        "answers": [
+          "Uruguay",
+          "Argentina",
+          "Chile",
+          "Mexico"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : meneur auteur de deux buts de la tête en finale mondiale 1998 ?",
+      "fr": {
+        "text": "Quel Français a inscrit un doublé contre le Mexique au Mondial 1930 ?",
+        "answers": [
+          "Lucien Laurent",
+          "André Maschinot",
+          "Marcel Langiller",
+          "Edmond Delfour"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fff.fr/selection/matchs/2511-mexique-france.html"
+      },
+      "en": {
+        "text": "Which Frenchman scored twice against Mexico at the 1930 World Cup?",
+        "answers": [
+          "Lucien Laurent",
+          "André Maschinot",
+          "Marcel Langiller",
+          "Edmond Delfour"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Zinédine Zidane ?",
+      "fr": {
+        "text": "Quel fut le score de la victoire française contre le Mexique au Mondial 1930 ?",
+        "answers": [
+          "4-0",
+          "3-1",
+          "4-1",
+          "2-1"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fff.fr/selection/matchs/2511-mexique-france.html"
+      },
+      "en": {
+        "text": "What was the score of France's win over Mexico at the 1930 World Cup?",
+        "answers": [
+          "4-0",
+          "3-1",
+          "4-1",
+          "2-1"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : attaquant auteur d’un triplé en finale mondiale 2022 ?",
+      "fr": {
+        "text": "Qui a centré pour Lucien Laurent sur le premier but de la Coupe du monde ?",
+        "answers": [
+          "Ernest Libérati",
+          "Edmond Delfour",
+          "Marcel Langiller",
+          "Alexandre Villaplane"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fff.fr/selection/matchs/2511-mexique-france.html"
+      },
+      "en": {
+        "text": "Who crossed for Lucien Laurent's opening World Cup goal?",
+        "answers": [
+          "Ernest Libérati",
+          "Edmond Delfour",
+          "Marcel Langiller",
+          "Alexandre Villaplane"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Kylian Mbappé ?",
+      "fr": {
+        "text": "Quelle sélection a éliminé la France au Mondial 1934 ?",
+        "answers": [
+          "Italie",
+          "Autriche",
+          "Espagne",
+          "Tchécoslovaquie"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fff.fr/selection/matchs/514-france-autriche.html"
+      },
+      "en": {
+        "text": "Which team eliminated France at the 1934 World Cup?",
+        "answers": [
+          "Italy",
+          "Austria",
+          "Spain",
+          "Czechoslovakia"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : capitaine et meilleur buteur français de l’Euro 1984 ?",
+      "fr": {
+        "text": "Quel fut le score de France-Autriche au Mondial 1934 après prolongation ?",
+        "answers": [
+          "1-3",
+          "1-2",
+          "2-4",
+          "2-3"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fff.fr/selection/matchs/514-france-autriche.html"
+      },
+      "en": {
+        "text": "What was the score of France versus Austria at the 1934 World Cup after extra time?",
+        "answers": [
+          "1-3",
+          "1-2",
+          "2-4",
+          "2-3"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Michel Platini ?",
+      "fr": {
+        "text": "Qui a ouvert le score pour la France contre l'Autriche au Mondial 1934 ?",
+        "answers": [
+          "Jean Nicolas",
+          "Georges Verriest",
+          "Fritz Keller",
+          "Alfred Aston"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fff.fr/selection/matchs/514-france-autriche.html"
+      },
+      "en": {
+        "text": "Who opened the scoring for France against Austria at the 1934 World Cup?",
+        "answers": [
+          "Jean Nicolas",
+          "Georges Verriest",
+          "Fritz Keller",
+          "Alfred Aston"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : attaquant élu meilleur joueur de l’Euro 2016 ?",
+      "fr": {
+        "text": "Quel Français a marqué sur penalty contre l'Autriche au Mondial 1934 ?",
+        "answers": [
+          "Edmond Delfour",
+          "Jean Nicolas",
+          "Georges Verriest",
+          "Joseph Alcazar"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fff.fr/selection/matchs/514-france-autriche.html"
+      },
+      "en": {
+        "text": "Which Frenchman scored a penalty against Austria at the 1934 World Cup?",
+        "answers": [
+          "Edmond Delfour",
+          "Jean Nicolas",
+          "Georges Verriest",
+          "Joseph Alcazar"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Antoine Griezmann ?",
+      "fr": {
+        "text": "Dans quelle ville la France a-t-elle affronté l'Autriche au Mondial 1934 ?",
+        "answers": [
+          "Florence",
+          "Rome",
+          "Milan",
+          "Turin"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fff.fr/selection/matchs/514-france-autriche.html"
+      },
+      "en": {
+        "text": "In which city did France face Austria at the 1934 World Cup?",
+        "answers": [
+          "Florence",
+          "Rome",
+          "Milan",
+          "Turin"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : attaquant devenu pendant longtemps meilleur buteur des Bleus ?",
+      "fr": {
+        "text": "À quel stade de la compétition la France a-t-elle été éliminée au Mondial 1934 ?",
+        "answers": [
+          "Quarts de finale",
+          "Huitièmes de finale",
+          "Demi-finales",
+          "Finale"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fff.fr/selection/matchs/514-france-autriche.html"
+      },
+      "en": {
+        "text": "At which stage were France eliminated from the 1934 World Cup?",
+        "answers": [
+          "Quarter-finals",
+          "Round of 16",
+          "Semi-finals",
+          "Final"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Thierry Henry ?",
+      "fr": {
+        "text": "Quelle sélection la France a-t-elle battue en huitième de finale du Mondial 1938 ?",
+        "answers": [
+          "Suisse",
+          "Pays-Bas",
+          "Belgique",
+          "Hongrie"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fff.fr/article/8490-1938-une-place-dans-le-quart.html"
+      },
+      "en": {
+        "text": "Which team did France beat in the 1938 World Cup round of 16?",
+        "answers": [
+          "Switzerland",
+          "Netherlands",
+          "Belgium",
+          "Hungary"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : gardien capitaine lors du titre mondial de 2018 ?",
+      "fr": {
+        "text": "Qui a marqué pour la France après 35 secondes contre la Belgique au Mondial 1938 ?",
+        "answers": [
+          "Émile Veinante",
+          "Jean Nicolas",
+          "Oscar Heisserer",
+          "Alfred Aston"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fff.fr/article/8490-1938-une-place-dans-le-quart.html"
+      },
+      "en": {
+        "text": "Who scored for France after 35 seconds against Belgium at the 1938 World Cup?",
+        "answers": [
+          "Émile Veinante",
+          "Jean Nicolas",
+          "Oscar Heisserer",
+          "Alfred Aston"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Hugo Lloris ?",
+      "fr": {
+        "text": "Quel Français a inscrit un doublé contre la Belgique au Mondial 1938 ?",
+        "answers": [
+          "Émile Veinante",
+          "Jean Nicolas",
+          "Oscar Heisserer",
+          "Edmond Delfour"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fff.fr/article/8490-1938-une-place-dans-le-quart.html"
+      },
+      "en": {
+        "text": "Which Frenchman scored twice against Belgium at the 1938 World Cup?",
+        "answers": [
+          "Émile Veinante",
+          "Jean Nicolas",
+          "Oscar Heisserer",
+          "Edmond Delfour"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : gardien titulaire des champions du monde 1998 ?",
+      "fr": {
+        "text": "Quel fut le score de la victoire française contre la Belgique au Mondial 1938 ?",
+        "answers": [
+          "4-1",
+          "2-0",
+          "3-2",
+          "3-1"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fff.fr/article/8490-1938-une-place-dans-le-quart.html"
+      },
+      "en": {
+        "text": "What was the score of France's win over Belgium at the 1938 World Cup?",
+        "answers": [
+          "4-1",
+          "2-0",
+          "3-2",
+          "3-1"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Fabien Barthez ?",
+      "fr": {
+        "text": "Qui a marqué le but français contre l'Italie au Mondial 1938 ?",
+        "answers": [
+          "Oscar Heisserer",
+          "Jean Nicolas",
+          "Émile Veinante",
+          "Auguste Jordan"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fff.fr/selection/matchs/723-france-italie.html"
+      },
+      "en": {
+        "text": "Who scored France's goal against Italy at the 1938 World Cup?",
+        "answers": [
+          "Oscar Heisserer",
+          "Jean Nicolas",
+          "Émile Veinante",
+          "Auguste Jordan"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : auteur du record de treize buts sur une seule Coupe du monde ?",
+      "fr": {
+        "text": "Quelle sélection a éliminé la France en quart de finale du Mondial 1938 ?",
+        "answers": [
+          "Hongrie",
+          "Brésil",
+          "Italie",
+          "Tchécoslovaquie"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fff.fr/article/8490-1938-une-place-dans-le-quart.html"
+      },
+      "en": {
+        "text": "Which team eliminated France in the 1938 World Cup quarter-finals?",
+        "answers": [
+          "Hungary",
+          "Brazil",
+          "Italy",
+          "Czechoslovakia"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Just Fontaine ?",
+      "fr": {
+        "text": "Quelle sélection la France a-t-elle battue 7-3 pour commencer son Mondial 1958 ?",
+        "answers": [
+          "Yougoslavie",
+          "Écosse",
+          "Irlande du Nord",
+          "Paraguay"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fff.fr/article/8495-1958-l-annee-des-records.html"
+      },
+      "en": {
+        "text": "Which team did France beat 7-3 to open their 1958 World Cup?",
+        "answers": [
+          "Yugoslavia",
+          "Scotland",
+          "Northern Ireland",
+          "Paraguay"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : premier Français à remporter le Ballon d’Or ?",
+      "fr": {
+        "text": "Combien de buts Just Fontaine a-t-il inscrits contre le Paraguay au Mondial 1958 ?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fff.fr/selection/matchs/2287-france-paraguay.html"
+      },
+      "en": {
+        "text": "How many goals did Just Fontaine score against Paraguay at the 1958 World Cup?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Équipe de France de football », quelle description correspond à Raymond Kopa ?",
+      "fr": {
+        "text": "Quelle sélection la France a-t-elle battue 4-0 en quart de finale du Mondial 1958 ?",
+        "answers": [
+          "Pays de Galles",
+          "Écosse",
+          "Irlande du Nord",
+          "Suède"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fff.fr/article/8495-1958-l-annee-des-records.html"
+      },
+      "en": {
+        "text": "Which team did France beat 4-0 in the 1958 World Cup quarter-finals?",
+        "answers": [
+          "Wales",
+          "Scotland",
+          "Northern Ireland",
+          "Sweden"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : défenseur et capitaine emblématique des années 1970 ?",
+      "fr": {
+        "text": "Quelle sélection a battu la France 3-2 en phase de groupes du Mondial 1958 ?",
+        "answers": [
+          "Yougoslavie",
+          "Paraguay",
+          "Écosse",
+          "Union soviétique"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fff.fr/article/8495-1958-l-annee-des-records.html"
+      },
+      "en": {
+        "text": "Which team beat France 3-2 in the 1958 World Cup group stage?",
+        "answers": [
+          "Yugoslavia",
+          "Paraguay",
+          "Scotland",
+          "Soviet Union"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : milieu du carré magique demi-finaliste mondial en 1982 ?",
+      "fr": {
+        "text": "Combien de buts la France a-t-elle inscrits au total au Mondial 1958 ?",
+        "answers": [
+          "25",
+          "19",
+          "21",
+          "23"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fff.fr/article/8495-1958-l-annee-des-records.html"
+      },
+      "en": {
+        "text": "How many goals did France score in total at the 1958 World Cup?",
+        "answers": [
+          "25",
+          "19",
+          "21",
+          "23"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : milieu du carré magique et champion d’Europe 1984 ?",
+      "fr": {
+        "text": "Quel fut le score du match pour la troisième place remporté par la France au Mondial 1958 ?",
+        "answers": [
+          "4-2",
+          "5-2",
+          "6-3",
+          "6-2"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fff.fr/article/8495-1958-l-annee-des-records.html"
+      },
+      "en": {
+        "text": "What was the score of the third-place match won by France at the 1958 World Cup?",
+        "answers": [
+          "4-2",
+          "5-2",
+          "6-3",
+          "6-2"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Équipe de France de football », quel international français correspond à cette description : buteur en or de la finale européenne contre l’Italie ?",
+      "fr": {
+        "text": "Quelle sélection la France a-t-elle battue 2-1 lors de son dernier match de groupe au Mondial 1958 ?",
+        "answers": [
+          "Paraguay",
+          "Écosse",
+          "Irlande du Nord",
+          "Yougoslavie"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fff.fr/article/8495-1958-l-annee-des-records.html"
+      },
+      "en": {
+        "text": "Which team did France beat 2-1 in their final group match at the 1958 World Cup?",
+        "answers": [
+          "Paraguay",
+          "Scotland",
+          "Northern Ireland",
+          "Yugoslavia"
+        ]
+      }
+    }
+  ]
+}

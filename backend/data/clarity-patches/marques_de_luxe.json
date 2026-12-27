@@ -1,0 +1,773 @@
+{
+  "topic": "marques_de_luxe",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison française fondée comme malletier en 1854 ?",
+      "fr": {
+        "text": "Qui a créé le monogramme Louis Vuitton en 1896 ?",
+        "answers": [
+          "Louis Vuitton",
+          "Gaston-Louis Vuitton",
+          "Georges Vuitton",
+          "Marc Jacobs"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.lvmh.com/en/news-lvmh/louis-vuitton-celebrates-130-years-of-its-monogram-a-universal-symbol-of-creativity"
+      },
+      "en": {
+        "text": "Who created the Louis Vuitton Monogram in 1896?",
+        "answers": [
+          "Louis Vuitton",
+          "Gaston-Louis Vuitton",
+          "Georges Vuitton",
+          "Marc Jacobs"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Louis Vuitton ?",
+      "fr": {
+        "text": "Le monogramme Louis Vuitton de 1896 rend hommage à quel fondateur ?",
+        "answers": [
+          "Thierry Hermès",
+          "Christian Dior",
+          "Guccio Gucci",
+          "Louis Vuitton"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.lvmh.com/en/news-lvmh/louis-vuitton-celebrates-130-years-of-its-monogram-a-universal-symbol-of-creativity"
+      },
+      "en": {
+        "text": "Which founder does the 1896 Louis Vuitton Monogram honour?",
+        "answers": [
+          "Thierry Hermès",
+          "Christian Dior",
+          "Guccio Gucci",
+          "Louis Vuitton"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison fondée par Gabrielle dite Coco et associée au parfum N°5 ?",
+      "fr": {
+        "text": "Quel parfumeur a créé Chanel N°5 avec Gabrielle Chanel ?",
+        "answers": [
+          "François Coty",
+          "Ernest Beaux",
+          "Jacques Guerlain",
+          "Edmond Roudnitska"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.chanel.com/gb/about-chanel/the-house-of-chanel/1920/"
+      },
+      "en": {
+        "text": "Which perfumer created Chanel N°5 with Gabrielle Chanel?",
+        "answers": [
+          "François Coty",
+          "Ernest Beaux",
+          "Jacques Guerlain",
+          "Edmond Roudnitska"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Chanel ?",
+      "fr": {
+        "text": "En quelle année Chanel N°5 a-t-il été lancé ?",
+        "answers": [
+          "1901",
+          "1931",
+          "1921",
+          "1941"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.chanel.com/gb/about-chanel/the-house-of-chanel/1920/"
+      },
+      "en": {
+        "text": "In which year was Chanel N°5 launched?",
+        "answers": [
+          "1901",
+          "1931",
+          "1921",
+          "1941"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison parisienne issue de la sellerie et réputée pour ses carrés de soie ?",
+      "fr": {
+        "text": "En quelle année la maison Hermès a-t-elle été fondée ?",
+        "answers": [
+          "1837",
+          "1857",
+          "1887",
+          "1907"
+        ],
+        "correct": 0,
+        "editorialSource": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2021-06/1623082235/hermes_2020_rapportactivite_fr.pdf"
+      },
+      "en": {
+        "text": "In which year was Hermès founded?",
+        "answers": [
+          "1837",
+          "1857",
+          "1887",
+          "1907"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Hermès ?",
+      "fr": {
+        "text": "Quel accessoire Hermès désigne-t-on couramment par le mot « carré » ?",
+        "answers": [
+          "Une montre-bracelet",
+          "Un foulard en soie",
+          "Une boucle de ceinture",
+          "Un portefeuille"
+        ],
+        "correct": 1,
+        "editorialSource": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2021-06/1623082235/hermes_2020_rapportactivite_fr.pdf"
+      },
+      "en": {
+        "text": "Which Hermès accessory is commonly called a “carré”?",
+        "answers": [
+          "A wristwatch",
+          "A silk scarf",
+          "A belt buckle",
+          "A wallet"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison du New Look fondée après la Seconde Guerre mondiale ?",
+      "fr": {
+        "text": "Quelle maison a présenté le New Look à Paris en 1947 ?",
+        "answers": [
+          "Chanel",
+          "Balenciaga",
+          "Givenchy",
+          "Dior"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.dior.com/en_us/fashion/haute-couture/haute-couture"
+      },
+      "en": {
+        "text": "Which fashion house presented the New Look in Paris in 1947?",
+        "answers": [
+          "Chanel",
+          "Balenciaga",
+          "Givenchy",
+          "Dior"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Dior ?",
+      "fr": {
+        "text": "Quelle rédactrice de Harper’s Bazaar a baptisé la silhouette de Dior « New Look » ?",
+        "answers": [
+          "Carmel Snow",
+          "Diana Vreeland",
+          "Anna Wintour",
+          "Grace Coddington"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.dior.com/en_us/fashion/haute-couture/haute-couture"
+      },
+      "en": {
+        "text": "Which Harper’s Bazaar editor dubbed Dior’s silhouette the “New Look”?",
+        "answers": [
+          "Carmel Snow",
+          "Diana Vreeland",
+          "Anna Wintour",
+          "Grace Coddington"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : joaillier parisien associé à la panthère et à la montre Tank ?",
+      "fr": {
+        "text": "Quel félin est devenu l’un des principaux emblèmes de Cartier ?",
+        "answers": [
+          "Le lion",
+          "Le tigre",
+          "La panthère",
+          "Le guépard"
+        ],
+        "correct": 2,
+        "editorialSource": "https://365ayearof.cartier.com/en/article/the-panther-a-timeless-heroine/"
+      },
+      "en": {
+        "text": "Which big cat became one of Cartier’s main emblems?",
+        "answers": [
+          "The lion",
+          "The tiger",
+          "The panther",
+          "The cheetah"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Cartier ?",
+      "fr": {
+        "text": "En quelle année le motif panthère apparaît-il pour la première fois sur une montre Cartier ?",
+        "answers": [
+          "1894",
+          "1934",
+          "1954",
+          "1914"
+        ],
+        "correct": 3,
+        "editorialSource": "https://365ayearof.cartier.com/en/article/the-panther-a-timeless-heroine/"
+      },
+      "en": {
+        "text": "In which year did the panther motif first appear on a Cartier watch?",
+        "answers": [
+          "1894",
+          "1934",
+          "1954",
+          "1914"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison florentine connue pour son double G ?",
+      "fr": {
+        "text": "Dans quelle ville italienne Gucci a-t-elle été fondée ?",
+        "answers": [
+          "Milan",
+          "Florence",
+          "Rome",
+          "Venise"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.gucci.com/uk/en_gb/nst/about-gucci"
+      },
+      "en": {
+        "text": "In which Italian city was Gucci founded?",
+        "answers": [
+          "Milan",
+          "Florence",
+          "Rome",
+          "Venice"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Gucci ?",
+      "fr": {
+        "text": "En quelle année la maison Gucci a-t-elle été fondée ?",
+        "answers": [
+          "1901",
+          "1941",
+          "1921",
+          "1961"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.gucci.com/uk/en_gb/nst/about-gucci"
+      },
+      "en": {
+        "text": "In which year was Gucci founded?",
+        "answers": [
+          "1901",
+          "1941",
+          "1921",
+          "1961"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison milanaise réputée pour ses sacs en nylon et son triangle ?",
+      "fr": {
+        "text": "Quelle matière synthétique Miuccia Prada a-t-elle utilisée pour le sac à dos Vela ?",
+        "answers": [
+          "Le nylon",
+          "Le polyester",
+          "Le néoprène",
+          "Le vinyle"
+        ],
+        "correct": 0,
+        "editorialSource": "https://videos.prada.com/csr-video/NL%2031_Prada%20Donna.pdf"
+      },
+      "en": {
+        "text": "Which synthetic material did Miuccia Prada use for the Vela backpack?",
+        "answers": [
+          "Nylon",
+          "Polyester",
+          "Neoprene",
+          "Vinyl"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Prada ?",
+      "fr": {
+        "text": "En quelle année Mario Prada a-t-il fondé la maison Prada ?",
+        "answers": [
+          "1893",
+          "1913",
+          "1933",
+          "1953"
+        ],
+        "correct": 1,
+        "editorialSource": "https://videos.prada.com/csr-video/NL%2031_Prada%20Donna.pdf"
+      },
+      "en": {
+        "text": "In which year did Mario Prada found Prada?",
+        "answers": [
+          "1893",
+          "1913",
+          "1933",
+          "1953"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison italienne fondée par Gianni et symbolisée par Méduse ?",
+      "fr": {
+        "text": "Quel membre de la famille Versace a fondé la maison en 1978 ?",
+        "answers": [
+          "Donatella Versace",
+          "Santo Versace",
+          "Allegra Versace",
+          "Gianni Versace"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.versace.com/gb/en/about-us/company-profile.html"
+      },
+      "en": {
+        "text": "Which member of the Versace family founded the house in 1978?",
+        "answers": [
+          "Donatella Versace",
+          "Santo Versace",
+          "Allegra Versace",
+          "Gianni Versace"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Versace ?",
+      "fr": {
+        "text": "En quelle année Gianni Versace a-t-il fondé sa maison de couture ?",
+        "answers": [
+          "1978",
+          "1968",
+          "1988",
+          "1998"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.versace.com/gb/en/about-us/company-profile.html"
+      },
+      "en": {
+        "text": "In which year did Gianni Versace found his fashion house?",
+        "answers": [
+          "1978",
+          "1968",
+          "1988",
+          "1998"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison romaine associée au motif double F et aux fourrures ?",
+      "fr": {
+        "text": "Dans quelle ville Fendi a-t-elle été fondée en 1925 ?",
+        "answers": [
+          "Milan",
+          "Florence",
+          "Rome",
+          "Turin"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.lvmh.com/en/our-maisons/fashion-leather-good/fendi/"
+      },
+      "en": {
+        "text": "In which city was Fendi founded in 1925?",
+        "answers": [
+          "Milan",
+          "Florence",
+          "Rome",
+          "Turin"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Fendi ?",
+      "fr": {
+        "text": "Quel couple a fondé la maison Fendi ?",
+        "answers": [
+          "Ottavio et Rosita Missoni",
+          "Domenico Dolce et Stefano Gabbana",
+          "Mario et Martino Prada",
+          "Adele et Edoardo Fendi"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.lvmh.com/en/our-maisons/fashion-leather-good/fendi/"
+      },
+      "en": {
+        "text": "Which couple founded Fendi?",
+        "answers": [
+          "Ottavio and Rosita Missoni",
+          "Domenico Dolce and Stefano Gabbana",
+          "Mario and Martino Prada",
+          "Adele and Edoardo Fendi"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison de Vicence connue pour son cuir tressé intrecciato ?",
+      "fr": {
+        "text": "Comment s’appelle le tressage de cuir emblématique de Bottega Veneta ?",
+        "answers": [
+          "Saffiano",
+          "Intrecciato",
+          "Matelassé",
+          "Cannage"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.kering.com/en/houses/fashion-and-leather-goods/bottega-veneta/"
+      },
+      "en": {
+        "text": "What is Bottega Veneta’s signature woven-leather technique called?",
+        "answers": [
+          "Saffiano",
+          "Intrecciato",
+          "Matelassé",
+          "Cannage"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Bottega Veneta ?",
+      "fr": {
+        "text": "Dans quelle ville italienne Bottega Veneta a-t-elle été fondée en 1966 ?",
+        "answers": [
+          "Florence",
+          "Naples",
+          "Vicence",
+          "Turin"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.kering.com/en/houses/fashion-and-leather-goods/bottega-veneta/"
+      },
+      "en": {
+        "text": "In which Italian city was Bottega Veneta founded in 1966?",
+        "answers": [
+          "Florence",
+          "Naples",
+          "Vicenza",
+          "Turin"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison britannique associée au trench-coat et au motif tartan ?",
+      "fr": {
+        "text": "Quel tissu résistant à la pluie et respirant Thomas Burberry a-t-il mis au point ?",
+        "answers": [
+          "La gabardine",
+          "Le velours",
+          "Le satin",
+          "Le tweed"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.burberryplc.com/company/history"
+      },
+      "en": {
+        "text": "Which weather-resistant, breathable fabric did Thomas Burberry develop?",
+        "answers": [
+          "Gabardine",
+          "Velvet",
+          "Satin",
+          "Tweed"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Burberry ?",
+      "fr": {
+        "text": "En quelle année Thomas Burberry a-t-il créé son entreprise ?",
+        "answers": [
+          "1836",
+          "1856",
+          "1876",
+          "1896"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.burberryplc.com/company/history"
+      },
+      "en": {
+        "text": "In which year did Thomas Burberry establish his business?",
+        "answers": [
+          "1836",
+          "1856",
+          "1876",
+          "1896"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : manufacture suisse connue pour les montres Oyster et Submariner ?",
+      "fr": {
+        "text": "À quelle profondeur la première Rolex Submariner était-elle étanche lors de son lancement ?",
+        "answers": [
+          "50 mètres",
+          "200 mètres",
+          "300 mètres",
+          "100 mètres"
+        ],
+        "correct": 3,
+        "editorialSource": "https://newsroom.rolex.com/watches/oyster-collection/submariner"
+      },
+      "en": {
+        "text": "To what depth was the first Rolex Submariner waterproof at launch?",
+        "answers": [
+          "50 metres",
+          "200 metres",
+          "300 metres",
+          "100 metres"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Rolex ?",
+      "fr": {
+        "text": "En quelle année Rolex a-t-elle lancé la Submariner ?",
+        "answers": [
+          "1953",
+          "1933",
+          "1943",
+          "1963"
+        ],
+        "correct": 0,
+        "editorialSource": "https://newsroom.rolex.com/watches/oyster-collection/submariner"
+      },
+      "en": {
+        "text": "In which year did Rolex launch the Submariner?",
+        "answers": [
+          "1953",
+          "1933",
+          "1943",
+          "1963"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : manufacture genevoise de haute horlogerie fondée au XIXe siècle ?",
+      "fr": {
+        "text": "Dans quelle ville suisse la manufacture à l’origine de Patek Philippe a-t-elle été fondée ?",
+        "answers": [
+          "Bâle",
+          "Lausanne",
+          "Genève",
+          "Zurich"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.patek.com/en/manufacture/a-story-of-independence/anchored-in-geneva-and-switzerland"
+      },
+      "en": {
+        "text": "In which Swiss city was the manufacture that became Patek Philippe founded?",
+        "answers": [
+          "Basel",
+          "Lausanne",
+          "Geneva",
+          "Zurich"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Patek Philippe ?",
+      "fr": {
+        "text": "En quelle année la manufacture Patek, Czapek & Cie a-t-elle été fondée ?",
+        "answers": [
+          "1819",
+          "1859",
+          "1879",
+          "1839"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.patek.com/en/manufacture/a-story-of-independence/anchored-in-geneva-and-switzerland"
+      },
+      "en": {
+        "text": "In which year was the manufacture Patek, Czapek & Cie founded?",
+        "answers": [
+          "1819",
+          "1859",
+          "1879",
+          "1839"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : joaillier new-yorkais associé à une nuance de bleu déposée ?",
+      "fr": {
+        "text": "Quel nom Pantone porte le bleu emblématique de Tiffany & Co. ?",
+        "answers": [
+          "1854 Blue",
+          "1837 Blue",
+          "1921 Blue",
+          "1947 Blue"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.tiffany.com/world-of-tiffany/heritage/blue-box-story.html"
+      },
+      "en": {
+        "text": "What Pantone name is used for Tiffany & Co.’s signature blue?",
+        "answers": [
+          "1854 Blue",
+          "1837 Blue",
+          "1921 Blue",
+          "1947 Blue"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Tiffany & Co. ?",
+      "fr": {
+        "text": "Quel catalogue de Tiffany a adopté sa couverture bleue en 1845 ?",
+        "answers": [
+          "Red Book",
+          "Black Book",
+          "Blue Book",
+          "White Book"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.tiffany.com/world-of-tiffany/heritage/blue-box-story.html"
+      },
+      "en": {
+        "text": "Which Tiffany catalogue adopted its blue cover in 1845?",
+        "answers": [
+          "Red Book",
+          "Black Book",
+          "Blue Book",
+          "White Book"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison espagnole de maroquinerie intégrée au groupe LVMH ?",
+      "fr": {
+        "text": "Dans quelle ville la maison Loewe a-t-elle été fondée en 1846 ?",
+        "answers": [
+          "Madrid",
+          "Barcelone",
+          "Séville",
+          "Valence"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.loewe.com/apc/en/pd/stories/welcome-to-loewe.html"
+      },
+      "en": {
+        "text": "In which city was Loewe founded in 1846?",
+        "answers": [
+          "Madrid",
+          "Barcelona",
+          "Seville",
+          "Valencia"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Loewe ?",
+      "fr": {
+        "text": "Quel marchand a donné son nom à Loewe après avoir repris l’atelier en 1872 ?",
+        "answers": [
+          "Thierry Hermès",
+          "Enrique Loewe Roessberg",
+          "Guccio Gucci",
+          "Émile-Maurice Hermès"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.loewe.com/apc/en/pd/stories/welcome-to-loewe.html"
+      },
+      "en": {
+        "text": "Which merchant gave Loewe its name after acquiring the workshop in 1872?",
+        "answers": [
+          "Thierry Hermès",
+          "Enrique Loewe Roessberg",
+          "Guccio Gucci",
+          "Émile-Maurice Hermès"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : marque allemande de bagages à rainures en aluminium ?",
+      "fr": {
+        "text": "Dans quelle ville allemande Rimowa a-t-elle été fondée en 1898 ?",
+        "answers": [
+          "Munich",
+          "Berlin",
+          "Hambourg",
+          "Cologne"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.rimowa.com/us/en/stories/rimowa-alphabet.html"
+      },
+      "en": {
+        "text": "In which German city was Rimowa founded in 1898?",
+        "answers": [
+          "Munich",
+          "Berlin",
+          "Hamburg",
+          "Cologne"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Marques de luxe », quelle description correspond à Rimowa ?",
+      "fr": {
+        "text": "En quelle année Rimowa a-t-elle lancé sa première valise en aluminium ?",
+        "answers": [
+          "1937",
+          "1917",
+          "1957",
+          "1977"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.rimowa.com/us/en/stories/rimowa-alphabet.html"
+      },
+      "en": {
+        "text": "In which year did Rimowa launch its first aluminium suitcase?",
+        "answers": [
+          "1937",
+          "1917",
+          "1957",
+          "1977"
+        ]
+      }
+    }
+  ]
+}

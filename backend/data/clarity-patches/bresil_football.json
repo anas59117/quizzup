@@ -1,0 +1,773 @@
+{
+  "topic": "bresil_football",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : triple champion du monde et plus jeune buteur d’une finale ?",
+      "fr": {
+        "text": "Quel Brésilien a remporté, comme joueur, les Coupes du monde 1958, 1962 et 1970 ?",
+        "answers": [
+          "Zagallo",
+          "Garrincha",
+          "Pelé",
+          "Didi"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian won the 1958, 1962 and 1970 World Cups as a player?",
+        "answers": [
+          "Zagallo",
+          "Garrincha",
+          "Pelé",
+          "Didi"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Pelé ?",
+      "fr": {
+        "text": "Quel âge avait Pelé lors de la finale du Mondial 1958 ?",
+        "answers": [
+          "20 ans",
+          "18 ans",
+          "19 ans",
+          "17 ans"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "How old was Pelé at the 1958 World Cup final?",
+        "answers": [
+          "20",
+          "18",
+          "19",
+          "17"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : ailier dribbleur élu meilleur joueur du Mondial chilien ?",
+      "fr": {
+        "text": "Quel ailier brésilien a marqué deux buts en demi-finale du Mondial 1962 contre le Chili ?",
+        "answers": [
+          "Jairzinho",
+          "Garrincha",
+          "Pelé",
+          "Rivellino"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian winger scored twice against Chile in the 1962 World Cup semi-final?",
+        "answers": [
+          "Jairzinho",
+          "Garrincha",
+          "Pelé",
+          "Rivellino"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Garrincha ?",
+      "fr": {
+        "text": "Quel Brésilien a inscrit le but victorieux en finale du Mondial 1962 ?",
+        "answers": [
+          "Amarildo",
+          "Garrincha",
+          "Zito",
+          "Vavá"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/articles/historia-brasil-finais-copa-mundo-fifa"
+      },
+      "en": {
+        "text": "Which Brazilian scored the winning goal in the 1962 World Cup final?",
+        "answers": [
+          "Amarildo",
+          "Garrincha",
+          "Zito",
+          "Vavá"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : ailier ayant marqué à chaque match du tournoi remporté au Mexique ?",
+      "fr": {
+        "text": "Quel Brésilien a marqué dans chacun des six matchs de son équipe au Mondial 1970 ?",
+        "answers": [
+          "Jairzinho",
+          "Pelé",
+          "Tostão",
+          "Rivellino"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian scored in all six of his team's matches at the 1970 World Cup?",
+        "answers": [
+          "Jairzinho",
+          "Pelé",
+          "Tostão",
+          "Rivellino"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Jairzinho ?",
+      "fr": {
+        "text": "Quel fut le score de la finale du Mondial 1970 remportée par le Brésil ?",
+        "answers": [
+          "3-1",
+          "4-1",
+          "4-2",
+          "2-0"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "What was the score of the 1970 World Cup final won by Brazil?",
+        "answers": [
+          "3-1",
+          "4-1",
+          "4-2",
+          "2-0"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : capitaine auteur du dernier but de la finale contre l’Italie ?",
+      "fr": {
+        "text": "Quel capitaine brésilien a inscrit le quatrième but de la finale mondiale 1970 ?",
+        "answers": [
+          "Brito",
+          "Gérson",
+          "Clodoaldo",
+          "Carlos Alberto"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian captain scored the fourth goal of the 1970 World Cup final?",
+        "answers": [
+          "Brito",
+          "Gérson",
+          "Clodoaldo",
+          "Carlos Alberto"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Carlos Alberto ?",
+      "fr": {
+        "text": "Qui a inscrit le premier but du Brésil en finale mondiale 1970 ?",
+        "answers": [
+          "Pelé",
+          "Jairzinho",
+          "Gérson",
+          "Tostão"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Who scored Brazil's first goal in the 1970 World Cup final?",
+        "answers": [
+          "Pelé",
+          "Jairzinho",
+          "Gérson",
+          "Tostão"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : meneur surnommé le Pelé blanc malgré l’absence de titre mondial ?",
+      "fr": {
+        "text": "Quel Brésilien était surnommé le « Pelé blanc » ?",
+        "answers": [
+          "Falcão",
+          "Sócrates",
+          "Zico",
+          "Rivellino"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian was nicknamed the White Pelé?",
+        "answers": [
+          "Falcão",
+          "Sócrates",
+          "Zico",
+          "Rivellino"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Zico ?",
+      "fr": {
+        "text": "Quel Brésilien a marqué le but victorieux contre l'Écosse au Mondial 1990 ?",
+        "answers": [
+          "Bebeto",
+          "Romário",
+          "Careca",
+          "Müller"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian scored the winning goal against Scotland at the 1990 World Cup?",
+        "answers": [
+          "Bebeto",
+          "Romário",
+          "Careca",
+          "Müller"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : médecin et capitaine de l’équipe spectaculaire de 1982 ?",
+      "fr": {
+        "text": "Quel médecin était capitaine du Brésil au Mondial 1982 ?",
+        "answers": [
+          "Zico",
+          "Sócrates",
+          "Falcão",
+          "Júnior"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which doctor captained Brazil at the 1982 World Cup?",
+        "answers": [
+          "Zico",
+          "Sócrates",
+          "Falcão",
+          "Júnior"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Sócrates ?",
+      "fr": {
+        "text": "Quel Brésilien a égalisé contre l'Italie au Mondial 1982 après l'ouverture du score de Paolo Rossi ?",
+        "answers": [
+          "Éder",
+          "Zico",
+          "Sócrates",
+          "Serginho"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian equalised against Italy at the 1982 World Cup after Paolo Rossi's opening goal?",
+        "answers": [
+          "Éder",
+          "Zico",
+          "Sócrates",
+          "Serginho"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : attaquant élu meilleur joueur du tournoi américain ?",
+      "fr": {
+        "text": "Quel Brésilien a reçu le Ballon d'or du Mondial 1994 ?",
+        "answers": [
+          "Romário",
+          "Bebeto",
+          "Dunga",
+          "Mauro Silva"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian received the Golden Ball at the 1994 World Cup?",
+        "answers": [
+          "Romário",
+          "Bebeto",
+          "Dunga",
+          "Mauro Silva"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Romário ?",
+      "fr": {
+        "text": "Quel Brésilien a inscrit l'unique but de la demi-finale du Mondial 1994 contre la Suède ?",
+        "answers": [
+          "Bebeto",
+          "Romário",
+          "Raí",
+          "Zinho"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian scored the only goal of the 1994 World Cup semi-final against Sweden?",
+        "answers": [
+          "Bebeto",
+          "Romário",
+          "Raí",
+          "Zinho"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : attaquant célèbre pour sa célébration du berceau ?",
+      "fr": {
+        "text": "Quel Brésilien a célébré un but contre les Pays-Bas au Mondial 1994 en mimant un berceau ?",
+        "answers": [
+          "Branco",
+          "Romário",
+          "Dunga",
+          "Bebeto"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian celebrated a goal against the Netherlands at the 1994 World Cup by miming a cradle?",
+        "answers": [
+          "Branco",
+          "Romário",
+          "Dunga",
+          "Bebeto"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Bebeto ?",
+      "fr": {
+        "text": "Quel Brésilien a inscrit sur coup franc le but victorieux contre les Pays-Bas au Mondial 1994 ?",
+        "answers": [
+          "Branco",
+          "Dunga",
+          "Jorginho",
+          "Mauro Silva"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian scored the winning free-kick against the Netherlands at the 1994 World Cup?",
+        "answers": [
+          "Branco",
+          "Dunga",
+          "Jorginho",
+          "Mauro Silva"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : capitaine qui soulève le trophée à Pasadena ?",
+      "fr": {
+        "text": "Qui était le capitaine du Brésil lors du titre mondial 1994 ?",
+        "answers": [
+          "Bebeto",
+          "Romário",
+          "Dunga",
+          "Taffarel"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Who was Brazil's captain when they won the 1994 World Cup?",
+        "answers": [
+          "Bebeto",
+          "Romário",
+          "Dunga",
+          "Taffarel"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Dunga ?",
+      "fr": {
+        "text": "Quel pays le Brésil a-t-il battu en huitième de finale du Mondial 1994 ?",
+        "answers": [
+          "Nigeria",
+          "Mexique",
+          "Irlande",
+          "États-Unis"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which country did Brazil beat in the 1994 World Cup round of 16?",
+        "answers": [
+          "Nigeria",
+          "Mexico",
+          "Ireland",
+          "United States"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : attaquant auteur d’un doublé en finale contre l’Allemagne ?",
+      "fr": {
+        "text": "Qui a marqué les deux buts du Brésil en finale du Mondial 2002 ?",
+        "answers": [
+          "Rivaldo",
+          "Ronaldo",
+          "Ronaldinho",
+          "Kaká"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Who scored both Brazil goals in the 2002 World Cup final?",
+        "answers": [
+          "Rivaldo",
+          "Ronaldo",
+          "Ronaldinho",
+          "Kaká"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Ronaldo Nazário ?",
+      "fr": {
+        "text": "Dans quelle ville le Brésil a-t-il remporté la finale du Mondial 2002 ?",
+        "answers": [
+          "Séoul",
+          "Tokyo",
+          "Yokohama",
+          "Osaka"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "In which city did Brazil win the 2002 World Cup final?",
+        "answers": [
+          "Seoul",
+          "Tokyo",
+          "Yokohama",
+          "Osaka"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : meneur offensif membre du trio avec Ronaldo et Ronaldinho ?",
+      "fr": {
+        "text": "Combien de buts Rivaldo a-t-il inscrits au Mondial 2002 ?",
+        "answers": [
+          "5",
+          "3",
+          "4",
+          "6"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/players-goals-most-successive-games"
+      },
+      "en": {
+        "text": "How many goals did Rivaldo score at the 2002 World Cup?",
+        "answers": [
+          "5",
+          "3",
+          "4",
+          "6"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Rivaldo ?",
+      "fr": {
+        "text": "Quelle équipe le Brésil a-t-il battue 2-0 en huitième de finale du Mondial 2002 ?",
+        "answers": [
+          "Angleterre",
+          "Belgique",
+          "Danemark",
+          "Japon"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which team did Brazil beat 2-0 in the 2002 World Cup round of 16?",
+        "answers": [
+          "England",
+          "Belgium",
+          "Denmark",
+          "Japan"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : créateur auteur d’un coup franc célèbre contre l’Angleterre ?",
+      "fr": {
+        "text": "Qui a inscrit sur coup franc le but victorieux du Brésil contre l'Angleterre au Mondial 2002 ?",
+        "answers": [
+          "Ronaldo",
+          "Rivaldo",
+          "Roberto Carlos",
+          "Ronaldinho"
+        ],
+        "correct": 3,
+        "editorialSource": "https://inside.fifa.com/en/tournaments/mens/worldcup/2002korea-japan/news/wonder-goal-or-fluke-ronaldinho-s-2002-strike-remembered-2887509"
+      },
+      "en": {
+        "text": "Who scored Brazil's winning free-kick against England at the 2002 World Cup?",
+        "answers": [
+          "Ronaldo",
+          "Rivaldo",
+          "Roberto Carlos",
+          "Ronaldinho"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Ronaldinho ?",
+      "fr": {
+        "text": "Quel gardien anglais Ronaldinho a-t-il lobé sur coup franc au Mondial 2002 ?",
+        "answers": [
+          "David Seaman",
+          "David James",
+          "Paul Robinson",
+          "Nigel Martyn"
+        ],
+        "correct": 0,
+        "editorialSource": "https://inside.fifa.com/en/tournaments/mens/worldcup/2002korea-japan/news/wonder-goal-or-fluke-ronaldinho-s-2002-strike-remembered-2887509"
+      },
+      "en": {
+        "text": "Which England goalkeeper did Ronaldinho lob with a free-kick at the 2002 World Cup?",
+        "answers": [
+          "David Seaman",
+          "David James",
+          "Paul Robinson",
+          "Nigel Martyn"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : seul joueur à avoir disputé trois finales mondiales consécutives ?",
+      "fr": {
+        "text": "Quel Brésilien a disputé les finales mondiales de 1994, 1998 et 2002 ?",
+        "answers": [
+          "Ronaldo",
+          "Roberto Carlos",
+          "Cafu",
+          "Dunga"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian played in the 1994, 1998 and 2002 World Cup finals?",
+        "answers": [
+          "Ronaldo",
+          "Roberto Carlos",
+          "Cafu",
+          "Dunga"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Cafu ?",
+      "fr": {
+        "text": "Quelle équipe le Brésil a-t-il battue en demi-finale du Mondial 2002 ?",
+        "answers": [
+          "Sénégal",
+          "Corée du Sud",
+          "Espagne",
+          "Turquie"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which team did Brazil beat in the 2002 World Cup semi-final?",
+        "answers": [
+          "Senegal",
+          "South Korea",
+          "Spain",
+          "Turkey"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : latéral gauche titulaire du cinquième titre mondial ?",
+      "fr": {
+        "text": "Quel arrière gauche a ouvert le score contre la Chine au Mondial 2002 ?",
+        "answers": [
+          "Júnior",
+          "Roberto Carlos",
+          "Cafu",
+          "Belletti"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which left-back opened the scoring against China at the 2002 World Cup?",
+        "answers": [
+          "Júnior",
+          "Roberto Carlos",
+          "Cafu",
+          "Belletti"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Roberto Carlos ?",
+      "fr": {
+        "text": "Quel fut le score de la victoire du Brésil contre la Chine au Mondial 2002 ?",
+        "answers": [
+          "5-0",
+          "3-0",
+          "4-0",
+          "4-1"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "What was the score of Brazil's win over China at the 2002 World Cup?",
+        "answers": [
+          "5-0",
+          "3-0",
+          "4-0",
+          "4-1"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : attaquant devenu meilleur buteur officiel de la sélection selon la CBF ?",
+      "fr": {
+        "text": "Qui a transformé le tir au but décisif pour le Brésil en finale olympique 2016 ?",
+        "answers": [
+          "Neymar",
+          "Gabriel Jesus",
+          "Luan",
+          "Renato Augusto"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Who converted Brazil's decisive penalty in the 2016 Olympic final?",
+        "answers": [
+          "Neymar",
+          "Gabriel Jesus",
+          "Luan",
+          "Renato Augusto"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Neymar ?",
+      "fr": {
+        "text": "Quel fut le score de la victoire du Brésil contre le Costa Rica au Mondial 2002 ?",
+        "answers": [
+          "4-1",
+          "5-2",
+          "3-1",
+          "4-2"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "What was the score of Brazil's win over Costa Rica at the 2002 World Cup?",
+        "answers": [
+          "4-1",
+          "5-2",
+          "3-1",
+          "4-2"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Brésil — Seleção », quel international brésilien correspond à cette description : gardien décisif lors de la séance contre les Pays-Bas en 1998 ?",
+      "fr": {
+        "text": "Quel gardien brésilien a arrêté deux tirs au but contre les Pays-Bas au Mondial 1998 ?",
+        "answers": [
+          "Zetti",
+          "Dida",
+          "Marcos",
+          "Taffarel"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which Brazilian goalkeeper saved two penalties against the Netherlands at the 1998 World Cup?",
+        "answers": [
+          "Zetti",
+          "Dida",
+          "Marcos",
+          "Taffarel"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Brésil — Seleção », quelle description correspond à Taffarel ?",
+      "fr": {
+        "text": "Quel gardien a disputé la finale du Mondial 2002 pour le Brésil ?",
+        "answers": [
+          "Marcos",
+          "Dida",
+          "Rogério Ceni",
+          "Taffarel"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/es/articles/brasil-copas-mundiales-cantidad-gano-plantel-entrenador-partidos-goleadores"
+      },
+      "en": {
+        "text": "Which goalkeeper played for Brazil in the 2002 World Cup final?",
+        "answers": [
+          "Marcos",
+          "Dida",
+          "Rogério Ceni",
+          "Taffarel"
+        ]
+      }
+    }
+  ]
+}

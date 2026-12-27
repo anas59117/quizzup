@@ -20,24 +20,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : karatéka japonais errant qui cherche à maîtriser son art ?",
+    "text": "Quel combattant de Street Fighter porte traditionnellement un gi blanc et un bandeau rouge ?",
     "answers": [
+      "Guile",
       "Ken Masters",
-      "Dhalsim",
       "Ryu",
-      "M. Bison"
+      "Zangief"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://static.capcom.com/streetfighter/downloads/04P_sf_Ryu.pdf"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Ryu ?",
+    "text": "Quel maître a enseigné les arts martiaux à Ryu ?",
     "answers": [
-      "agente d’Interpol chinoise utilisant de rapides coups de pied",
-      "combattant sauvage brésilien produisant de l’électricité",
-      "géant thaïlandais ancien empereur du Muay Thai",
-      "karatéka japonais errant qui cherche à maîtriser son art"
+      "Dhalsim",
+      "Gen",
+      "Oro",
+      "Gouken"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://static.capcom.com/streetfighter/downloads/04P_sf_Ryu.pdf"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Ryu est-il associé ?",
@@ -50,24 +52,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : combattant américain riche et ami de Ryu ?",
+    "text": "Quel combattant de Street Fighter est le père de Mel Masters ?",
     "answers": [
-      "Chun-Li",
+      "Guile",
       "Ken Masters",
-      "Blanka",
-      "Sagat"
+      "Zangief",
+      "Dhalsim"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/112434?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Ken Masters ?",
+    "text": "En quelle année Street Fighter II: The World Warrior est-il sorti en arcade ?",
     "answers": [
-      "major américain dont l’attaque emblématique est Sonic Boom",
-      "sumotori japonais utilisant le Hundred Hand Slap",
-      "combattant américain riche et ami de Ryu",
-      "narcissique espagnol masqué utilisant une griffe"
+      "1994",
+      "1987",
+      "1991",
+      "1997"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://static.capcom.com/streetfighter/manuals/SFIV_TM_SE_02252009_SML.pdf"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Ken Masters est-il associé ?",
@@ -80,24 +84,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : agente d’Interpol chinoise utilisant de rapides coups de pied ?",
+    "text": "Quelle combattante de Street Fighter est une ancienne agente d'Interpol ?",
     "answers": [
       "Chun-Li",
-      "Guile",
-      "E. Honda",
-      "Vega"
+      "Sakura",
+      "Makoto",
+      "Rose"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/130435"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Chun-Li ?",
+    "text": "Quel mode de Street Fighter 6 propose une histoire solo avec un avatar créé par le joueur ?",
     "answers": [
-      "catcheur russe surnommé le Cyclone rouge",
-      "agente d’Interpol chinoise utilisant de rapides coups de pied",
-      "agente britannique autrefois manipulée par Shadaloo",
-      "boxeur américain travaillant pour Shadaloo"
+      "Battle Hub",
+      "World Tour",
+      "Arcade",
+      "Versus"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/1/2"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Chun-Li est-il associé ?",
@@ -110,24 +116,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : major américain dont l’attaque emblématique est Sonic Boom ?",
+    "text": "Quel militaire américain utilise le Sonic Boom dans Street Fighter ?",
     "answers": [
-      "Zangief",
-      "Cammy",
-      "Balrog",
+      "E. Honda",
+      "Dhalsim",
+      "Blanka",
       "Guile"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://blog.playstation.com/2022/06/09/guile-returns-in-street-fighter-6/"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Guile ?",
+    "text": "Quel espace de Street Fighter 6 permet de rencontrer d'autres joueurs autour de bornes d'arcade ?",
     "answers": [
-      "major américain dont l’attaque emblématique est Sonic Boom",
-      "yogi indien capable d’étirer ses membres",
-      "dictateur doté du Psycho Power et chef de Shadaloo",
-      "maître du Satsui no Hado et frère de Gouken"
+      "Battle Hub",
+      "World Tour",
+      "Training",
+      "Character Guide"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/5/1"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Guile est-il associé ?",
@@ -140,24 +148,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : catcheur russe surnommé le Cyclone rouge ?",
+    "text": "Quel catcheur de Street Fighter est surnommé le Cyclone rouge ?",
     "answers": [
-      "Dhalsim",
-      "M. Bison",
+      "E. Honda",
+      "Blanka",
       "Zangief",
-      "Akuma"
+      "M. Bison"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column-130436?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Zangief ?",
+    "text": "Quel ensemble de modes de Street Fighter 6 regroupe Arcade, Entraînement et les matchs classés ?",
     "answers": [
-      "combattant sauvage brésilien produisant de l’électricité",
-      "géant thaïlandais ancien empereur du Muay Thai",
-      "combattante sud-coréenne utilisant le Feng Shui Engine",
-      "catcheur russe surnommé le Cyclone rouge"
+      "Game Center",
+      "World Tour",
+      "Battle Hub",
+      "Fighting Ground"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/1/2"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Zangief est-il associé ?",
@@ -170,24 +180,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : yogi indien capable d’étirer ses membres ?",
+    "text": "Quel yogi de Street Fighter peut étirer ses bras et ses jambes ?",
     "answers": [
-      "Blanka",
+      "E. Honda",
       "Dhalsim",
-      "Sagat",
-      "Juri"
+      "M. Bison",
+      "Sagat"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/130438?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Dhalsim ?",
+    "text": "Quel type de commandes de Street Fighter 6 simplifie l'exécution des coups spéciaux avec un bouton dédié ?",
     "answers": [
-      "sumotori japonais utilisant le Hundred Hand Slap",
-      "narcissique espagnol masqué utilisant une griffe",
-      "yogi indien capable d’étirer ses membres",
-      "guerrier autochtone mexicain cherchant sa terre natale"
+      "Dynamiques",
+      "Classiques",
+      "Modernes",
+      "Inversées"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Dhalsim est-il associé ?",
@@ -200,24 +212,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : combattant sauvage brésilien produisant de l’électricité ?",
+    "text": "Quel combattant vert de Street Fighter produit des décharges électriques ?",
     "answers": [
       "Blanka",
-      "E. Honda",
-      "Vega",
-      "T. Hawk"
+      "M. Bison",
+      "Sagat",
+      "Vega"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/130301"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Blanka ?",
+    "text": "Combien de boutons d'attaque comporte le schéma classique de Street Fighter 6 ?",
     "answers": [
-      "agente britannique autrefois manipulée par Shadaloo",
-      "combattant sauvage brésilien produisant de l’électricité",
-      "boxeur américain travaillant pour Shadaloo",
-      "karatéka japonais errant qui cherche à maîtriser son art"
+      "Quatre",
+      "Six",
+      "Huit",
+      "Dix"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Blanka est-il associé ?",
@@ -230,24 +244,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : sumotori japonais utilisant le Hundred Hand Slap ?",
+    "text": "Quel sumotori de Street Fighter exécute le Hundred Hand Slap ?",
     "answers": [
-      "Cammy",
       "Balrog",
-      "Ryu",
+      "Sagat",
+      "Vega",
       "E. Honda"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/character/ehonda"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à E. Honda ?",
+    "text": "Quel type de commandes de Street Fighter 6 utilise l'IA pour choisir des attaques selon la distance ?",
     "answers": [
-      "sumotori japonais utilisant le Hundred Hand Slap",
-      "dictateur doté du Psycho Power et chef de Shadaloo",
-      "maître du Satsui no Hado et frère de Gouken",
-      "combattant américain riche et ami de Ryu"
+      "Dynamiques",
+      "Modernes",
+      "Classiques",
+      "Personnalisées"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe E. Honda est-il associé ?",
@@ -260,24 +276,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : agente britannique autrefois manipulée par Shadaloo ?",
+    "text": "Quelle combattante britannique de Street Fighter a autrefois servi Shadaloo sous le nom de Killer Bee ?",
     "answers": [
-      "M. Bison",
-      "Akuma",
+      "Rose",
+      "Makoto",
       "Cammy",
-      "Ken Masters"
+      "Chun-Li"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/130984?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Cammy ?",
+    "text": "Quel type de commandes de Street Fighter 6 est réservé à certains modes hors ligne ?",
     "answers": [
-      "géant thaïlandais ancien empereur du Muay Thai",
-      "combattante sud-coréenne utilisant le Feng Shui Engine",
-      "agente d’Interpol chinoise utilisant de rapides coups de pied",
-      "agente britannique autrefois manipulée par Shadaloo"
+      "Classiques avec boutons réattribués",
+      "Modernes",
+      "Classiques",
+      "Dynamiques"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/2/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Cammy est-il associé ?",
@@ -290,24 +308,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : dictateur doté du Psycho Power et chef de Shadaloo ?",
+    "text": "Quel chef de Shadaloo utilise le Psycho Power dans Street Fighter ?",
     "answers": [
-      "Sagat",
+      "Balrog",
       "M. Bison",
-      "Juri",
-      "Chun-Li"
+      "Akuma",
+      "T. Hawk"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/130516?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à M. Bison ?",
+    "text": "Quel état survient lorsque la jauge Drive est vide dans Street Fighter 6 ?",
     "answers": [
-      "narcissique espagnol masqué utilisant une griffe",
-      "guerrier autochtone mexicain cherchant sa terre natale",
-      "dictateur doté du Psycho Power et chef de Shadaloo",
-      "major américain dont l’attaque emblématique est Sonic Boom"
+      "Overdrive",
+      "Rage",
+      "Burnout",
+      "Hypercharge"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe M. Bison est-il associé ?",
@@ -320,24 +340,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : géant thaïlandais ancien empereur du Muay Thai ?",
+    "text": "Quel grand combattant au bandeau sur l'œil est un maître du Muay Thai ?",
     "answers": [
       "Sagat",
-      "Vega",
+      "Akuma",
       "T. Hawk",
-      "Guile"
+      "Ryu"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column-112579?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Sagat ?",
+    "text": "Combien de niveaux la jauge de Super Art peut-elle stocker dans Street Fighter 6 ?",
     "answers": [
-      "boxeur américain travaillant pour Shadaloo",
-      "géant thaïlandais ancien empereur du Muay Thai",
-      "karatéka japonais errant qui cherche à maîtriser son art",
-      "catcheur russe surnommé le Cyclone rouge"
+      "Deux",
+      "Trois",
+      "Quatre",
+      "Cinq"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Sagat est-il associé ?",
@@ -350,24 +372,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : narcissique espagnol masqué utilisant une griffe ?",
+    "text": "Quel combattant espagnol de Street Fighter porte un masque et une griffe ?",
     "answers": [
-      "Balrog",
+      "Ken Masters",
+      "T. Hawk",
       "Ryu",
-      "Zangief",
       "Vega"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/130515"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Vega ?",
+    "text": "Que devient l'énergie de Super Art non utilisée à la fin d'une manche de Street Fighter 6 ?",
     "answers": [
-      "narcissique espagnol masqué utilisant une griffe",
-      "maître du Satsui no Hado et frère de Gouken",
-      "combattant américain riche et ami de Ryu",
-      "yogi indien capable d’étirer ses membres"
+      "Elle est conservée pour la manche suivante",
+      "Elle est toujours remise à zéro",
+      "Elle devient de la vie",
+      "Elle est donnée à l'adversaire"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Vega est-il associé ?",
@@ -380,24 +404,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : boxeur américain travaillant pour Shadaloo ?",
+    "text": "Quel boxeur de Street Fighter combat pour Shadaloo ?",
     "answers": [
-      "Akuma",
       "Ken Masters",
+      "Ryu",
       "Balrog",
-      "Dhalsim"
+      "Guile"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/131110"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Balrog ?",
+    "text": "Dans Street Fighter 6, à quel moment sort-on du Burnout ?",
     "answers": [
-      "combattante sud-coréenne utilisant le Feng Shui Engine",
-      "agente d’Interpol chinoise utilisant de rapides coups de pied",
-      "combattant sauvage brésilien produisant de l’électricité",
-      "boxeur américain travaillant pour Shadaloo"
+      "Dès que le combattant réussit une projection",
+      "Dès que la jauge Drive est à moitié remplie",
+      "Dès que le prochain coup touche",
+      "Quand la jauge Drive est entièrement rechargée"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps4/page/3/3"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Balrog est-il associé ?",
@@ -410,24 +436,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : maître du Satsui no Hado et frère de Gouken ?",
+    "text": "Quel frère de Gouken utilise le Satsui no Hado dans Street Fighter ?",
     "answers": [
-      "Juri",
+      "Ken Masters",
       "Akuma",
-      "Chun-Li",
-      "Blanka"
+      "Guile",
+      "Zangief"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/122147"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Akuma ?",
+    "text": "Quel système de Street Fighter IV permet d'absorber une attaque avant de contre-attaquer ?",
     "answers": [
-      "guerrier autochtone mexicain cherchant sa terre natale",
-      "major américain dont l’attaque emblématique est Sonic Boom",
-      "maître du Satsui no Hado et frère de Gouken",
-      "sumotori japonais utilisant le Hundred Hand Slap"
+      "Drive Rush",
+      "V-Trigger",
+      "Focus Attack",
+      "Parry de Street Fighter III"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://static.capcom.com/streetfighter/manuals/SFIV_TM_SE_02252009_SML.pdf"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Akuma est-il associé ?",
@@ -440,24 +468,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : combattante sud-coréenne utilisant le Feng Shui Engine ?",
+    "text": "Quelle combattante de Street Fighter possède un œil équipé du Feng Shui Engine ?",
     "answers": [
       "Juri",
-      "T. Hawk",
-      "Guile",
-      "E. Honda"
+      "Rose",
+      "Chun-Li",
+      "Cammy"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/131111?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à Juri ?",
+    "text": "Quel système défensif de Street Fighter III précède le système Focus de Street Fighter IV ?",
     "answers": [
-      "karatéka japonais errant qui cherche à maîtriser son art",
-      "combattante sud-coréenne utilisant le Feng Shui Engine",
-      "catcheur russe surnommé le Cyclone rouge",
-      "agente britannique autrefois manipulée par Shadaloo"
+      "Le V-Reversal",
+      "Le parry",
+      "Le Drive Impact",
+      "La garde aérienne universelle"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://static.capcom.com/streetfighter/manuals/SFIV_TM_SE_02252009_SML.pdf"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe Juri est-il associé ?",
@@ -470,24 +500,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Street Fighter », quel combattant correspond à cette description : guerrier autochtone mexicain cherchant sa terre natale ?",
+    "text": "Quel guerrier de Street Fighter appartient à la tribu Thunderfoot ?",
     "answers": [
-      "Ryu",
+      "Blanka",
       "Zangief",
-      "Cammy",
+      "Dhalsim",
       "T. Hawk"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://game.capcom.com/cfn/sfv/column/130304?lang=en"
   },
   {
-    "text": "Dans « Street Fighter », quelle description correspond à T. Hawk ?",
+    "text": "Dans le Battle Hub de Street Fighter 6, où peut-on jouer à des jeux classiques ?",
     "answers": [
-      "guerrier autochtone mexicain cherchant sa terre natale",
-      "combattant américain riche et ami de Ryu",
-      "yogi indien capable d’étirer ses membres",
-      "dictateur doté du Psycho Power et chef de Shadaloo"
+      "Au Game Center",
+      "Dans le menu Classement",
+      "Dans le créateur d'avatar",
+      "Dans la boutique d'équipement"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://game.capcom.com/manual/SF6/en/ps5/page/5/1"
   },
   {
     "text": "Dans « Street Fighter », à quel pays ou groupe T. Hawk est-il associé ?",

@@ -20,24 +20,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : gamme de smartphones Apple fonctionnant sous iOS ?",
+    "text": "Quel baladeur figurait parmi les trois appareils réunis dans le premier iPhone annoncé en 2007 ?",
     "answers": [
-      "Galaxy S",
-      "OnePlus One",
-      "iPhone",
-      "Redmi Note"
+      "Walkman",
+      "Zune",
+      "iPod",
+      "Discman"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à iPhone ?",
+    "text": "Qui dirigeait Apple lors de l’annonce du premier iPhone en janvier 2007 ?",
     "answers": [
-      "gamme pliable de Samsung s’ouvrant comme un livre",
-      "modèle réputé pour son zoom périscopique et sa photographie",
-      "smartphone au dos transparent et interface lumineuse Glyph",
-      "gamme de smartphones Apple fonctionnant sous iOS"
+      "Tim Cook",
+      "John Sculley",
+      "Gil Amelio",
+      "Steve Jobs"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit iPhone ?",
@@ -50,24 +52,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : gamme premium principale de Samsung ?",
+    "text": "En quelle année le premier Samsung Galaxy S a-t-il été annoncé ?",
     "answers": [
-      "Galaxy Z Fold",
-      "Galaxy S",
-      "Huawei P30 Pro",
-      "Nothing Phone"
+      "2007",
+      "2010",
+      "2012",
+      "2014"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://news.samsung.com/global/from-amoled-to-space-zoom-looking-back-at-the-galaxy-s-series-history-of-innovation"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Galaxy S ?",
+    "text": "Quelle technologie d’écran Samsung mettait-elle en avant sur le premier Galaxy S ?",
     "answers": [
-      "gamme de smartphones conçue par Google",
-      "première gamme pliable de Huawei",
-      "gamme premium principale de Samsung",
-      "téléphone européen conçu pour être plus réparable et équitable"
+      "Super LCD",
+      "Retina",
+      "Super AMOLED",
+      "E Ink"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://news.samsung.com/global/from-amoled-to-space-zoom-looking-back-at-the-galaxy-s-series-history-of-innovation"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Galaxy S ?",
@@ -80,24 +84,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : gamme pliable de Samsung s’ouvrant comme un livre ?",
+    "text": "Quelle diagonale mesure l’écran intérieur du Samsung Galaxy Z Fold5 déplié ?",
     "answers": [
-      "Galaxy Z Fold",
-      "Pixel",
-      "Mate X",
-      "Fairphone"
+      "7,6 pouces",
+      "6,1 pouces",
+      "6,7 pouces",
+      "8,4 pouces"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://images.samsung.com/is/content/samsung/assets/us/2307/business/mobile/phones/q5/new/B2B_Galaxy_Z_Fold5_Spec_Sheet_Generic_HR.pdf"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Galaxy Z Fold ?",
+    "text": "Quelle gamme de stylets Samsung est compatible avec le Galaxy Z Fold5 ?",
     "answers": [
-      "gamme de smartphones héritée de Sony Ericsson",
-      "gamme pliable de Samsung s’ouvrant comme un livre",
-      "gamme Xiaomi ayant popularisé les écrans presque sans bordures",
-      "photophone connu pour son capteur de quarante et un mégapixels"
+      "Apple Pencil",
+      "S Pen",
+      "Surface Pen",
+      "M-Pencil"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://images.samsung.com/is/content/samsung/assets/us/2307/business/mobile/phones/q5/new/B2B_Galaxy_Z_Fold5_Spec_Sheet_Generic_HR.pdf"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Galaxy Z Fold ?",
@@ -110,24 +116,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : gamme de smartphones conçue par Google ?",
+    "text": "En quelle année Google a-t-il présenté son premier smartphone Pixel ?",
     "answers": [
-      "Xperia",
-      "Mi Mix",
-      "Nokia 808 PureView",
-      "Pixel"
+      "2012",
+      "2014",
+      "2018",
+      "2016"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://blog.google/products-and-platforms/devices/pixel/introducing-pixel-our-new-phone-made-google/"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Pixel ?",
+    "text": "Dans quel service les premiers Pixel offraient-ils un stockage illimité de photos en qualité originale ?",
     "answers": [
-      "gamme de smartphones conçue par Google",
-      "premier téléphone de OnePlus vendu sur invitation",
-      "gamme de milieu de gamme à grand écran de Xiaomi",
-      "smartphone à clavier physique prisé en entreprise"
+      "Google Photos",
+      "Google Drive",
+      "Dropbox",
+      "OneDrive"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://blog.google/intl/en-ca/products/devices-services/introducing-pixel-our-new-phone-made-by/"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Pixel ?",
@@ -140,24 +148,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : gamme de smartphones héritée de Sony Ericsson ?",
+    "text": "Quelle version d’Android équipait le Sony Xperia 1 de 2019 à son lancement ?",
     "answers": [
-      "OnePlus One",
-      "Redmi Note",
-      "Xperia",
-      "BlackBerry Bold"
+      "Android 7 Nougat",
+      "Android 8 Oreo",
+      "Android 9 Pie",
+      "Android 10"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1/specifications"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Xperia ?",
+    "text": "Quel format d’image caractérise l’écran CinemaWide du Sony Xperia 1 de 2019 ?",
     "answers": [
-      "modèle réputé pour son zoom périscopique et sa photographie",
-      "smartphone au dos transparent et interface lumineuse Glyph",
-      "premier smartphone commercialisé avec Android",
-      "gamme de smartphones héritée de Sony Ericsson"
+      "16:9",
+      "18:9",
+      "4:3",
+      "21:9"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1/specifications"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Xperia ?",
@@ -170,24 +180,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : premier téléphone de OnePlus vendu sur invitation ?",
+    "text": "Quel système équipait le OnePlus One international à son lancement ?",
     "answers": [
-      "Huawei P30 Pro",
-      "OnePlus One",
-      "Nothing Phone",
-      "HTC Dream"
+      "OxygenOS 12",
+      "CyanogenMod 11S",
+      "Windows Phone 8",
+      "BlackBerry 10"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.oneplus.com/us/support/spec/oneplus-one"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à OnePlus One ?",
+    "text": "Quel processeur équipe le OnePlus One ?",
     "answers": [
-      "première gamme pliable de Huawei",
-      "téléphone européen conçu pour être plus réparable et équitable",
-      "premier téléphone de OnePlus vendu sur invitation",
-      "smartphone connu pour son écran incurvé et flexible"
+      "Snapdragon 820",
+      "Exynos 7420",
+      "Snapdragon 801",
+      "Kirin 980"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.oneplus.com/us/support/spec/oneplus-one"
   },
   {
     "text": "Dans « Smartphones », en quelle année est sorti le OnePlus One ?",
@@ -200,24 +212,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : modèle réputé pour son zoom périscopique et sa photographie ?",
+    "text": "Quel grossissement optique offre le téléobjectif du Huawei P30 Pro ?",
     "answers": [
-      "Huawei P30 Pro",
-      "Mate X",
-      "Fairphone",
-      "LG G Flex"
+      "5x",
+      "3x",
+      "10x",
+      "20x"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://solar.huawei.com/~/media/Solar/company/AnnualReport2019_en.pdf"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Huawei P30 Pro ?",
+    "text": "Jusqu’à quel grossissement numérique le Huawei P30 Pro était-il annoncé ?",
     "answers": [
-      "gamme Xiaomi ayant popularisé les écrans presque sans bordures",
-      "modèle réputé pour son zoom périscopique et sa photographie",
-      "photophone connu pour son capteur de quarante et un mégapixels",
-      "gamme de smartphones Apple fonctionnant sous iOS"
+      "10x",
+      "50x",
+      "30x",
+      "100x"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://solar.huawei.com/~/media/Solar/company/AnnualReport2019_en.pdf"
   },
   {
     "text": "Dans « Smartphones », avec quel spécialiste de l'optique le Huawei P30 Pro a-t-il été conçu ?",
@@ -230,24 +244,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : première gamme pliable de Huawei ?",
+    "text": "Comment Huawei appelle-t-il la charnière mécanique du Mate X présenté en 2019 ?",
     "answers": [
-      "Mi Mix",
-      "Nokia 808 PureView",
-      "iPhone",
-      "Mate X"
+      "Flex Hinge",
+      "Zero Gap",
+      "Floating Hinge",
+      "Falcon Wing"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.huawei.com/es/news/2019/huawei-lanza-huawei-mate-x-telefono-plegable-5g-mas-rapido-del-mundo"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Mate X ?",
+    "text": "Quelle capacité de batterie Huawei annonçait-il pour le Mate X original ?",
     "answers": [
-      "première gamme pliable de Huawei",
-      "gamme de milieu de gamme à grand écran de Xiaomi",
-      "smartphone à clavier physique prisé en entreprise",
-      "gamme premium principale de Samsung"
+      "4 500 mAh",
+      "3 500 mAh",
+      "4 000 mAh",
+      "5 500 mAh"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.huawei.com/es/news/2019/huawei-lanza-huawei-mate-x-telefono-plegable-5g-mas-rapido-del-mundo"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Mate X ?",
@@ -260,24 +276,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : gamme Xiaomi ayant popularisé les écrans presque sans bordures ?",
+    "text": "Quel designer français a collaboré avec Xiaomi sur le Mi MIX original ?",
     "answers": [
-      "Redmi Note",
-      "BlackBerry Bold",
-      "Mi Mix",
-      "Galaxy S"
+      "Jean Nouvel",
+      "Ora-ïto",
+      "Philippe Starck",
+      "Patrick Jouin"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://hd.mi.com/y/10241d/index.html"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Mi Mix ?",
+    "text": "Quelle matière caractérise le boîtier du Xiaomi Mi MIX original de 2016 ?",
     "answers": [
-      "smartphone au dos transparent et interface lumineuse Glyph",
-      "premier smartphone commercialisé avec Android",
-      "gamme pliable de Samsung s’ouvrant comme un livre",
-      "gamme Xiaomi ayant popularisé les écrans presque sans bordures"
+      "Le titane",
+      "Le bois",
+      "Le magnésium",
+      "La céramique"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://hd.mi.com/y/10241d/index.html"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Mi Mix ?",
@@ -290,24 +308,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : gamme de milieu de gamme à grand écran de Xiaomi ?",
+    "text": "Quelle est la définition du capteur photo principal du Redmi Note 13 Pro+ 5G ?",
     "answers": [
-      "Nothing Phone",
-      "Redmi Note",
-      "HTC Dream",
-      "Galaxy Z Fold"
+      "50 mégapixels",
+      "200 mégapixels",
+      "108 mégapixels",
+      "144 mégapixels"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.mi.com/global/product/redmi-note-13-pro-plus-5g/specs/"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Redmi Note ?",
+    "text": "Quelle puissance de charge maximale Xiaomi annonce-t-il pour le Redmi Note 13 Pro+ 5G ?",
     "answers": [
-      "téléphone européen conçu pour être plus réparable et équitable",
-      "smartphone connu pour son écran incurvé et flexible",
-      "gamme de milieu de gamme à grand écran de Xiaomi",
-      "gamme de smartphones conçue par Google"
+      "33 W",
+      "67 W",
+      "120 W",
+      "90 W"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.mi.com/global/support/faq/details/KA-242950/"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Redmi Note ?",
@@ -320,24 +340,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : smartphone au dos transparent et interface lumineuse Glyph ?",
+    "text": "Quel processeur équipe le Nothing Phone (1) ?",
     "answers": [
-      "Nothing Phone",
-      "Fairphone",
-      "LG G Flex",
-      "Pixel"
+      "Snapdragon 778G+",
+      "Snapdragon 8 Gen 1",
+      "Dimensity 9000",
+      "Exynos 2100"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://checkout-us.nothing.tech/pages/phone-1"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Nothing Phone ?",
+    "text": "Quel taux de rafraîchissement maximal l’écran du Nothing Phone (1) atteint-il ?",
     "answers": [
-      "photophone connu pour son capteur de quarante et un mégapixels",
-      "smartphone au dos transparent et interface lumineuse Glyph",
-      "gamme de smartphones Apple fonctionnant sous iOS",
-      "gamme de smartphones héritée de Sony Ericsson"
+      "60 Hz",
+      "120 Hz",
+      "90 Hz",
+      "144 Hz"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://checkout-us.nothing.tech/pages/phone-1"
   },
   {
     "text": "Dans « Smartphones », quel est le signe distinctif du Nothing Phone (1) ?",
@@ -350,24 +372,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : téléphone européen conçu pour être plus réparable et équitable ?",
+    "text": "Dans quel pays Fairphone, l’entreprise fondée en 2013, est-elle basée ?",
     "answers": [
-      "Nokia 808 PureView",
-      "iPhone",
-      "Xperia",
-      "Fairphone"
+      "L’Allemagne",
+      "La Suède",
+      "La France",
+      "Les Pays-Bas"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.fairphone.com/resources/pdf/Fact_sheet_web_2018.pdf"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Fairphone ?",
+    "text": "Quelle technologie d’affichage équipe le Fairphone 5 ?",
     "answers": [
-      "téléphone européen conçu pour être plus réparable et équitable",
-      "smartphone à clavier physique prisé en entreprise",
-      "gamme premium principale de Samsung",
-      "premier téléphone de OnePlus vendu sur invitation"
+      "OLED",
+      "LCD IPS",
+      "E Ink",
+      "MicroLED"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://support.fairphone.com/hc/en-us/articles/18020671537041-Technical-specifications-for-the-Fairphone-5"
   },
   {
     "text": "Dans « Smartphones », quel est l'objectif principal du Fairphone ?",
@@ -380,24 +404,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : photophone connu pour son capteur de quarante et un mégapixels ?",
+    "text": "Quel spécialiste de l’optique signe l’objectif du Nokia 808 PureView ?",
     "answers": [
-      "BlackBerry Bold",
-      "Galaxy S",
-      "Nokia 808 PureView",
-      "OnePlus One"
+      "Leica",
+      "Hasselblad",
+      "Carl Zeiss",
+      "Canon"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://download-support.webapps.microsoft.com/supportFiles/phones/files/pdf_guides/devices/808/Nokia_808_UG_en_US.pdf"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à Nokia 808 PureView ?",
+    "text": "Quel bouton du Nokia 808 PureView permet d’ouvrir l’appareil photo quand l’écran est verrouillé ?",
     "answers": [
-      "premier smartphone commercialisé avec Android",
-      "gamme pliable de Samsung s’ouvrant comme un livre",
-      "modèle réputé pour son zoom périscopique et sa photographie",
-      "photophone connu pour son capteur de quarante et un mégapixels"
+      "Le bouton d’alimentation",
+      "Le bouton de baisse du volume",
+      "Le bouton de hausse du volume",
+      "Le bouton de l’appareil photo"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://download-support.webapps.microsoft.com/supportFiles/phones/files/pdf_guides/devices/808/Nokia_808_UG_en_US.pdf"
   },
   {
     "text": "Dans « Smartphones », quelle définition de capteur photo affichait le Nokia 808 PureView ?",
@@ -410,24 +436,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : smartphone à clavier physique prisé en entreprise ?",
+    "text": "Quel système d’exploitation équipait le BlackBerry Bold 9900 à son lancement ?",
     "answers": [
-      "HTC Dream",
-      "BlackBerry Bold",
-      "Galaxy Z Fold",
-      "Huawei P30 Pro"
+      "BlackBerry 10",
+      "BlackBerry 7",
+      "Android 4.0",
+      "Windows Phone 7"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.globenewswire.com/news-release/2011/05/02/1430509/0/en/RIM-Introduces-New-BlackBerry-Bold-Smartphones.html"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à BlackBerry Bold ?",
+    "text": "Quel dispositif de navigation complète le clavier du BlackBerry Bold 9900 ?",
     "answers": [
-      "smartphone connu pour son écran incurvé et flexible",
-      "gamme de smartphones conçue par Google",
-      "smartphone à clavier physique prisé en entreprise",
-      "première gamme pliable de Huawei"
+      "Une boule de commande",
+      "Une molette latérale",
+      "Un pavé tactile optique",
+      "Un joystick central"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.globenewswire.com/news-release/2011/05/02/1430509/0/en/RIM-Introduces-New-BlackBerry-Bold-Smartphones.html"
   },
   {
     "text": "Dans « Smartphones », quel élément physique caractérisait le BlackBerry Bold ?",
@@ -440,24 +468,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : premier smartphone commercialisé avec Android ?",
+    "text": "Sous quel nom le HTC Dream a-t-il été commercialisé par T-Mobile ?",
     "answers": [
-      "HTC Dream",
-      "LG G Flex",
-      "Pixel",
-      "Mate X"
+      "T-Mobile G1",
+      "Nexus One",
+      "HTC Magic",
+      "T-Mobile G2"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à HTC Dream ?",
+    "text": "En quelle année le T-Mobile G1, premier téléphone Android commercialisé, a-t-il été lancé ?",
     "answers": [
-      "gamme de smartphones Apple fonctionnant sous iOS",
-      "premier smartphone commercialisé avec Android",
-      "gamme de smartphones héritée de Sony Ericsson",
-      "gamme Xiaomi ayant popularisé les écrans presque sans bordures"
+      "2006",
+      "2008",
+      "2007",
+      "2010"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit Dream (premier smartphone Android) ?",
@@ -470,24 +500,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Smartphones », quel smartphone ou gamme correspond à cette description : smartphone connu pour son écran incurvé et flexible ?",
+    "text": "Quelle technologie d’écran équipait le LG G Flex original ?",
     "answers": [
-      "iPhone",
-      "Xperia",
-      "Mi Mix",
-      "LG G Flex"
+      "IPS LCD",
+      "TFT LCD",
+      "E Ink",
+      "POLED"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.lg.com/br/telemoveis-lg/telefones-com-recursos/d956/"
   },
   {
-    "text": "Dans « Smartphones », quelle description correspond à LG G Flex ?",
+    "text": "Quel traitement du dos LG mettait-il en avant sur le G Flex original ?",
     "answers": [
-      "smartphone connu pour son écran incurvé et flexible",
-      "gamme premium principale de Samsung",
-      "premier téléphone de OnePlus vendu sur invitation",
-      "gamme de milieu de gamme à grand écran de Xiaomi"
+      "Un revêtement auto-cicatrisant",
+      "Une finition en bois véritable",
+      "Un blindage en céramique",
+      "Un panneau solaire intégré"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.lg.com/br/telemoveis-lg/telefones-com-recursos/d956/"
   },
   {
     "text": "Dans « Smartphones », quelle marque produit G Flex ?",

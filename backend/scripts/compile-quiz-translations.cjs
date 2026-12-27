@@ -93,7 +93,8 @@ function loadReviewedTranslationOverrides(corpus) {
     const { CATEGORIES, isReleaseExcludedTopic } = require('../questions');
     const { fingerprintQuestion } = require('../question-localization');
     corpus = { topics: Object.entries(CATEGORIES).filter(([key]) => !isReleaseExcludedTopic(key))
-      .map(([key, category]) => ({ key, questions: category.questions.map(source => ({ source, fingerprint: fingerprintQuestion(source) })) })) };
+      .map(([key, category]) => ({ key, label: category.label,
+        questions: category.questions.map(source => ({ source, fingerprint: fingerprintQuestion(source) })) })) };
   }
   const questions = { ...portraits.reviewedPortraitQuestions(corpus),
     ...require('./music-quiz-translations.cjs').reviewedMusicQuestions(corpus), ...structuredClone(science.questions) };
@@ -112,6 +113,14 @@ function loadReviewedTranslationOverrides(corpus) {
   for (const [fingerprint, translation] of Object.entries(require('../data/localization/en-neymar-reviewed.json').questions)) {
     if (included.has(fingerprint)) questions[fingerprint] = structuredClone(translation);
   }
+  for (const edits of Object.values(require('../question-clarity-content').patches)) {
+    for (const { fr, en } of edits) {
+      const fingerprint = fingerprintQuestion(fr);
+      if (!included.has(fingerprint)) continue;
+      questions[fingerprint] = { text: en.text,
+        answers: Object.fromEntries(fr.answers.map((answer, i) => [answer, en.answers[i]])) };
+    }
+  }
   for (const rows of Object.values(require('../advanced-question-content'))) {
     for (const { fr, en } of rows) {
       const fingerprint = fingerprintQuestion(fr);
@@ -122,10 +131,25 @@ function loadReviewedTranslationOverrides(corpus) {
       questions[fingerprint] = translation;
     }
   }
-  return { strings: { ...require('../data/localization/en-reviewed-identities.json'),
+  const strings = { ...require('../data/localization/en-reviewed-identities.json'),
     ...require('../data/localization/en-reviewed-texts.json'), ...require('../data/localization/en-reviewed-final-prompts-a.json'),
-    ...require('../data/localization/en-reviewed-final-prompts-b.json'), ...semantic.strings, ...reviewed.strings },
-    topics, questions, terminology, reviewSources: [...reviewed.reviewSources, ...portraits.reviewSources] };
+    ...require('../data/localization/en-reviewed-final-prompts-b.json'), ...semantic.strings, ...reviewed.strings };
+  // Source review files retain history, but a new compilation must only use
+  // corrections present in its own corpus. The production dictionary separately
+  // retains old translations for already-created games.
+  const sources = new Set(corpus.topics.flatMap(topic => [topic.label,
+    ...topic.questions.flatMap(row => [row.source.text, ...row.source.answers])]));
+  const scopedTopics = {};
+  const scopedTerminology = {};
+  for (const topic of corpus.topics) {
+    const bank = new Set(topic.questions.flatMap(row => [row.source.text, ...row.source.answers]));
+    const present = entries => Object.fromEntries(Object.entries(entries || {}).filter(([source]) => bank.has(source)));
+    if (topics[topic.key]) scopedTopics[topic.key] = { ...topics[topic.key], strings: present(topics[topic.key].strings) };
+    if (terminology[topic.key]) scopedTerminology[topic.key] = present(terminology[topic.key]);
+  }
+  return { strings: Object.fromEntries(Object.entries(strings).filter(([source]) => sources.has(source))),
+    topics: scopedTopics, questions: Object.fromEntries(Object.entries(questions).filter(([key]) => included.has(key))),
+    terminology: scopedTerminology, reviewSources: [...reviewed.reviewSources, ...portraits.reviewSources] };
 }
 
 module.exports = { compileQuizTranslations, loadReviewedTranslationOverrides };

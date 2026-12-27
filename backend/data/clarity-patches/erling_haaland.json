@@ -1,0 +1,773 @@
+{
+  "topic": "erling_haaland",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : club norvégien où Haaland débute en équipe première ?",
+      "fr": {
+        "text": "Quel club Haaland a-t-il rejoint en quittant Bryne en 2017 ?",
+        "answers": [
+          "Rosenborg",
+          "Viking FK",
+          "Molde FK",
+          "Brann"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Which club did Haaland join after leaving Bryne in 2017?",
+        "answers": [
+          "Rosenborg",
+          "Viking FK",
+          "Molde FK",
+          "Brann"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Bryne FK ?",
+      "fr": {
+        "text": "À quel âge Haaland a-t-il fait ses débuts avec l'équipe première de Bryne ?",
+        "answers": [
+          "14",
+          "16",
+          "17",
+          "15"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "How old was Haaland when he made his Bryne first-team debut?",
+        "answers": [
+          "14",
+          "16",
+          "17",
+          "15"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : club où il est entraîné par Ole Gunnar Solskjær ?",
+      "fr": {
+        "text": "Contre quel club Haaland a-t-il inscrit un triplé pour ses débuts en Ligue des champions ?",
+        "answers": [
+          "Naples",
+          "Genk",
+          "Liverpool",
+          "Lille"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Against which club did Haaland score a hat-trick on his Champions League debut?",
+        "answers": [
+          "Napoli",
+          "Genk",
+          "Liverpool",
+          "Lille"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Molde FK ?",
+      "fr": {
+        "text": "Combien de buts Haaland a-t-il inscrits pour ses débuts en Bundesliga à Augsbourg ?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "How many goals did Haaland score on his Bundesliga debut at Augsburg?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : club où il révèle ses talents en Ligue des champions ?",
+      "fr": {
+        "text": "Quel trophée national allemand Haaland a-t-il remporté à Dortmund en 2021 ?",
+        "answers": [
+          "Coupe d'Allemagne",
+          "Supercoupe d'Allemagne",
+          "Bundesliga",
+          "Coupe de la Ligue"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Which German domestic trophy did Haaland win at Dortmund in 2021?",
+        "answers": [
+          "German Cup",
+          "German Super Cup",
+          "Bundesliga",
+          "League Cup"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Red Bull Salzbourg ?",
+      "fr": {
+        "text": "Quel club Haaland a-t-il battu en finale de Coupe d'Allemagne 2021 ?",
+        "answers": [
+          "Bayern Munich",
+          "RB Leipzig",
+          "Bayer Leverkusen",
+          "Eintracht Francfort"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Which club did Haaland beat in the 2021 German Cup final?",
+        "answers": [
+          "Bayern Munich",
+          "RB Leipzig",
+          "Bayer Leverkusen",
+          "Eintracht Frankfurt"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : club allemand rejoint pendant l’hiver 2020 ?",
+      "fr": {
+        "text": "Combien de buts Haaland a-t-il inscrits en finale de Coupe d'Allemagne 2021 ?",
+        "answers": [
+          "1",
+          "3",
+          "4",
+          "2"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "How many goals did Haaland score in the 2021 German Cup final?",
+        "answers": [
+          "1",
+          "3",
+          "4",
+          "2"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Borussia Dortmund ?",
+      "fr": {
+        "text": "Quel club Haaland a-t-il quitté pour rejoindre Dortmund en janvier 2020 ?",
+        "answers": [
+          "Red Bull Salzbourg",
+          "Molde FK",
+          "Bryne FK",
+          "Rapid Vienne"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Which club did Haaland leave to join Dortmund in January 2020?",
+        "answers": [
+          "Red Bull Salzburg",
+          "Molde FK",
+          "Bryne FK",
+          "Rapid Vienna"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : club rejoint en 2022 avec lequel il réalise le triplé ?",
+      "fr": {
+        "text": "Combien de buts Haaland a-t-il inscrits en matchs officiels pour Dortmund ?",
+        "answers": [
+          "66",
+          "76",
+          "86",
+          "96"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "How many competitive goals did Haaland score for Dortmund?",
+        "answers": [
+          "66",
+          "76",
+          "86",
+          "96"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Manchester City ?",
+      "fr": {
+        "text": "Contre quel pays Haaland a-t-il fait ses débuts avec la Norvège en 2019 ?",
+        "answers": [
+          "Suède",
+          "Autriche",
+          "Roumanie",
+          "Malte"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Against which country did Haaland make his Norway debut in 2019?",
+        "answers": [
+          "Sweden",
+          "Austria",
+          "Romania",
+          "Malta"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : championnat, coupe nationale et Ligue des champions remportés ?",
+      "fr": {
+        "text": "Contre quel pays Haaland a-t-il marqué son premier but en sélection senior ?",
+        "answers": [
+          "Malte",
+          "Autriche",
+          "Roumanie",
+          "Serbie"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Against which country did Haaland score his first senior international goal?",
+        "answers": [
+          "Malta",
+          "Austria",
+          "Romania",
+          "Serbia"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Triplé 2023 ?",
+      "fr": {
+        "text": "Contre quel pays Haaland a-t-il inscrit son premier triplé en sélection senior ?",
+        "answers": [
+          "Autriche",
+          "Malte",
+          "Roumanie",
+          "Suède"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "Against which country did Haaland score his first senior international hat-trick?",
+        "answers": [
+          "Austria",
+          "Malta",
+          "Romania",
+          "Sweden"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : adversaire battu en finale européenne à Istanbul ?",
+      "fr": {
+        "text": "Quel prix UEFA de joueur de l'année Haaland a-t-il remporté pour la saison 2022-2023 ?",
+        "answers": [
+          "Joueur masculin de l'année",
+          "Meilleur jeune de l'Euro",
+          "Meilleur gardien européen",
+          "Prix du fair-play"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0284-18de529caef8-f362cf4716f7-1000--men-s-player-of-the-year-erling-haaland/"
+      },
+      "en": {
+        "text": "Which UEFA player-of-the-year award did Haaland win for 2022-23?",
+        "answers": [
+          "Men's Player of the Year",
+          "EURO Young Player",
+          "European Goalkeeper",
+          "Fair Play Award"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Inter Milan ?",
+      "fr": {
+        "text": "Quel coéquipier de City figurait avec Haaland parmi les trois finalistes du prix UEFA 2023 ?",
+        "answers": [
+          "Rodri",
+          "Kevin De Bruyne",
+          "İlkay Gündoğan",
+          "Bernardo Silva"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0284-18de529caef8-f362cf4716f7-1000--men-s-player-of-the-year-erling-haaland/"
+      },
+      "en": {
+        "text": "Which City teammate joined Haaland among the three finalists for UEFA's 2023 award?",
+        "answers": [
+          "Rodri",
+          "Kevin De Bruyne",
+          "İlkay Gündoğan",
+          "Bernardo Silva"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : adversaire contre lequel il marque cinq buts dans un match européen ?",
+      "fr": {
+        "text": "Combien de buts Haaland a-t-il marqués toutes compétitions confondues en 2022-2023 avec City ?",
+        "answers": [
+          "42",
+          "47",
+          "57",
+          "52"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0284-18de529caef8-f362cf4716f7-1000--men-s-player-of-the-year-erling-haaland/"
+      },
+      "en": {
+        "text": "How many goals did Haaland score in all competitions for City in 2022-23?",
+        "answers": [
+          "42",
+          "47",
+          "57",
+          "52"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à RB Leipzig ?",
+      "fr": {
+        "text": "Combien de buts Haaland a-t-il inscrits en Ligue des champions 2022-2023 ?",
+        "answers": [
+          "12",
+          "8",
+          "10",
+          "15"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0284-18de529caef8-f362cf4716f7-1000--men-s-player-of-the-year-erling-haaland/"
+      },
+      "en": {
+        "text": "How many goals did Haaland score in the 2022-23 Champions League?",
+        "answers": [
+          "12",
+          "8",
+          "10",
+          "15"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : record de buts sur une saison de Premier League à trente-huit journées ?",
+      "fr": {
+        "text": "Contre quel club Haaland a-t-il inscrit cinq buts en FA Cup en février 2024 ?",
+        "answers": [
+          "Burnley",
+          "Bristol City",
+          "Luton Town",
+          "Sheffield United"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/news/mens/luton-town-v-manchester-city-fa-cup-fifth-round-63844659"
+      },
+      "en": {
+        "text": "Against which club did Haaland score five FA Cup goals in February 2024?",
+        "answers": [
+          "Burnley",
+          "Bristol City",
+          "Luton Town",
+          "Sheffield United"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à 36 buts ?",
+      "fr": {
+        "text": "Qui a offert quatre passes décisives à Haaland contre Luton en février 2024 ?",
+        "answers": [
+          "Bernardo Silva",
+          "Phil Foden",
+          "Julián Álvarez",
+          "Kevin De Bruyne"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.mancity.com/news/mens/luton-town-v-manchester-city-fa-cup-fifth-round-63844659"
+      },
+      "en": {
+        "text": "Who provided four assists for Haaland against Luton in February 2024?",
+        "answers": [
+          "Bernardo Silva",
+          "Phil Foden",
+          "Julián Álvarez",
+          "Kevin De Bruyne"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : récompense acquise grâce à sa première saison anglaise ?",
+      "fr": {
+        "text": "Quel gardien Haaland a-t-il battu cinq fois contre Luton en FA Cup 2024 ?",
+        "answers": [
+          "Thomas Kaminski",
+          "Tim Krul",
+          "James Shea",
+          "Matt Macey"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.mancity.com/news/mens/luton-town-v-manchester-city-fa-cup-fifth-round-63844659"
+      },
+      "en": {
+        "text": "Which goalkeeper did Haaland beat five times against Luton in the 2024 FA Cup?",
+        "answers": [
+          "Thomas Kaminski",
+          "Tim Krul",
+          "James Shea",
+          "Matt Macey"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Soulier d’or européen 2023 ?",
+      "fr": {
+        "text": "Dans quel stade Haaland a-t-il marqué cinq buts contre Luton en février 2024 ?",
+        "answers": [
+          "Etihad Stadium",
+          "Wembley",
+          "Kenilworth Road",
+          "Vicarage Road"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/news/mens/luton-town-v-manchester-city-fa-cup-fifth-round-63844659"
+      },
+      "en": {
+        "text": "At which stadium did Haaland score five goals against Luton in February 2024?",
+        "answers": [
+          "Etihad Stadium",
+          "Wembley",
+          "Kenilworth Road",
+          "Vicarage Road"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : père d’Erling et ancien joueur de Manchester City ?",
+      "fr": {
+        "text": "Qui a servi Haaland pour son cinquième but contre Luton en février 2024 ?",
+        "answers": [
+          "Bernardo Silva",
+          "Kevin De Bruyne",
+          "Mateo Kovačić",
+          "Kyle Walker"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.mancity.com/news/mens/luton-town-v-manchester-city-fa-cup-fifth-round-63844659"
+      },
+      "en": {
+        "text": "Who assisted Haaland's fifth goal against Luton in February 2024?",
+        "answers": [
+          "Bernardo Silva",
+          "Kevin De Bruyne",
+          "Mateo Kovačić",
+          "Kyle Walker"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Alf-Inge Haaland ?",
+      "fr": {
+        "text": "En combien de matchs Haaland a-t-il atteint les 100 buts pour Manchester City ?",
+        "answers": [
+          "85",
+          "105",
+          "125",
+          "145"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-100-city-goals-63861576"
+      },
+      "en": {
+        "text": "In how many matches did Haaland reach 100 Manchester City goals?",
+        "answers": [
+          "85",
+          "105",
+          "125",
+          "145"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : tournoi où il marque neuf buts dans un seul match ?",
+      "fr": {
+        "text": "Contre quel club Haaland a-t-il inscrit son centième but pour City en septembre 2024 ?",
+        "answers": [
+          "Chelsea",
+          "Liverpool",
+          "Manchester United",
+          "Arsenal"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-100-city-goals-63861576"
+      },
+      "en": {
+        "text": "Against which club did Haaland score his 100th City goal in September 2024?",
+        "answers": [
+          "Chelsea",
+          "Liverpool",
+          "Manchester United",
+          "Arsenal"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Mondial U20 2019 ?",
+      "fr": {
+        "text": "Avec combien de buts Haaland a-t-il remporté le Soulier d'or de Premier League 2023-2024 ?",
+        "answers": [
+          "27",
+          "22",
+          "25",
+          "30"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-three-years-at-city-63887681/"
+      },
+      "en": {
+        "text": "With how many goals did Haaland win the 2023-24 Premier League Golden Boot?",
+        "answers": [
+          "27",
+          "22",
+          "25",
+          "30"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : adversaire de son record de neuf buts chez les moins de vingt ans ?",
+      "fr": {
+        "text": "Combien de buts Haaland a-t-il inscrits en Premier League en 2024-2025 ?",
+        "answers": [
+          "18",
+          "20",
+          "22",
+          "25"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-three-years-at-city-63887681/"
+      },
+      "en": {
+        "text": "How many Premier League goals did Haaland score in 2024-25?",
+        "answers": [
+          "18",
+          "20",
+          "22",
+          "25"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Honduras ?",
+      "fr": {
+        "text": "Quels deux buteurs détenaient le record saisonnier de 34 buts en Premier League avant Haaland ?",
+        "answers": [
+          "Thierry Henry et Didier Drogba",
+          "Wayne Rooney et Sergio Agüero",
+          "Mohamed Salah et Harry Kane",
+          "Andy Cole et Alan Shearer"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-premier-league-golden-boot-63820884"
+      },
+      "en": {
+        "text": "Which two scorers held the 34-goal Premier League season record before Haaland?",
+        "answers": [
+          "Thierry Henry and Didier Drogba",
+          "Wayne Rooney and Sergio Agüero",
+          "Mohamed Salah and Harry Kane",
+          "Andy Cole and Alan Shearer"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : numéro porté avec Manchester City ?",
+      "fr": {
+        "text": "Contre quel club Haaland a-t-il inscrit son 35e but de Premier League en 2022-2023 ?",
+        "answers": [
+          "Everton",
+          "West Ham",
+          "Leeds United",
+          "Fulham"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-premier-league-golden-boot-63820884"
+      },
+      "en": {
+        "text": "Against which club did Haaland score his 35th Premier League goal in 2022-23?",
+        "answers": [
+          "Everton",
+          "West Ham",
+          "Leeds United",
+          "Fulham"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Numéro 9 ?",
+      "fr": {
+        "text": "Quel club Haaland a-t-il affronté lors du premier de ses trois triplés consécutifs à domicile en Premier League en 2022 ?",
+        "answers": [
+          "Nottingham Forest",
+          "Manchester United",
+          "Crystal Palace",
+          "Wolverhampton"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-premier-league-golden-boot-63820884"
+      },
+      "en": {
+        "text": "Which club did Haaland face in the first of his three consecutive home Premier League hat-tricks in 2022?",
+        "answers": [
+          "Nottingham Forest",
+          "Manchester United",
+          "Crystal Palace",
+          "Wolverhampton"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : ancien coéquipier anglais au Borussia Dortmund ?",
+      "fr": {
+        "text": "Contre quel rival Haaland a-t-il achevé sa série de trois triplés consécutifs à domicile en championnat en 2022 ?",
+        "answers": [
+          "Manchester United",
+          "Liverpool",
+          "Chelsea",
+          "Arsenal"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-premier-league-golden-boot-63820884"
+      },
+      "en": {
+        "text": "Against which rival did Haaland complete his three consecutive home league hat-tricks in 2022?",
+        "answers": [
+          "Manchester United",
+          "Liverpool",
+          "Chelsea",
+          "Arsenal"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Jude Bellingham ?",
+      "fr": {
+        "text": "Combien de triplés Haaland a-t-il réussis en Premier League lors de sa première saison à City ?",
+        "answers": [
+          "2",
+          "4",
+          "3",
+          "6"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-premier-league-golden-boot-63820884"
+      },
+      "en": {
+        "text": "How many Premier League hat-tricks did Haaland score in his first City season?",
+        "answers": [
+          "2",
+          "4",
+          "3",
+          "6"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Erling Haaland », quel repère de la carrière de Haaland correspond à cette description : entraîneur sous lequel il remporte sa première Ligue des champions ?",
+      "fr": {
+        "text": "Combien de buts Haaland a-t-il inscrits à domicile en Premier League en 2022-2023 ?",
+        "answers": [
+          "16",
+          "18",
+          "26",
+          "22"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.mancity.com/news/mens/erling-haaland-premier-league-golden-boot-63820884"
+      },
+      "en": {
+        "text": "How many home Premier League goals did Haaland score in 2022-23?",
+        "answers": [
+          "16",
+          "18",
+          "26",
+          "22"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Erling Haaland », quelle description correspond à Pep Guardiola ?",
+      "fr": {
+        "text": "En quelle année Haaland a-t-il rejoint le Red Bull Salzbourg ?",
+        "answers": [
+          "2019",
+          "2017",
+          "2018",
+          "2020"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.mancity.com/players/erling-haaland?lang=en"
+      },
+      "en": {
+        "text": "In which year did Haaland join Red Bull Salzburg?",
+        "answers": [
+          "2019",
+          "2017",
+          "2018",
+          "2020"
+        ]
+      }
+    }
+  ]
+}
