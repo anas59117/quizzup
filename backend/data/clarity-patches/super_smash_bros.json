@@ -1,0 +1,773 @@
+{
+  "topic": "super_smash_bros",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : combattant équilibré utilisant boules de feu et cape ?",
+      "fr": {
+        "text": "Quel combattant de Smash porte une casquette rouge marquée d'un M ?",
+        "answers": [
+          "Link",
+          "Fox",
+          "Mario",
+          "Marth"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/01.html"
+      },
+      "en": {
+        "text": "Which Smash fighter wears a red cap marked with an M?",
+        "answers": [
+          "Link",
+          "Fox",
+          "Mario",
+          "Marth"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Mario ?",
+      "fr": {
+        "text": "Dans Smash Bros. Brawl, que fait le jet d'eau de Mario sans infliger de dégâts ?",
+        "answers": [
+          "Il les pétrifie",
+          "Il les endort",
+          "Il les empoisonne",
+          "Il repousse les adversaires"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/characters/mario.html"
+      },
+      "en": {
+        "text": "In Smash Bros. Brawl, what does Mario's water jet do without dealing damage?",
+        "answers": [
+          "It petrifies them",
+          "It puts them to sleep",
+          "It poisons them",
+          "It pushes opponents away"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : épéiste hylien utilisant arc, bombes et boomerang ?",
+      "fr": {
+        "text": "Quel héros hylien manie l'Épée de légende dans Smash ?",
+        "answers": [
+          "Pikachu",
+          "Link",
+          "Donkey Kong",
+          "Snake"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/03.html"
+      },
+      "en": {
+        "text": "Which Hylian hero wields the Master Sword in Smash?",
+        "answers": [
+          "Pikachu",
+          "Link",
+          "Donkey Kong",
+          "Snake"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Link ?",
+      "fr": {
+        "text": "Dans Brawl, que crée le boomerang de Link pendant son retour ?",
+        "answers": [
+          "Un nuage de poison",
+          "Un bouclier de glace",
+          "Une bourrasque qui attire les adversaires",
+          "Un mur de feu"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/characters/link.html"
+      },
+      "en": {
+        "text": "In Brawl, what does Link's returning boomerang create?",
+        "answers": [
+          "A poison cloud",
+          "An ice shield",
+          "A gust that pulls opponents",
+          "A wall of fire"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : Pokémon électrique rapide capable d’utiliser Fatal-Foudre ?",
+      "fr": {
+        "text": "Quel Pokémon jaune de Smash peut déclencher Fatal-Foudre ?",
+        "answers": [
+          "Pikachu",
+          "Kirby",
+          "Ness",
+          "Sonic"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/08.html"
+      },
+      "en": {
+        "text": "Which yellow Pokémon fighter in Smash can use Thunder?",
+        "answers": [
+          "Pikachu",
+          "Kirby",
+          "Ness",
+          "Sonic"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Pikachu ?",
+      "fr": {
+        "text": "Quel effet le Réflecteur de Fox a-t-il sur les projectiles dans Brawl ?",
+        "answers": [
+          "Il les transforme en nourriture",
+          "Il les renvoie",
+          "Il les agrandit",
+          "Il les téléporte au hasard"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/characters/fox.html"
+      },
+      "en": {
+        "text": "What does Fox's Reflector do to projectiles in Brawl?",
+        "answers": [
+          "It turns them into food",
+          "It reflects them",
+          "It enlarges them",
+          "It teleports them randomly"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : combattant rose capable d’aspirer et copier les pouvoirs ?",
+      "fr": {
+        "text": "Quel combattant de Smash peut aspirer un adversaire et copier son pouvoir spécial ?",
+        "answers": [
+          "Samus",
+          "Captain Falcon",
+          "Bayonetta",
+          "Kirby"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/06.html"
+      },
+      "en": {
+        "text": "Which Smash fighter can inhale an opponent and copy their special ability?",
+        "answers": [
+          "Samus",
+          "Captain Falcon",
+          "Bayonetta",
+          "Kirby"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Kirby ?",
+      "fr": {
+        "text": "En quoi les tirs du Blaster de Fox sont-ils particuliers dans Brawl ?",
+        "answers": [
+          "Ils ne font pas tressaillir l'adversaire",
+          "Ils endorment l'adversaire",
+          "Ils gèlent l'adversaire",
+          "Ils paralysent l'adversaire"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/characters/fox.html"
+      },
+      "en": {
+        "text": "What is unusual about Fox's Blaster shots in Brawl?",
+        "answers": [
+          "They do not make opponents flinch",
+          "They put opponents to sleep",
+          "They freeze opponents",
+          "They paralyse opponents"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : chasseuse de primes en armure utilisant un canon à énergie ?",
+      "fr": {
+        "text": "Quelle chasseuse de primes de Smash porte une armure et un canon au bras ?",
+        "answers": [
+          "Fox",
+          "Marth",
+          "Samus",
+          "Joker"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/04.html"
+      },
+      "en": {
+        "text": "Which Smash bounty hunter wears a power suit and an arm cannon?",
+        "answers": [
+          "Fox",
+          "Marth",
+          "Samus",
+          "Joker"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Samus ?",
+      "fr": {
+        "text": "En quoi Kirby se transforme-t-il avec son coup spécial bas dans Brawl ?",
+        "answers": [
+          "En tornade",
+          "En flamme",
+          "En nuage",
+          "En pierre"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/characters/kirby.html"
+      },
+      "en": {
+        "text": "What does Kirby turn into with his down special in Brawl?",
+        "answers": [
+          "A tornado",
+          "A flame",
+          "A cloud",
+          "A stone"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : pilote de l’équipe Star Fox spécialisé dans la vitesse ?",
+      "fr": {
+        "text": "Quel renard pilote de vaisseau combat dans Smash ?",
+        "answers": [
+          "Donkey Kong",
+          "Fox",
+          "Snake",
+          "Steve"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/07.html"
+      },
+      "en": {
+        "text": "Which fox starship pilot fights in Smash?",
+        "answers": [
+          "Donkey Kong",
+          "Fox",
+          "Snake",
+          "Steve"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Fox ?",
+      "fr": {
+        "text": "Quel char Fox pilote-t-il pour son Final Smash dans Brawl ?",
+        "answers": [
+          "Blue Falcon",
+          "Arwing",
+          "Landmaster",
+          "Great Fox"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/characters/fox.html"
+      },
+      "en": {
+        "text": "Which tank does Fox pilot for his Final Smash in Brawl?",
+        "answers": [
+          "Blue Falcon",
+          "Arwing",
+          "Landmaster",
+          "Great Fox"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : poids lourd simiesque aux coups puissants ?",
+      "fr": {
+        "text": "Quel grand singe de Smash porte une cravate rouge ?",
+        "answers": [
+          "Donkey Kong",
+          "Ness",
+          "Sonic",
+          "Mr. Game & Watch"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/02.html"
+      },
+      "en": {
+        "text": "Which great ape in Smash wears a red necktie?",
+        "answers": [
+          "Donkey Kong",
+          "Ness",
+          "Sonic",
+          "Mr. Game & Watch"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Donkey Kong ?",
+      "fr": {
+        "text": "Quel objet de Smash fait apparaître un personnage allié que le joueur ne contrôle pas directement ?",
+        "answers": [
+          "Une capsule de soin",
+          "Un trophée aide",
+          "Une Balle Smash",
+          "Un champignon poison"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/items/assist/assist01.html"
+      },
+      "en": {
+        "text": "Which Smash item summons an ally the player does not directly control?",
+        "answers": [
+          "A healing capsule",
+          "An Assist Trophy",
+          "A Smash Ball",
+          "A Poison Mushroom"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : enfant doté de pouvoirs PSI venu d’Onett ?",
+      "fr": {
+        "text": "Quel enfant d'Onett utilise les pouvoirs PSI dans Smash ?",
+        "answers": [
+          "Captain Falcon",
+          "Bayonetta",
+          "Mario",
+          "Ness"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/10.html"
+      },
+      "en": {
+        "text": "Which child from Onett uses PSI powers in Smash?",
+        "answers": [
+          "Captain Falcon",
+          "Bayonetta",
+          "Mario",
+          "Ness"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Ness ?",
+      "fr": {
+        "text": "Quel objet de Brawl peut-on lancer pour congeler un adversaire ?",
+        "answers": [
+          "Le Freezie",
+          "Le Bob-omb",
+          "Le ressort",
+          "La peau de banane"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/items/item11.html"
+      },
+      "en": {
+        "text": "Which Brawl item can be thrown to freeze an opponent?",
+        "answers": [
+          "Freezie",
+          "Bob-omb",
+          "Spring",
+          "Banana Peel"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : pilote de course connu pour le Falcon Punch ?",
+      "fr": {
+        "text": "Quel pilote de F-Zero lance le Falcon Punch dans Smash ?",
+        "answers": [
+          "Marth",
+          "Joker",
+          "Captain Falcon",
+          "Link"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/11.html"
+      },
+      "en": {
+        "text": "Which F-Zero pilot uses Falcon Punch in Smash?",
+        "answers": [
+          "Marth",
+          "Joker",
+          "Captain Falcon",
+          "Link"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Captain Falcon ?",
+      "fr": {
+        "text": "Quel coup utilise-t-on avec la batte de base-ball pour réaliser un home run dans Brawl ?",
+        "answers": [
+          "Un bouclier",
+          "Une esquive aérienne",
+          "Une prise",
+          "Un smash latéral"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/items/item11.html"
+      },
+      "en": {
+        "text": "Which action uses the Home-Run Bat to hit a home run in Brawl?",
+        "answers": [
+          "A shield",
+          "An air dodge",
+          "A grab",
+          "A side smash"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : prince épéiste d’Altea introduit à l’international par Smash ?",
+      "fr": {
+        "text": "Quel prince d'Altea combat avec l'épée Falchion dans Smash ?",
+        "answers": [
+          "Snake",
+          "Marth",
+          "Steve",
+          "Pikachu"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/21.html"
+      },
+      "en": {
+        "text": "Which prince of Altea fights with Falchion in Smash?",
+        "answers": [
+          "Snake",
+          "Marth",
+          "Steve",
+          "Pikachu"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Marth ?",
+      "fr": {
+        "text": "Quel effet le Super Champignon produit-il sur un combattant dans Brawl ?",
+        "answers": [
+          "Il le rend invisible",
+          "Il le fait rétrécir",
+          "Il le fait grandir",
+          "Il le change en métal"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/wii/en_us/items/item11.html"
+      },
+      "en": {
+        "text": "What does a Super Mushroom do to a fighter in Brawl?",
+        "answers": [
+          "Makes them invisible",
+          "Makes them shrink",
+          "Makes them grow",
+          "Turns them into metal"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : soldat d’infiltration utilisant explosifs et armes tactiques ?",
+      "fr": {
+        "text": "Quel soldat de Metal Gear utilise des grenades et un lance-missiles dans Smash ?",
+        "answers": [
+          "Snake",
+          "Sonic",
+          "Mr. Game & Watch",
+          "Kirby"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/31.html"
+      },
+      "en": {
+        "text": "Which Metal Gear soldier uses grenades and a missile launcher in Smash?",
+        "answers": [
+          "Snake",
+          "Sonic",
+          "Mr. Game & Watch",
+          "Kirby"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Snake ?",
+      "fr": {
+        "text": "De combien de points le Maxi-tomate réduit-il les dégâts dans Brawl ?",
+        "answers": [
+          "10",
+          "50",
+          "25",
+          "100"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
+      },
+      "en": {
+        "text": "By how many percentage points does a Maxim Tomato reduce damage in Brawl?",
+        "answers": [
+          "10",
+          "50",
+          "25",
+          "100"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : hérisson bleu très rapide invité depuis une franchise Sega ?",
+      "fr": {
+        "text": "Quel hérisson bleu de Sega est jouable dans Smash ?",
+        "answers": [
+          "Bayonetta",
+          "Mario",
+          "Samus",
+          "Sonic"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/38.html"
+      },
+      "en": {
+        "text": "Which blue Sega hedgehog is playable in Smash?",
+        "answers": [
+          "Bayonetta",
+          "Mario",
+          "Samus",
+          "Sonic"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Sonic ?",
+      "fr": {
+        "text": "Hors exception du mode All-Star, de combien de points un réceptacle de cœur réduit-il les dégâts dans Brawl ?",
+        "answers": [
+          "100",
+          "20",
+          "50",
+          "75"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
+      },
+      "en": {
+        "text": "Outside the All-Star mode exception, how many percentage points does a Heart Container heal in Brawl?",
+        "answers": [
+          "100",
+          "20",
+          "50",
+          "75"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : sorcière de l’Umbra combattant avec armes et cheveux magiques ?",
+      "fr": {
+        "text": "Quelle sorcière de l'Umbra utilise le Witch Time dans Smash ?",
+        "answers": [
+          "Joker",
+          "Link",
+          "Bayonetta",
+          "Fox"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/63.html"
+      },
+      "en": {
+        "text": "Which Umbra Witch uses Witch Time in Smash?",
+        "answers": [
+          "Joker",
+          "Link",
+          "Bayonetta",
+          "Fox"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Bayonetta ?",
+      "fr": {
+        "text": "Combien de pièces faut-il réunir pour assembler le Dragoon dans Brawl ?",
+        "answers": [
+          "Cinq",
+          "Deux",
+          "Quatre",
+          "Trois"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
+      },
+      "en": {
+        "text": "How many pieces must be collected to assemble Dragoon in Brawl?",
+        "answers": [
+          "Five",
+          "Two",
+          "Four",
+          "Three"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : chef des Voleurs fantômes utilisant la Persona Arsène ?",
+      "fr": {
+        "text": "Quel chef des Voleurs fantômes peut invoquer Arsène dans Smash Ultimate ?",
+        "answers": [
+          "Steve",
+          "Joker",
+          "Pikachu",
+          "Donkey Kong"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/71.html"
+      },
+      "en": {
+        "text": "Which Phantom Thieves leader can summon Arsène in Smash Ultimate?",
+        "answers": [
+          "Steve",
+          "Joker",
+          "Pikachu",
+          "Donkey Kong"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Joker ?",
+      "fr": {
+        "text": "Que fait un Champignon poison à un combattant dans Brawl ?",
+        "answers": [
+          "Il augmente sa portée",
+          "Il le fait grandir",
+          "Il le fait rétrécir",
+          "Il lui donne une armure"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.smashbros.com/wii/en_uk/items/item15.html"
+      },
+      "en": {
+        "text": "What does a Poison Mushroom do to a fighter in Brawl?",
+        "answers": [
+          "It increases their reach",
+          "It enlarges them",
+          "It shrinks them",
+          "It gives them armour"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : constructeur cubique capable de miner et fabriquer des outils ?",
+      "fr": {
+        "text": "Quel personnage de Minecraft peut miner et fabriquer des outils dans Smash Ultimate ?",
+        "answers": [
+          "Steve",
+          "Mr. Game & Watch",
+          "Kirby",
+          "Ness"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/77.html"
+      },
+      "en": {
+        "text": "Which Minecraft character can mine and craft tools in Smash Ultimate?",
+        "answers": [
+          "Steve",
+          "Mr. Game & Watch",
+          "Kirby",
+          "Ness"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Steve ?",
+      "fr": {
+        "text": "Quel stage accompagne Joker dans son pack de Smash Ultimate ?",
+        "answers": [
+          "Midgar",
+          "Mementos",
+          "Garreg Mach",
+          "Northern Cave"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.smashbros.com/en_US/blog/index.html?category=cat01_game-series_33"
+      },
+      "en": {
+        "text": "Which stage accompanies Joker in his Smash Ultimate pack?",
+        "answers": [
+          "Midgar",
+          "Mementos",
+          "Garreg Mach",
+          "Northern Cave"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Super Smash Bros. », quel combattant correspond à cette description : combattant plat inspiré des jeux électroniques des années 1980 ?",
+      "fr": {
+        "text": "Quel combattant de Smash ressemble à une silhouette plate de jeu LCD ?",
+        "answers": [
+          "Mario",
+          "Samus",
+          "Captain Falcon",
+          "Mr. Game & Watch"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.smashbros.com/en_US/fighter/26.html"
+      },
+      "en": {
+        "text": "Which Smash fighter looks like a flat LCD-game silhouette?",
+        "answers": [
+          "Mario",
+          "Samus",
+          "Captain Falcon",
+          "Mr. Game & Watch"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Super Smash Bros. », quelle description correspond à Mr. Game & Watch ?",
+      "fr": {
+        "text": "Quel personnage de Minecraft peut-on choisir comme apparence alternative de Steve dans Smash Ultimate ?",
+        "answers": [
+          "Alex",
+          "Creeper",
+          "Villageois",
+          "Piglin"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/en-gb/DLC/Steve-Alex-Challenger-Pack-1713127.html"
+      },
+      "en": {
+        "text": "Which Minecraft character can be selected as an alternate appearance for Steve in Smash Ultimate?",
+        "answers": [
+          "Alex",
+          "Creeper",
+          "Villager",
+          "Piglin"
+        ]
+      }
+    }
+  ]
+}

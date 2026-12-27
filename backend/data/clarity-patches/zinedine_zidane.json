@@ -1,0 +1,773 @@
+{
+  "topic": "zinedine_zidane",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : club où Zidane débute en première division française ?",
+      "fr": {
+        "text": "Avec quel club Zidane a-t-il découvert la première division française ?",
+        "answers": [
+          "Marseille",
+          "Bordeaux",
+          "AS Cannes",
+          "Lyon"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/the-club/history/football-legends/zinedine-zidane"
+      },
+      "en": {
+        "text": "With which club did Zidane make his French top-flight debut?",
+        "answers": [
+          "Marseille",
+          "Bordeaux",
+          "AS Cannes",
+          "Lyon"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à AS Cannes ?",
+      "fr": {
+        "text": "À quel âge Zidane a-t-il fait ses débuts en première division avec Cannes ?",
+        "answers": [
+          "15",
+          "17",
+          "18",
+          "16"
+        ],
+        "correct": 3,
+        "editorialSource": "https://ligue1.com/en/articles/l1_article_5570-quand-zinedine-zidane-evoluait-en-ligue-1-mc-donald-s"
+      },
+      "en": {
+        "text": "How old was Zidane when he made his top-flight debut for Cannes?",
+        "answers": [
+          "15",
+          "17",
+          "18",
+          "16"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : club avec lequel il atteint une finale de Coupe UEFA ?",
+      "fr": {
+        "text": "Quel club Zidane a-t-il rejoint en quittant Cannes en 1992 ?",
+        "answers": [
+          "Nantes",
+          "Bordeaux",
+          "Monaco",
+          "Auxerre"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/the-club/history/football-legends/zinedine-zidane"
+      },
+      "en": {
+        "text": "Which club did Zidane join after leaving Cannes in 1992?",
+        "answers": [
+          "Nantes",
+          "Bordeaux",
+          "Monaco",
+          "Auxerre"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Girondins de Bordeaux ?",
+      "fr": {
+        "text": "Dans quelle compétition européenne Zidane a-t-il atteint la finale avec Bordeaux en 1996 ?",
+        "answers": [
+          "Ligue des champions",
+          "Coupe des coupes",
+          "Coupe UEFA",
+          "Supercoupe de l'UEFA"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/the-club/history/football-legends/zinedine-zidane"
+      },
+      "en": {
+        "text": "In which European competition did Zidane reach the final with Bordeaux in 1996?",
+        "answers": [
+          "Champions League",
+          "Cup Winners' Cup",
+          "UEFA Cup",
+          "UEFA Super Cup"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : club italien avec lequel il remporte deux championnats ?",
+      "fr": {
+        "text": "Quel club italien Zidane a-t-il rejoint après Bordeaux ?",
+        "answers": [
+          "Juventus",
+          "AC Milan",
+          "Inter Milan",
+          "Parme"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/the-club/history/football-legends/zinedine-zidane"
+      },
+      "en": {
+        "text": "Which Italian club did Zidane join after Bordeaux?",
+        "answers": [
+          "Juventus",
+          "AC Milan",
+          "Inter Milan",
+          "Parma"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Juventus ?",
+      "fr": {
+        "text": "En quelle année Zidane a-t-il rejoint la Juventus ?",
+        "answers": [
+          "1994",
+          "1996",
+          "1998",
+          "2000"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/the-club/history/football-legends/zinedine-zidane"
+      },
+      "en": {
+        "text": "In which year did Zidane join Juventus?",
+        "answers": [
+          "1994",
+          "1996",
+          "1998",
+          "2000"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : club où il marque une volée célèbre en finale européenne ?",
+      "fr": {
+        "text": "Combien de saisons Zidane a-t-il jouées au Real Madrid ?",
+        "answers": [
+          "3",
+          "7",
+          "9",
+          "5"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "How many seasons did Zidane play for Real Madrid?",
+        "answers": [
+          "3",
+          "7",
+          "9",
+          "5"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Real Madrid ?",
+      "fr": {
+        "text": "Combien de matchs officiels Zidane a-t-il disputés avec le Real Madrid ?",
+        "answers": [
+          "227",
+          "187",
+          "267",
+          "307"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "How many competitive matches did Zidane play for Real Madrid?",
+        "answers": [
+          "227",
+          "187",
+          "267",
+          "307"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : adversaire contre lequel il inscrit deux buts de la tête en finale ?",
+      "fr": {
+        "text": "Quel gardien Zidane a-t-il battu sur sa volée en finale de Ligue des champions 2002 ?",
+        "answers": [
+          "Oliver Kahn",
+          "Jens Lehmann",
+          "Jörg Butt",
+          "Timo Hildebrand"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0217-0e8b7c4e6f51-2b9e4864423f-1000--marvel-at-zidane-s-breathtaking-volley/"
+      },
+      "en": {
+        "text": "Which goalkeeper did Zidane beat with his volley in the 2002 Champions League final?",
+        "answers": [
+          "Oliver Kahn",
+          "Jens Lehmann",
+          "Jörg Butt",
+          "Timo Hildebrand"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Brésil ?",
+      "fr": {
+        "text": "Qui a centré pour la volée victorieuse de Zidane en finale européenne 2002 ?",
+        "answers": [
+          "Luís Figo",
+          "Raúl",
+          "Claude Makélélé",
+          "Roberto Carlos"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0217-0e8b7c4e6f51-2b9e4864423f-1000--marvel-at-zidane-s-breathtaking-volley/"
+      },
+      "en": {
+        "text": "Who supplied the cross for Zidane's winning volley in the 2002 European final?",
+        "answers": [
+          "Luís Figo",
+          "Raúl",
+          "Claude Makélélé",
+          "Roberto Carlos"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : adversaire de son penalty en finale mondiale à Berlin ?",
+      "fr": {
+        "text": "Dans quel stade Zidane a-t-il inscrit sa célèbre volée en finale de Ligue des champions ?",
+        "answers": [
+          "Wembley",
+          "Hampden Park",
+          "Old Trafford",
+          "San Siro"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0217-0e8b7c4e6f51-2b9e4864423f-1000--marvel-at-zidane-s-breathtaking-volley/"
+      },
+      "en": {
+        "text": "At which stadium did Zidane score his famous Champions League final volley?",
+        "answers": [
+          "Wembley",
+          "Hampden Park",
+          "Old Trafford",
+          "San Siro"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Italie ?",
+      "fr": {
+        "text": "Comment Zidane a-t-il inscrit le but victorieux en finale européenne 2002 ?",
+        "answers": [
+          "Une volée du pied droit",
+          "Une tête plongeante",
+          "Une volée du pied gauche",
+          "Une talonnade"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0217-0e8b7c4e6f51-2b9e4864423f-1000--marvel-at-zidane-s-breathtaking-volley/"
+      },
+      "en": {
+        "text": "How did Zidane score the winning goal in the 2002 European final?",
+        "answers": [
+          "A right-footed volley",
+          "A diving header",
+          "A left-footed volley",
+          "A backheel"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : adversaire contre lequel il marque après une course solitaire en huitième ?",
+      "fr": {
+        "text": "Quel était le score final de la finale européenne 2002 remportée par Zidane ?",
+        "answers": [
+          "2-1",
+          "1-0",
+          "3-1",
+          "2-0"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0217-0e8b7c4e6f51-2b9e4864423f-1000--marvel-at-zidane-s-breathtaking-volley/"
+      },
+      "en": {
+        "text": "What was the final score of the 2002 European final won by Zidane?",
+        "answers": [
+          "2-1",
+          "1-0",
+          "3-1",
+          "2-0"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Espagne ?",
+      "fr": {
+        "text": "À quel moment Zidane a-t-il marqué sa volée dans la finale européenne 2002 ?",
+        "answers": [
+          "Dans les cinq premières minutes",
+          "Juste avant la mi-temps",
+          "Au début des prolongations",
+          "Dans le temps additionnel final"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0217-0e8b7c4e6f51-2b9e4864423f-1000--marvel-at-zidane-s-breathtaking-volley/"
+      },
+      "en": {
+        "text": "When did Zidane score his volley in the 2002 European final?",
+        "answers": [
+          "In the first five minutes",
+          "Just before half-time",
+          "At the start of extra time",
+          "In second-half added time"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : adversaire renversé par deux buts français dans le temps additionnel ?",
+      "fr": {
+        "text": "Contre quel pays Zidane a-t-il inscrit un doublé dans le temps additionnel à l'Euro 2004 ?",
+        "answers": [
+          "Croatie",
+          "Suisse",
+          "Grèce",
+          "Angleterre"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b43c46307-e8ccef8cee33-1000--zidane-strikes-stun-england-as-france-fight-back-in-euro-20/"
+      },
+      "en": {
+        "text": "Against which country did Zidane score twice in added time at EURO 2004?",
+        "answers": [
+          "Croatia",
+          "Switzerland",
+          "Greece",
+          "England"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Angleterre ?",
+      "fr": {
+        "text": "Sur quel type de coup de pied arrêté Zidane a-t-il égalisé contre l'Angleterre à l'Euro 2004 ?",
+        "answers": [
+          "Un coup franc direct",
+          "Un penalty",
+          "Un corner direct",
+          "Un coup franc indirect"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b43c46307-e8ccef8cee33-1000--zidane-strikes-stun-england-as-france-fight-back-in-euro-20/"
+      },
+      "en": {
+        "text": "From which set piece did Zidane equalise against England at EURO 2004?",
+        "answers": [
+          "A direct free-kick",
+          "A penalty",
+          "A direct corner",
+          "An indirect free-kick"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : récompense individuelle reçue l’année du titre mondial ?",
+      "fr": {
+        "text": "Quel gardien Zidane a-t-il battu sur son penalty victorieux contre l'Angleterre en 2004 ?",
+        "answers": [
+          "David Seaman",
+          "Paul Robinson",
+          "David James",
+          "Joe Hart"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b43c46307-e8ccef8cee33-1000--zidane-strikes-stun-england-as-france-fight-back-in-euro-20/"
+      },
+      "en": {
+        "text": "Which goalkeeper did Zidane beat with his winning penalty against England in 2004?",
+        "answers": [
+          "David Seaman",
+          "Paul Robinson",
+          "David James",
+          "Joe Hart"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Ballon d’Or 1998 ?",
+      "fr": {
+        "text": "Quel attaquant a obtenu le penalty transformé par Zidane contre l'Angleterre en 2004 ?",
+        "answers": [
+          "David Trezeguet",
+          "Louis Saha",
+          "Sylvain Wiltord",
+          "Thierry Henry"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b43c46307-e8ccef8cee33-1000--zidane-strikes-stun-england-as-france-fight-back-in-euro-20/"
+      },
+      "en": {
+        "text": "Which forward won the penalty converted by Zidane against England in 2004?",
+        "answers": [
+          "David Trezeguet",
+          "Louis Saha",
+          "Sylvain Wiltord",
+          "Thierry Henry"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : but du gauche contre Leverkusen en finale européenne ?",
+      "fr": {
+        "text": "Quel était le score final de France-Angleterre, marqué par le doublé de Zidane à l'Euro 2004 ?",
+        "answers": [
+          "3-1",
+          "2-1",
+          "2-0",
+          "3-2"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b43c46307-e8ccef8cee33-1000--zidane-strikes-stun-england-as-france-fight-back-in-euro-20/"
+      },
+      "en": {
+        "text": "What was the final score of France versus England when Zidane scored twice at EURO 2004?",
+        "answers": [
+          "3-1",
+          "2-1",
+          "2-0",
+          "3-2"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Volée de Glasgow ?",
+      "fr": {
+        "text": "Qui était le sélectionneur de Zidane lors de France-Angleterre à l'Euro 2004 ?",
+        "answers": [
+          "Aimé Jacquet",
+          "Roger Lemerre",
+          "Jacques Santini",
+          "Raymond Domenech"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefaeuro/history/news/0253-0d7b43c46307-e8ccef8cee33-1000--zidane-strikes-stun-england-as-france-fight-back-in-euro-20/"
+      },
+      "en": {
+        "text": "Who was Zidane's national-team coach for France versus England at EURO 2004?",
+        "answers": [
+          "Aimé Jacquet",
+          "Roger Lemerre",
+          "Jacques Santini",
+          "Raymond Domenech"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : adversaire de sa première Ligue des champions comme joueur ?",
+      "fr": {
+        "text": "Combien de buts Zidane a-t-il inscrits en matchs officiels avec le Real Madrid ?",
+        "answers": [
+          "49",
+          "29",
+          "69",
+          "89"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "How many competitive goals did Zidane score for Real Madrid?",
+        "answers": [
+          "49",
+          "29",
+          "69",
+          "89"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Bayer Leverkusen ?",
+      "fr": {
+        "text": "Contre quel club Zidane a-t-il fait ses débuts officiels au Real Madrid en août 2001 ?",
+        "answers": [
+          "Valence",
+          "Real Saragosse",
+          "Deportivo La Corogne",
+          "Séville"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "Against which club did Zidane make his competitive Real Madrid debut in August 2001?",
+        "answers": [
+          "Valencia",
+          "Real Zaragoza",
+          "Deportivo La Coruña",
+          "Sevilla"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : entraîneur auprès duquel il devient adjoint à Madrid ?",
+      "fr": {
+        "text": "Dans quelle compétition Zidane a-t-il disputé son premier match officiel au Real Madrid ?",
+        "answers": [
+          "Liga",
+          "Ligue des champions",
+          "Coupe du Roi",
+          "Supercoupe d'Espagne"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "In which competition did Zidane play his first competitive Real Madrid match?",
+        "answers": [
+          "La Liga",
+          "Champions League",
+          "Copa del Rey",
+          "Spanish Super Cup"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Carlo Ancelotti ?",
+      "fr": {
+        "text": "Dans quel stade Zidane a-t-il disputé son premier match officiel avec le Real Madrid ?",
+        "answers": [
+          "La Romareda",
+          "Mestalla",
+          "Riazor",
+          "Camp Nou"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "At which stadium did Zidane play his first competitive Real Madrid match?",
+        "answers": [
+          "La Romareda",
+          "Mestalla",
+          "Riazor",
+          "Camp Nou"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : Ligue des champions remportée comme adjoint en 2014 ?",
+      "fr": {
+        "text": "Combien de trophées Zidane a-t-il remportés comme joueur du Real Madrid ?",
+        "answers": [
+          "4",
+          "8",
+          "6",
+          "10"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "How many trophies did Zidane win as a Real Madrid player?",
+        "answers": [
+          "4",
+          "8",
+          "6",
+          "10"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à La Décima ?",
+      "fr": {
+        "text": "Combien de titres de champion d'Espagne Zidane a-t-il gagnés comme joueur du Real Madrid ?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "How many Spanish league titles did Zidane win as a Real Madrid player?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : série gagnée comme entraîneur principal entre 2016 et 2018 ?",
+      "fr": {
+        "text": "Combien de trophées Zidane a-t-il remportés à la tête de l'équipe première du Real Madrid ?",
+        "answers": [
+          "8",
+          "11",
+          "9",
+          "14"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "How many trophies did Zidane win as Real Madrid first-team coach?",
+        "answers": [
+          "8",
+          "11",
+          "9",
+          "14"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Trois Ligues des champions ?",
+      "fr": {
+        "text": "Combien de titres de champion d'Espagne Zidane a-t-il remportés comme entraîneur du Real Madrid ?",
+        "answers": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-25-anos-del-debut-de-zidane-19-08-2026"
+      },
+      "en": {
+        "text": "How many Spanish league titles did Zidane win as Real Madrid coach?",
+        "answers": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : geste utilisé pour tromper Buffon en finale mondiale ?",
+      "fr": {
+        "text": "En quelle année Zidane est-il devenu entraîneur principal du Real Madrid pour la première fois ?",
+        "answers": [
+          "2016",
+          "2013",
+          "2014",
+          "2015"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/the-club/history/football/first-team/coaches"
+      },
+      "en": {
+        "text": "In which year did Zidane first become Real Madrid head coach?",
+        "answers": [
+          "2016",
+          "2013",
+          "2014",
+          "2015"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Panenka ?",
+      "fr": {
+        "text": "En quelle année Zidane est-il revenu entraîner le Real Madrid après son départ de 2018 ?",
+        "answers": [
+          "2020",
+          "2019",
+          "2021",
+          "2022"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/the-club/history/football/first-team/coaches"
+      },
+      "en": {
+        "text": "In which year did Zidane return to coach Real Madrid after leaving in 2018?",
+        "answers": [
+          "2020",
+          "2019",
+          "2021",
+          "2022"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Zinédine Zidane », quel repère de la carrière de Zidane correspond à cette description : défenseur italien impliqué dans son expulsion lors de son dernier match ?",
+      "fr": {
+        "text": "Dans quelle ville Zidane a-t-il réalisé sa célèbre prestation contre le Brésil au Mondial 2006 ?",
+        "answers": [
+          "Berlin",
+          "Munich",
+          "Dortmund",
+          "Francfort"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/zinedine-zidane-france-brazil-performance"
+      },
+      "en": {
+        "text": "In which city did Zidane produce his celebrated display against Brazil at the 2006 World Cup?",
+        "answers": [
+          "Berlin",
+          "Munich",
+          "Dortmund",
+          "Frankfurt"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Zinédine Zidane », quelle description correspond à Materazzi ?",
+      "fr": {
+        "text": "À quel tour du Mondial 2006 Zidane a-t-il affronté le Brésil ?",
+        "answers": [
+          "Quart de finale",
+          "Huitième de finale",
+          "Demi-finale",
+          "Finale"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/zinedine-zidane-france-brazil-performance"
+      },
+      "en": {
+        "text": "In which round of the 2006 World Cup did Zidane face Brazil?",
+        "answers": [
+          "Quarter-final",
+          "Round of 16",
+          "Semi-final",
+          "Final"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "topic": "mohamed_salah",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : club égyptien où Salah débute professionnellement ?",
+      "fr": {
+        "text": "En quelle année Salah a-t-il rejoint Chelsea ?",
+        "answers": [
+          "2012",
+          "2013",
+          "2014",
+          "2015"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.liverpoolfc.com/news/first-team/282102-jurgen-mo-has-nothing-to-prove-v-chelsea"
+      },
+      "en": {
+        "text": "In which year did Salah join Chelsea?",
+        "answers": [
+          "2012",
+          "2013",
+          "2014",
+          "2015"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Al Mokawloon ?",
+      "fr": {
+        "text": "Quel club anglais a prêté Salah à la Fiorentina en 2015 ?",
+        "answers": [
+          "Liverpool",
+          "Arsenal",
+          "Tottenham",
+          "Chelsea"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.liverpoolfc.com/news/first-team/282102-jurgen-mo-has-nothing-to-prove-v-chelsea"
+      },
+      "en": {
+        "text": "Which English club loaned Salah to Fiorentina in 2015?",
+        "answers": [
+          "Liverpool",
+          "Arsenal",
+          "Tottenham",
+          "Chelsea"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : premier club européen de Salah ?",
+      "fr": {
+        "text": "Quel club italien Salah a-t-il rejoint en prêt avant de jouer à Rome ?",
+        "answers": [
+          "Naples",
+          "Fiorentina",
+          "Lazio",
+          "Sampdoria"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.liverpoolfc.com/news/first-team/282102-jurgen-mo-has-nothing-to-prove-v-chelsea"
+      },
+      "en": {
+        "text": "Which Italian club did Salah join on loan before playing in Rome?",
+        "answers": [
+          "Napoli",
+          "Fiorentina",
+          "Lazio",
+          "Sampdoria"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à FC Bâle ?",
+      "fr": {
+        "text": "Combien de matchs de Premier League Salah a-t-il joués pour Chelsea ?",
+        "answers": [
+          "8",
+          "23",
+          "13",
+          "33"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.liverpoolfc.com/news/first-team/282102-jurgen-mo-has-nothing-to-prove-v-chelsea"
+      },
+      "en": {
+        "text": "How many Premier League matches did Salah play for Chelsea?",
+        "answers": [
+          "8",
+          "23",
+          "13",
+          "33"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : premier club anglais qui le recrute ?",
+      "fr": {
+        "text": "En quelle année Salah a-t-il rejoint Liverpool ?",
+        "answers": [
+          "2017",
+          "2015",
+          "2016",
+          "2018"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "In which year did Salah join Liverpool?",
+        "answers": [
+          "2017",
+          "2015",
+          "2016",
+          "2018"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Chelsea ?",
+      "fr": {
+        "text": "Quel attaquant brésilien complétait le trio de Liverpool avec Salah et Mané ?",
+        "answers": [
+          "Philippe Coutinho",
+          "Roberto Firmino",
+          "Lucas Moura",
+          "Gabriel Jesus"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "Which Brazilian forward completed Liverpool's trio with Salah and Mané?",
+        "answers": [
+          "Philippe Coutinho",
+          "Roberto Firmino",
+          "Lucas Moura",
+          "Gabriel Jesus"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : club italien rejoint en prêt pendant six mois ?",
+      "fr": {
+        "text": "Combien de buts Salah a-t-il inscrits toutes compétitions confondues lors de sa première saison à Liverpool ?",
+        "answers": [
+          "34",
+          "39",
+          "49",
+          "44"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "How many goals did Salah score in all competitions in his first Liverpool season?",
+        "answers": [
+          "34",
+          "39",
+          "49",
+          "44"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Fiorentina ?",
+      "fr": {
+        "text": "Dans quelle ville Salah a-t-il disputé sa première finale de Ligue des champions avec Liverpool ?",
+        "answers": [
+          "Kyiv",
+          "Madrid",
+          "Paris",
+          "Cardiff"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "In which city did Salah play his first Champions League final with Liverpool?",
+        "answers": [
+          "Kyiv",
+          "Madrid",
+          "Paris",
+          "Cardiff"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : club où il s’impose avant son retour en Angleterre ?",
+      "fr": {
+        "text": "Quel club Salah a-t-il affronté lors des finales européennes de 2018 et 2022 ?",
+        "answers": [
+          "FC Barcelone",
+          "Bayern Munich",
+          "Real Madrid",
+          "Juventus"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "Which club did Salah face in the 2018 and 2022 European finals?",
+        "answers": [
+          "Barcelona",
+          "Bayern Munich",
+          "Real Madrid",
+          "Juventus"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à AS Rome ?",
+      "fr": {
+        "text": "Sur quel type de tir Salah a-t-il ouvert le score en finale de Ligue des champions 2019 ?",
+        "answers": [
+          "Un coup franc direct",
+          "Une tête",
+          "Une reprise de volée",
+          "Un penalty"
+        ],
+        "correct": 3,
+        "editorialSource": "https://lfcbeta.liverpoolfc.com/news/numbers-mo-salahs-record-breaking-seven-years-lfc-so-far"
+      },
+      "en": {
+        "text": "From which type of shot did Salah open the scoring in the 2019 Champions League final?",
+        "answers": [
+          "A direct free-kick",
+          "A header",
+          "A volley",
+          "A penalty"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : club rejoint en 2017 où il devient champion d’Europe et d’Angleterre ?",
+      "fr": {
+        "text": "À quelle minute Salah a-t-il ouvert le score en finale européenne 2019 ?",
+        "answers": [
+          "12e",
+          "2e",
+          "22e",
+          "32e"
+        ],
+        "correct": 1,
+        "editorialSource": "https://lfcbeta.liverpoolfc.com/news/numbers-mo-salahs-record-breaking-seven-years-lfc-so-far"
+      },
+      "en": {
+        "text": "In which minute did Salah open the scoring in the 2019 European final?",
+        "answers": [
+          "12th",
+          "2nd",
+          "22nd",
+          "32nd"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Liverpool ?",
+      "fr": {
+        "text": "Contre quel gardien Salah a-t-il marqué son penalty en finale européenne 2019 ?",
+        "answers": [
+          "Michel Vorm",
+          "Paulo Gazzaniga",
+          "Hugo Lloris",
+          "Joe Hart"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/match/2025486/"
+      },
+      "en": {
+        "text": "Against which goalkeeper did Salah score his penalty in the 2019 European final?",
+        "answers": [
+          "Michel Vorm",
+          "Paulo Gazzaniga",
+          "Hugo Lloris",
+          "Joe Hart"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : adversaire battu en finale européenne à Madrid ?",
+      "fr": {
+        "text": "Contre quel ancien club Salah a-t-il inscrit un doublé en demi-finale aller européenne 2018 ?",
+        "answers": [
+          "AS Rome",
+          "Chelsea",
+          "FC Bâle",
+          "Fiorentina"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0244-0e98b60869aa-e53454220a40-1000--salah-powered-liverpool-shock-roma/"
+      },
+      "en": {
+        "text": "Against which former club did Salah score twice in the 2018 European semi-final first leg?",
+        "answers": [
+          "Roma",
+          "Chelsea",
+          "Basel",
+          "Fiorentina"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Tottenham ?",
+      "fr": {
+        "text": "Combien de passes décisives Salah a-t-il délivrées contre Rome en demi-finale aller européenne 2018 ?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0244-0e98b60869aa-e53454220a40-1000--salah-powered-liverpool-shock-roma/"
+      },
+      "en": {
+        "text": "How many assists did Salah provide against Roma in the 2018 European semi-final first leg?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : adversaire de ses finales européennes 2018 et 2022 ?",
+      "fr": {
+        "text": "Quel gardien Salah a-t-il battu deux fois lors de Liverpool-Rome en avril 2018 ?",
+        "answers": [
+          "Wojciech Szczęsny",
+          "Łukasz Skorupski",
+          "Morgan De Sanctis",
+          "Alisson Becker"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0244-0e98b60869aa-e53454220a40-1000--salah-powered-liverpool-shock-roma/"
+      },
+      "en": {
+        "text": "Which goalkeeper did Salah beat twice in Liverpool versus Roma in April 2018?",
+        "answers": [
+          "Wojciech Szczęsny",
+          "Łukasz Skorupski",
+          "Morgan De Sanctis",
+          "Alisson Becker"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Real Madrid ?",
+      "fr": {
+        "text": "Qui a offert à Salah ses deux buts contre Rome en demi-finale aller 2018 ?",
+        "answers": [
+          "Roberto Firmino",
+          "Sadio Mané",
+          "James Milner",
+          "Jordan Henderson"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0244-0e98b60869aa-e53454220a40-1000--salah-powered-liverpool-shock-roma/"
+      },
+      "en": {
+        "text": "Who assisted both Salah goals against Roma in the 2018 semi-final first leg?",
+        "answers": [
+          "Roberto Firmino",
+          "Sadio Mané",
+          "James Milner",
+          "Jordan Henderson"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : ancien club contre lequel il brille en demi-finale européenne ?",
+      "fr": {
+        "text": "Dans quel stade Salah a-t-il inscrit son doublé contre Rome en avril 2018 ?",
+        "answers": [
+          "Stadio Olimpico",
+          "Wembley",
+          "Anfield",
+          "Stamford Bridge"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0244-0e98b60869aa-e53454220a40-1000--salah-powered-liverpool-shock-roma/"
+      },
+      "en": {
+        "text": "At which stadium did Salah score twice against Roma in April 2018?",
+        "answers": [
+          "Stadio Olimpico",
+          "Wembley",
+          "Anfield",
+          "Stamford Bridge"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Roma ?",
+      "fr": {
+        "text": "Contre quel club Salah a-t-il marqué le but récompensé par le prix Puskás 2018 ?",
+        "answers": [
+          "Manchester City",
+          "Tottenham",
+          "Arsenal",
+          "Everton"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "Against which club did Salah score the goal that won the 2018 Puskás Award?",
+        "answers": [
+          "Manchester City",
+          "Tottenham",
+          "Arsenal",
+          "Everton"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : récompense obtenue avec trente-deux buts de championnat ?",
+      "fr": {
+        "text": "Avec quel joueur Salah a-t-il partagé le Soulier d'or de Premier League 2021-2022 ?",
+        "answers": [
+          "Harry Kane",
+          "Son Heung-min",
+          "Cristiano Ronaldo",
+          "Sadio Mané"
+        ],
+        "correct": 1,
+        "editorialSource": "https://lfcbeta.liverpoolfc.com/news/numbers-mo-salahs-record-breaking-seven-years-lfc-so-far"
+      },
+      "en": {
+        "text": "With which player did Salah share the 2021-22 Premier League Golden Boot?",
+        "answers": [
+          "Harry Kane",
+          "Son Heung-min",
+          "Cristiano Ronaldo",
+          "Sadio Mané"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Soulier d’or 2018 ?",
+      "fr": {
+        "text": "Avec quels joueurs Salah a-t-il partagé le Soulier d'or de Premier League 2018-2019 ?",
+        "answers": [
+          "Harry Kane et Sergio Agüero",
+          "Jamie Vardy et Raheem Sterling",
+          "Sadio Mané et Pierre-Emerick Aubameyang",
+          "Romelu Lukaku et Marcus Rashford"
+        ],
+        "correct": 2,
+        "editorialSource": "https://lfcbeta.liverpoolfc.com/news/numbers-mo-salahs-record-breaking-seven-years-lfc-so-far"
+      },
+      "en": {
+        "text": "With which players did Salah share the 2018-19 Premier League Golden Boot?",
+        "answers": [
+          "Harry Kane and Sergio Agüero",
+          "Jamie Vardy and Raheem Sterling",
+          "Sadio Mané and Pierre-Emerick Aubameyang",
+          "Romelu Lukaku and Marcus Rashford"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : prix reçu pour un but dans le derby de la Mersey ?",
+      "fr": {
+        "text": "Quel autre prix de Premier League Salah a-t-il gagné avec le Soulier d’or en 2021-2022 ?",
+        "answers": [
+          "Playmaker of the Season",
+          "Golden Glove",
+          "Manager of the Season",
+          "Save of the Season"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "Which other Premier League award did Salah win alongside the Golden Boot in 2021-22?",
+        "answers": [
+          "Playmaker of the Season",
+          "Golden Glove",
+          "Manager of the Season",
+          "Save of the Season"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Puskás 2018 ?",
+      "fr": {
+        "text": "Combien de passes décisives Salah a-t-il délivrées en Premier League en 2021-2022 ?",
+        "answers": [
+          "8",
+          "13",
+          "10",
+          "18"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "How many Premier League assists did Salah provide in 2021-22?",
+        "answers": [
+          "8",
+          "13",
+          "10",
+          "18"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : adversaire contre lequel son penalty qualifie l’Égypte au Mondial ?",
+      "fr": {
+        "text": "Quel buteur Salah a-t-il dépassé pour devenir meilleur buteur de Liverpool en Premier League en mars 2023 ?",
+        "answers": [
+          "Steven Gerrard",
+          "Michael Owen",
+          "Fernando Torres",
+          "Robbie Fowler"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "Which scorer did Salah overtake to become Liverpool's leading Premier League scorer in March 2023?",
+        "answers": [
+          "Steven Gerrard",
+          "Michael Owen",
+          "Fernando Torres",
+          "Robbie Fowler"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Congo ?",
+      "fr": {
+        "text": "Quel adversaire Salah a-t-il affronté lorsqu'il a dépassé le record de Robbie Fowler en mars 2023 ?",
+        "answers": [
+          "Manchester United",
+          "Everton",
+          "Arsenal",
+          "Chelsea"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "Which opponent did Salah face when he passed Robbie Fowler's record in March 2023?",
+        "answers": [
+          "Manchester United",
+          "Everton",
+          "Arsenal",
+          "Chelsea"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : adversaire contre lequel il marque son premier but en Coupe du monde ?",
+      "fr": {
+        "text": "Quel entraîneur dirigeait Salah lors du titre de Premier League de Liverpool en 2024-2025 ?",
+        "answers": [
+          "Jürgen Klopp",
+          "Brendan Rodgers",
+          "Arne Slot",
+          "Rafael Benítez"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.liverpoolfc.com/info/mohamed-salah"
+      },
+      "en": {
+        "text": "Who coached Salah when Liverpool won the 2024-25 Premier League title?",
+        "answers": [
+          "Jürgen Klopp",
+          "Brendan Rodgers",
+          "Arne Slot",
+          "Rafael Benítez"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Russie ?",
+      "fr": {
+        "text": "Contre quel club Salah a-t-il inscrit un triplé à Old Trafford en octobre 2021 ?",
+        "answers": [
+          "Manchester City",
+          "Liverpool",
+          "Chelsea",
+          "Manchester United"
+        ],
+        "correct": 3,
+        "editorialSource": "https://lfcbeta.liverpoolfc.com/news/numbers-mo-salahs-record-breaking-seven-years-lfc-so-far"
+      },
+      "en": {
+        "text": "Against which club did Salah score a hat-trick at Old Trafford in October 2021?",
+        "answers": [
+          "Manchester City",
+          "Liverpool",
+          "Chelsea",
+          "Manchester United"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : adversaire de deux finales ou barrages décisifs en 2022 ?",
+      "fr": {
+        "text": "Contre quel club Salah a-t-il atteint les 50 buts pour Liverpool en octobre 2018 ?",
+        "answers": [
+          "Maribor",
+          "Étoile rouge de Belgrade",
+          "Porto",
+          "Naples"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.liverpoolfc.com/news/first-team/326017-mohamed-salah-liverpool-goals"
+      },
+      "en": {
+        "text": "Against which club did Salah reach 50 Liverpool goals in October 2018?",
+        "answers": [
+          "Maribor",
+          "Red Star Belgrade",
+          "Porto",
+          "Napoli"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Sénégal ?",
+      "fr": {
+        "text": "En combien de matchs Salah a-t-il atteint ses 50 premiers buts pour Liverpool ?",
+        "answers": [
+          "50",
+          "75",
+          "65",
+          "85"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.liverpoolfc.com/news/first-team/326017-mohamed-salah-liverpool-goals"
+      },
+      "en": {
+        "text": "In how many matches did Salah score his first 50 Liverpool goals?",
+        "answers": [
+          "50",
+          "75",
+          "65",
+          "85"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : numéro porté avec Liverpool ?",
+      "fr": {
+        "text": "Contre quel pays Salah a-t-il marqué son premier but en Coupe du monde ?",
+        "answers": [
+          "Russie",
+          "Arabie saoudite",
+          "Uruguay",
+          "Cameroun"
+        ],
+        "correct": 0,
+        "editorialSource": "https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/russia-continue-racing-despite-salah-consolation"
+      },
+      "en": {
+        "text": "Against which country did Salah score his first World Cup goal?",
+        "answers": [
+          "Russia",
+          "Saudi Arabia",
+          "Uruguay",
+          "Cameroon"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Numéro 11 ?",
+      "fr": {
+        "text": "Comment Salah a-t-il inscrit son but contre la Russie au Mondial 2018 ?",
+        "answers": [
+          "De la tête",
+          "Sur penalty",
+          "Sur coup franc direct",
+          "D'une talonnade"
+        ],
+        "correct": 1,
+        "editorialSource": "https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/russia-continue-racing-despite-salah-consolation"
+      },
+      "en": {
+        "text": "How did Salah score against Russia at the 2018 World Cup?",
+        "answers": [
+          "With a header",
+          "From a penalty",
+          "From a direct free-kick",
+          "With a backheel"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Mohamed Salah », quel repère de la carrière de Salah correspond à cette description : entraîneur qui l’installe dans le trio offensif des Reds ?",
+      "fr": {
+        "text": "Contre quel pays Salah a-t-il marqué d'un lob au dernier match de l'Égypte au Mondial 2018 ?",
+        "answers": [
+          "Russie",
+          "Uruguay",
+          "Iran",
+          "Arabie saoudite"
+        ],
+        "correct": 3,
+        "editorialSource": "https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/ksa--egy-review-396-words-2968419"
+      },
+      "en": {
+        "text": "Against which country did Salah score a lob in Egypt's final game at the 2018 World Cup?",
+        "answers": [
+          "Russia",
+          "Uruguay",
+          "Iran",
+          "Saudi Arabia"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Mohamed Salah », quelle description correspond à Jürgen Klopp ?",
+      "fr": {
+        "text": "Dans quelle ville Salah a-t-il marqué contre l'Arabie saoudite au Mondial 2018 ?",
+        "answers": [
+          "Volgograd",
+          "Moscou",
+          "Kazan",
+          "Sotchi"
+        ],
+        "correct": 0,
+        "editorialSource": "https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/ksa--egy-review-396-words-2968419"
+      },
+      "en": {
+        "text": "In which city did Salah score against Saudi Arabia at the 2018 World Cup?",
+        "answers": [
+          "Volgograd",
+          "Moscow",
+          "Kazan",
+          "Sochi"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "topic": "juventus",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : numéro 10 et meilleur buteur historique du club ?",
+      "fr": {
+        "text": "Quel ancien capitaine de la Juventus porte le surnom « Pinturicchio » ?",
+        "answers": [
+          "Gianluca Vialli",
+          "Roberto Baggio",
+          "Alessandro Del Piero",
+          "Gianluca Pessotto"
+        ],
+        "correct": 2,
+        "editorialSource": "https://halloffame.juventus.com/en/hall-of-fame/alessandro-del-piero"
+      },
+      "en": {
+        "text": "Which former Juventus captain is nicknamed Pinturicchio?",
+        "answers": [
+          "Gianluca Vialli",
+          "Roberto Baggio",
+          "Alessandro Del Piero",
+          "Gianluca Pessotto"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Juventus », quelle description correspond à Alessandro Del Piero ?",
+      "fr": {
+        "text": "Quel club Alessandro Del Piero a-t-il quitté pour rejoindre la Juventus en 1993 ?",
+        "answers": [
+          "Vicenza",
+          "Parma",
+          "Brescia",
+          "Padova"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.juventus.com/images/image/private/fl_attachment/dev/qtedioialx34kacllu6v.pdf#page=122"
+      },
+      "en": {
+        "text": "Which club did Alessandro Del Piero leave to join Juventus in 1993?",
+        "answers": [
+          "Vicenza",
+          "Parma",
+          "Brescia",
+          "Padova"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : gardien emblématique revenu au club après une saison à Paris ?",
+      "fr": {
+        "text": "Quel gardien est revenu à la Juventus en 2019 après une saison au PSG ?",
+        "answers": [
+          "Angelo Peruzzi",
+          "Gianluigi Buffon",
+          "Wojciech Szczęsny",
+          "Marco Storari"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.juventus.com/en/news/articles/welcome-home-gigi"
+      },
+      "en": {
+        "text": "Which goalkeeper returned to Juventus in 2019 after one season at PSG?",
+        "answers": [
+          "Angelo Peruzzi",
+          "Gianluigi Buffon",
+          "Wojciech Szczęsny",
+          "Marco Storari"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Juventus », quelle description correspond à Gianluigi Buffon ?",
+      "fr": {
+        "text": "Quel club Gianluigi Buffon a-t-il quitté pour la Juventus en 2001 ?",
+        "answers": [
+          "Fiorentina",
+          "Bologna",
+          "Parma",
+          "Genoa"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.juventus.com/images/image/private/fl_attachment/dev/qtedioialx34kacllu6v.pdf#page=122"
+      },
+      "en": {
+        "text": "Which club did Gianluigi Buffon leave for Juventus in 2001?",
+        "answers": [
+          "Fiorentina",
+          "Bologna",
+          "Parma",
+          "Genoa"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : libéro élégant vainqueur de toutes les compétitions UEFA majeures ?",
+      "fr": {
+        "text": "Quel libéro de la Juventus a été champion du monde avec l'Italie en 1982 ?",
+        "answers": [
+          "Gaetano Scirea",
+          "Franco Baresi",
+          "Alessandro Nesta",
+          "Fabio Cannavaro"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.juventus.com/en/news/articles/remembering-gaetano-scirea"
+      },
+      "en": {
+        "text": "Which Juventus sweeper won the 1982 World Cup with Italy?",
+        "answers": [
+          "Gaetano Scirea",
+          "Franco Baresi",
+          "Alessandro Nesta",
+          "Fabio Cannavaro"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Juventus », quelle description correspond à Gaetano Scirea ?",
+      "fr": {
+        "text": "Quelle équipe la Juventus a-t-elle battue en finale de Coupe UEFA 1977 ?",
+        "answers": [
+          "Borussia Mönchengladbach",
+          "Athletic Club",
+          "Anderlecht",
+          "Hambourg"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0252-0e72cb887337-bdda7e2297e1-1000--club-facts-juventus/"
+      },
+      "en": {
+        "text": "Which team did Juventus beat in the 1977 UEFA Cup final?",
+        "answers": [
+          "Borussia Mönchengladbach",
+          "Athletic Club",
+          "Anderlecht",
+          "Hamburg"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : meneur français triple Ballon d’Or sous le maillot turinois ?",
+      "fr": {
+        "text": "Quel Français a remporté trois Ballons d'Or consécutifs à la Juventus de 1983 à 1985 ?",
+        "answers": [
+          "David Trezeguet",
+          "Zinédine Zidane",
+          "Didier Deschamps",
+          "Michel Platini"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.figc.it/it/full-html?path=%2Fmuseo-del-calcio%2Fhall-of-fame%2Fle-stelle%2Fmichel-platini"
+      },
+      "en": {
+        "text": "Which Frenchman won three consecutive Ballons d'Or at Juventus from 1983 to 1985?",
+        "answers": [
+          "David Trezeguet",
+          "Zinédine Zidane",
+          "Didier Deschamps",
+          "Michel Platini"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Juventus », quelle description correspond à Michel Platini ?",
+      "fr": {
+        "text": "Qui a inscrit le seul but de la finale de Coupe d'Europe 1985 remportée par la Juventus ?",
+        "answers": [
+          "Michel Platini",
+          "Paolo Rossi",
+          "Zbigniew Boniek",
+          "Marco Tardelli"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0252-0e72cb887337-bdda7e2297e1-1000--club-facts-juventus/"
+      },
+      "en": {
+        "text": "Who scored the only goal in Juventus's 1985 European Cup final win?",
+        "answers": [
+          "Michel Platini",
+          "Paolo Rossi",
+          "Zbigniew Boniek",
+          "Marco Tardelli"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : milieu tchèque Ballon d’Or 2003 ?",
+      "fr": {
+        "text": "Quel Tchèque a remporté le Ballon d'Or 2003 à la Juventus ?",
+        "answers": [
+          "Karel Poborský",
+          "Tomáš Rosický",
+          "Pavel Nedvěd",
+          "Jan Koller"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.juventus.com/it/news/articoli/on-this-day-il-primo-giorno-di-pavel-nedved-in-bianconero"
+      },
+      "en": {
+        "text": "Which Czech player won the 2003 Ballon d'Or at Juventus?",
+        "answers": [
+          "Karel Poborský",
+          "Tomáš Rosický",
+          "Pavel Nedvěd",
+          "Jan Koller"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Juventus », quelle description correspond à Pavel Nedvěd ?",
+      "fr": {
+        "text": "Quel club Pavel Nedvěd a-t-il quitté pour rejoindre la Juventus en 2001 ?",
+        "answers": [
+          "Fiorentina",
+          "Roma",
+          "Parma",
+          "Lazio"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.juventus.com/it/news/articoli/on-this-day-il-primo-giorno-di-pavel-nedved-in-bianconero"
+      },
+      "en": {
+        "text": "Which club did Pavel Nedvěd leave to join Juventus in 2001?",
+        "answers": [
+          "Fiorentina",
+          "Roma",
+          "Parma",
+          "Lazio"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : meneur français finaliste européen avec la Juventus ?",
+      "fr": {
+        "text": "Quel Français est passé de Bordeaux à la Juventus en 1996 ?",
+        "answers": [
+          "Didier Deschamps",
+          "Zinédine Zidane",
+          "David Trezeguet",
+          "Patrick Vieira"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "Which Frenchman moved from Bordeaux to Juventus in 1996?",
+        "answers": [
+          "Didier Deschamps",
+          "Zinédine Zidane",
+          "David Trezeguet",
+          "Patrick Vieira"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Juventus », quelle description correspond à Zinédine Zidane ?",
+      "fr": {
+        "text": "Quel club Zinédine Zidane a-t-il rejoint en quittant la Juventus en 2001 ?",
+        "answers": [
+          "Bayern Munich",
+          "FC Barcelone",
+          "Real Madrid",
+          "Manchester United"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "Which club did Zinédine Zidane join when he left Juventus in 2001?",
+        "answers": [
+          "Bayern Munich",
+          "Barcelona",
+          "Real Madrid",
+          "Manchester United"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : attaquant français longtemps meilleur buteur étranger du club ?",
+      "fr": {
+        "text": "Quel attaquant français a rejoint la Juventus depuis Monaco en 2000 ?",
+        "answers": [
+          "David Trezeguet",
+          "Thierry Henry",
+          "Nicolas Anelka",
+          "Djibril Cissé"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/025a-0eab0e13da81-96782dd719de-1000--lippi-s-return-boosts-juventus/"
+      },
+      "en": {
+        "text": "Which French striker joined Juventus from Monaco in 2000?",
+        "answers": [
+          "David Trezeguet",
+          "Thierry Henry",
+          "Nicolas Anelka",
+          "Djibril Cissé"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Juventus », quelle description correspond à David Trezeguet ?",
+      "fr": {
+        "text": "Quel Français entraînait la Juventus lors de sa saison en Serie B en 2006-2007 ?",
+        "answers": [
+          "Laurent Blanc",
+          "Didier Deschamps",
+          "Arsène Wenger",
+          "Claude Puel"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.juventus.com/en/club/history/rebirth"
+      },
+      "en": {
+        "text": "Which Frenchman coached Juventus during their 2006-07 Serie B season?",
+        "answers": [
+          "Laurent Blanc",
+          "Didier Deschamps",
+          "Arsène Wenger",
+          "Claude Puel"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : numéro 10 Ballon d’Or 1993 ?",
+      "fr": {
+        "text": "Quel joueur de la Juventus a reçu le Ballon d'Or 1993 ?",
+        "answers": [
+          "Paolo Rossi",
+          "Alessandro Del Piero",
+          "Gianluca Vialli",
+          "Roberto Baggio"
+        ],
+        "correct": 3,
+        "editorialSource": "https://halloffame.juventus.com/it/hall-of-fame/roberto-baggio"
+      },
+      "en": {
+        "text": "Which Juventus player received the 1993 Ballon d'Or?",
+        "answers": [
+          "Paolo Rossi",
+          "Alessandro Del Piero",
+          "Gianluca Vialli",
+          "Roberto Baggio"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Juventus », quelle description correspond à Roberto Baggio ?",
+      "fr": {
+        "text": "Quel club la Juventus a-t-elle battu en finale de Coupe UEFA 1993 ?",
+        "answers": [
+          "Borussia Dortmund",
+          "Bayern Munich",
+          "Ajax",
+          "Benfica"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0252-0e72cb887337-bdda7e2297e1-1000--club-facts-juventus/"
+      },
+      "en": {
+        "text": "Which club did Juventus beat in the 1993 UEFA Cup final?",
+        "answers": [
+          "Borussia Dortmund",
+          "Bayern Munich",
+          "Ajax",
+          "Benfica"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : milieu capitaine devenu entraîneur d’un triplé de titres nationaux ?",
+      "fr": {
+        "text": "Qui entraînait la Juventus lors des titres de Serie A de 2012, 2013 et 2014 ?",
+        "answers": [
+          "Massimiliano Allegri",
+          "Marcello Lippi",
+          "Antonio Conte",
+          "Claudio Ranieri"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.juventus.com/en/news/articles/happy-birthday-antonio"
+      },
+      "en": {
+        "text": "Who coached Juventus to the 2012, 2013 and 2014 Serie A titles?",
+        "answers": [
+          "Massimiliano Allegri",
+          "Marcello Lippi",
+          "Antonio Conte",
+          "Claudio Ranieri"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Juventus », quelle description correspond à Antonio Conte ?",
+      "fr": {
+        "text": "Quelle équipe la Juventus a-t-elle battue en finale de Coupe d'Italie 1995 ?",
+        "answers": [
+          "Sampdoria",
+          "Lazio",
+          "Fiorentina",
+          "Parma"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.juventus.com/it/news/articoli/11-giugno-scudetto-nel-33-coppa-italia-nel-95"
+      },
+      "en": {
+        "text": "Which team did Juventus beat in the 1995 Coppa Italia final?",
+        "answers": [
+          "Sampdoria",
+          "Lazio",
+          "Fiorentina",
+          "Parma"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : entraîneur vainqueur de la Ligue des champions 1996 ?",
+      "fr": {
+        "text": "Qui entraînait la Juventus lors du sacre européen de 1996 ?",
+        "answers": [
+          "Giovanni Trapattoni",
+          "Marcello Lippi",
+          "Carlo Ancelotti",
+          "Dino Zoff"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "Who coached Juventus to the 1996 European title?",
+        "answers": [
+          "Giovanni Trapattoni",
+          "Marcello Lippi",
+          "Carlo Ancelotti",
+          "Dino Zoff"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Juventus », quelle description correspond à Marcello Lippi ?",
+      "fr": {
+        "text": "Quel club la Juventus a-t-elle battu lors de la Coupe intercontinentale 1996 disputée au Japon ?",
+        "answers": [
+          "Grêmio",
+          "Boca Juniors",
+          "River Plate",
+          "Vélez Sarsfield"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "Which club did Juventus beat in the 1996 Intercontinental Cup in Japan?",
+        "answers": [
+          "Grêmio",
+          "Boca Juniors",
+          "River Plate",
+          "Vélez Sarsfield"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : gardien titulaire de la finale européenne gagnée à Rome ?",
+      "fr": {
+        "text": "Qui gardait les buts de la Juventus lors de la finale de Ligue des champions 1996 ?",
+        "answers": [
+          "Angelo Peruzzi",
+          "Gianluigi Buffon",
+          "Stefano Tacconi",
+          "Michelangelo Rampulla"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "Who was Juventus's goalkeeper in the 1996 Champions League final?",
+        "answers": [
+          "Angelo Peruzzi",
+          "Gianluigi Buffon",
+          "Stefano Tacconi",
+          "Michelangelo Rampulla"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Juventus », quelle description correspond à Angelo Peruzzi ?",
+      "fr": {
+        "text": "Quel joueur a transformé le tir au but décisif de la Juventus en finale européenne 1996 ?",
+        "answers": [
+          "Alessandro Del Piero",
+          "Vladimir Jugović",
+          "Didier Deschamps",
+          "Gianluca Vialli"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "Which player converted Juventus's decisive penalty in the 1996 European final?",
+        "answers": [
+          "Alessandro Del Piero",
+          "Vladimir Jugović",
+          "Didier Deschamps",
+          "Gianluca Vialli"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : attaquant buteur en finale européenne contre l’Ajax ?",
+      "fr": {
+        "text": "Qui a marqué pour la Juventus dans le temps réglementaire de la finale européenne 1996 ?",
+        "answers": [
+          "Antonio Conte",
+          "Gianluca Vialli",
+          "Alessandro Del Piero",
+          "Fabrizio Ravanelli"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "Who scored for Juventus in normal time in the 1996 European final?",
+        "answers": [
+          "Antonio Conte",
+          "Gianluca Vialli",
+          "Alessandro Del Piero",
+          "Fabrizio Ravanelli"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Juventus », quelle description correspond à Fabrizio Ravanelli ?",
+      "fr": {
+        "text": "Dans quel stade la Juventus a-t-elle remporté la finale européenne 1996 ?",
+        "answers": [
+          "Stadio Olimpico de Rome",
+          "Wembley",
+          "San Siro",
+          "Stade de France"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.juventus.com/en/club/history/juve-on-the-top-of-the-world"
+      },
+      "en": {
+        "text": "At which stadium did Juventus win the 1996 European final?",
+        "answers": [
+          "Stadio Olimpico in Rome",
+          "Wembley",
+          "San Siro",
+          "Stade de France"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : attaquant italo-argentin Ballon d’Or 1961 ?",
+      "fr": {
+        "text": "Quel joueur de la Juventus a remporté le Ballon d'Or 1961 ?",
+        "answers": [
+          "Giampiero Boniperti",
+          "John Charles",
+          "Omar Sívori",
+          "Luis del Sol"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.juventus.com/en/news/articles/juve-and-il-dottore"
+      },
+      "en": {
+        "text": "Which Juventus player won the 1961 Ballon d'Or?",
+        "answers": [
+          "Giampiero Boniperti",
+          "John Charles",
+          "Omar Sívori",
+          "Luis del Sol"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Juventus », quelle description correspond à Omar Sívori ?",
+      "fr": {
+        "text": "Quel Gallois formait un trio offensif avec Sívori et Boniperti à la Juventus ?",
+        "answers": [
+          "Gary Speed",
+          "Ian Rush",
+          "Mark Hughes",
+          "John Charles"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.juventus.com/en/news/articles/juve-and-il-dottore"
+      },
+      "en": {
+        "text": "Which Welshman formed an attacking trio with Sívori and Boniperti at Juventus?",
+        "answers": [
+          "Gary Speed",
+          "Ian Rush",
+          "Mark Hughes",
+          "John Charles"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : attaquant devenu président historique du club ?",
+      "fr": {
+        "text": "Quel ancien attaquant est devenu président de la Juventus en 1971 ?",
+        "answers": [
+          "Omar Sívori",
+          "Giampiero Boniperti",
+          "John Charles",
+          "Pietro Anastasi"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.juventus.com/en/news/articles/boom-years-under-boniperti"
+      },
+      "en": {
+        "text": "Which former striker became Juventus president in 1971?",
+        "answers": [
+          "Omar Sívori",
+          "Giampiero Boniperti",
+          "John Charles",
+          "Pietro Anastasi"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Juventus », quelle description correspond à Giampiero Boniperti ?",
+      "fr": {
+        "text": "Quel club la Juventus a-t-elle battu en finale de Coupe des coupes 1984 ?",
+        "answers": [
+          "Sporting CP",
+          "Benfica",
+          "Porto",
+          "Braga"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0252-0e72cb887337-bdda7e2297e1-1000--club-facts-juventus/"
+      },
+      "en": {
+        "text": "Which club did Juventus beat in the 1984 Cup Winners' Cup final?",
+        "answers": [
+          "Sporting CP",
+          "Benfica",
+          "Porto",
+          "Braga"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : défenseur rugueux pilier du club et de l’Italie ?",
+      "fr": {
+        "text": "Quel défenseur de la Juventus a remporté le Mondial 1982 aux côtés de Scirea et Zoff ?",
+        "answers": [
+          "Claudio Gentile",
+          "Paolo Maldini",
+          "Alessandro Nesta",
+          "Giuseppe Bergomi"
+        ],
+        "correct": 0,
+        "editorialSource": "https://halloffame.juventus.com/en/hall-of-fame/claudio-gentile"
+      },
+      "en": {
+        "text": "Which Juventus defender won the 1982 World Cup alongside Scirea and Zoff?",
+        "answers": [
+          "Claudio Gentile",
+          "Paolo Maldini",
+          "Alessandro Nesta",
+          "Giuseppe Bergomi"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Juventus », quelle description correspond à Claudio Gentile ?",
+      "fr": {
+        "text": "Quel club la Juventus a-t-elle battu en finale de Supercoupe UEFA 1996 ?",
+        "answers": [
+          "Ajax",
+          "Paris Saint-Germain",
+          "Liverpool",
+          "Bayern Munich"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0252-0e72cb887337-bdda7e2297e1-1000--club-facts-juventus/"
+      },
+      "en": {
+        "text": "Which club did Juventus beat in the 1996 UEFA Super Cup?",
+        "answers": [
+          "Ajax",
+          "Paris Saint-Germain",
+          "Liverpool",
+          "Bayern Munich"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Juventus », quelle légende de la Juventus correspond à cette description : gardien capitaine champion d’Italie à plusieurs reprises ?",
+      "fr": {
+        "text": "Quel gardien italien a rejoint la Juventus depuis Naples en 1972 ?",
+        "answers": [
+          "Gianluigi Buffon",
+          "Angelo Peruzzi",
+          "Stefano Tacconi",
+          "Dino Zoff"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.juventus.com/it/news/articoli/auguri-dino"
+      },
+      "en": {
+        "text": "Which Italian goalkeeper joined Juventus from Napoli in 1972?",
+        "answers": [
+          "Gianluigi Buffon",
+          "Angelo Peruzzi",
+          "Stefano Tacconi",
+          "Dino Zoff"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Juventus », quelle description correspond à Dino Zoff ?",
+      "fr": {
+        "text": "Quel club a éliminé la Juventus en quart de finale de Ligue des champions 2019 ?",
+        "answers": [
+          "Ajax",
+          "Tottenham",
+          "Porto",
+          "Liverpool"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/0252-0e72cb887337-bdda7e2297e1-1000--club-facts-juventus/"
+      },
+      "en": {
+        "text": "Which club eliminated Juventus in the 2019 Champions League quarter-finals?",
+        "answers": [
+          "Ajax",
+          "Tottenham",
+          "Porto",
+          "Liverpool"
+        ]
+      }
+    }
+  ]
+}

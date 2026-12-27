@@ -1,0 +1,773 @@
+{
+  "topic": "jurassic_park",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : paléontologue spécialiste des vélociraptors invité à inspecter le parc ?",
+      "fr": {
+        "text": "Qui a réalisé le premier Jurassic Park ?",
+        "answers": [
+          "James Cameron",
+          "Ridley Scott",
+          "Steven Spielberg",
+          "George Lucas"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Who directed the first Jurassic Park?",
+        "answers": [
+          "James Cameron",
+          "Ridley Scott",
+          "Steven Spielberg",
+          "George Lucas"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Alan Grant ?",
+      "fr": {
+        "text": "Qui interprète Alan Grant dans Jurassic Park ?",
+        "answers": [
+          "Bill Paxton",
+          "Harrison Ford",
+          "Kevin Costner",
+          "Sam Neill"
+        ],
+        "correct": 3,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Who plays Alan Grant in Jurassic Park?",
+        "answers": [
+          "Bill Paxton",
+          "Harrison Ford",
+          "Kevin Costner",
+          "Sam Neill"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : paléobotaniste qui enquête sur les plantes toxiques du parc ?",
+      "fr": {
+        "text": "Qui a composé la musique du premier Jurassic Park ?",
+        "answers": [
+          "Hans Zimmer",
+          "John Williams",
+          "James Horner",
+          "Alan Silvestri"
+        ],
+        "correct": 1,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Who composed the score for the first Jurassic Park?",
+        "answers": [
+          "Hans Zimmer",
+          "John Williams",
+          "James Horner",
+          "Alan Silvestri"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Ellie Sattler ?",
+      "fr": {
+        "text": "Qui interprète Ellie Sattler dans Jurassic Park ?",
+        "answers": [
+          "Geena Davis",
+          "Helen Hunt",
+          "Laura Dern",
+          "Jodie Foster"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Who plays Ellie Sattler in Jurassic Park?",
+        "answers": [
+          "Geena Davis",
+          "Helen Hunt",
+          "Laura Dern",
+          "Jodie Foster"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : mathématicien adepte de la théorie du chaos ?",
+      "fr": {
+        "text": "En quelle année le premier Jurassic Park est-il sorti au cinéma ?",
+        "answers": [
+          "1993",
+          "1989",
+          "1991",
+          "1995"
+        ],
+        "correct": 0,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "In which year was the first Jurassic Park released in cinemas?",
+        "answers": [
+          "1993",
+          "1989",
+          "1991",
+          "1995"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Ian Malcolm ?",
+      "fr": {
+        "text": "Qui interprète Ian Malcolm dans Jurassic Park ?",
+        "answers": [
+          "Jeff Bridges",
+          "Jeff Goldblum",
+          "Gary Oldman",
+          "Tim Roth"
+        ],
+        "correct": 1,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Who plays Ian Malcolm in Jurassic Park?",
+        "answers": [
+          "Jeff Bridges",
+          "Jeff Goldblum",
+          "Gary Oldman",
+          "Tim Roth"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : fondateur d’InGen et créateur du parc aux dinosaures ?",
+      "fr": {
+        "text": "Quel écrivain a cosigné le scénario du premier Jurassic Park avec David Koepp ?",
+        "answers": [
+          "Stephen King",
+          "Peter Benchley",
+          "Arthur C. Clarke",
+          "Michael Crichton"
+        ],
+        "correct": 3,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Which writer co-wrote the first Jurassic Park screenplay with David Koepp?",
+        "answers": [
+          "Stephen King",
+          "Peter Benchley",
+          "Arthur C. Clarke",
+          "Michael Crichton"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à John Hammond ?",
+      "fr": {
+        "text": "Qui interprète John Hammond dans Jurassic Park ?",
+        "answers": [
+          "Richard Attenborough",
+          "Anthony Hopkins",
+          "Michael Caine",
+          "Peter O'Toole"
+        ],
+        "correct": 0,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Who plays John Hammond in Jurassic Park?",
+        "answers": [
+          "Richard Attenborough",
+          "Anthony Hopkins",
+          "Michael Caine",
+          "Peter O'Toole"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : informaticien qui désactive la sécurité pour voler des embryons ?",
+      "fr": {
+        "text": "Quel acteur joue le technicien Ray Arnold dans Jurassic Park ?",
+        "answers": [
+          "Morgan Freeman",
+          "Laurence Fishburne",
+          "Samuel L. Jackson",
+          "Danny Glover"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Which actor plays technician Ray Arnold in Jurassic Park?",
+        "answers": [
+          "Morgan Freeman",
+          "Laurence Fishburne",
+          "Samuel L. Jackson",
+          "Danny Glover"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Dennis Nedry ?",
+      "fr": {
+        "text": "Qui interprète Dennis Nedry dans Jurassic Park ?",
+        "answers": [
+          "John Candy",
+          "Rick Moranis",
+          "Danny DeVito",
+          "Wayne Knight"
+        ],
+        "correct": 3,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Who plays Dennis Nedry in Jurassic Park?",
+        "answers": [
+          "John Candy",
+          "Rick Moranis",
+          "Danny DeVito",
+          "Wayne Knight"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : garde-chasse qui se méfie particulièrement des raptors ?",
+      "fr": {
+        "text": "Quel acteur joue Robert Muldoon dans Jurassic Park ?",
+        "answers": [
+          "Pete Postlethwaite",
+          "Bob Peck",
+          "Richard Schiff",
+          "Peter Stormare"
+        ],
+        "correct": 1,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Which actor plays Robert Muldoon in Jurassic Park?",
+        "answers": [
+          "Pete Postlethwaite",
+          "Bob Peck",
+          "Richard Schiff",
+          "Peter Stormare"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Robert Muldoon ?",
+      "fr": {
+        "text": "Quel réalisateur a signé Jurassic Park III ?",
+        "answers": [
+          "Colin Trevorrow",
+          "Steven Spielberg",
+          "Joe Johnston",
+          "J. A. Bayona"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/jurassic-park-iii/"
+      },
+      "en": {
+        "text": "Who directed Jurassic Park III?",
+        "answers": [
+          "Colin Trevorrow",
+          "Steven Spielberg",
+          "Joe Johnston",
+          "J. A. Bayona"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : petite-fille de Hammond douée en informatique ?",
+      "fr": {
+        "text": "Quel Oscar Jurassic Park a-t-il remporté pour ses dinosaures et autres trucages ?",
+        "answers": [
+          "Meilleurs effets visuels",
+          "Meilleur film d'animation",
+          "Meilleurs costumes",
+          "Meilleur maquillage"
+        ],
+        "correct": 0,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Which Oscar did Jurassic Park win for its dinosaurs and other effects?",
+        "answers": [
+          "Best Visual Effects",
+          "Best Animated Feature",
+          "Best Costume Design",
+          "Best Makeup"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Lex Murphy ?",
+      "fr": {
+        "text": "Quelle actrice joue Lex Murphy dans Jurassic Park ?",
+        "answers": [
+          "Christina Ricci",
+          "Ariana Richards",
+          "Kirsten Dunst",
+          "Anna Chlumsky"
+        ],
+        "correct": 1,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Which actress plays Lex Murphy in Jurassic Park?",
+        "answers": [
+          "Christina Ricci",
+          "Ariana Richards",
+          "Kirsten Dunst",
+          "Anna Chlumsky"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : petit-fils de Hammond passionné par les dinosaures ?",
+      "fr": {
+        "text": "Dans quelle ville américaine un T. rex sème-t-il la panique dans Le Monde perdu ?",
+        "answers": [
+          "Los Angeles",
+          "San Francisco",
+          "Seattle",
+          "San Diego"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/jurassic-park-trilogy"
+      },
+      "en": {
+        "text": "In which American city does a T. rex cause havoc in The Lost World?",
+        "answers": [
+          "Los Angeles",
+          "San Francisco",
+          "Seattle",
+          "San Diego"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Tim Murphy ?",
+      "fr": {
+        "text": "Quel acteur joue Tim Murphy dans Jurassic Park ?",
+        "answers": [
+          "Joseph Mazzello",
+          "Macaulay Culkin",
+          "Elijah Wood",
+          "Haley Joel Osment"
+        ],
+        "correct": 0,
+        "editorialSource": "https://amblin.com/movie/jurassic-park/"
+      },
+      "en": {
+        "text": "Which actor plays Tim Murphy in Jurassic Park?",
+        "answers": [
+          "Joseph Mazzello",
+          "Macaulay Culkin",
+          "Elijah Wood",
+          "Haley Joel Osment"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : comportementaliste qui étudie les dinosaures sur Isla Sorna ?",
+      "fr": {
+        "text": "Quel surnom porte Isla Sorna dans Le Monde perdu ?",
+        "answers": [
+          "Zone 51",
+          "Secteur 7",
+          "Site B",
+          "Station Z"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+      },
+      "en": {
+        "text": "What nickname is used for Isla Sorna in The Lost World?",
+        "answers": [
+          "Area 51",
+          "Sector 7",
+          "Site B",
+          "Station Z"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Sarah Harding ?",
+      "fr": {
+        "text": "Sur quelle île Sarah Harding observe-t-elle les dinosaures dans Le Monde perdu ?",
+        "answers": [
+          "Isla Pena",
+          "Isla Nublar",
+          "Isla Muerta",
+          "Isla Sorna"
+        ],
+        "correct": 3,
+        "editorialSource": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+      },
+      "en": {
+        "text": "On which island does Sarah Harding observe dinosaurs in The Lost World?",
+        "answers": [
+          "Isla Pena",
+          "Isla Nublar",
+          "Isla Muerta",
+          "Isla Sorna"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : chasseur recruté pour capturer un tyrannosaure ?",
+      "fr": {
+        "text": "Combien d'années après la catastrophe du premier parc se déroule Le Monde perdu ?",
+        "answers": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correct": 1,
+        "editorialSource": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+      },
+      "en": {
+        "text": "How many years after the first park's disaster does The Lost World take place?",
+        "answers": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Roland Tembo ?",
+      "fr": {
+        "text": "Quelle actrice interprète Sarah Harding dans Le Monde perdu ?",
+        "answers": [
+          "Téa Leoni",
+          "Laura Dern",
+          "Julianne Moore",
+          "Bryce Dallas Howard"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+      },
+      "en": {
+        "text": "Which actress plays Sarah Harding in The Lost World?",
+        "answers": [
+          "Téa Leoni",
+          "Laura Dern",
+          "Julianne Moore",
+          "Bryce Dallas Howard"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : assistant d’Alan Grant qui vole des œufs de raptors ?",
+      "fr": {
+        "text": "Quel acteur interprète Nick Van Owen dans Le Monde perdu ?",
+        "answers": [
+          "Vince Vaughn",
+          "Bill Paxton",
+          "William H. Macy",
+          "Alessandro Nivola"
+        ],
+        "correct": 0,
+        "editorialSource": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+      },
+      "en": {
+        "text": "Which actor plays Nick Van Owen in The Lost World?",
+        "answers": [
+          "Vince Vaughn",
+          "Bill Paxton",
+          "William H. Macy",
+          "Alessandro Nivola"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Billy Brennan ?",
+      "fr": {
+        "text": "Quel acteur interprète Billy Brennan dans Jurassic Park III ?",
+        "answers": [
+          "Vince Vaughn",
+          "Alessandro Nivola",
+          "Chris Pratt",
+          "Jake Johnson"
+        ],
+        "correct": 1,
+        "editorialSource": "https://amblin.com/movie/jurassic-park-iii/"
+      },
+      "en": {
+        "text": "Which actor plays Billy Brennan in Jurassic Park III?",
+        "answers": [
+          "Vince Vaughn",
+          "Alessandro Nivola",
+          "Chris Pratt",
+          "Jake Johnson"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : dresseur de vélociraptors travaillant à Jurassic World ?",
+      "fr": {
+        "text": "Qui a composé la musique de Jurassic World, sorti en 2015 ?",
+        "answers": [
+          "Don Davis",
+          "Hans Zimmer",
+          "James Newton Howard",
+          "Michael Giacchino"
+        ],
+        "correct": 3,
+        "editorialSource": "https://amblin.com/movie/jurassic-world/"
+      },
+      "en": {
+        "text": "Who composed the score for Jurassic World, released in 2015?",
+        "answers": [
+          "Don Davis",
+          "Hans Zimmer",
+          "James Newton Howard",
+          "Michael Giacchino"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Owen Grady ?",
+      "fr": {
+        "text": "Qui interprète Owen Grady dans Jurassic World ?",
+        "answers": [
+          "Chris Pratt",
+          "Chris Evans",
+          "Chris Pine",
+          "Chris Hemsworth"
+        ],
+        "correct": 0,
+        "editorialSource": "https://amblin.com/movie/jurassic-world/"
+      },
+      "en": {
+        "text": "Who plays Owen Grady in Jurassic World?",
+        "answers": [
+          "Chris Pratt",
+          "Chris Evans",
+          "Chris Pine",
+          "Chris Hemsworth"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : directrice des opérations de Jurassic World ?",
+      "fr": {
+        "text": "Qui a réalisé Jurassic World, sorti en 2015 ?",
+        "answers": [
+          "Steven Spielberg",
+          "Joe Johnston",
+          "Colin Trevorrow",
+          "J. A. Bayona"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/jurassic-world/"
+      },
+      "en": {
+        "text": "Who directed Jurassic World, released in 2015?",
+        "answers": [
+          "Steven Spielberg",
+          "Joe Johnston",
+          "Colin Trevorrow",
+          "J. A. Bayona"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Claire Dearing ?",
+      "fr": {
+        "text": "Qui interprète Claire Dearing dans Jurassic World ?",
+        "answers": [
+          "Amy Adams",
+          "Jessica Chastain",
+          "Emma Stone",
+          "Bryce Dallas Howard"
+        ],
+        "correct": 3,
+        "editorialSource": "https://amblin.com/movie/jurassic-world/"
+      },
+      "en": {
+        "text": "Who plays Claire Dearing in Jurassic World?",
+        "answers": [
+          "Amy Adams",
+          "Jessica Chastain",
+          "Emma Stone",
+          "Bryce Dallas Howard"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : jeune clone liée au domaine Lockwood ?",
+      "fr": {
+        "text": "Quelle catastrophe naturelle menace les dinosaures d'Isla Nublar dans Fallen Kingdom ?",
+        "answers": [
+          "Un tsunami",
+          "Une éruption volcanique",
+          "Une chute de météorite",
+          "Un cyclone"
+        ],
+        "correct": 1,
+        "editorialSource": "https://preview.universalpicturesathome.com/movies/jurassic-world-fallen-kingdom"
+      },
+      "en": {
+        "text": "Which natural disaster threatens Isla Nublar's dinosaurs in Fallen Kingdom?",
+        "answers": [
+          "A tsunami",
+          "A volcanic eruption",
+          "A meteorite impact",
+          "A cyclone"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Maisie Lockwood ?",
+      "fr": {
+        "text": "Quel réalisateur a signé Jurassic World: Fallen Kingdom ?",
+        "answers": [
+          "Joe Johnston",
+          "Colin Trevorrow",
+          "J. A. Bayona",
+          "Steven Spielberg"
+        ],
+        "correct": 2,
+        "editorialSource": "https://amblin.com/movie/jurassic-world-fallen-kingdom/"
+      },
+      "en": {
+        "text": "Who directed Jurassic World: Fallen Kingdom?",
+        "answers": [
+          "Joe Johnston",
+          "Colin Trevorrow",
+          "J. A. Bayona",
+          "Steven Spielberg"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : pilote qui aide Owen et Claire à Malte ?",
+      "fr": {
+        "text": "Combien d'années après la destruction d'Isla Nublar se déroule Jurassic World : Le Monde d'après ?",
+        "answers": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/jurassic-world-dominion"
+      },
+      "en": {
+        "text": "How many years after Isla Nublar's destruction does Jurassic World Dominion take place?",
+        "answers": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Kayla Watts ?",
+      "fr": {
+        "text": "Quel compositeur a écrit la musique de Jurassic Park III ?",
+        "answers": [
+          "John Williams",
+          "Don Davis",
+          "Michael Giacchino",
+          "Hans Zimmer"
+        ],
+        "correct": 1,
+        "editorialSource": "https://amblin.com/movie/jurassic-park-iii/"
+      },
+      "en": {
+        "text": "Who composed the score for Jurassic Park III?",
+        "answers": [
+          "John Williams",
+          "Don Davis",
+          "Michael Giacchino",
+          "Hans Zimmer"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Jurassic Park », quel personnage correspond à cette description : dirigeant de Biosyn impliqué dans une crise de sauterelles ?",
+      "fr": {
+        "text": "Qui a réalisé Jurassic World : Le Monde d'après ?",
+        "answers": [
+          "J. A. Bayona",
+          "Joe Johnston",
+          "Gareth Edwards",
+          "Colin Trevorrow"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.universalpicturesathome.com/movies/jurassic-world-dominion"
+      },
+      "en": {
+        "text": "Who directed Jurassic World Dominion?",
+        "answers": [
+          "J. A. Bayona",
+          "Joe Johnston",
+          "Gareth Edwards",
+          "Colin Trevorrow"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Jurassic Park », quelle description correspond à Lewis Dodgson ?",
+      "fr": {
+        "text": "Combien d'années séparent les sorties de Jurassic Park et Jurassic World ?",
+        "answers": [
+          "22 ans",
+          "12 ans",
+          "17 ans",
+          "27 ans"
+        ],
+        "correct": 0,
+        "editorialSource": "https://amblin.com/movie/jurassic-world/"
+      },
+      "en": {
+        "text": "How many years separate the releases of Jurassic Park and Jurassic World?",
+        "answers": [
+          "22 years",
+          "12 years",
+          "17 years",
+          "27 years"
+        ]
+      }
+    }
+  ]
+}

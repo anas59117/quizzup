@@ -30,14 +30,15 @@
     "correct": 2
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Xbox ?",
+    "text": "Quel jour et mois la première Xbox est-elle sortie en Amérique du Nord en 2001 ?",
     "answers": [
-      "console lancée en 2013 avec une forte orientation multimédia",
-      "capteur permettant de jouer par mouvements et commandes vocales",
-      "franchise de tir devenue emblématique de Xbox",
-      "première console Microsoft équipée d’un disque dur interne"
+      "Le 25 décembre",
+      "Le 22 mars",
+      "Le 9 septembre",
+      "Le 15 novembre"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://news.xbox.com/en-us/2016/11/15/celebrating-15-years-xbox/"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Xbox appartient-il ?",
@@ -50,24 +51,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : console de septième génération sortie en 2005 ?",
+    "text": "Quelle console a succédé à la Xbox originale en 2005 ?",
     "answers": [
       "Xbox One",
       "Xbox 360",
-      "Kinect",
-      "Halo"
+      "Xbox One X",
+      "Xbox Series S"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://news.xbox.com/en-us/2016/04/20/xbox-360-celebrating-10-years/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Xbox 360 ?",
+    "text": "Quel système Xbox additionne les points obtenus en débloquant des succès ?",
     "answers": [
-      "console tour noire la plus puissante de la gamme Series",
-      "service historique de jeu en ligne de Microsoft",
-      "console connue pour Xbox Live et sa manette sans fil",
-      "franchise automobile phare des studios Xbox"
+      "Le Battle Rank",
+      "Le classement Elo",
+      "Le Gamerscore",
+      "Le Play Level"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://news.xbox.com/en-us/2026/11/25/achievements-10-million-gamerscore-interview/"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Xbox 360 appartient-il ?",
@@ -80,24 +83,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : console lancée en 2013 avec une forte orientation multimédia ?",
+    "text": "Quelle console de Microsoft a été lancée en 2013 ?",
     "answers": [
       "Xbox One",
+      "Xbox 360",
       "Xbox Series X",
-      "Xbox Live",
-      "Forza"
+      "Xbox Series S"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://news.xbox.com/en-us/2013/09/04/xbox-one-to-launch-on-november-22-2013-in-13-markets/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Xbox One ?",
+    "text": "Avec quelle console le Gamerscore a-t-il été introduit en 2005 ?",
     "answers": [
-      "modèle compact sans lecteur de disque de la gamme Series",
-      "console lancée en 2013 avec une forte orientation multimédia",
-      "abonnement donnant accès à un catalogue de jeux",
-      "série de tir à la troisième personne associée à Xbox"
+      "Xbox",
+      "Xbox 360",
+      "Xbox One",
+      "Xbox Series X"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://news.xbox.com/en-us/2026/11/25/achievements-10-million-gamerscore-interview/"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Xbox One appartient-il ?",
@@ -110,24 +115,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : console tour noire la plus puissante de la gamme Series ?",
+    "text": "Quel modèle Xbox Series lancé en 2020 possède un lecteur de disques et un boîtier noir en forme de tour ?",
     "answers": [
+      "Xbox 360 S",
       "Xbox Series S",
-      "Game Pass",
-      "Gears of War",
+      "Xbox One S",
       "Xbox Series X"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Xbox Series X ?",
+    "text": "Quel type de stockage équipe la Xbox Series X Carbon Black de 1 To ?",
     "answers": [
-      "console tour noire la plus puissante de la gamme Series",
-      "surnom de la grande manette de la première Xbox",
-      "manette modulaire conçue pour l’accessibilité",
-      "nom de développement du service de jeu en nuage Xbox"
+      "Un SSD",
+      "Un disque dur mécanique",
+      "Une mémoire sur cartouche",
+      "Un disque optique réinscriptible"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Xbox Series X appartient-il ?",
@@ -140,24 +147,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : modèle compact sans lecteur de disque de la gamme Series ?",
+    "text": "Quel modèle Xbox Series blanc de 2020 était dépourvu de lecteur de disques ?",
     "answers": [
-      "Duke",
-      "Xbox Adaptive Controller",
+      "Xbox Series X",
+      "Xbox One S",
       "Xbox Series S",
-      "Project xCloud"
+      "Xbox One X"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Xbox Series S ?",
+    "text": "Quelle résolution est visée par la Xbox Series S, avec une mise à l'échelle possible en 4K ?",
     "answers": [
-      "capteur permettant de jouer par mouvements et commandes vocales",
-      "franchise de tir devenue emblématique de Xbox",
-      "dirigeant devenu visage de la division gaming de Microsoft",
-      "modèle compact sans lecteur de disque de la gamme Series"
+      "8K",
+      "480p",
+      "720p",
+      "1440p"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Xbox Series S appartient-il ?",
@@ -170,24 +179,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : surnom de la grande manette de la première Xbox ?",
+    "text": "Quel surnom porte la très grande manette de la première Xbox ?",
     "answers": [
-      "Kinect",
+      "Controller S",
       "Duke",
-      "Halo",
-      "Phil Spencer"
+      "SideWinder",
+      "Elite"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://news.xbox.com/en-us/2018/04/02/inside-xbox-episode-2-debuts-april-10/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Duke ?",
+    "text": "Quelle fonction Xbox Series permet de reprendre rapidement plusieurs jeux suspendus ?",
     "answers": [
-      "service historique de jeu en ligne de Microsoft",
-      "franchise automobile phare des studios Xbox",
-      "surnom de la grande manette de la première Xbox",
-      "ingénieur considéré comme l’un des pères de la première Xbox"
+      "Smart Capture",
+      "Quick Share",
+      "Quick Resume",
+      "Instant Replay"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Duke appartient-il ?",
@@ -200,24 +211,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : capteur permettant de jouer par mouvements et commandes vocales ?",
+    "text": "Quel capteur de profondeur de la Xbox 360 permet de jouer avec les mouvements du corps ?",
     "answers": [
       "Kinect",
-      "Xbox Live",
-      "Forza",
-      "Seamus Blackley"
+      "Xbox Live Vision",
+      "PlayStation Camera",
+      "EyeToy"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://news.microsoft.com/source/2010/07/20/new-xbox-360-kinect-sensor-and-kinect-adventures-get-all-your-controller-free-entertainment-in-one-complete-package/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Kinect ?",
+    "text": "Comment s'appelle l'architecture de stockage rapide des Xbox Series X et S ?",
     "answers": [
-      "abonnement donnant accès à un catalogue de jeux",
-      "capteur permettant de jouer par mouvements et commandes vocales",
-      "série de tir à la troisième personne associée à Xbox",
-      "première console Microsoft équipée d’un disque dur interne"
+      "Xbox Fusion Engine",
+      "Xbox Velocity Architecture",
+      "Xbox Infinity System",
+      "Xbox Direct Matrix"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Kinect appartient-il ?",
@@ -230,24 +243,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : service historique de jeu en ligne de Microsoft ?",
+    "text": "Sous quel nom le service de jeu en ligne Xbox a-t-il été lancé en 2002 ?",
     "answers": [
-      "Game Pass",
-      "Gears of War",
-      "Xbox",
+      "Xbox Game Pass",
+      "Games for Windows Live",
+      "MSN Gaming Zone",
       "Xbox Live"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://news.microsoft.com/source/2002/11/15/xbox-live-arrives-in-stores-sparking-the-next-revolution-in-video-games/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Xbox Live ?",
+    "text": "Combien de ports de 3,5 mm pour commandes externes la Xbox Adaptive Controller possède-t-elle ?",
     "answers": [
-      "service historique de jeu en ligne de Microsoft",
-      "manette modulaire conçue pour l’accessibilité",
-      "nom de développement du service de jeu en nuage Xbox",
-      "console connue pour Xbox Live et sa manette sans fil"
+      "19",
+      "8",
+      "12",
+      "24"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Xbox Live appartient-il ?",
@@ -260,24 +275,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : abonnement donnant accès à un catalogue de jeux ?",
+    "text": "Quel abonnement de Microsoft propose un catalogue de jeux à télécharger sur Xbox ?",
     "answers": [
-      "Xbox Adaptive Controller",
-      "Project xCloud",
+      "EA Play",
+      "Xbox Live Gold",
       "Game Pass",
-      "Xbox 360"
+      "Ubisoft+"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.xbox.com/en-US/xbox-game-pass"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Game Pass ?",
+    "text": "Quelle application sert à réattribuer les boutons de la Xbox Adaptive Controller ?",
     "answers": [
-      "franchise de tir devenue emblématique de Xbox",
-      "dirigeant devenu visage de la division gaming de Microsoft",
-      "console lancée en 2013 avec une forte orientation multimédia",
-      "abonnement donnant accès à un catalogue de jeux"
+      "Microsoft Photos",
+      "Xbox Family Settings",
+      "Xbox Game Bar",
+      "Accessoires Xbox"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Game Pass appartient-il ?",
@@ -290,24 +307,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : manette modulaire conçue pour l’accessibilité ?",
+    "text": "Quelle manette Xbox sert de base pour connecter des commandes adaptées aux joueurs handicapés ?",
     "answers": [
-      "Halo",
+      "Xbox Elite Controller",
       "Xbox Adaptive Controller",
-      "Phil Spencer",
-      "Xbox One"
+      "Xbox Controller S",
+      "Xbox Duke"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Xbox Adaptive Controller ?",
+    "text": "Quelle organisation a participé à la conception de la Xbox Adaptive Controller ?",
     "answers": [
-      "franchise automobile phare des studios Xbox",
-      "ingénieur considéré comme l’un des pères de la première Xbox",
-      "manette modulaire conçue pour l’accessibilité",
-      "console tour noire la plus puissante de la gamme Series"
+      "Amnesty International",
+      "Médecins sans frontières",
+      "The AbleGamers Charity",
+      "Greenpeace"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Xbox Adaptive Controller appartient-il ?",
@@ -320,24 +339,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : franchise de tir devenue emblématique de Xbox ?",
+    "text": "Dans quelle série de jeux Xbox incarne-t-on le Master Chief ?",
     "answers": [
       "Halo",
-      "Forza",
-      "Seamus Blackley",
-      "Xbox Series X"
+      "Gears of War",
+      "Doom",
+      "Quake"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.xbox.com/en-us/games/halo-the-master-chief-collection"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Halo ?",
+    "text": "Quel bouton de la manette Xbox Series facilite les captures d'écran et les clips ?",
     "answers": [
-      "série de tir à la troisième personne associée à Xbox",
-      "franchise de tir devenue emblématique de Xbox",
-      "première console Microsoft équipée d’un disque dur interne",
-      "modèle compact sans lecteur de disque de la gamme Series"
+      "Le bouton Menu",
+      "Le bouton Partager",
+      "Le bouton Affichage",
+      "Le bouton de synchronisation"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Halo appartient-il ?",
@@ -350,24 +371,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : franchise automobile phare des studios Xbox ?",
+    "text": "Quelle série de jeux Xbox comprend les branches Motorsport et Horizon ?",
     "answers": [
       "Gears of War",
-      "Xbox",
-      "Xbox Series S",
+      "Fable",
+      "Halo",
       "Forza"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.xbox.com/en-US/games/forza-games"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Forza ?",
+    "text": "Quel connecteur USB équipe la manette Xbox Series standard ?",
     "answers": [
-      "franchise automobile phare des studios Xbox",
-      "nom de développement du service de jeu en nuage Xbox",
-      "console connue pour Xbox Live et sa manette sans fil",
-      "surnom de la grande manette de la première Xbox"
+      "USB-C",
+      "Micro-USB",
+      "Mini-USB",
+      "USB-B"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Forza appartient-il ?",
@@ -380,24 +403,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : série de tir à la troisième personne associée à Xbox ?",
+    "text": "Dans quelle série de jeux Xbox Marcus Fenix combat-il les Locustes ?",
     "answers": [
-      "Project xCloud",
-      "Xbox 360",
+      "Perfect Dark",
+      "Halo",
       "Gears of War",
-      "Duke"
+      "Crackdown"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.xbox.com/en-US/games/gears-of-war-eday"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Gears of War ?",
+    "text": "Quel accessoire permet d'augmenter le stockage des Xbox Series avec des performances adaptées aux jeux de cette génération ?",
     "answers": [
-      "dirigeant devenu visage de la division gaming de Microsoft",
-      "console lancée en 2013 avec une forte orientation multimédia",
-      "capteur permettant de jouer par mouvements et commandes vocales",
-      "série de tir à la troisième personne associée à Xbox"
+      "Une disquette USB",
+      "Une carte mémoire PlayStation",
+      "Une carte GameCube",
+      "Une carte d'extension de stockage"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Gears of War appartient-il ?",
@@ -410,24 +435,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : nom de développement du service de jeu en nuage Xbox ?",
+    "text": "Quel nom de code Microsoft utilisait-il pour son projet de jeu Xbox en streaming ?",
     "answers": [
-      "Phil Spencer",
+      "Project Natal",
       "Project xCloud",
-      "Xbox One",
-      "Kinect"
+      "Project Scorpio",
+      "Project Scarlett"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://news.xbox.com/en-us/2019/03/12/project-xcloud-choice-for-how-and-when-you-play/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Project xCloud ?",
+    "text": "Jusqu'à quelle fréquence d'images les Xbox Series X et S peuvent-elles monter dans les jeux compatibles ?",
     "answers": [
-      "ingénieur considéré comme l’un des pères de la première Xbox",
-      "console tour noire la plus puissante de la gamme Series",
-      "nom de développement du service de jeu en nuage Xbox",
-      "service historique de jeu en ligne de Microsoft"
+      "50 images par seconde",
+      "30 images par seconde",
+      "120 images par seconde",
+      "240 images par seconde"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Project xCloud appartient-il ?",
@@ -440,24 +467,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : dirigeant devenu visage de la division gaming de Microsoft ?",
+    "text": "Quel dirigeant a pris la tête de Xbox en 2014 ?",
     "answers": [
       "Phil Spencer",
-      "Seamus Blackley",
-      "Xbox Series X",
-      "Xbox Live"
+      "Don Mattrick",
+      "Robbie Bach",
+      "Peter Moore"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://news.xbox.com/en-us/2014/03/31/phil-spencer-to-lead-xbox/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Phil Spencer ?",
+    "text": "Quel type de lecteur équipe la Xbox Series X Carbon Black de 2020 ?",
     "answers": [
-      "première console Microsoft équipée d’un disque dur interne",
-      "dirigeant devenu visage de la division gaming de Microsoft",
-      "modèle compact sans lecteur de disque de la gamme Series",
-      "abonnement donnant accès à un catalogue de jeux"
+      "Un lecteur HD DVD",
+      "Un lecteur Blu-ray UHD",
+      "Un lecteur CD uniquement",
+      "Un lecteur de cartouches"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Phil Spencer appartient-il ?",
@@ -470,24 +499,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Xbox », quel élément Xbox correspond à cette description : ingénieur considéré comme l’un des pères de la première Xbox ?",
+    "text": "Quel co-créateur de la première Xbox a participé au retour de la manette Duke chez Hyperkin ?",
     "answers": [
-      "Xbox",
-      "Xbox Series S",
-      "Game Pass",
+      "Peter Moore",
+      "J Allard",
+      "Ed Fries",
       "Seamus Blackley"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://news.xbox.com/en-us/2018/04/02/inside-xbox-episode-2-debuts-april-10/"
   },
   {
-    "text": "Dans « Xbox », quelle description correspond à Seamus Blackley ?",
+    "text": "Quelle édition blanche de Xbox Series X se passe de lecteur de disques ?",
     "answers": [
-      "ingénieur considéré comme l’un des pères de la première Xbox",
-      "console connue pour Xbox Live et sa manette sans fil",
-      "surnom de la grande manette de la première Xbox",
-      "manette modulaire conçue pour l’accessibilité"
+      "Robot White All-Digital",
+      "Carbon Black",
+      "Galaxy Black",
+      "Xbox One X Scorpio Edition"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.xbox.com/en-US/consoles/xbox-series-x"
   },
   {
     "text": "Dans « Xbox », à quelle catégorie ou génération Seamus Blackley appartient-il ?",

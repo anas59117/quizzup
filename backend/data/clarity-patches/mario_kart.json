@@ -1,0 +1,749 @@
+{
+  "topic": "mario_kart",
+  "edits": [
+    {
+      "index": 3,
+      "originalText": "Dans « Mario Kart », quelle description correspond au tout premier jeu de la série ?",
+      "fr": {
+        "text": "Combien de personnages peut-on choisir dans le Super Mario Kart original ?",
+        "answers": [
+          "Douze",
+          "Six",
+          "Dix",
+          "Huit"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Mario-Kart-279580.html"
+      },
+      "en": {
+        "text": "How many characters can be selected in the original Super Mario Kart?",
+        "answers": [
+          "Twelve",
+          "Six",
+          "Ten",
+          "Eight"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : technique graphique donnant l’illusion de profondeur au premier épisode ?",
+      "fr": {
+        "text": "Quel procédé graphique de la Super Nintendo donne une impression de profondeur dans Super Mario Kart ?",
+        "answers": [
+          "Ray tracing",
+          "Mode 7",
+          "Cel-shading",
+          "Rendu vectoriel"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which Super Nintendo graphics technique creates an impression of depth in Super Mario Kart?",
+        "answers": [
+          "Ray tracing",
+          "Mode 7",
+          "Cel shading",
+          "Vector rendering"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Mode 7 ?",
+      "fr": {
+        "text": "Quel membre de la famille Kong est jouable dans Super Mario Kart sur Super Nintendo ?",
+        "answers": [
+          "Diddy Kong",
+          "Donkey Kong",
+          "Donkey Kong Jr.",
+          "Funky Kong"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Mario-Kart-279580.html"
+      },
+      "en": {
+        "text": "Which Kong family member is playable in Super Mario Kart on Super Nintendo?",
+        "answers": [
+          "Diddy Kong",
+          "Donkey Kong",
+          "Donkey Kong Jr.",
+          "Funky Kong"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : circuit très long et bosselé associé à Wario ?",
+      "fr": {
+        "text": "Quel circuit de Mario Kart 64 porte le nom de Wario et se déroule dans un stade bosselé ?",
+        "answers": [
+          "Wario Stadium",
+          "Stade Waluigi",
+          "Autodrome Mario",
+          "Piste musicale"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf"
+      },
+      "en": {
+        "text": "Which Mario Kart 64 course bears Wario's name and takes place in a bumpy stadium?",
+        "answers": [
+          "Wario Stadium",
+          "Waluigi Stadium",
+          "Mario Kart Stadium",
+          "Music Park"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Wario Stadium ?",
+      "fr": {
+        "text": "Combien de coupes de quatre circuits Mario Kart 64 propose-t-il en Grand Prix ?",
+        "answers": [
+          "Trois",
+          "Quatre",
+          "Cinq",
+          "Six"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Kart-64-269558.html"
+      },
+      "en": {
+        "text": "How many four-course cups does Mario Kart 64 offer in Grand Prix?",
+        "answers": [
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : arène de bataille carrée à plusieurs niveaux ?",
+      "fr": {
+        "text": "Quelle arène de bataille de Mario Kart 64 comporte quatre forts colorés ?",
+        "answers": [
+          "Gros Donut",
+          "Gratte-ciel",
+          "Double Deck",
+          "Bloc Fort"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_8/Manual_Nintendo64_MarioKart64_EN.pdf"
+      },
+      "en": {
+        "text": "Which Mario Kart 64 battle arena features four coloured forts?",
+        "answers": [
+          "Big Donut",
+          "Skyscraper",
+          "Double Deck",
+          "Block Fort"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Bloc Fort ?",
+      "fr": {
+        "text": "Quel circuit de Mario Kart 64 oblige à éviter des camions sur une autoroute ?",
+        "answers": [
+          "Autoroute Toad",
+          "Montagne Choco",
+          "Plage Koopa",
+          "Vallée Yoshi"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Kart-64-269558.html"
+      },
+      "en": {
+        "text": "Which Mario Kart 64 course has drivers dodge lorries on a highway?",
+        "answers": [
+          "Toad's Turnpike",
+          "Choco Mountain",
+          "Koopa Troopa Beach",
+          "Yoshi Valley"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : épisode où deux personnages partagent chaque kart ?",
+      "fr": {
+        "text": "Quel épisode de Mario Kart place deux personnages sur chaque kart ?",
+        "answers": [
+          "Mario Kart DS",
+          "Mario Kart 64",
+          "Mario Kart: Double Dash!!",
+          "Mario Kart Wii"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-GameCube/Mario-Kart-Double-Dash--268269.html"
+      },
+      "en": {
+        "text": "Which Mario Kart game puts two characters in each kart?",
+        "answers": [
+          "Mario Kart DS",
+          "Mario Kart 64",
+          "Mario Kart: Double Dash!!",
+          "Mario Kart Wii"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Mario Kart: Double Dash!! ?",
+      "fr": {
+        "text": "Dans Mario Kart 7, quel est le nombre maximal de pièces conservées par un pilote ?",
+        "answers": [
+          "20",
+          "5",
+          "15",
+          "10"
+        ],
+        "correct": 3,
+        "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
+      },
+      "en": {
+        "text": "In Mario Kart 7, what is the maximum number of coins a driver can hold?",
+        "answers": [
+          "20",
+          "5",
+          "15",
+          "10"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : circuit ovale très court situé dans un parc d’attractions ?",
+      "fr": {
+        "text": "Quel petit circuit ovale de Double Dash!! se déroule dans un parc d'attractions ?",
+        "answers": [
+          "Stade Waluigi",
+          "Bébé Parc",
+          "Circuit Yoshi",
+          "Croisière Daisy"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which small oval course in Double Dash!! takes place in an amusement park?",
+        "answers": [
+          "Waluigi Stadium",
+          "Baby Park",
+          "Yoshi Circuit",
+          "Daisy Cruiser"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Bébé Parc ?",
+      "fr": {
+        "text": "Dans le Grand Prix de Mario Kart 7, à combien d'adversaires contrôlés par la console fait-on face ?",
+        "answers": [
+          "Neuf",
+          "Cinq",
+          "Sept",
+          "Onze"
+        ],
+        "correct": 2,
+        "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
+      },
+      "en": {
+        "text": "In Mario Kart 7 Grand Prix, how many computer-controlled opponents do players face?",
+        "answers": [
+          "Nine",
+          "Five",
+          "Seven",
+          "Eleven"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : tracé simple servant d’ouverture à plusieurs épisodes ?",
+      "fr": {
+        "text": "Quel circuit d'ouverture de Mario Kart Wii porte le nom du frère de Mario ?",
+        "answers": [
+          "Circuit Luigi",
+          "Circuit Mario",
+          "Circuit Daisy",
+          "Circuit Peach"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which opening Mario Kart Wii course is named after Mario's brother?",
+        "answers": [
+          "Luigi Circuit",
+          "Mario Circuit",
+          "Daisy Circuit",
+          "Peach Circuit"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Circuit Luigi ?",
+      "fr": {
+        "text": "Combien de courses composent une coupe de Grand Prix dans Mario Kart 7 ?",
+        "answers": [
+          "Trois",
+          "Quatre",
+          "Cinq",
+          "Six"
+        ],
+        "correct": 1,
+        "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
+      },
+      "en": {
+        "text": "How many races make up a Grand Prix cup in Mario Kart 7?",
+        "answers": [
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : famille de circuits finaux sans barrières dans l’espace ?",
+      "fr": {
+        "text": "Quel circuit multicolore termine traditionnellement la Coupe spéciale de Mario Kart ?",
+        "answers": [
+          "Vallée Yoshi",
+          "Château de Bowser",
+          "Circuit Mario",
+          "Route Arc-en-ciel"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which multicoloured course traditionally ends Mario Kart's Special Cup?",
+        "answers": [
+          "Yoshi Valley",
+          "Bowser’s Castle",
+          "Mario Circuit",
+          "Rainbow Road"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Route Arc-en-ciel ?",
+      "fr": {
+        "text": "Que perd un pilote qui part en tête-à-queue dans Mario Kart 7, en plus de sa vitesse ?",
+        "answers": [
+          "Une partie de ses pièces",
+          "Son permis de conduire",
+          "Son personnage",
+          "Son choix de kart pour la course suivante"
+        ],
+        "correct": 0,
+        "editorialSource": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-mario-kart-7-en"
+      },
+      "en": {
+        "text": "What does a spinning driver lose in Mario Kart 7 besides speed?",
+        "answers": [
+          "Some coins",
+          "Their driving licence",
+          "Their character",
+          "Their kart choice for the next race"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : premier épisode de la série proposant un jeu en ligne Nintendo ?",
+      "fr": {
+        "text": "Quel épisode de Mario Kart a introduit les courses en ligne via la connexion Wi-Fi Nintendo ?",
+        "answers": [
+          "Mario Kart: Double Dash!!",
+          "Mario Kart 64",
+          "Mario Kart DS",
+          "Mario Kart: Super Circuit"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-DS/Mario-Kart-DS-271518.html"
+      },
+      "en": {
+        "text": "Which Mario Kart game introduced online racing through Nintendo Wi-Fi Connection?",
+        "answers": [
+          "Mario Kart: Double Dash!!",
+          "Mario Kart 64",
+          "Mario Kart DS",
+          "Mario Kart: Super Circuit"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Mario Kart DS ?",
+      "fr": {
+        "text": "Combien d'objets peut-on garder simultanément dans Mario Kart 8 Deluxe ?",
+        "answers": [
+          "Quatre",
+          "Un",
+          "Trois",
+          "Deux"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/What-Is-the-Difference-Between-the-Wii-U-and-Nintendo-Switch-Versions-Mario-Kart-8-Mario-Kart-8-Deluxe--1515611.html"
+      },
+      "en": {
+        "text": "How many items can be held simultaneously in Mario Kart 8 Deluxe?",
+        "answers": [
+          "Four",
+          "One",
+          "Three",
+          "Two"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : mode solo à objectifs présent dans Mario Kart DS ?",
+      "fr": {
+        "text": "Quel mode de Mario Kart DS demande de remplir des objectifs précis plutôt que de gagner un Grand Prix ?",
+        "answers": [
+          "Grand Prix",
+          "Mission",
+          "Contre-la-montre",
+          "Bataille"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_MarioKartDS_EN.pdf"
+      },
+      "en": {
+        "text": "Which Mario Kart DS mode asks players to complete specific objectives rather than win a Grand Prix?",
+        "answers": [
+          "Grand Prix",
+          "Mission",
+          "Time Trial",
+          "Battle"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Mission ?",
+      "fr": {
+        "text": "Combien de joueurs peuvent participer au multijoueur sans fil local de Mario Kart 8 Deluxe avec plusieurs consoles ?",
+        "answers": [
+          "Douze",
+          "Quatre",
+          "Huit",
+          "Seize"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/What-Is-the-Difference-Between-the-Wii-U-and-Nintendo-Switch-Versions-Mario-Kart-8-Mario-Kart-8-Deluxe--1515611.html"
+      },
+      "en": {
+        "text": "How many players can join Mario Kart 8 Deluxe local wireless multiplayer across several consoles?",
+        "answers": [
+          "Twelve",
+          "Four",
+          "Eight",
+          "Sixteen"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : type de véhicule ajouté à la série dans Mario Kart Wii ?",
+      "fr": {
+        "text": "Quel véhicule à deux roues est devenu jouable pour la première fois dans Mario Kart Wii ?",
+        "answers": [
+          "Moto",
+          "Quad",
+          "Kart",
+          "Deltaplane"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Wii/Mario-Kart-Wii-281848.html"
+      },
+      "en": {
+        "text": "Which two-wheeled vehicle first became playable in Mario Kart Wii?",
+        "answers": [
+          "Bike",
+          "ATV",
+          "Kart",
+          "Glider"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Moto ?",
+      "fr": {
+        "text": "Quels personnages de Splatoon ont rejoint le casting de départ de Mario Kart 8 Deluxe ?",
+        "answers": [
+          "Les Octalings",
+          "Les Inklings",
+          "Les Salmonoïdes",
+          "Les Jelletons"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/What-Is-the-Difference-Between-the-Wii-U-and-Nintendo-Switch-Versions-Mario-Kart-8-Mario-Kart-8-Deluxe--1515611.html"
+      },
+      "en": {
+        "text": "Which Splatoon characters joined Mario Kart 8 Deluxe's launch roster?",
+        "answers": [
+          "Octolings",
+          "Inklings",
+          "Salmonids",
+          "Jelletons"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : accessoire en plastique accueillant une Wiimote ?",
+      "fr": {
+        "text": "Quelle manette d'une console Nintendo précédente est compatible avec Mario Kart Wii ?",
+        "answers": [
+          "La manette NES",
+          "La manette Nintendo 64",
+          "La manette Super Nintendo",
+          "La manette GameCube"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nintendo.com/en-gb/News/2008/Mario-races-onto-Wii--250598.html"
+      },
+      "en": {
+        "text": "Which controller from an earlier Nintendo console is compatible with Mario Kart Wii?",
+        "answers": [
+          "The NES Controller",
+          "The Nintendo 64 Controller",
+          "The Super NES Controller",
+          "The GameCube Controller"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Volant Wii ?",
+      "fr": {
+        "text": "Quel circuit de Mario Kart 8 Deluxe porte le nom de la cité emblématique de F-Zero ?",
+        "answers": [
+          "Mute City",
+          "New Donk City",
+          "Neo Bowser City",
+          "Toad Harbor"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which Mario Kart 8 Deluxe course is named after F-Zero's iconic city?",
+        "answers": [
+          "Mute City",
+          "New Donk City",
+          "Neo Bowser City",
+          "Toad Harbor"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : mécanique permettant de rouler sur murs et plafonds ?",
+      "fr": {
+        "text": "Quelle mécanique de Mario Kart 8 permet de rouler sur les murs ?",
+        "answers": [
+          "Aspiration",
+          "Dérive",
+          "Antigravité",
+          "Mini-turbo"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which Mario Kart 8 mechanic lets drivers race on walls?",
+        "answers": [
+          "Slipstreaming",
+          "Drifting",
+          "Anti-gravity",
+          "Mini-Turbo"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Antigravité ?",
+      "fr": {
+        "text": "Quel circuit de Mario Kart 8 Deluxe reprend le royaume de Zelda ?",
+        "answers": [
+          "Circuit Animal Crossing",
+          "Circuit Yoshi",
+          "Circuit Mario",
+          "Circuit d'Hyrule"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which Mario Kart 8 Deluxe course recreates Zelda's kingdom?",
+        "answers": [
+          "Animal Crossing",
+          "Yoshi Circuit",
+          "Mario Circuit",
+          "Hyrule Circuit"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : objet capable de détruire une carapace bleue proche ?",
+      "fr": {
+        "text": "Quel objet de Mario Kart 8 Deluxe repousse les projectiles proches avec une onde sonore ?",
+        "answers": [
+          "Carapace rouge",
+          "Superklaxon",
+          "Bob-omb",
+          "Bloups"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nintendo.com/ph/switch/aabp/item/index.html"
+      },
+      "en": {
+        "text": "Which Mario Kart 8 Deluxe item repels nearby projectiles with a sonic blast?",
+        "answers": [
+          "Red Shell",
+          "Super Horn",
+          "Bob-omb",
+          "Blooper"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Klaxon Super ?",
+      "fr": {
+        "text": "Quelle série de motocross inspire un circuit de Mario Kart 8 Deluxe ?",
+        "answers": [
+          "1080° Snowboarding",
+          "Wave Race",
+          "Excitebike",
+          "Pilotwings"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which motocross series inspires a Mario Kart 8 Deluxe course?",
+        "answers": [
+          "1080° Snowboarding",
+          "Wave Race",
+          "Excitebike",
+          "Pilotwings"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : ensemble de vagues ajoutant des circuits à Mario Kart 8 Deluxe ?",
+      "fr": {
+        "text": "Quel contenu téléchargeable a ajouté six vagues de circuits à Mario Kart 8 Deluxe ?",
+        "answers": [
+          "Pass circuits additionnels",
+          "Pack de personnages",
+          "Pass de véhicules",
+          "Pack d’arènes"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which downloadable content added six waves of courses to Mario Kart 8 Deluxe?",
+        "answers": [
+          "Booster Course Pass",
+          "Character Pack",
+          "Vehicle Pass",
+          "Battle Arena Pack"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Booster Course Pass ?",
+      "fr": {
+        "text": "Quel circuit de Mario Kart 8 Deluxe traverse un aéroport ?",
+        "answers": [
+          "Métro Turbo",
+          "Aéroport Azur",
+          "Port Toad",
+          "Circuit d'Hyrule"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which Mario Kart 8 Deluxe course passes through an airport?",
+        "answers": [
+          "Super Bell Subway",
+          "Sunshine Airport",
+          "Toad Harbor",
+          "Hyrule Circuit"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Mario Kart », quel élément de Mario Kart correspond à cette description : technique d’enchaînement de mini-turbos sur les lignes droites ?",
+      "fr": {
+        "text": "Quels deux modes de Mario Kart DS sont disponibles en multijoueur ?",
+        "answers": [
+          "Grand Prix et Contre-la-montre",
+          "Grand Prix et Missions",
+          "Contre-la-montre et Missions",
+          "VS et Bataille"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_MarioKartDS_EN.pdf"
+      },
+      "en": {
+        "text": "Which two Mario Kart DS modes are available in multiplayer?",
+        "answers": [
+          "Grand Prix and Time Trials",
+          "Grand Prix and Missions",
+          "Time Trials and Missions",
+          "VS and Battle"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Mario Kart », quelle description correspond à Snaking ?",
+      "fr": {
+        "text": "Quel circuit de Mario Kart 8 Deluxe se déroule dans une boîte de nuit ?",
+        "answers": [
+          "Club Mario",
+          "Piste aux délices",
+          "Manoir trempé",
+          "Désert Toussec"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+      },
+      "en": {
+        "text": "Which Mario Kart 8 Deluxe course takes place in a nightclub?",
+        "answers": [
+          "Electrodrome",
+          "Sweet Sweet Canyon",
+          "Twisted Mansion",
+          "Bone-Dry Dunes"
+        ]
+      }
+    }
+  ]
+}

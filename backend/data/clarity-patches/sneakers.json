@@ -1,0 +1,773 @@
+{
+  "topic": "sneakers",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : première silhouette signature de Michael Jordan sortie en 1985 ?",
+      "fr": {
+        "text": "En quelle année la première Air Jordan 1 a-t-elle été commercialisée ?",
+        "answers": [
+          "1982",
+          "1987",
+          "1985",
+          "1991"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nike.com/jordan/air-jordan-1"
+      },
+      "en": {
+        "text": "In which year was the first Air Jordan 1 released?",
+        "answers": [
+          "1982",
+          "1987",
+          "1985",
+          "1991"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Sneakers », quelle description correspond à Air Jordan 1 ?",
+      "fr": {
+        "text": "Qui a dessiné la première Air Jordan 1 ?",
+        "answers": [
+          "Tinker Hatfield",
+          "Bruce Kilgore",
+          "Steven Smith",
+          "Peter Moore"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.nike.com/jordan/air-jordan-1"
+      },
+      "en": {
+        "text": "Who designed the first Air Jordan 1?",
+        "answers": [
+          "Tinker Hatfield",
+          "Bruce Kilgore",
+          "Steven Smith",
+          "Peter Moore"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle de basketball créé par Bruce Kilgore en 1982 ?",
+      "fr": {
+        "text": "Qui a conçu la Nike Air Force 1 ?",
+        "answers": [
+          "Peter Moore",
+          "Bruce Kilgore",
+          "Tinker Hatfield",
+          "Shigeyuki Mitsui"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.nike.com/air-force-1"
+      },
+      "en": {
+        "text": "Who designed the Nike Air Force 1?",
+        "answers": [
+          "Peter Moore",
+          "Bruce Kilgore",
+          "Tinker Hatfield",
+          "Shigeyuki Mitsui"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Sneakers », quelle description correspond à Air Force 1 ?",
+      "fr": {
+        "text": "En quelle année la Nike Air Force 1 a-t-elle fait ses débuts ?",
+        "answers": [
+          "1972",
+          "1985",
+          "1982",
+          "1987"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.nike.com/air-force-1"
+      },
+      "en": {
+        "text": "In which year did the Nike Air Force 1 debut?",
+        "answers": [
+          "1972",
+          "1985",
+          "1982",
+          "1987"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : première Air Max à rendre visible le coussin d’air ?",
+      "fr": {
+        "text": "Quel modèle Nike a inauguré la gamme Air Max avec une bulle d’air visible en 1987 ?",
+        "answers": [
+          "Air Max 1",
+          "Air Max 90",
+          "Air Max 95",
+          "Air Max 97"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.nike.com/gb/launch/t/air-max-1-we-by-day"
+      },
+      "en": {
+        "text": "Which Nike model launched the Air Max line with a visible Air unit in 1987?",
+        "answers": [
+          "Air Max 1",
+          "Air Max 90",
+          "Air Max 95",
+          "Air Max 97"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Sneakers », quelle description correspond à Air Max 1 ?",
+      "fr": {
+        "text": "Quel bâtiment parisien a inspiré Tinker Hatfield pour la Nike Air Max 1 ?",
+        "answers": [
+          "Le musée d’Orsay",
+          "Le Centre Pompidou",
+          "Le Grand Palais",
+          "La pyramide du Louvre"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/the-secret-history-of-the-nike-air-max-the-sneaker-inspired-by-the-centre-pompidous-architecture"
+      },
+      "en": {
+        "text": "Which Paris building inspired Tinker Hatfield’s Nike Air Max 1?",
+        "answers": [
+          "The Musée d’Orsay",
+          "The Centre Pompidou",
+          "The Grand Palais",
+          "The Louvre Pyramid"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle lancé pour le basketball universitaire au milieu des années 1980 ?",
+      "fr": {
+        "text": "Quel modèle Nike était au cœur de la campagne universitaire « Be True to Your School » ?",
+        "answers": [
+          "Air Max 1",
+          "Cortez",
+          "Blazer",
+          "Dunk"
+        ],
+        "correct": 3,
+        "editorialSource": "https://about.nike.com/en-GB/magazine/full-court-press-how-nike-found-its-footing-in-college-basketball"
+      },
+      "en": {
+        "text": "Which Nike model featured at the heart of the college campaign “Be True to Your School”?",
+        "answers": [
+          "Air Max 1",
+          "Cortez",
+          "Blazer",
+          "Dunk"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Sneakers », quelle description correspond à Dunk ?",
+      "fr": {
+        "text": "Que représentaient les couleurs du programme Nike Dunk « College Colours » ?",
+        "answers": [
+          "Des équipes universitaires",
+          "Des drapeaux olympiques",
+          "Des écuries de Formule 1",
+          "Des clubs de football européens"
+        ],
+        "correct": 0,
+        "editorialSource": "https://about.nike.com/en-GB/magazine/full-court-press-how-nike-found-its-footing-in-college-basketball"
+      },
+      "en": {
+        "text": "What did the colours in Nike Dunk’s “College Colours” programme represent?",
+        "answers": [
+          "College teams",
+          "Olympic flags",
+          "Formula 1 teams",
+          "European football clubs"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : tennis blanche portant le nom d’un champion américain ?",
+      "fr": {
+        "text": "Quel joueur français a donné son nom à la chaussure adidas ensuite renommée Stan Smith ?",
+        "answers": [
+          "René Lacoste",
+          "Henri Leconte",
+          "Robert Haillet",
+          "Yannick Noah"
+        ],
+        "correct": 2,
+        "editorialSource": "https://company.adidas.com/en/magazine/innovation/half-a-century-of-classic-style-the-history-of-the-adidas-stan-smith"
+      },
+      "en": {
+        "text": "Which French player originally gave his name to the adidas shoe later renamed Stan Smith?",
+        "answers": [
+          "René Lacoste",
+          "Henri Leconte",
+          "Robert Haillet",
+          "Yannick Noah"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Sneakers », quelle description correspond à Stan Smith ?",
+      "fr": {
+        "text": "Pour quel sport la adidas Stan Smith a-t-elle été conçue à l’origine ?",
+        "answers": [
+          "Le basketball",
+          "Le football",
+          "Le handball",
+          "Le tennis"
+        ],
+        "correct": 3,
+        "editorialSource": "https://company.adidas.com/en/magazine/innovation/half-a-century-of-classic-style-the-history-of-the-adidas-stan-smith"
+      },
+      "en": {
+        "text": "For which sport was the adidas Stan Smith originally designed?",
+        "answers": [
+          "Basketball",
+          "Football",
+          "Handball",
+          "Tennis"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : sneaker à bout en forme de coquille popularisée par Run-DMC ?",
+      "fr": {
+        "text": "Quel groupe de hip-hop a popularisé les adidas Superstar dans les années 1980 ?",
+        "answers": [
+          "N.W.A",
+          "Run-DMC",
+          "Public Enemy",
+          "Wu-Tang Clan"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.adidas.com/us/originals-superstar"
+      },
+      "en": {
+        "text": "Which hip-hop group popularised adidas Superstars in the 1980s?",
+        "answers": [
+          "N.W.A",
+          "Run-DMC",
+          "Public Enemy",
+          "Wu-Tang Clan"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Sneakers », quelle description correspond à Superstar ?",
+      "fr": {
+        "text": "Quelle partie de la adidas Superstar lui vaut le surnom « shell-toe » ?",
+        "answers": [
+          "Le talon transparent",
+          "La languette fendue",
+          "La coque en caoutchouc à l’avant",
+          "Les lacets élastiques"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.adidas.com/us/originals-superstar"
+      },
+      "en": {
+        "text": "Which part of the adidas Superstar gives it the nickname “shell-toe”?",
+        "answers": [
+          "The transparent heel",
+          "The split tongue",
+          "The rubber shell at the toe",
+          "The elastic laces"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle initialement conçu pour l’entraînement au football en salle ?",
+      "fr": {
+        "text": "Pour quel sport la adidas Samba a-t-elle été conçue à l’origine ?",
+        "answers": [
+          "Le football",
+          "Le basketball",
+          "Le tennis",
+          "Le volleyball"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.adidas.com/us/go/campaign/originals/archive/samba"
+      },
+      "en": {
+        "text": "For which sport was the adidas Samba originally designed?",
+        "answers": [
+          "Football",
+          "Basketball",
+          "Tennis",
+          "Volleyball"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Sneakers », quelle description correspond à Samba ?",
+      "fr": {
+        "text": "Dans quelle décennie la adidas Samba a-t-elle fait ses débuts ?",
+        "answers": [
+          "Les années 1930",
+          "Les années 1950",
+          "Les années 1970",
+          "Les années 1990"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.adidas.com/us/go/campaign/originals/archive/samba"
+      },
+      "en": {
+        "text": "In which decade did the adidas Samba debut?",
+        "answers": [
+          "The 1930s",
+          "The 1950s",
+          "The 1970s",
+          "The 1990s"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle lié à Kanye West et doté d’une semelle Boost ?",
+      "fr": {
+        "text": "Avec quel artiste adidas a-t-elle développé la gamme Yeezy ?",
+        "answers": [
+          "Pharrell Williams",
+          "Travis Scott",
+          "Drake",
+          "Kanye West"
+        ],
+        "correct": 3,
+        "editorialSource": "https://company.adidas.com/en/media/press-releases/adidas-terminates-partnership-with-ye-immediately"
+      },
+      "en": {
+        "text": "With which artist did adidas develop the Yeezy line?",
+        "answers": [
+          "Pharrell Williams",
+          "Travis Scott",
+          "Drake",
+          "Kanye West"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Sneakers », quelle description correspond à Yeezy Boost 350 ?",
+      "fr": {
+        "text": "En quelle année adidas a-t-elle annoncé la fin de son partenariat avec Kanye West ?",
+        "answers": [
+          "2022",
+          "2020",
+          "2021",
+          "2023"
+        ],
+        "correct": 0,
+        "editorialSource": "https://company.adidas.com/en/media/press-releases/adidas-terminates-partnership-with-ye-immediately"
+      },
+      "en": {
+        "text": "In which year did adidas announce the end of its partnership with Kanye West?",
+        "answers": [
+          "2022",
+          "2020",
+          "2021",
+          "2023"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle en daim associé à la culture hip-hop et au breakdance ?",
+      "fr": {
+        "text": "En quelle année la silhouette devenue la Puma Suede a-t-elle été lancée ?",
+        "answers": [
+          "1958",
+          "1978",
+          "1968",
+          "1988"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.about.puma.com/en/this-is-puma/archive-stories/history-of-suede"
+      },
+      "en": {
+        "text": "In which year was the silhouette that became the Puma Suede launched?",
+        "answers": [
+          "1958",
+          "1978",
+          "1968",
+          "1988"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Sneakers », quelle description correspond à Suede ?",
+      "fr": {
+        "text": "Sous quel nom la chaussure devenue la Puma Suede a-t-elle été lancée en 1968 ?",
+        "answers": [
+          "Puma States",
+          "Puma Clyde",
+          "Puma Basket",
+          "Puma Crack"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.about.puma.com/en/this-is-puma/archive-stories/history-of-suede"
+      },
+      "en": {
+        "text": "Under what name was the shoe that became the Puma Suede launched in 1968?",
+        "answers": [
+          "Puma States",
+          "Puma Clyde",
+          "Puma Basket",
+          "Puma Crack"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : chaussure montante en toile emblématique du basketball ancien ?",
+      "fr": {
+        "text": "Quel matériau constitue la tige de la Chuck Taylor All Star Canvas classique ?",
+        "answers": [
+          "Le cuir verni",
+          "La toile",
+          "Le daim",
+          "Le néoprène"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.converse.com/shop/p/chuck-taylor-all-star-canvas-unisex-low-top-shoe/M9166_045.html"
+      },
+      "en": {
+        "text": "What material forms the upper of the classic Chuck Taylor All Star Canvas?",
+        "answers": [
+          "Patent leather",
+          "Canvas",
+          "Suede",
+          "Neoprene"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Sneakers », quelle description correspond à Chuck Taylor All Star ?",
+      "fr": {
+        "text": "À quel sport la Converse All Star était-elle destinée à l’origine ?",
+        "answers": [
+          "Le tennis",
+          "Le football",
+          "Le basketball",
+          "Le rugby"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.converse.com/pt/landing-converse-history"
+      },
+      "en": {
+        "text": "For which sport was the Converse All Star originally intended?",
+        "answers": [
+          "Tennis",
+          "Football",
+          "Basketball",
+          "Rugby"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle de skate reconnaissable à sa bande latérale ?",
+      "fr": {
+        "text": "En quelle année la Vans Old Skool a-t-elle été lancée ?",
+        "answers": [
+          "1977",
+          "1966",
+          "1987",
+          "1997"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.vans.com/en-us/about"
+      },
+      "en": {
+        "text": "In which year was the Vans Old Skool launched?",
+        "answers": [
+          "1977",
+          "1966",
+          "1987",
+          "1997"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Sneakers », quelle description correspond à Old Skool ?",
+      "fr": {
+        "text": "Quel nom portait à l’origine la bande latérale dessinée par Paul Van Doren ?",
+        "answers": [
+          "Le Swoosh",
+          "La jazz stripe",
+          "Le Formstrip",
+          "Le Vector"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.vans.com/en-us/about"
+      },
+      "en": {
+        "text": "What was Paul Van Doren’s side-stripe drawing originally called?",
+        "answers": [
+          "The Swoosh",
+          "The jazz stripe",
+          "The Formstrip",
+          "The Vector"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : tennis blanche héritée des courts de tennis ?",
+      "fr": {
+        "text": "Pour quel sport la Reebok Club C a-t-elle été créée ?",
+        "answers": [
+          "Le running",
+          "Le basketball",
+          "Le football",
+          "Le tennis"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.reebok.com/pages/classic-shoes"
+      },
+      "en": {
+        "text": "For which sport was the Reebok Club C created?",
+        "answers": [
+          "Running",
+          "Basketball",
+          "Football",
+          "Tennis"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Sneakers », quelle description correspond à Club C 85 ?",
+      "fr": {
+        "text": "En quelle année la Reebok Club C a-t-elle été lancée ?",
+        "answers": [
+          "1985",
+          "1975",
+          "1995",
+          "2005"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.reebok.com/pages/classic-shoes"
+      },
+      "en": {
+        "text": "In which year was the Reebok Club C launched?",
+        "answers": [
+          "1985",
+          "1975",
+          "1995",
+          "2005"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle de course devenu une sneaker lifestyle ?",
+      "fr": {
+        "text": "En quelle année la Reebok Classic Leather a-t-elle été lancée ?",
+        "answers": [
+          "1973",
+          "1993",
+          "1983",
+          "2003"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.reebok.com/pages/classic-shoes"
+      },
+      "en": {
+        "text": "In which year was the Reebok Classic Leather launched?",
+        "answers": [
+          "1973",
+          "1993",
+          "1983",
+          "2003"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Sneakers », quelle description correspond à Classic Leather ?",
+      "fr": {
+        "text": "Pour quelle activité la Reebok Classic Leather était-elle conçue à l’origine ?",
+        "answers": [
+          "Le tennis",
+          "Le basketball",
+          "L’haltérophilie",
+          "La course à pied"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.reebok.com/pages/classic-shoes"
+      },
+      "en": {
+        "text": "For which activity was the Reebok Classic Leather originally designed?",
+        "answers": [
+          "Tennis",
+          "Basketball",
+          "Weightlifting",
+          "Running"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : silhouette grise emblématique combinant course et usage quotidien ?",
+      "fr": {
+        "text": "Quelle technologie équipe la semelle intermédiaire de la New Balance 574 Core ?",
+        "answers": [
+          "Boost",
+          "ENCAP",
+          "Nike Air",
+          "GEL"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.newbalance.com/pd/574-core/ML574EVN-D-09.html"
+      },
+      "en": {
+        "text": "Which technology is used in the New Balance 574 Core’s midsole?",
+        "answers": [
+          "Boost",
+          "ENCAP",
+          "Nike Air",
+          "GEL"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Sneakers », quelle description correspond à 574 ?",
+      "fr": {
+        "text": "La New Balance 574 a été conçue comme un modèle hybride pour quels terrains ?",
+        "answers": [
+          "La piste et la glace",
+          "Le parquet et le gazon",
+          "La route et les sentiers",
+          "Le sable et la neige"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.newbalance.com/pd/574-core/ML574EVN-D-09.html"
+      },
+      "en": {
+        "text": "The New Balance 574 was designed as a hybrid for which surfaces?",
+        "answers": [
+          "Tracks and ice",
+          "Hardwood and grass",
+          "Roads and trails",
+          "Sand and snow"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : modèle de running connu pour sa languette fendue ?",
+      "fr": {
+        "text": "Quelle particularité caractérise la languette de la ASICS GEL-LYTE III ?",
+        "answers": [
+          "Elle est fendue en deux",
+          "Elle est entièrement rigide",
+          "Elle contient une bulle d’air",
+          "Elle se ferme par un zip"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.asics.com/us/en-us/gel-lyte-iii-og/p/ANA_1201A528-100.html"
+      },
+      "en": {
+        "text": "What distinctive feature does the ASICS GEL-LYTE III’s tongue have?",
+        "answers": [
+          "It is split in two",
+          "It is entirely rigid",
+          "It contains an Air unit",
+          "It closes with a zip"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Sneakers », quelle description correspond à Gel-Lyte III ?",
+      "fr": {
+        "text": "Qui a dessiné la ASICS GEL-LYTE III en 1990 ?",
+        "answers": [
+          "Tinker Hatfield",
+          "Shigeyuki Mitsui",
+          "Peter Moore",
+          "Bruce Kilgore"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.asics.com/us/en-us/gel-lyte-iii-og/p/ANA_1201A528-100.html"
+      },
+      "en": {
+        "text": "Who designed the ASICS GEL-LYTE III in 1990?",
+        "answers": [
+          "Tinker Hatfield",
+          "Shigeyuki Mitsui",
+          "Peter Moore",
+          "Bruce Kilgore"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Sneakers », quel modèle de sneaker correspond à cette description : première chaussure signature d’Allen Iverson ?",
+      "fr": {
+        "text": "Pour quel basketteur Reebok a-t-elle créé la Question Mid ?",
+        "answers": [
+          "Shaquille O’Neal",
+          "Michael Jordan",
+          "Kobe Bryant",
+          "Allen Iverson"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.reebok.com/collections/question-shoes"
+      },
+      "en": {
+        "text": "For which basketball player did Reebok create the Question Mid?",
+        "answers": [
+          "Shaquille O’Neal",
+          "Michael Jordan",
+          "Kobe Bryant",
+          "Allen Iverson"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Sneakers », quelle description correspond à Question ?",
+      "fr": {
+        "text": "En quelle année la première Reebok Question Mid a-t-elle été lancée ?",
+        "answers": [
+          "1996",
+          "1986",
+          "1991",
+          "2001"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.reebok.com/collections/question-shoes"
+      },
+      "en": {
+        "text": "In which year was the first Reebok Question Mid launched?",
+        "answers": [
+          "1996",
+          "1986",
+          "1991",
+          "2001"
+        ]
+      }
+    }
+  ]
+}

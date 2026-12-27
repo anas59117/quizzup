@@ -1,0 +1,773 @@
+{
+  "topic": "kylian_mbappe",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : club où il remporte la Ligue 1 à dix-huit ans ?",
+      "fr": {
+        "text": "Quel club Mbappé a-t-il quitté pour rejoindre le PSG en 2017 ?",
+        "answers": [
+          "Lyon",
+          "Lille",
+          "AS Monaco",
+          "Marseille"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "Which club did Mbappé leave to join PSG in 2017?",
+        "answers": [
+          "Lyon",
+          "Lille",
+          "AS Monaco",
+          "Marseille"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à AS Monaco ?",
+      "fr": {
+        "text": "À quel âge Mbappé a-t-il fait ses débuts avec l'équipe première de Monaco ?",
+        "answers": [
+          "15",
+          "18",
+          "19",
+          "16"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How old was Mbappé when he made his Monaco first-team debut?",
+        "answers": [
+          "15",
+          "18",
+          "19",
+          "16"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : club rejoint d’abord sous forme de prêt en 2017 ?",
+      "fr": {
+        "text": "Combien de saisons Mbappé a-t-il passées au PSG entre 2017 et 2024 ?",
+        "answers": [
+          "5",
+          "7",
+          "6",
+          "8"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many seasons did Mbappé spend at PSG from 2017 to 2024?",
+        "answers": [
+          "5",
+          "7",
+          "6",
+          "8"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Paris Saint-Germain ?",
+      "fr": {
+        "text": "Combien de buts Mbappé a-t-il inscrits au PSG toutes compétitions confondues ?",
+        "answers": [
+          "200",
+          "228",
+          "256",
+          "301"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many goals did Mbappé score for PSG in all competitions?",
+        "answers": [
+          "200",
+          "228",
+          "256",
+          "301"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : club espagnol rejoint libre après son départ de Paris ?",
+      "fr": {
+        "text": "Contre quel club Mbappé a-t-il marqué son premier but officiel au Real Madrid ?",
+        "answers": [
+          "Atalanta",
+          "Séville",
+          "Villarreal",
+          "Valence"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefasupercup/news/0290-1b9cb774481e-880cbe608abf-1000--real-madrid-2-0-atalanta-mbappe-scores-as-los-blancos-claim/"
+      },
+      "en": {
+        "text": "Against which club did Mbappé score his first competitive Real Madrid goal?",
+        "answers": [
+          "Atalanta",
+          "Sevilla",
+          "Villarreal",
+          "Valencia"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Real Madrid ?",
+      "fr": {
+        "text": "Dans quelle compétition Mbappé a-t-il fait ses débuts officiels au Real Madrid ?",
+        "answers": [
+          "Ligue des champions",
+          "Supercoupe de l'UEFA",
+          "Coupe du Roi",
+          "Liga"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefasupercup/news/0290-1b9cb774481e-880cbe608abf-1000--real-madrid-2-0-atalanta-mbappe-scores-as-los-blancos-claim/"
+      },
+      "en": {
+        "text": "In which competition did Mbappé make his competitive Real Madrid debut?",
+        "answers": [
+          "Champions League",
+          "UEFA Super Cup",
+          "Copa del Rey",
+          "La Liga"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : tournoi où il devient champion à dix-neuf ans ?",
+      "fr": {
+        "text": "Combien de buts Mbappé a-t-il inscrits au Mondial 2022 ?",
+        "answers": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many goals did Mbappé score at the 2022 World Cup?",
+        "answers": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Coupe du monde 2018 ?",
+      "fr": {
+        "text": "Combien de buts Mbappé totalisait-il en finales de Coupe du monde après celle de 2022 ?",
+        "answers": [
+          "4",
+          "2",
+          "3",
+          "5"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many World Cup final goals had Mbappé scored after the 2022 final?",
+        "answers": [
+          "4",
+          "2",
+          "3",
+          "5"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : match où il inscrit un triplé contre l’Argentine ?",
+      "fr": {
+        "text": "Quel trophée de jeunes Mbappé a-t-il remporté avec la France en 2016 ?",
+        "answers": [
+          "Mondial des moins de 17 ans",
+          "Euro des moins de 21 ans",
+          "Euro des moins de 19 ans",
+          "Mondial des moins de 20 ans"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "Which youth trophy did Mbappé win with France in 2016?",
+        "answers": [
+          "Under-17 World Cup",
+          "European Under-21 Championship",
+          "European Under-19 Championship",
+          "Under-20 World Cup"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Finale 2022 ?",
+      "fr": {
+        "text": "Quel pays la France de Mbappé a-t-elle battu en finale de l'Euro U19 2016 ?",
+        "answers": [
+          "Espagne",
+          "Portugal",
+          "Allemagne",
+          "Italie"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/under19/history/2016/"
+      },
+      "en": {
+        "text": "Which country did Mbappé's France beat in the 2016 Under-19 EURO final?",
+        "answers": [
+          "Spain",
+          "Portugal",
+          "Germany",
+          "Italy"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : adversaire contre lequel il marque en finale mondiale à Moscou ?",
+      "fr": {
+        "text": "Combien de buts Mbappé a-t-il marqués en demi-finale de l'Euro U19 2016 contre le Portugal ?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/under19/news/0252-0cda562383c3-d65960aacc74-1000--six-goal-augustin-crowned-top-scorer/"
+      },
+      "en": {
+        "text": "How many goals did Mbappé score against Portugal in the 2016 Under-19 EURO semi-final?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Croatie ?",
+      "fr": {
+        "text": "Quel coéquipier a devancé Mbappé au classement des buteurs de l'Euro U19 2016 ?",
+        "answers": [
+          "Ludovic Blas",
+          "Lucas Tousart",
+          "Jean-Kévin Augustin",
+          "Issa Diop"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/under19/news/0252-0cda562383c3-d65960aacc74-1000--six-goal-augustin-crowned-top-scorer/"
+      },
+      "en": {
+        "text": "Which teammate finished above Mbappé in the 2016 Under-19 EURO scoring chart?",
+        "answers": [
+          "Ludovic Blas",
+          "Lucas Tousart",
+          "Jean-Kévin Augustin",
+          "Issa Diop"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : adversaire de son doublé en huitième de finale à Kazan ?",
+      "fr": {
+        "text": "Combien de buts Mbappé a-t-il marqués pendant l'Euro U19 2016 ?",
+        "answers": [
+          "5",
+          "3",
+          "4",
+          "6"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/under19/news/0252-0cda562383c3-d65960aacc74-1000--six-goal-augustin-crowned-top-scorer/"
+      },
+      "en": {
+        "text": "How many goals did Mbappé score at the 2016 Under-19 EURO?",
+        "answers": [
+          "5",
+          "3",
+          "4",
+          "6"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Argentine ?",
+      "fr": {
+        "text": "Dans quel pays s'est déroulée la phase finale de l'Euro U19 2016 remportée par Mbappé ?",
+        "answers": [
+          "France",
+          "Allemagne",
+          "Italie",
+          "Angleterre"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/under19/history/2016/"
+      },
+      "en": {
+        "text": "Which country hosted the 2016 Under-19 EURO finals won by Mbappé?",
+        "answers": [
+          "France",
+          "Germany",
+          "Italy",
+          "England"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : trophée international remporté après un but en finale contre l’Espagne ?",
+      "fr": {
+        "text": "Contre quel club Mbappé a-t-il inscrit son premier but en Ligue des champions ?",
+        "answers": [
+          "Juventus",
+          "Borussia Dortmund",
+          "Bayer Leverkusen",
+          "Manchester City"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "Against which club did Mbappé score his first Champions League goal?",
+        "answers": [
+          "Juventus",
+          "Borussia Dortmund",
+          "Bayer Leverkusen",
+          "Manchester City"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Ligue des nations 2021 ?",
+      "fr": {
+        "text": "Combien de buts Mbappé a-t-il marqués en Ligue des champions 2016-2017 ?",
+        "answers": [
+          "6",
+          "4",
+          "5",
+          "8"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many goals did Mbappé score in the 2016-17 Champions League?",
+        "answers": [
+          "6",
+          "4",
+          "5",
+          "8"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : distinction obtenue avec huit buts au Qatar ?",
+      "fr": {
+        "text": "Quel club affrontait Mbappé lors de ses débuts en Ligue des champions avec Monaco ?",
+        "answers": [
+          "Tottenham",
+          "CSKA Moscou",
+          "Bayer Leverkusen",
+          "Manchester City"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "Which club did Mbappé face on his Champions League debut for Monaco?",
+        "answers": [
+          "Tottenham",
+          "CSKA Moscow",
+          "Bayer Leverkusen",
+          "Manchester City"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Soulier d’or 2022 ?",
+      "fr": {
+        "text": "En quelle année Mbappé a-t-il rejoint le centre de formation de Monaco ?",
+        "answers": [
+          "2011",
+          "2012",
+          "2014",
+          "2013"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "In which year did Mbappé join Monaco's youth academy?",
+        "answers": [
+          "2011",
+          "2012",
+          "2014",
+          "2013"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : numéro généralement porté avec l’équipe de France ?",
+      "fr": {
+        "text": "À quel âge Mbappé a-t-il inscrit son premier but avec l'équipe première de Monaco ?",
+        "answers": [
+          "15",
+          "17",
+          "16",
+          "18"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How old was Mbappé when he scored his first Monaco first-team goal?",
+        "answers": [
+          "15",
+          "17",
+          "16",
+          "18"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Numéro 10 ?",
+      "fr": {
+        "text": "Quel prix récompensant un joueur de moins de 21 ans Mbappé a-t-il remporté en 2017 ?",
+        "answers": [
+          "Trophée Yachine",
+          "Prix Puskás",
+          "Golden Boy",
+          "Ballon d'or"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "Which award for an under-21 player did Mbappé win in 2017?",
+        "answers": [
+          "Yashin Trophy",
+          "Puskás Award",
+          "Golden Boy",
+          "Ballon d'Or"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : commune où il grandit et commence le football ?",
+      "fr": {
+        "text": "Combien de championnats de France Mbappé a-t-il remportés avec le PSG ?",
+        "answers": [
+          "6",
+          "4",
+          "5",
+          "7"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many French league titles did Mbappé win with PSG?",
+        "answers": [
+          "6",
+          "4",
+          "5",
+          "7"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Bondy ?",
+      "fr": {
+        "text": "Combien de Coupes de France Mbappé a-t-il remportées avec le PSG ?",
+        "answers": [
+          "2",
+          "4",
+          "3",
+          "5"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many French Cups did Mbappé win with PSG?",
+        "answers": [
+          "2",
+          "4",
+          "3",
+          "5"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : centre fédéral intégré durant sa formation ?",
+      "fr": {
+        "text": "Combien de trophées collectifs Mbappé a-t-il gagnés au PSG ?",
+        "answers": [
+          "12",
+          "15",
+          "20",
+          "17"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many team trophies did Mbappé win at PSG?",
+        "answers": [
+          "12",
+          "15",
+          "20",
+          "17"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Clairefontaine ?",
+      "fr": {
+        "text": "Combien de buts Mbappé a-t-il marqués toutes compétitions confondues lors de sa dernière saison au PSG ?",
+        "answers": [
+          "44",
+          "35",
+          "39",
+          "50"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many goals did Mbappé score in all competitions in his final PSG season?",
+        "answers": [
+          "44",
+          "35",
+          "39",
+          "50"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : président de Monaco lors de son éclosion ?",
+      "fr": {
+        "text": "Combien de buts Mbappé a-t-il inscrits en Ligue 1 lors de la saison 2023-2024 ?",
+        "answers": [
+          "21",
+          "24",
+          "27",
+          "30"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "How many Ligue 1 goals did Mbappé score in 2023-24?",
+        "answers": [
+          "21",
+          "24",
+          "27",
+          "30"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Dmitri Rybolovlev ?",
+      "fr": {
+        "text": "En quittant le PSG en 2024, combien de fois de suite Mbappé avait-il fini meilleur buteur de Ligue 1 ?",
+        "answers": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-nuevo-jugador-del-real-madrid-03-06-2024"
+      },
+      "en": {
+        "text": "On leaving PSG in 2024, how many consecutive Ligue 1 top-scorer finishes had Mbappé achieved?",
+        "answers": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : entraîneur lors de sa première saison parisienne ?",
+      "fr": {
+        "text": "Qui a offert la passe décisive à Mbappé pour son but en Supercoupe de l'UEFA 2024 ?",
+        "answers": [
+          "Vinícius Júnior",
+          "Jude Bellingham",
+          "Federico Valverde",
+          "Rodrygo"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefasupercup/news/0290-1b9cb774481e-880cbe608abf-1000--real-madrid-2-0-atalanta-mbappe-scores-as-los-blancos-claim/"
+      },
+      "en": {
+        "text": "Who assisted Mbappé's goal in the 2024 UEFA Super Cup?",
+        "answers": [
+          "Vinícius Júnior",
+          "Jude Bellingham",
+          "Federico Valverde",
+          "Rodrygo"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Unai Emery ?",
+      "fr": {
+        "text": "Dans quelle ville Mbappé a-t-il remporté son premier trophée avec le Real Madrid ?",
+        "answers": [
+          "Madrid",
+          "Paris",
+          "Varsovie",
+          "Londres"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefasupercup/news/0290-1b9cb774481e-880cbe608abf-1000--real-madrid-2-0-atalanta-mbappe-scores-as-los-blancos-claim/"
+      },
+      "en": {
+        "text": "In which city did Mbappé win his first trophy with Real Madrid?",
+        "answers": [
+          "Madrid",
+          "Paris",
+          "Warsaw",
+          "London"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : sélectionneur qui le lance chez les Bleus en 2017 ?",
+      "fr": {
+        "text": "Qui a marqué l'autre but du Real Madrid lors de la Supercoupe de l'UEFA 2024, avec Mbappé ?",
+        "answers": [
+          "Federico Valverde",
+          "Vinícius Júnior",
+          "Rodrygo",
+          "Dani Carvajal"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/uefasupercup/news/0290-1b9cb774481e-880cbe608abf-1000--real-madrid-2-0-atalanta-mbappe-scores-as-los-blancos-claim/"
+      },
+      "en": {
+        "text": "Who scored Real Madrid's other goal alongside Mbappé in the 2024 UEFA Super Cup?",
+        "answers": [
+          "Federico Valverde",
+          "Vinícius Júnior",
+          "Rodrygo",
+          "Dani Carvajal"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Didier Deschamps ?",
+      "fr": {
+        "text": "Quel entraîneur dirigeait le Real Madrid lors des débuts officiels de Mbappé en 2024 ?",
+        "answers": [
+          "Zinédine Zidane",
+          "Carlo Ancelotti",
+          "José Mourinho",
+          "Rafael Benítez"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefasupercup/news/0290-1b9cb774481e-880cbe608abf-1000--real-madrid-2-0-atalanta-mbappe-scores-as-los-blancos-claim/"
+      },
+      "en": {
+        "text": "Who coached Real Madrid on Mbappé's competitive debut in 2024?",
+        "answers": [
+          "Zinédine Zidane",
+          "Carlo Ancelotti",
+          "José Mourinho",
+          "Rafael Benítez"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Kylian Mbappé », quel repère de la carrière de Mbappé correspond à cette description : adversaire contre lequel il inscrit son premier but professionnel ?",
+      "fr": {
+        "text": "Dans quel stade Mbappé a-t-il été présenté aux supporters du Real Madrid en juillet 2024 ?",
+        "answers": [
+          "Metropolitano",
+          "Camp Nou",
+          "Mestalla",
+          "Santiago-Bernabéu"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-presentado-como-nuevo-jugador-del-real-madrid-16-07-2024"
+      },
+      "en": {
+        "text": "At which stadium was Mbappé unveiled to Real Madrid fans in July 2024?",
+        "answers": [
+          "Metropolitano",
+          "Camp Nou",
+          "Mestalla",
+          "Santiago-Bernabéu"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Kylian Mbappé », quelle description correspond à Troyes ?",
+      "fr": {
+        "text": "Quel président a accueilli Mbappé lors de sa présentation au Real Madrid en 2024 ?",
+        "answers": [
+          "Florentino Pérez",
+          "Joan Laporta",
+          "Nasser Al-Khelaïfi",
+          "Enrique Cerezo"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-presentado-como-nuevo-jugador-del-real-madrid-16-07-2024"
+      },
+      "en": {
+        "text": "Which president welcomed Mbappé at his Real Madrid unveiling in 2024?",
+        "answers": [
+          "Florentino Pérez",
+          "Joan Laporta",
+          "Nasser Al-Khelaïfi",
+          "Enrique Cerezo"
+        ]
+      }
+    }
+  ]
+}

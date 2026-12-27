@@ -1,0 +1,773 @@
+{
+  "topic": "thierry_henry",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : club formateur où Henry débute sous Arsène Wenger ?",
+      "fr": {
+        "text": "Quel club italien Henry a-t-il quitté pour signer à Arsenal en 1999 ?",
+        "answers": [
+          "AC Milan",
+          "Inter Milan",
+          "Juventus",
+          "Parme"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/news-media/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/"
+      },
+      "en": {
+        "text": "Which Italian club did Henry leave to join Arsenal in 1999?",
+        "answers": [
+          "AC Milan",
+          "Inter Milan",
+          "Juventus",
+          "Parma"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à AS Monaco ?",
+      "fr": {
+        "text": "En quelle année Henry a-t-il rejoint Arsenal pour la première fois ?",
+        "answers": [
+          "1997",
+          "2001",
+          "2003",
+          "1999"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.premierleague.com/en/news/2103122"
+      },
+      "en": {
+        "text": "In which year did Henry first join Arsenal?",
+        "answers": [
+          "1997",
+          "2001",
+          "2003",
+          "1999"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : club italien où il passe quelques mois avant Arsenal ?",
+      "fr": {
+        "text": "Quel surnom porte l'Arsenal de Henry resté invaincu en championnat en 2003-2004 ?",
+        "answers": [
+          "Les Busby Babes",
+          "Les Invincibles",
+          "Les Galactiques",
+          "Les Class of 92"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.premierleague.com/en/news/2103122"
+      },
+      "en": {
+        "text": "What is the nickname of Henry's Arsenal side that went unbeaten in the 2003-04 league season?",
+        "answers": [
+          "The Busby Babes",
+          "The Invincibles",
+          "The Galácticos",
+          "The Class of 92"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Juventus ?",
+      "fr": {
+        "text": "Combien de titres de Premier League Henry a-t-il remportés à Arsenal ?",
+        "answers": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.premierleague.com/en/news/2103122"
+      },
+      "en": {
+        "text": "How many Premier League titles did Henry win at Arsenal?",
+        "answers": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : club dont il devient le meilleur buteur historique ?",
+      "fr": {
+        "text": "Combien de passes décisives Henry a-t-il délivrées en Premier League en 2002-2003 ?",
+        "answers": [
+          "20",
+          "12",
+          "16",
+          "24"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.premierleague.com/en/news/2103122"
+      },
+      "en": {
+        "text": "How many Premier League assists did Henry provide in 2002-03?",
+        "answers": [
+          "20",
+          "12",
+          "16",
+          "24"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Arsenal ?",
+      "fr": {
+        "text": "Avec quel autre attaquant Henry a-t-il inauguré le Hall of Fame de la Premier League en 2021 ?",
+        "answers": [
+          "Wayne Rooney",
+          "Alan Shearer",
+          "Eric Cantona",
+          "Didier Drogba"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.premierleague.com/en/news/2103122"
+      },
+      "en": {
+        "text": "Which other striker joined Henry as an inaugural Premier League Hall of Fame inductee in 2021?",
+        "answers": [
+          "Wayne Rooney",
+          "Alan Shearer",
+          "Eric Cantona",
+          "Didier Drogba"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : club avec lequel il réalise le triplé en 2009 ?",
+      "fr": {
+        "text": "Quel buteur Henry a-t-il dépassé pour devenir meilleur buteur de l'histoire d'Arsenal ?",
+        "answers": [
+          "Cliff Bastin",
+          "Dennis Bergkamp",
+          "John Radford",
+          "Ian Wright"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/news-media/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/"
+      },
+      "en": {
+        "text": "Which scorer did Henry overtake to become Arsenal's all-time leading scorer?",
+        "answers": [
+          "Cliff Bastin",
+          "Dennis Bergkamp",
+          "John Radford",
+          "Ian Wright"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à FC Barcelone ?",
+      "fr": {
+        "text": "Contre quel club Henry a-t-il battu le record de buts d'Arsenal en octobre 2005 ?",
+        "answers": [
+          "Sparta Prague",
+          "Ajax",
+          "Porto",
+          "Rosenborg"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/news-media/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/"
+      },
+      "en": {
+        "text": "Against which club did Henry break Arsenal's scoring record in October 2005?",
+        "answers": [
+          "Sparta Praha",
+          "Ajax",
+          "Porto",
+          "Rosenborg"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : club de MLS où il termine sa carrière de joueur ?",
+      "fr": {
+        "text": "Quel club Henry a-t-il battu sur son but solitaire au Bernabéu en février 2006 ?",
+        "answers": [
+          "Atlético de Madrid",
+          "Valence",
+          "Real Madrid",
+          "Deportivo La Corogne"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/news-media/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/"
+      },
+      "en": {
+        "text": "Which club did Henry beat with his solo goal at the Bernabéu in February 2006?",
+        "answers": [
+          "Atlético Madrid",
+          "Valencia",
+          "Real Madrid",
+          "Deportivo La Coruña"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à New York Red Bulls ?",
+      "fr": {
+        "text": "Qui a donné le ballon à Henry avant son but au Bernabéu en février 2006 ?",
+        "answers": [
+          "Robert Pirès",
+          "Gilberto Silva",
+          "Freddie Ljungberg",
+          "Cesc Fàbregas"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.uefa.com/news-media/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/"
+      },
+      "en": {
+        "text": "Who passed the ball to Henry before his goal at the Bernabéu in February 2006?",
+        "answers": [
+          "Robert Pirès",
+          "Gilberto Silva",
+          "Freddie Ljungberg",
+          "Cesc Fàbregas"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : surnom de l’équipe d’Arsenal championne sans défaite ?",
+      "fr": {
+        "text": "Quel gardien Henry a-t-il battu lors de son but au Bernabéu en février 2006 ?",
+        "answers": [
+          "Víctor Valdés",
+          "Iker Casillas",
+          "Santiago Cañizares",
+          "Jens Lehmann"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/news-media/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/"
+      },
+      "en": {
+        "text": "Which goalkeeper did Henry beat with his goal at the Bernabéu in February 2006?",
+        "answers": [
+          "Víctor Valdés",
+          "Iker Casillas",
+          "Santiago Cañizares",
+          "Jens Lehmann"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Invincibles ?",
+      "fr": {
+        "text": "Contre quel club Henry a-t-il marqué lors de son retour à Arsenal en janvier 2012 ?",
+        "answers": [
+          "Sunderland",
+          "Blackburn Rovers",
+          "Leeds United",
+          "Bolton Wanderers"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/news-media/news/0254-0d7dc0ba76f0-c217538d69cc-1000--arsenal-s-henry-hails-unforgettable-return/"
+      },
+      "en": {
+        "text": "Against which club did Henry score on his Arsenal return in January 2012?",
+        "answers": [
+          "Sunderland",
+          "Blackburn Rovers",
+          "Leeds United",
+          "Bolton Wanderers"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : stade historique d’Arsenal jusqu’en 2006 ?",
+      "fr": {
+        "text": "Quel club américain a prêté Henry à Arsenal pour son retour en 2012 ?",
+        "answers": [
+          "New York Red Bulls",
+          "LA Galaxy",
+          "Chicago Fire",
+          "Seattle Sounders"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.uefa.com/news-media/news/0254-0d7dc0ba76f0-c217538d69cc-1000--arsenal-s-henry-hails-unforgettable-return/"
+      },
+      "en": {
+        "text": "Which American club loaned Henry to Arsenal for his 2012 return?",
+        "answers": [
+          "New York Red Bulls",
+          "LA Galaxy",
+          "Chicago Fire",
+          "Seattle Sounders"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Highbury ?",
+      "fr": {
+        "text": "Dans quelle compétition Henry a-t-il marqué son but de retour contre Leeds en 2012 ?",
+        "answers": [
+          "Premier League",
+          "FA Cup",
+          "Coupe de la Ligue",
+          "Ligue des champions"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/news-media/news/0254-0d7dc0ba76f0-c217538d69cc-1000--arsenal-s-henry-hails-unforgettable-return/"
+      },
+      "en": {
+        "text": "In which competition did Henry score his comeback goal against Leeds in 2012?",
+        "answers": [
+          "Premier League",
+          "FA Cup",
+          "League Cup",
+          "Champions League"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : adversaire du barrage marqué par sa main avant la passe décisive ?",
+      "fr": {
+        "text": "Quel club Henry a-t-il rejoint en quittant Arsenal en 2007 ?",
+        "answers": [
+          "Real Madrid",
+          "Inter Milan",
+          "Bayern Munich",
+          "FC Barcelone"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fcbarcelona.com/en/football/first-team/noticias/1143840/fc-barcelona-legends-thierry-henry"
+      },
+      "en": {
+        "text": "Which club did Henry join after leaving Arsenal in 2007?",
+        "answers": [
+          "Real Madrid",
+          "Inter Milan",
+          "Bayern Munich",
+          "Barcelona"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Irlande ?",
+      "fr": {
+        "text": "Quel numéro Henry portait-il au FC Barcelone ?",
+        "answers": [
+          "14",
+          "7",
+          "9",
+          "12"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fcbarcelona.com/en/football/first-team/noticies/2178567/14-anys-de-la-presentaci-de-thierry-henry"
+      },
+      "en": {
+        "text": "Which shirt number did Henry wear at Barcelona?",
+        "answers": [
+          "14",
+          "7",
+          "9",
+          "12"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : adversaire contre lequel il marque en quart de finale à Francfort ?",
+      "fr": {
+        "text": "Quel entraîneur dirigeait le Barça lors de l'arrivée d'Henry en 2007 ?",
+        "answers": [
+          "Pep Guardiola",
+          "Louis van Gaal",
+          "Frank Rijkaard",
+          "Tito Vilanova"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fcbarcelona.com/en/news/755613/ten-years-since-the-arrival-of-thierry-henry-at-fc-barcelona"
+      },
+      "en": {
+        "text": "Who coached Barça when Henry arrived in 2007?",
+        "answers": [
+          "Pep Guardiola",
+          "Louis van Gaal",
+          "Frank Rijkaard",
+          "Tito Vilanova"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Brésil ?",
+      "fr": {
+        "text": "Quel entraîneur dirigeait Henry lors du sextuplé du Barça en 2009 ?",
+        "answers": [
+          "Frank Rijkaard",
+          "Luis Enrique",
+          "Tata Martino",
+          "Pep Guardiola"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fcbarcelona.com/en/news/755613/ten-years-since-the-arrival-of-thierry-henry-at-fc-barcelona"
+      },
+      "en": {
+        "text": "Who coached Henry during Barça's 2009 sextuple?",
+        "answers": [
+          "Frank Rijkaard",
+          "Luis Enrique",
+          "Tata Martino",
+          "Pep Guardiola"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : adversaire de sa finale mondiale perdue aux tirs au but en 2006 ?",
+      "fr": {
+        "text": "Quel club Henry a-t-il battu en finale de Ligue des champions 2009 ?",
+        "answers": [
+          "Chelsea",
+          "Manchester United",
+          "Liverpool",
+          "Arsenal"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/024f-0e998b5a66c9-a7c946554f99-1000--champions-league-100-club-thierry-henry/"
+      },
+      "en": {
+        "text": "Which club did Henry beat in the 2009 Champions League final?",
+        "answers": [
+          "Chelsea",
+          "Manchester United",
+          "Liverpool",
+          "Arsenal"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Italie ?",
+      "fr": {
+        "text": "Dans quelle ville Henry a-t-il remporté la finale européenne de 2009 ?",
+        "answers": [
+          "Paris",
+          "Moscou",
+          "Rome",
+          "Athènes"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/uefachampionsleague/news/024f-0e998b5a66c9-a7c946554f99-1000--champions-league-100-club-thierry-henry/"
+      },
+      "en": {
+        "text": "In which city did Henry win the 2009 European final?",
+        "answers": [
+          "Paris",
+          "Moscow",
+          "Rome",
+          "Athens"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : adversaire contre lequel il inscrit son premier but mondial ?",
+      "fr": {
+        "text": "Combien de buts Henry a-t-il marqués dans le Clásico gagné 6-2 par le Barça en mai 2009 ?",
+        "answers": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fcbarcelona.com/en/news/755613/ten-years-since-the-arrival-of-thierry-henry-at-fc-barcelona"
+      },
+      "en": {
+        "text": "How many goals did Henry score in Barça's 6-2 Clásico win in May 2009?",
+        "answers": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Afrique du Sud ?",
+      "fr": {
+        "text": "Combien de saisons Henry a-t-il jouées au FC Barcelone ?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fcbarcelona.com/en/football/first-team/noticias/1143840/fc-barcelona-legends-thierry-henry"
+      },
+      "en": {
+        "text": "How many seasons did Henry play for Barcelona?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : entraîneur qui le transforme durablement en avant-centre ?",
+      "fr": {
+        "text": "Combien de buts officiels Henry a-t-il inscrits au FC Barcelone ?",
+        "answers": [
+          "29",
+          "69",
+          "89",
+          "49"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fcbarcelona.com/en/football/first-team/noticias/1143840/fc-barcelona-legends-thierry-henry"
+      },
+      "en": {
+        "text": "How many competitive goals did Henry score for Barcelona?",
+        "answers": [
+          "29",
+          "69",
+          "89",
+          "49"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Arsène Wenger ?",
+      "fr": {
+        "text": "En quelle année Henry a-t-il quitté Barcelone pour les New York Red Bulls ?",
+        "answers": [
+          "2010",
+          "2008",
+          "2009",
+          "2011"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fcbarcelona.com/en/football/first-team/noticies/2178567/14-anys-de-la-presentaci-de-thierry-henry"
+      },
+      "en": {
+        "text": "In which year did Henry leave Barcelona for New York Red Bulls?",
+        "answers": [
+          "2010",
+          "2008",
+          "2009",
+          "2011"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : récompense remportée deux saisons consécutives ?",
+      "fr": {
+        "text": "Contre quel pays Henry a-t-il marqué un but en or en finale de la Coupe des confédérations 2003 ?",
+        "answers": [
+          "Brésil",
+          "Turquie",
+          "Cameroun",
+          "Colombie"
+        ],
+        "correct": 2,
+        "editorialSource": "https://inside.fifa.com/en/tournaments/mens/confederationscup/france2003/news/the-decisive-goal-henry-secures-france-title-defence-2884187"
+      },
+      "en": {
+        "text": "Against which country did Henry score a golden goal in the 2003 Confederations Cup final?",
+        "answers": [
+          "Brazil",
+          "Turkey",
+          "Cameroon",
+          "Colombia"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Soulier d’or européen ?",
+      "fr": {
+        "text": "Qui a adressé le centre repris par Henry pour gagner la finale de la Coupe des confédérations 2003 ?",
+        "answers": [
+          "Bixente Lizarazu",
+          "Willy Sagnol",
+          "Sylvain Wiltord",
+          "Lilian Thuram"
+        ],
+        "correct": 3,
+        "editorialSource": "https://inside.fifa.com/en/tournaments/mens/confederationscup/france2003/news/the-decisive-goal-henry-secures-france-title-defence-2884187"
+      },
+      "en": {
+        "text": "Who supplied the cross for Henry's winner in the 2003 Confederations Cup final?",
+        "answers": [
+          "Bixente Lizarazu",
+          "Willy Sagnol",
+          "Sylvain Wiltord",
+          "Lilian Thuram"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : numéro emblématique porté à Arsenal ?",
+      "fr": {
+        "text": "Combien de buts Henry a-t-il inscrits à la Coupe des confédérations 2003 ?",
+        "answers": [
+          "2",
+          "4",
+          "3",
+          "6"
+        ],
+        "correct": 1,
+        "editorialSource": "https://inside.fifa.com/en/tournaments/mens/confederationscup/france2003/news/the-decisive-goal-henry-secures-france-title-defence-2884187"
+      },
+      "en": {
+        "text": "How many goals did Henry score at the 2003 Confederations Cup?",
+        "answers": [
+          "2",
+          "4",
+          "3",
+          "6"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Numéro 14 ?",
+      "fr": {
+        "text": "Contre quel pays Henry a-t-il marqué le but égalisateur en demi-finale de l'Euro 2000 ?",
+        "answers": [
+          "Espagne",
+          "Italie",
+          "Portugal",
+          "Pays-Bas"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.uefa.com/news-media/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/"
+      },
+      "en": {
+        "text": "Against which country did Henry score the equaliser in the EURO 2000 semi-final?",
+        "answers": [
+          "Spain",
+          "Italy",
+          "Portugal",
+          "Netherlands"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : sélection dont il devient entraîneur adjoint ?",
+      "fr": {
+        "text": "Contre quel pays Henry a-t-il inscrit un doublé au Mondial 1998 ?",
+        "answers": [
+          "Arabie saoudite",
+          "Afrique du Sud",
+          "Danemark",
+          "Paraguay"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/mundiales-thierry-henry-cuantos-gano-goles?searchOverlay=1"
+      },
+      "en": {
+        "text": "Against which country did Henry score twice at the 1998 World Cup?",
+        "answers": [
+          "Saudi Arabia",
+          "South Africa",
+          "Denmark",
+          "Paraguay"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Belgique ?",
+      "fr": {
+        "text": "Contre quel pays Henry a-t-il inscrit son premier but en Coupe du monde ?",
+        "answers": [
+          "Arabie saoudite",
+          "Afrique du Sud",
+          "Danemark",
+          "Croatie"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/mundiales-thierry-henry-cuantos-gano-goles?searchOverlay=1"
+      },
+      "en": {
+        "text": "Against which country did Henry score his first World Cup goal?",
+        "answers": [
+          "Saudi Arabia",
+          "South Africa",
+          "Denmark",
+          "Croatia"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Thierry Henry », quel repère de la carrière de Thierry Henry correspond à cette description : sélection menée à l’argent olympique comme entraîneur ?",
+      "fr": {
+        "text": "De quel sélectionneur Henry était-il l'adjoint avec la Belgique au Mondial 2018 ?",
+        "answers": [
+          "Marc Wilmots",
+          "Dick Advocaat",
+          "Domenico Tedesco",
+          "Roberto Martínez"
+        ],
+        "correct": 3,
+        "editorialSource": "https://inside.fifa.com/fr/tournaments/mens/worldcup/1998france/news/joyeux-anniversaire-thierry-henry"
+      },
+      "en": {
+        "text": "Whose assistant was Henry with Belgium at the 2018 World Cup?",
+        "answers": [
+          "Marc Wilmots",
+          "Dick Advocaat",
+          "Domenico Tedesco",
+          "Roberto Martínez"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Thierry Henry », quelle description correspond à Équipe de France Espoirs ?",
+      "fr": {
+        "text": "En quelle année Henry a-t-il annoncé sa retraite de joueur ?",
+        "answers": [
+          "2014",
+          "2012",
+          "2013",
+          "2016"
+        ],
+        "correct": 0,
+        "editorialSource": "https://inside.fifa.com/fr/tournaments/mens/worldcup/1998france/news/joyeux-anniversaire-thierry-henry"
+      },
+      "en": {
+        "text": "In which year did Henry announce his retirement as a player?",
+        "answers": [
+          "2014",
+          "2012",
+          "2013",
+          "2016"
+        ]
+      }
+    }
+  ]
+}

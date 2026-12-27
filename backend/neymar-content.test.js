@@ -49,7 +49,9 @@ test('translation rebuilds keep the reviewed Neymar repairs and respect a narrow
   const reviewed = require('./data/localization/en-neymar-reviewed.json').questions;
   const overrides = loadReviewedTranslationOverrides();
   const dictionary = require('./data/localization/en.json');
-  assert.equal(Object.keys(reviewed).length, 38);
+  assert.equal(Object.keys(reviewed).length, 39);
+  const returnToSantos = questions.find(q => q.text === 'Quel club Neymar a-t-il retrouvé en 2025 ?');
+  assert.equal(reviewed[fingerprintQuestion(returnToSantos)].text, 'Which club did Neymar return to in 2025?');
   for (const [key, translation] of Object.entries(reviewed)) {
     assert.deepEqual(overrides.questions[key], translation);
     assert.deepEqual(dictionary.questions[key], translation);

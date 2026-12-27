@@ -1,0 +1,773 @@
+{
+  "topic": "uncharted",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : aventurier descendant supposé de Francis Drake ?",
+      "fr": {
+        "text": "Quel aventurier d'Uncharted affirme descendre du navigateur Francis Drake ?",
+        "answers": [
+          "Eddy Raja",
+          "Victor Sullivan",
+          "Nathan Drake",
+          "Gabriel Roman"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which Uncharted adventurer claims to descend from the navigator Francis Drake?",
+        "answers": [
+          "Eddy Raja",
+          "Victor Sullivan",
+          "Nathan Drake",
+          "Gabriel Roman"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Uncharted », quelle description correspond à Nathan Drake ?",
+      "fr": {
+        "text": "Quelle cité légendaire Nathan recherche-t-il dans Drake's Fortune ?",
+        "answers": [
+          "Libertalia",
+          "Shambhala",
+          "Ubar",
+          "El Dorado"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which legendary city does Nathan seek in Drake's Fortune?",
+        "answers": [
+          "Libertalia",
+          "Shambhala",
+          "Ubar",
+          "El Dorado"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : mentor moustachu et pilote surnommé Sully ?",
+      "fr": {
+        "text": "Quel est le nom complet de Sully dans Uncharted ?",
+        "answers": [
+          "Eddy Raja",
+          "Victor Sullivan",
+          "Gabriel Roman",
+          "Zoran Lazarević"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "What is Sully's full name in Uncharted?",
+        "answers": [
+          "Eddy Raja",
+          "Victor Sullivan",
+          "Gabriel Roman",
+          "Zoran Lazarević"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Uncharted », quelle description correspond à Victor Sullivan ?",
+      "fr": {
+        "text": "Quelle cité mythique est au cœur d'Uncharted 2: Among Thieves ?",
+        "answers": [
+          "Ubar",
+          "El Dorado",
+          "Shambhala",
+          "Libertalia"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which mythical city is central to Uncharted 2: Among Thieves?",
+        "answers": [
+          "Ubar",
+          "El Dorado",
+          "Shambhala",
+          "Libertalia"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : journaliste qui devient l’épouse de Nathan ?",
+      "fr": {
+        "text": "Quelle journaliste épouse Nathan Drake dans Uncharted ?",
+        "answers": [
+          "Elena Fisher",
+          "Nadine Ross",
+          "Chloe Frazer",
+          "Katherine Marlowe"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which journalist marries Nathan Drake in Uncharted?",
+        "answers": [
+          "Elena Fisher",
+          "Nadine Ross",
+          "Chloe Frazer",
+          "Katherine Marlowe"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Uncharted », quelle description correspond à Elena Fisher ?",
+      "fr": {
+        "text": "Quelle cité est surnommée l'Atlantide des sables dans Uncharted 3 ?",
+        "answers": [
+          "Shambhala",
+          "Ubar",
+          "El Dorado",
+          "Libertalia"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which city is called the Atlantis of the Sands in Uncharted 3?",
+        "answers": [
+          "Shambhala",
+          "Ubar",
+          "El Dorado",
+          "Libertalia"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : chasseuse de trésors australo-indienne et partenaire de Drake ?",
+      "fr": {
+        "text": "Quelle chasseuse de trésors est l'héroïne d'Uncharted: The Lost Legacy ?",
+        "answers": [
+          "Nadine Ross",
+          "Elena Fisher",
+          "Katherine Marlowe",
+          "Chloe Frazer"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "Which treasure hunter is the protagonist of Uncharted: The Lost Legacy?",
+        "answers": [
+          "Nadine Ross",
+          "Elena Fisher",
+          "Katherine Marlowe",
+          "Chloe Frazer"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Uncharted », quelle description correspond à Chloe Frazer ?",
+      "fr": {
+        "text": "Quelle colonie pirate Nathan recherche-t-il dans Uncharted 4 ?",
+        "answers": [
+          "Libertalia",
+          "Port Royal",
+          "Tortuga",
+          "Nassau"
+        ],
+        "correct": 0,
+        "editorialSource": "https://blog.playstation.com/2021/09/09/uncharted-legacy-of-thieves-collection-coming-to-ps5-and-pc/"
+      },
+      "en": {
+        "text": "Which pirate colony does Nathan seek in Uncharted 4?",
+        "answers": [
+          "Libertalia",
+          "Port Royal",
+          "Tortuga",
+          "Nassau"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : pirate indonésien rival de Drake sur l’île ?",
+      "fr": {
+        "text": "Quel chef pirate indonésien s'oppose à Nathan dans Drake's Fortune ?",
+        "answers": [
+          "Charlie Cutter",
+          "Harry Flynn",
+          "Eddy Raja",
+          "Sam Drake"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which Indonesian pirate leader opposes Nathan in Drake's Fortune?",
+        "answers": [
+          "Charlie Cutter",
+          "Harry Flynn",
+          "Eddy Raja",
+          "Sam Drake"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Uncharted », quelle description correspond à Eddy Raja ?",
+      "fr": {
+        "text": "Dans quel pays se déroule l'essentiel de The Lost Legacy ?",
+        "answers": [
+          "Le Sri Lanka",
+          "Le Népal",
+          "Le Cambodge",
+          "L'Inde"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "In which country does most of The Lost Legacy take place?",
+        "answers": [
+          "Sri Lanka",
+          "Nepal",
+          "Cambodia",
+          "India"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : criminel britannique à la recherche d’El Dorado ?",
+      "fr": {
+        "text": "Quel criminel britannique emploie Atoq Navarro dans Drake's Fortune ?",
+        "answers": [
+          "Charlie Cutter",
+          "Gabriel Roman",
+          "Sam Drake",
+          "Rafe Adler"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which British criminal employs Atoq Navarro in Drake's Fortune?",
+        "answers": [
+          "Charlie Cutter",
+          "Gabriel Roman",
+          "Sam Drake",
+          "Rafe Adler"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Uncharted », quelle description correspond à Gabriel Roman ?",
+      "fr": {
+        "text": "Quel trésor Chloe recherche-t-elle dans The Lost Legacy ?",
+        "answers": [
+          "Le miroir de fumée",
+          "La Pierre de Chintamani",
+          "La Défense de Ganesh",
+          "Le Scion d'Atlantide"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "What treasure does Chloe seek in The Lost Legacy?",
+        "answers": [
+          "The Mirror of Smoke",
+          "The Cintamani Stone",
+          "The Tusk of Ganesh",
+          "The Atlantean Scion"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : criminel de guerre cherchant la pierre de Chintamani ?",
+      "fr": {
+        "text": "Quel criminel de guerre cherche la pierre de Chintamani dans Uncharted 2 ?",
+        "answers": [
+          "Zoran Lazarević",
+          "Sam Drake",
+          "Rafe Adler",
+          "Asav"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which war criminal seeks the Cintamani Stone in Uncharted 2?",
+        "answers": [
+          "Zoran Lazarević",
+          "Sam Drake",
+          "Rafe Adler",
+          "Asav"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Uncharted », quelle description correspond à Zoran Lazarević ?",
+      "fr": {
+        "text": "Dans quelle chaîne de montagnes se déroule The Lost Legacy ?",
+        "answers": [
+          "L'Himalaya",
+          "Les Ghâts occidentaux",
+          "Les Andes",
+          "Le Caucase"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "In which mountain range is The Lost Legacy set?",
+        "answers": [
+          "The Himalayas",
+          "The Western Ghats",
+          "The Andes",
+          "The Caucasus"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : ancien associé de Drake qui le trahit ?",
+      "fr": {
+        "text": "Quel ancien associé trahit Nathan lors du cambriolage du musée dans Uncharted 2 ?",
+        "answers": [
+          "Atoq Navarro",
+          "Rafe Adler",
+          "Asav",
+          "Harry Flynn"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which former associate betrays Nathan during the museum heist in Uncharted 2?",
+        "answers": [
+          "Atoq Navarro",
+          "Rafe Adler",
+          "Asav",
+          "Harry Flynn"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Uncharted », quelle description correspond à Harry Flynn ?",
+      "fr": {
+        "text": "Quel studio a réalisé les remasters de The Nathan Drake Collection sur PS4 ?",
+        "answers": [
+          "Bluepoint Games",
+          "Bend Studio",
+          "Insomniac Games",
+          "Guerrilla Games"
+        ],
+        "correct": 0,
+        "editorialSource": "https://store.playstation.com/en-us/concept/205353/"
+      },
+      "en": {
+        "text": "Which studio remastered The Nathan Drake Collection for PS4?",
+        "answers": [
+          "Bluepoint Games",
+          "Bend Studio",
+          "Insomniac Games",
+          "Guerrilla Games"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : aventurier britannique allié de Drake ?",
+      "fr": {
+        "text": "Quel allié britannique de Nathan souffre de claustrophobie dans Uncharted 3 ?",
+        "answers": [
+          "Atoq Navarro",
+          "Asav",
+          "Charlie Cutter",
+          "Talbot"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which British ally of Nathan suffers from claustrophobia in Uncharted 3?",
+        "answers": [
+          "Atoq Navarro",
+          "Asav",
+          "Charlie Cutter",
+          "Talbot"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Uncharted », quelle description correspond à Charlie Cutter ?",
+      "fr": {
+        "text": "Combien de campagnes The Nathan Drake Collection contient-elle ?",
+        "answers": [
+          "Cinq",
+          "Deux",
+          "Quatre",
+          "Trois"
+        ],
+        "correct": 3,
+        "editorialSource": "https://store.playstation.com/en-us/concept/205353/"
+      },
+      "en": {
+        "text": "How many campaigns does The Nathan Drake Collection contain?",
+        "answers": [
+          "Five",
+          "Two",
+          "Four",
+          "Three"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : cheffe d’une société secrète liée au passé de Sully ?",
+      "fr": {
+        "text": "Quelle dirigeante d'une société secrète affronte Nathan dans Uncharted 3 ?",
+        "answers": [
+          "Elena Fisher",
+          "Katherine Marlowe",
+          "Chloe Frazer",
+          "Nadine Ross"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which secret-society leader opposes Nathan in Uncharted 3?",
+        "answers": [
+          "Elena Fisher",
+          "Katherine Marlowe",
+          "Chloe Frazer",
+          "Nadine Ross"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Uncharted », quelle description correspond à Katherine Marlowe ?",
+      "fr": {
+        "text": "Quel jeu est inclus avec Uncharted 4 dans Legacy of Thieves Collection ?",
+        "answers": [
+          "Drake's Fortune",
+          "Golden Abyss",
+          "The Lost Legacy",
+          "Among Thieves"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "Which game is included alongside Uncharted 4 in Legacy of Thieves Collection?",
+        "answers": [
+          "Drake's Fortune",
+          "Golden Abyss",
+          "The Lost Legacy",
+          "Among Thieves"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : frère aîné de Nathan longtemps présumé mort ?",
+      "fr": {
+        "text": "Quel frère de Nathan réapparaît après avoir été présumé mort dans Uncharted 4 ?",
+        "answers": [
+          "Sam Drake",
+          "Talbot",
+          "Nathan Drake",
+          "Victor Sullivan"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "Which of Nathan's brothers returns after being presumed dead in Uncharted 4?",
+        "answers": [
+          "Sam Drake",
+          "Talbot",
+          "Nathan Drake",
+          "Victor Sullivan"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Uncharted », quelle description correspond à Sam Drake ?",
+      "fr": {
+        "text": "Quel outil Nathan utilise-t-il pour se balancer au-dessus du vide dans Uncharted 4 ?",
+        "answers": [
+          "Un parachute",
+          "Un grappin",
+          "Un deltaplane",
+          "Un jetpack"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "What tool does Nathan use to swing across gaps in Uncharted 4?",
+        "answers": [
+          "A parachute",
+          "A grappling hook",
+          "A hang glider",
+          "A jetpack"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : riche chasseur de trésors obsédé par le butin d’Henry Avery ?",
+      "fr": {
+        "text": "Quel rival fortuné de Nathan cherche le trésor d'Henry Avery dans Uncharted 4 ?",
+        "answers": [
+          "Eddy Raja",
+          "Nathan Drake",
+          "Victor Sullivan",
+          "Rafe Adler"
+        ],
+        "correct": 3,
+        "editorialSource": "https://blog.playstation.com/2021/09/09/uncharted-legacy-of-thieves-collection-coming-to-ps5-and-pc/"
+      },
+      "en": {
+        "text": "Which wealthy rival of Nathan seeks Henry Avery's treasure in Uncharted 4?",
+        "answers": [
+          "Eddy Raja",
+          "Nathan Drake",
+          "Victor Sullivan",
+          "Rafe Adler"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Uncharted », quelle description correspond à Rafe Adler ?",
+      "fr": {
+        "text": "Sur quelle grande île africaine Nathan se rend-il dans Uncharted 4 ?",
+        "answers": [
+          "Madagascar",
+          "Maurice",
+          "La Réunion",
+          "Zanzibar"
+        ],
+        "correct": 0,
+        "editorialSource": "https://blog.playstation.com/2021/09/09/uncharted-legacy-of-thieves-collection-coming-to-ps5-and-pc/"
+      },
+      "en": {
+        "text": "Which large African island does Nathan visit in Uncharted 4?",
+        "answers": [
+          "Madagascar",
+          "Mauritius",
+          "Réunion",
+          "Zanzibar"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : dirigeante de Shoreline puis partenaire de Chloe ?",
+      "fr": {
+        "text": "Quelle ancienne dirigeante de Shoreline accompagne Chloe dans The Lost Legacy ?",
+        "answers": [
+          "Chloe Frazer",
+          "Elena Fisher",
+          "Nadine Ross",
+          "Katherine Marlowe"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "Which former Shoreline leader accompanies Chloe in The Lost Legacy?",
+        "answers": [
+          "Chloe Frazer",
+          "Elena Fisher",
+          "Nadine Ross",
+          "Katherine Marlowe"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Uncharted », quelle description correspond à Nadine Ross ?",
+      "fr": {
+        "text": "Dans quelle ville Nathan cambriole-t-il un musée au début d'Uncharted 2 ?",
+        "answers": [
+          "Amman",
+          "Athènes",
+          "Le Caire",
+          "Istanbul"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "In which city does Nathan rob a museum at the beginning of Uncharted 2?",
+        "answers": [
+          "Amman",
+          "Athens",
+          "Cairo",
+          "Istanbul"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : chef insurgé recherchant la défense de Ganesh ?",
+      "fr": {
+        "text": "Quel insurgé poursuit Chloe et Nadine dans The Lost Legacy ?",
+        "answers": [
+          "Eddy Raja",
+          "Asav",
+          "Gabriel Roman",
+          "Zoran Lazarević"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/"
+      },
+      "en": {
+        "text": "Which insurgent pursues Chloe and Nadine in The Lost Legacy?",
+        "answers": [
+          "Eddy Raja",
+          "Asav",
+          "Gabriel Roman",
+          "Zoran Lazarević"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Uncharted », quelle description correspond à Asav ?",
+      "fr": {
+        "text": "Dans quelle ville européenne commence l'aventure principale d'Uncharted 3 ?",
+        "answers": [
+          "Rome",
+          "Paris",
+          "Londres",
+          "Lisbonne"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "In which European city does Uncharted 3's main adventure begin?",
+        "answers": [
+          "Rome",
+          "Paris",
+          "London",
+          "Lisbon"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : lieutenant de Roman qui convoite la statue maudite ?",
+      "fr": {
+        "text": "Quel lieutenant de Gabriel Roman devient l'adversaire final de Drake's Fortune ?",
+        "answers": [
+          "Atoq Navarro",
+          "Gabriel Roman",
+          "Zoran Lazarević",
+          "Harry Flynn"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which lieutenant of Gabriel Roman becomes the final opponent in Drake's Fortune?",
+        "answers": [
+          "Atoq Navarro",
+          "Gabriel Roman",
+          "Zoran Lazarević",
+          "Harry Flynn"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Uncharted », quelle description correspond à Atoq Navarro ?",
+      "fr": {
+        "text": "Quel capitaine pirate a caché le trésor convoité dans Uncharted 4 ?",
+        "answers": [
+          "William Kidd",
+          "Henry Avery",
+          "Edward Teach",
+          "Bartholomew Roberts"
+        ],
+        "correct": 1,
+        "editorialSource": "https://blog.playstation.com/2021/09/09/uncharted-legacy-of-thieves-collection-coming-to-ps5-and-pc/"
+      },
+      "en": {
+        "text": "Which pirate captain hid the treasure sought in Uncharted 4?",
+        "answers": [
+          "William Kidd",
+          "Henry Avery",
+          "Edward Teach",
+          "Bartholomew Roberts"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Uncharted », quel personnage correspond à cette description : agent de Marlowe adepte de manipulations et de drogues ?",
+      "fr": {
+        "text": "Quel bras droit de Marlowe manipule Nathan à l'aide de drogues dans Uncharted 3 ?",
+        "answers": [
+          "Charlie Cutter",
+          "Zoran Lazarević",
+          "Harry Flynn",
+          "Talbot"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.playstation.com/en-us/uncharted/"
+      },
+      "en": {
+        "text": "Which of Marlowe's henchmen manipulates Nathan with drugs in Uncharted 3?",
+        "answers": [
+          "Charlie Cutter",
+          "Zoran Lazarević",
+          "Harry Flynn",
+          "Talbot"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Uncharted », quelle description correspond à Talbot ?",
+      "fr": {
+        "text": "Sur quelle console The Nathan Drake Collection est-elle sortie en 2015 ?",
+        "answers": [
+          "PlayStation 4",
+          "PlayStation 3",
+          "PlayStation Vita",
+          "PlayStation 2"
+        ],
+        "correct": 0,
+        "editorialSource": "https://store.playstation.com/en-us/concept/205353/"
+      },
+      "en": {
+        "text": "On which console did The Nathan Drake Collection launch in 2015?",
+        "answers": [
+          "PlayStation 4",
+          "PlayStation 3",
+          "PlayStation Vita",
+          "PlayStation 2"
+        ]
+      }
+    }
+  ]
+}

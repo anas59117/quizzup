@@ -20,24 +20,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : clone de Big Boss et spécialiste de l’infiltration ?",
+    "text": "Quel clone de Big Boss infiltre Shadow Moses dans Metal Gear Solid ?",
     "answers": [
+      "Raiden",
       "Big Boss",
-      "Revolver Ocelot",
       "Solid Snake",
-      "The Boss"
+      "Otacon"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.konami.com/mg/archive/mgs/character/ch01.html"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Solid Snake ?",
+    "text": "En quelle année se déroule la mission principale de Snake Eater ?",
     "answers": [
-      "ancien enfant soldat devenu cyborg ninja",
-      "frère clone de Solid Snake et chef de FOXHOUND",
-      "espionne qui aide Naked Snake pendant l’opération Snake Eater",
-      "clone de Big Boss et spécialiste de l’infiltration"
+      "1995",
+      "1974",
+      "1984",
+      "1964"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
     "text": "Dans quel jeu voit-on Solid Snake pour la première fois ?",
@@ -50,24 +52,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : soldat légendaire à l’origine des Enfants terribles ?",
+    "text": "Quel soldat légendaire a servi de modèle génétique au projet Les Enfants terribles ?",
     "answers": [
       "Raiden",
       "Big Boss",
-      "Liquid Snake",
-      "EVA"
+      "Otacon",
+      "Colonel Campbell"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Big Boss ?",
+    "text": "Quel scientifique Naked Snake doit-il sauver pendant la mission Vertueuse ?",
     "answers": [
-      "ingénieur de Metal Gear REX et ami de Solid Snake",
-      "soldate et nièce de Campbell à Shadow Moses",
-      "soldat légendaire à l’origine des Enfants terribles",
-      "chef de XOF défiguré qui veut détruire les langues"
+      "Dr. Madnar",
+      "Otacon",
+      "Sokolov",
+      "Huey Emmerich"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
     "text": "Dans quel jeu voit-on Big Boss pour la première fois ?",
@@ -80,24 +84,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : ancien enfant soldat devenu cyborg ninja ?",
+    "text": "Quel héros de Metal Gear Solid 2 incarne-t-on sous forme de cyborg ninja dans Metal Gear Rising ?",
     "answers": [
       "Raiden",
       "Otacon",
-      "Meryl Silverburgh",
-      "Skull Face"
+      "Colonel Campbell",
+      "Revolver Ocelot"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9730773185303-Backstory-How-does-the-Metal-Gear-Rising-Revengeance-tie-in-with-the-rest-of-the-Metal-Gear-series"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Raiden ?",
+    "text": "Quelle arme soviétique Sokolov a-t-il conçue dans Snake Eater ?",
     "answers": [
-      "officier qui guide Snake par codec",
-      "ancien enfant soldat devenu cyborg ninja",
-      "clone présidentiel de Big Boss et adversaire de Raiden",
-      "tireuse d’élite muette dotée de capacités parasites"
+      "Metal Gear REX",
+      "Le Shagohod",
+      "Metal Gear RAY",
+      "Sahelanthropus"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
     "text": "Dans quel jeu voit-on Raiden pour la première fois ?",
@@ -110,24 +116,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : ingénieur de Metal Gear REX et ami de Solid Snake ?",
+    "text": "Quel ingénieur de Metal Gear REX aide Snake à Shadow Moses ?",
     "answers": [
+      "Liquid Snake",
       "Colonel Campbell",
-      "Solidus Snake",
-      "Quiet",
+      "Revolver Ocelot",
       "Otacon"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.konami.com/mg/archive/mgs/character/ch15.html"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Otacon ?",
+    "text": "Quel est le vrai nom d'Otacon ?",
     "answers": [
-      "ingénieur de Metal Gear REX et ami de Solid Snake",
-      "tireur d’élite et triple agent manipulateur",
-      "mentor de Naked Snake sacrifiée pour éviter une guerre",
-      "partenaire de Big Boss surnommé Master Miller"
+      "Hal Emmerich",
+      "David Emmerich",
+      "Jack Emmerich",
+      "Frank Emmerich"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.konami.com/mg/archive/integral/character/otacon.html"
   },
   {
     "text": "Dans quel jeu voit-on Otacon pour la première fois ?",
@@ -140,24 +148,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : officier qui guide Snake par codec ?",
+    "text": "Quel colonel dirige l'opération de Solid Snake à Shadow Moses ?",
     "answers": [
+      "Liquid Snake",
       "Revolver Ocelot",
-      "The Boss",
       "Colonel Campbell",
-      "Kazuhira Miller"
+      "Solidus Snake"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Colonel Campbell ?",
+    "text": "Pour quelle entreprise Otacon travaille-t-il à Shadow Moses ?",
     "answers": [
-      "frère clone de Solid Snake et chef de FOXHOUND",
-      "espionne qui aide Naked Snake pendant l’opération Snake Eater",
-      "double de Big Boss dirigeant les Diamond Dogs",
-      "officier qui guide Snake par codec"
+      "Tricell",
+      "Shinra",
+      "Biosyn",
+      "ArmsTech"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.konami.com/mg/archive/integral/character/otacon.html"
   },
   {
     "text": "Dans quel jeu voit-on Colonel Campbell pour la première fois ?",
@@ -170,24 +180,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : tireur d’élite et triple agent manipulateur ?",
+    "text": "Quel membre de FOXHOUND manie un revolver Single Action Army dans Metal Gear Solid ?",
     "answers": [
       "Liquid Snake",
       "Revolver Ocelot",
-      "EVA",
-      "Venom Snake"
+      "Solidus Snake",
+      "Skull Face"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.konami.com/mg/archive/mgs/character/ch08.html"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Revolver Ocelot ?",
+    "text": "Quel loisir a inspiré le surnom d'Otacon ?",
     "answers": [
-      "soldate et nièce de Campbell à Shadow Moses",
-      "chef de XOF défiguré qui veut détruire les langues",
-      "tireur d’élite et triple agent manipulateur",
-      "membre de FOXHOUND expert en déguisement et imitation"
+      "Les tournois d'échecs",
+      "Les compétitions de tir",
+      "Les conventions d'animation japonaise",
+      "Les salons d'aviation"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.konami.com/mg/archive/integral/character/otacon.html"
   },
   {
     "text": "Dans quel jeu voit-on Revolver Ocelot pour la première fois ?",
@@ -200,24 +212,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : frère clone de Solid Snake et chef de FOXHOUND ?",
+    "text": "Quel frère de Solid Snake dirige FOXHOUND pendant l'incident de Shadow Moses ?",
     "answers": [
       "Liquid Snake",
-      "Meryl Silverburgh",
+      "Solidus Snake",
       "Skull Face",
-      "Decoy Octopus"
+      "Kazuhira Miller"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Liquid Snake ?",
+    "text": "Quel officier donne ses ordres à Naked Snake durant la mission Vertueuse ?",
     "answers": [
-      "clone présidentiel de Big Boss et adversaire de Raiden",
-      "frère clone de Solid Snake et chef de FOXHOUND",
-      "tireuse d’élite muette dotée de capacités parasites",
-      "clone de Big Boss et spécialiste de l’infiltration"
+      "Colonel Campbell",
+      "Major Zero",
+      "Liquid Snake",
+      "Solidus Snake"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
     "text": "Dans quel jeu voit-on Liquid Snake pour la première fois ?",
@@ -230,24 +244,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : soldate et nièce de Campbell à Shadow Moses ?",
+    "text": "Quelle soldate rencontre Solid Snake dans les cellules de Shadow Moses ?",
     "answers": [
-      "Solidus Snake",
+      "The Boss",
+      "EVA",
       "Quiet",
-      "Solid Snake",
       "Meryl Silverburgh"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Meryl Silverburgh ?",
+    "text": "Quelle arme The Boss remet-elle à Snake avant de mourir dans Snake Eater ?",
     "answers": [
-      "soldate et nièce de Campbell à Shadow Moses",
-      "mentor de Naked Snake sacrifiée pour éviter une guerre",
-      "partenaire de Big Boss surnommé Master Miller",
-      "soldat légendaire à l’origine des Enfants terribles"
+      "Le Patriot",
+      "Le SOCOM",
+      "Le Nikita",
+      "Le Stinger"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
     "text": "Dans quel jeu voit-on Meryl Silverburgh pour la première fois ?",
@@ -260,24 +276,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : clone présidentiel de Big Boss et adversaire de Raiden ?",
+    "text": "Quel troisième clone de Big Boss affronte Raiden à la fin de Metal Gear Solid 2 ?",
     "answers": [
-      "The Boss",
+      "Venom Snake",
       "Kazuhira Miller",
       "Solidus Snake",
-      "Big Boss"
+      "Decoy Octopus"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Solidus Snake ?",
+    "text": "Quel moyen de transport EVA utilise-t-elle pour fuir avec Snake à la fin de Snake Eater ?",
     "answers": [
-      "espionne qui aide Naked Snake pendant l’opération Snake Eater",
-      "double de Big Boss dirigeant les Diamond Dogs",
-      "ancien enfant soldat devenu cyborg ninja",
-      "clone présidentiel de Big Boss et adversaire de Raiden"
+      "Un train blindé",
+      "Un sous-marin",
+      "Un hélicoptère",
+      "Un hydravion"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
     "text": "Dans quel jeu voit-on Solidus Snake pour la première fois ?",
@@ -290,24 +308,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : mentor de Naked Snake sacrifiée pour éviter une guerre ?",
+    "text": "Quelle ancienne mentor Naked Snake doit-il affronter à la fin de Snake Eater ?",
     "answers": [
-      "EVA",
+      "Meryl Silverburgh",
       "The Boss",
-      "Venom Snake",
-      "Raiden"
+      "EVA",
+      "Quiet"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à The Boss ?",
+    "text": "Pour quel pays EVA espionne-t-elle réellement dans Snake Eater ?",
     "answers": [
-      "chef de XOF défiguré qui veut détruire les langues",
-      "membre de FOXHOUND expert en déguisement et imitation",
-      "mentor de Naked Snake sacrifiée pour éviter une guerre",
-      "ingénieur de Metal Gear REX et ami de Solid Snake"
+      "L'Union soviétique",
+      "Les États-Unis",
+      "La Chine",
+      "Le Royaume-Uni"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
     "text": "Dans quel jeu voit-on The Boss pour la première fois ?",
@@ -320,24 +340,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : espionne qui aide Naked Snake pendant l’opération Snake Eater ?",
+    "text": "Quelle espionne aide Naked Snake pendant l'opération Snake Eater ?",
     "answers": [
       "EVA",
-      "Skull Face",
-      "Decoy Octopus",
-      "Otacon"
+      "The Boss",
+      "Quiet",
+      "Meryl Silverburgh"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9731056113303-Backstory-What-is-the-story-of-Metal-Gear-Solid-3-Snake-Eater"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à EVA ?",
+    "text": "Quel quartier général les Diamond Dogs développent-ils dans The Phantom Pain ?",
     "answers": [
-      "tireuse d’élite muette dotée de capacités parasites",
-      "espionne qui aide Naked Snake pendant l’opération Snake Eater",
-      "clone de Big Boss et spécialiste de l’infiltration",
-      "officier qui guide Snake par codec"
+      "Shadow Moses",
+      "Mother Base",
+      "Groznyj Grad",
+      "Big Shell"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9668830732823-The-Phantom-Pain-Mother-Base-FOBs"
   },
   {
     "text": "Dans quel jeu voit-on EVA pour la première fois ?",
@@ -350,24 +372,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : chef de XOF défiguré qui veut détruire les langues ?",
+    "text": "Quel chef de XOF est l'adversaire principal de The Phantom Pain ?",
     "answers": [
-      "Quiet",
+      "Raiden",
       "Solid Snake",
-      "Colonel Campbell",
+      "Big Boss",
       "Skull Face"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.konami.com/mg/mgs5/tpp/jp/goods/item_playartskai_skullface.html"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Skull Face ?",
+    "text": "Quel système extrait les soldats par ballon dans The Phantom Pain ?",
     "answers": [
-      "chef de XOF défiguré qui veut détruire les langues",
-      "partenaire de Big Boss surnommé Master Miller",
-      "soldat légendaire à l’origine des Enfants terribles",
-      "tireur d’élite et triple agent manipulateur"
+      "Le Fulton",
+      "Le codec",
+      "Le radar Soliton",
+      "Le camouflage optique"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9668830732823-The-Phantom-Pain-Mother-Base-FOBs"
   },
   {
     "text": "Dans quel jeu voit-on Skull Face pour la première fois ?",
@@ -380,24 +404,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : tireuse d’élite muette dotée de capacités parasites ?",
+    "text": "Quelle tireuse d'élite silencieuse peut accompagner Snake dans The Phantom Pain ?",
     "answers": [
-      "Kazuhira Miller",
-      "Big Boss",
+      "The Boss",
+      "Meryl Silverburgh",
       "Quiet",
-      "Revolver Ocelot"
+      "EVA"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.konami.com/mg/mgs5/tpp/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Quiet ?",
+    "text": "Quelle unité de Mother Base développe de nouvelles armes dans The Phantom Pain ?",
     "answers": [
-      "double de Big Boss dirigeant les Diamond Dogs",
-      "ancien enfant soldat devenu cyborg ninja",
-      "frère clone de Solid Snake et chef de FOXHOUND",
-      "tireuse d’élite muette dotée de capacités parasites"
+      "Soutien",
+      "Médicale",
+      "Renseignement",
+      "Recherche et développement"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://eu-support.konami.com/hc/en-gb/articles/9668830732823-The-Phantom-Pain-Mother-Base-FOBs"
   },
   {
     "text": "Dans quel jeu voit-on Quiet pour la première fois ?",
@@ -410,24 +436,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : partenaire de Big Boss surnommé Master Miller ?",
+    "text": "Quel allié de Big Boss est aussi connu sous le surnom de Master Miller ?",
     "answers": [
-      "Venom Snake",
-      "Kazuhira Miller",
       "Raiden",
-      "Liquid Snake"
+      "Kazuhira Miller",
+      "Otacon",
+      "Colonel Campbell"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.konami.com/mg/mgs5/tpp/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Kazuhira Miller ?",
+    "text": "Quel type d'ouvrage numérique accompagne chaque jeu principal de Master Collection Vol. 1 ?",
     "answers": [
-      "membre de FOXHOUND expert en déguisement et imitation",
-      "ingénieur de Metal Gear REX et ami de Solid Snake",
-      "partenaire de Big Boss surnommé Master Miller",
-      "soldate et nièce de Campbell à Shadow Moses"
+      "Un guide de voyage",
+      "Un roman inédit",
+      "Un livre de scénario",
+      "Un recueil de poèmes"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
     "text": "Dans quel jeu voit-on Kazuhira Miller pour la première fois ?",
@@ -440,24 +468,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : double de Big Boss dirigeant les Diamond Dogs ?",
+    "text": "Quel double de Big Boss dirige les Diamond Dogs dans The Phantom Pain ?",
     "answers": [
       "Venom Snake",
-      "Decoy Octopus",
       "Otacon",
-      "Meryl Silverburgh"
+      "Colonel Campbell",
+      "Revolver Ocelot"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.konami.com/mg/mgs5/tpp/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Venom Snake ?",
+    "text": "Quel sous-titre porte Metal Gear Solid 2 ?",
     "answers": [
-      "clone de Big Boss et spécialiste de l’infiltration",
-      "double de Big Boss dirigeant les Diamond Dogs",
-      "officier qui guide Snake par codec",
-      "clone présidentiel de Big Boss et adversaire de Raiden"
+      "Snake Eater",
+      "Sons of Liberty",
+      "Peace Walker",
+      "Guns of the Patriots"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
     "text": "Dans quel jeu voit-on Venom Snake pour la première fois ?",
@@ -470,24 +500,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Metal Gear », quel personnage correspond à cette description : membre de FOXHOUND expert en déguisement et imitation ?",
+    "text": "Quel membre de FOXHOUND imite le chef du DARPA dans Metal Gear Solid ?",
     "answers": [
-      "Solid Snake",
+      "Liquid Snake",
       "Colonel Campbell",
-      "Solidus Snake",
+      "Revolver Ocelot",
       "Decoy Octopus"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
-    "text": "Dans « Metal Gear », quelle description correspond à Decoy Octopus ?",
+    "text": "Quel sous-titre porte Metal Gear Solid 3 ?",
     "answers": [
-      "membre de FOXHOUND expert en déguisement et imitation",
-      "soldat légendaire à l’origine des Enfants terribles",
-      "tireur d’élite et triple agent manipulateur",
-      "mentor de Naked Snake sacrifiée pour éviter une guerre"
+      "Snake Eater",
+      "Sons of Liberty",
+      "Ground Zeroes",
+      "The Phantom Pain"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.konami.com/mg/mc/us/en/"
   },
   {
     "text": "Dans quel jeu voit-on Decoy Octopus pour la première fois ?",

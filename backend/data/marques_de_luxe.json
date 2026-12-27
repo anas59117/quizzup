@@ -20,24 +20,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison française fondée comme malletier en 1854 ?",
+    "text": "Qui a créé le monogramme Louis Vuitton en 1896 ?",
     "answers": [
-      "Chanel",
-      "Gucci",
       "Louis Vuitton",
-      "Bottega Veneta"
+      "Gaston-Louis Vuitton",
+      "Georges Vuitton",
+      "Marc Jacobs"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.lvmh.com/en/news-lvmh/louis-vuitton-celebrates-130-years-of-its-monogram-a-universal-symbol-of-creativity"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Louis Vuitton ?",
+    "text": "Le monogramme Louis Vuitton de 1896 rend hommage à quel fondateur ?",
     "answers": [
-      "maison parisienne issue de la sellerie et réputée pour ses carrés de soie",
-      "maison milanaise réputée pour ses sacs en nylon et son triangle",
-      "maison britannique associée au trench-coat et au motif tartan",
-      "maison française fondée comme malletier en 1854"
+      "Thierry Hermès",
+      "Christian Dior",
+      "Guccio Gucci",
+      "Louis Vuitton"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.lvmh.com/en/news-lvmh/louis-vuitton-celebrates-130-years-of-its-monogram-a-universal-symbol-of-creativity"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Louis Vuitton est-elle associée ?",
@@ -50,24 +52,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison fondée par Gabrielle dite Coco et associée au parfum N°5 ?",
+    "text": "Quel parfumeur a créé Chanel N°5 avec Gabrielle Chanel ?",
     "answers": [
-      "Hermès",
-      "Chanel",
-      "Prada",
-      "Burberry"
+      "François Coty",
+      "Ernest Beaux",
+      "Jacques Guerlain",
+      "Edmond Roudnitska"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.chanel.com/gb/about-chanel/the-house-of-chanel/1920/"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Chanel ?",
+    "text": "En quelle année Chanel N°5 a-t-il été lancé ?",
     "answers": [
-      "maison du New Look fondée après la Seconde Guerre mondiale",
-      "maison italienne fondée par Gianni et symbolisée par Méduse",
-      "maison fondée par Gabrielle dite Coco et associée au parfum N°5",
-      "manufacture suisse connue pour les montres Oyster et Submariner"
+      "1901",
+      "1931",
+      "1921",
+      "1941"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.chanel.com/gb/about-chanel/the-house-of-chanel/1920/"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Chanel est-elle associée ?",
@@ -80,24 +84,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison parisienne issue de la sellerie et réputée pour ses carrés de soie ?",
+    "text": "En quelle année la maison Hermès a-t-elle été fondée ?",
     "answers": [
-      "Hermès",
-      "Dior",
-      "Versace",
-      "Rolex"
+      "1837",
+      "1857",
+      "1887",
+      "1907"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2021-06/1623082235/hermes_2020_rapportactivite_fr.pdf"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Hermès ?",
+    "text": "Quel accessoire Hermès désigne-t-on couramment par le mot « carré » ?",
     "answers": [
-      "joaillier parisien associé à la panthère et à la montre Tank",
-      "maison parisienne issue de la sellerie et réputée pour ses carrés de soie",
-      "maison romaine associée au motif double F et aux fourrures",
-      "manufacture genevoise de haute horlogerie fondée au XIXe siècle"
+      "Une montre-bracelet",
+      "Un foulard en soie",
+      "Une boucle de ceinture",
+      "Un portefeuille"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2021-06/1623082235/hermes_2020_rapportactivite_fr.pdf"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Hermès est-elle associée ?",
@@ -110,24 +116,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison du New Look fondée après la Seconde Guerre mondiale ?",
+    "text": "Quelle maison a présenté le New Look à Paris en 1947 ?",
     "answers": [
-      "Cartier",
-      "Fendi",
-      "Patek Philippe",
+      "Chanel",
+      "Balenciaga",
+      "Givenchy",
       "Dior"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.dior.com/en_us/fashion/haute-couture/haute-couture"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Dior ?",
+    "text": "Quelle rédactrice de Harper’s Bazaar a baptisé la silhouette de Dior « New Look » ?",
     "answers": [
-      "maison du New Look fondée après la Seconde Guerre mondiale",
-      "maison florentine connue pour son double G",
-      "maison de Vicence connue pour son cuir tressé intrecciato",
-      "joaillier new-yorkais associé à une nuance de bleu déposée"
+      "Carmel Snow",
+      "Diana Vreeland",
+      "Anna Wintour",
+      "Grace Coddington"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.dior.com/en_us/fashion/haute-couture/haute-couture"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Dior est-elle associée ?",
@@ -140,24 +148,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : joaillier parisien associé à la panthère et à la montre Tank ?",
+    "text": "Quel félin est devenu l’un des principaux emblèmes de Cartier ?",
     "answers": [
-      "Gucci",
-      "Bottega Veneta",
-      "Cartier",
-      "Tiffany & Co."
+      "Le lion",
+      "Le tigre",
+      "La panthère",
+      "Le guépard"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://365ayearof.cartier.com/en/article/the-panther-a-timeless-heroine/"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Cartier ?",
+    "text": "En quelle année le motif panthère apparaît-il pour la première fois sur une montre Cartier ?",
     "answers": [
-      "maison milanaise réputée pour ses sacs en nylon et son triangle",
-      "maison britannique associée au trench-coat et au motif tartan",
-      "maison espagnole de maroquinerie intégrée au groupe LVMH",
-      "joaillier parisien associé à la panthère et à la montre Tank"
+      "1894",
+      "1934",
+      "1954",
+      "1914"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://365ayearof.cartier.com/en/article/the-panther-a-timeless-heroine/"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Cartier est-elle associée ?",
@@ -170,24 +180,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison florentine connue pour son double G ?",
+    "text": "Dans quelle ville italienne Gucci a-t-elle été fondée ?",
     "answers": [
-      "Prada",
-      "Gucci",
-      "Burberry",
-      "Loewe"
+      "Milan",
+      "Florence",
+      "Rome",
+      "Venise"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.gucci.com/uk/en_gb/nst/about-gucci"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Gucci ?",
+    "text": "En quelle année la maison Gucci a-t-elle été fondée ?",
     "answers": [
-      "maison italienne fondée par Gianni et symbolisée par Méduse",
-      "manufacture suisse connue pour les montres Oyster et Submariner",
-      "maison florentine connue pour son double G",
-      "marque allemande de bagages à rainures en aluminium"
+      "1901",
+      "1941",
+      "1921",
+      "1961"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.gucci.com/uk/en_gb/nst/about-gucci"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Gucci est-elle associée ?",
@@ -200,24 +212,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison milanaise réputée pour ses sacs en nylon et son triangle ?",
+    "text": "Quelle matière synthétique Miuccia Prada a-t-elle utilisée pour le sac à dos Vela ?",
     "answers": [
-      "Prada",
-      "Versace",
-      "Rolex",
-      "Rimowa"
+      "Le nylon",
+      "Le polyester",
+      "Le néoprène",
+      "Le vinyle"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://videos.prada.com/csr-video/NL%2031_Prada%20Donna.pdf"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Prada ?",
+    "text": "En quelle année Mario Prada a-t-il fondé la maison Prada ?",
     "answers": [
-      "maison romaine associée au motif double F et aux fourrures",
-      "maison milanaise réputée pour ses sacs en nylon et son triangle",
-      "manufacture genevoise de haute horlogerie fondée au XIXe siècle",
-      "maison française fondée comme malletier en 1854"
+      "1893",
+      "1913",
+      "1933",
+      "1953"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://videos.prada.com/csr-video/NL%2031_Prada%20Donna.pdf"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Prada est-elle associée ?",
@@ -230,24 +244,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison italienne fondée par Gianni et symbolisée par Méduse ?",
+    "text": "Quel membre de la famille Versace a fondé la maison en 1978 ?",
     "answers": [
-      "Fendi",
-      "Patek Philippe",
-      "Louis Vuitton",
-      "Versace"
+      "Donatella Versace",
+      "Santo Versace",
+      "Allegra Versace",
+      "Gianni Versace"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.versace.com/gb/en/about-us/company-profile.html"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Versace ?",
+    "text": "En quelle année Gianni Versace a-t-il fondé sa maison de couture ?",
     "answers": [
-      "maison italienne fondée par Gianni et symbolisée par Méduse",
-      "maison de Vicence connue pour son cuir tressé intrecciato",
-      "joaillier new-yorkais associé à une nuance de bleu déposée",
-      "maison fondée par Gabrielle dite Coco et associée au parfum N°5"
+      "1978",
+      "1968",
+      "1988",
+      "1998"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.versace.com/gb/en/about-us/company-profile.html"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Versace est-elle associée ?",
@@ -260,24 +276,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison romaine associée au motif double F et aux fourrures ?",
+    "text": "Dans quelle ville Fendi a-t-elle été fondée en 1925 ?",
     "answers": [
-      "Bottega Veneta",
-      "Tiffany & Co.",
-      "Fendi",
-      "Chanel"
+      "Milan",
+      "Florence",
+      "Rome",
+      "Turin"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.lvmh.com/en/our-maisons/fashion-leather-good/fendi/"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Fendi ?",
+    "text": "Quel couple a fondé la maison Fendi ?",
     "answers": [
-      "maison britannique associée au trench-coat et au motif tartan",
-      "maison espagnole de maroquinerie intégrée au groupe LVMH",
-      "maison parisienne issue de la sellerie et réputée pour ses carrés de soie",
-      "maison romaine associée au motif double F et aux fourrures"
+      "Ottavio et Rosita Missoni",
+      "Domenico Dolce et Stefano Gabbana",
+      "Mario et Martino Prada",
+      "Adele et Edoardo Fendi"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.lvmh.com/en/our-maisons/fashion-leather-good/fendi/"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Fendi est-elle associée ?",
@@ -290,24 +308,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison de Vicence connue pour son cuir tressé intrecciato ?",
+    "text": "Comment s’appelle le tressage de cuir emblématique de Bottega Veneta ?",
     "answers": [
-      "Burberry",
-      "Bottega Veneta",
-      "Loewe",
-      "Hermès"
+      "Saffiano",
+      "Intrecciato",
+      "Matelassé",
+      "Cannage"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.kering.com/en/houses/fashion-and-leather-goods/bottega-veneta/"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Bottega Veneta ?",
+    "text": "Dans quelle ville italienne Bottega Veneta a-t-elle été fondée en 1966 ?",
     "answers": [
-      "manufacture suisse connue pour les montres Oyster et Submariner",
-      "marque allemande de bagages à rainures en aluminium",
-      "maison de Vicence connue pour son cuir tressé intrecciato",
-      "maison du New Look fondée après la Seconde Guerre mondiale"
+      "Florence",
+      "Naples",
+      "Vicence",
+      "Turin"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.kering.com/en/houses/fashion-and-leather-goods/bottega-veneta/"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Bottega Veneta est-elle associée ?",
@@ -320,24 +340,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison britannique associée au trench-coat et au motif tartan ?",
+    "text": "Quel tissu résistant à la pluie et respirant Thomas Burberry a-t-il mis au point ?",
     "answers": [
-      "Burberry",
-      "Rolex",
-      "Rimowa",
-      "Dior"
+      "La gabardine",
+      "Le velours",
+      "Le satin",
+      "Le tweed"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.burberryplc.com/company/history"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Burberry ?",
+    "text": "En quelle année Thomas Burberry a-t-il créé son entreprise ?",
     "answers": [
-      "manufacture genevoise de haute horlogerie fondée au XIXe siècle",
-      "maison britannique associée au trench-coat et au motif tartan",
-      "maison française fondée comme malletier en 1854",
-      "joaillier parisien associé à la panthère et à la montre Tank"
+      "1836",
+      "1856",
+      "1876",
+      "1896"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.burberryplc.com/company/history"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Burberry est-elle associée ?",
@@ -350,24 +372,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : manufacture suisse connue pour les montres Oyster et Submariner ?",
+    "text": "À quelle profondeur la première Rolex Submariner était-elle étanche lors de son lancement ?",
     "answers": [
-      "Patek Philippe",
-      "Louis Vuitton",
-      "Cartier",
-      "Rolex"
+      "50 mètres",
+      "200 mètres",
+      "300 mètres",
+      "100 mètres"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://newsroom.rolex.com/watches/oyster-collection/submariner"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Rolex ?",
+    "text": "En quelle année Rolex a-t-elle lancé la Submariner ?",
     "answers": [
-      "manufacture suisse connue pour les montres Oyster et Submariner",
-      "joaillier new-yorkais associé à une nuance de bleu déposée",
-      "maison fondée par Gabrielle dite Coco et associée au parfum N°5",
-      "maison florentine connue pour son double G"
+      "1953",
+      "1933",
+      "1943",
+      "1963"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://newsroom.rolex.com/watches/oyster-collection/submariner"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Rolex est-elle associée ?",
@@ -380,24 +404,26 @@
     "correct": 1
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : manufacture genevoise de haute horlogerie fondée au XIXe siècle ?",
+    "text": "Dans quelle ville suisse la manufacture à l’origine de Patek Philippe a-t-elle été fondée ?",
     "answers": [
-      "Tiffany & Co.",
-      "Chanel",
-      "Patek Philippe",
-      "Gucci"
+      "Bâle",
+      "Lausanne",
+      "Genève",
+      "Zurich"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.patek.com/en/manufacture/a-story-of-independence/anchored-in-geneva-and-switzerland"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Patek Philippe ?",
+    "text": "En quelle année la manufacture Patek, Czapek & Cie a-t-elle été fondée ?",
     "answers": [
-      "maison espagnole de maroquinerie intégrée au groupe LVMH",
-      "maison parisienne issue de la sellerie et réputée pour ses carrés de soie",
-      "maison milanaise réputée pour ses sacs en nylon et son triangle",
-      "manufacture genevoise de haute horlogerie fondée au XIXe siècle"
+      "1819",
+      "1859",
+      "1879",
+      "1839"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.patek.com/en/manufacture/a-story-of-independence/anchored-in-geneva-and-switzerland"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Patek Philippe est-elle associée ?",
@@ -410,24 +436,26 @@
     "correct": 0
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : joaillier new-yorkais associé à une nuance de bleu déposée ?",
+    "text": "Quel nom Pantone porte le bleu emblématique de Tiffany & Co. ?",
     "answers": [
-      "Loewe",
-      "Tiffany & Co.",
-      "Hermès",
-      "Prada"
+      "1854 Blue",
+      "1837 Blue",
+      "1921 Blue",
+      "1947 Blue"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.tiffany.com/world-of-tiffany/heritage/blue-box-story.html"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Tiffany & Co. ?",
+    "text": "Quel catalogue de Tiffany a adopté sa couverture bleue en 1845 ?",
     "answers": [
-      "marque allemande de bagages à rainures en aluminium",
-      "maison du New Look fondée après la Seconde Guerre mondiale",
-      "joaillier new-yorkais associé à une nuance de bleu déposée",
-      "maison italienne fondée par Gianni et symbolisée par Méduse"
+      "Red Book",
+      "Black Book",
+      "Blue Book",
+      "White Book"
     ],
-    "correct": 2
+    "correct": 2,
+    "editorialSource": "https://www.tiffany.com/world-of-tiffany/heritage/blue-box-story.html"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Tiffany & Co. est-elle associée ?",
@@ -440,24 +468,26 @@
     "correct": 3
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : maison espagnole de maroquinerie intégrée au groupe LVMH ?",
+    "text": "Dans quelle ville la maison Loewe a-t-elle été fondée en 1846 ?",
     "answers": [
-      "Loewe",
-      "Rimowa",
-      "Dior",
-      "Versace"
+      "Madrid",
+      "Barcelone",
+      "Séville",
+      "Valence"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.loewe.com/apc/en/pd/stories/welcome-to-loewe.html"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Loewe ?",
+    "text": "Quel marchand a donné son nom à Loewe après avoir repris l’atelier en 1872 ?",
     "answers": [
-      "maison française fondée comme malletier en 1854",
-      "maison espagnole de maroquinerie intégrée au groupe LVMH",
-      "joaillier parisien associé à la panthère et à la montre Tank",
-      "maison romaine associée au motif double F et aux fourrures"
+      "Thierry Hermès",
+      "Enrique Loewe Roessberg",
+      "Guccio Gucci",
+      "Émile-Maurice Hermès"
     ],
-    "correct": 1
+    "correct": 1,
+    "editorialSource": "https://www.loewe.com/apc/en/pd/stories/welcome-to-loewe.html"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Loewe est-elle associée ?",
@@ -470,24 +500,26 @@
     "correct": 2
   },
   {
-    "text": "Dans « Marques de luxe », quelle maison de luxe correspond à cette description : marque allemande de bagages à rainures en aluminium ?",
+    "text": "Dans quelle ville allemande Rimowa a-t-elle été fondée en 1898 ?",
     "answers": [
-      "Louis Vuitton",
-      "Cartier",
-      "Fendi",
-      "Rimowa"
+      "Munich",
+      "Berlin",
+      "Hambourg",
+      "Cologne"
     ],
-    "correct": 3
+    "correct": 3,
+    "editorialSource": "https://www.rimowa.com/us/en/stories/rimowa-alphabet.html"
   },
   {
-    "text": "Dans « Marques de luxe », quelle description correspond à Rimowa ?",
+    "text": "En quelle année Rimowa a-t-elle lancé sa première valise en aluminium ?",
     "answers": [
-      "marque allemande de bagages à rainures en aluminium",
-      "maison fondée par Gabrielle dite Coco et associée au parfum N°5",
-      "maison florentine connue pour son double G",
-      "maison de Vicence connue pour son cuir tressé intrecciato"
+      "1937",
+      "1917",
+      "1957",
+      "1977"
     ],
-    "correct": 0
+    "correct": 0,
+    "editorialSource": "https://www.rimowa.com/us/en/stories/rimowa-alphabet.html"
   },
   {
     "text": "Dans « Marques de luxe », à quel pays Rimowa est-elle associée ?",

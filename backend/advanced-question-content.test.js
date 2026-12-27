@@ -123,14 +123,15 @@ test('editorial source URLs never reveal answers in async challenge payloads', a
   await store.flush();
 });
 
-test('legacy catalog matches the reviewed Neymar correction without changing the advanced additions', () => {
+test('legacy catalog matches the reviewed clarity corrections without changing the advanced additions', () => {
   const legacy = Object.fromEntries(Object.entries(CATEGORIES).map(([key, category]) => [key, {
     ...category, questions: packs[key] ? category.questions.slice(0, -packs[key].length) : category.questions,
   }]));
   const corpus = buildTranslationCorpus(legacy, { fingerprintQuestion,
     excludedTopicKeys: Object.keys(legacy).filter(isReleaseExcludedTopic) });
-  // Rebaseline only the intentional 2026-12-26 Neymar editorial repair.
+  // Rebaseline the intentional 2026-12-26 clarity repairs in 32 banks.
+  // Untouched rows have a separate pre-repair digest in question-clarity-content.test.js.
   // The added advanced packs are still checked separately above.
-  assert.equal(corpus.sourceDigest, 'b1c0ed09403f3e17b75d43cb5835533c0846f22b585f516d96766a8a84d882d4');
+  assert.equal(corpus.sourceDigest, 'b119e7096a8da38c2925383ca62199651606276fa0ad138a5a838a84e39c10da');
   assert.equal(corpus.stats.questions, 39382);
 });

@@ -1,0 +1,773 @@
+{
+  "topic": "final_fantasy",
+  "edits": [
+    {
+      "index": 2,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : mercenaire maniant une épée broyeuse et ancien membre supposé du SOLDAT ?",
+      "fr": {
+        "text": "Quel mercenaire d'AVALANCHE porte l'Épée broyeuse dans Final Fantasy VII ?",
+        "answers": [
+          "Squall Leonhart",
+          "Sephiroth",
+          "Cloud Strife",
+          "Tidus"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "Which Avalanche mercenary carries the Buster Sword in Final Fantasy VII?",
+        "answers": [
+          "Squall Leonhart",
+          "Sephiroth",
+          "Cloud Strife",
+          "Tidus"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Cloud Strife ?",
+      "fr": {
+        "text": "Quel village est la ville natale de Cloud et Tifa dans Final Fantasy VII ?",
+        "answers": [
+          "Costa del Sol",
+          "Kalm",
+          "Gongaga",
+          "Nibelheim"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.square-enix-games.com/en_EU/news/final-fantasy-vii-rebirth-nibelheim"
+      },
+      "en": {
+        "text": "Which village is Cloud and Tifa's hometown in Final Fantasy VII?",
+        "answers": [
+          "Costa del Sol",
+          "Kalm",
+          "Gongaga",
+          "Nibelheim"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : ancien héros du SOLDAT devenu ennemi de la Planète ?",
+      "fr": {
+        "text": "Quel ancien héros du SOLDAT Cloud poursuit-il dans Final Fantasy VII ?",
+        "answers": [
+          "Squall Leonhart",
+          "Sephiroth",
+          "Tidus",
+          "Noctis Lucis Caelum"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "Which former SOLDIER hero does Cloud pursue in Final Fantasy VII?",
+        "answers": [
+          "Squall Leonhart",
+          "Sephiroth",
+          "Tidus",
+          "Noctis Lucis Caelum"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Sephiroth ?",
+      "fr": {
+        "text": "Comment s'appelle le long katana de Sephiroth dans Final Fantasy VII ?",
+        "answers": [
+          "Ultima",
+          "Ragnarok",
+          "Masamune",
+          "Excalibur"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "What is Sephiroth's long katana called in Final Fantasy VII?",
+        "answers": [
+          "Ultima",
+          "Ragnarok",
+          "Masamune",
+          "Excalibur"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : combattante au corps à corps membre d’AVALANCHE ?",
+      "fr": {
+        "text": "Quelle amie d'enfance de Cloud combat avec ses poings au sein d'AVALANCHE ?",
+        "answers": [
+          "Tifa Lockhart",
+          "Yuna",
+          "Lightning",
+          "Terra Branford"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "Which childhood friend of Cloud fights with her fists as an Avalanche member?",
+        "answers": [
+          "Tifa Lockhart",
+          "Yuna",
+          "Lightning",
+          "Terra Branford"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Tifa Lockhart ?",
+      "fr": {
+        "text": "Quel bar Tifa tient-elle dans les taudis de Midgar ?",
+        "answers": [
+          "Le Miel et l'Abeille",
+          "Le Septième Ciel",
+          "Le Gold Saucer",
+          "La Costa del Sol"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "Which bar does Tifa run in Midgar's slums?",
+        "answers": [
+          "The Honeybee Inn",
+          "Seventh Heaven",
+          "The Gold Saucer",
+          "Costa del Sol"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : dernière descendante des Cetra capable de communiquer avec la Planète ?",
+      "fr": {
+        "text": "Quelle jeune femme de Final Fantasy VII est une descendante des Cetra ?",
+        "answers": [
+          "Tifa Lockhart",
+          "Lightning",
+          "Terra Branford",
+          "Aerith Gainsborough"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "Which young woman in Final Fantasy VII is descended from the Cetra?",
+        "answers": [
+          "Tifa Lockhart",
+          "Lightning",
+          "Terra Branford",
+          "Aerith Gainsborough"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Aerith Gainsborough ?",
+      "fr": {
+        "text": "Que vend Aerith dans les rues de Midgar ?",
+        "answers": [
+          "Des fleurs",
+          "Des bijoux",
+          "Des potions",
+          "Des journaux"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "What does Aerith sell in Midgar's streets?",
+        "answers": [
+          "Flowers",
+          "Jewellery",
+          "Potions",
+          "Newspapers"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : étudiant de la BGU maniant une gunblade ?",
+      "fr": {
+        "text": "Quel étudiant de la BGU est le héros de Final Fantasy VIII ?",
+        "answers": [
+          "Clive Rosfield",
+          "Ignis Scientia",
+          "Squall Leonhart",
+          "Cecil Harvey"
+        ],
+        "correct": 2,
+        "editorialSource": "https://press.na.square-enix.com/en-US/SQUARE-ENIXS-FINAL-FANTASY-VIII-REMASTERED-AVAILABLE-NOW"
+      },
+      "en": {
+        "text": "Which Balamb Garden student is the hero of Final Fantasy VIII?",
+        "answers": [
+          "Clive Rosfield",
+          "Ignis Scientia",
+          "Squall Leonhart",
+          "Cecil Harvey"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Squall Leonhart ?",
+      "fr": {
+        "text": "Quel personnage de Final Fantasy VII possède un bras remplacé par une arme à feu ?",
+        "answers": [
+          "Rufus Shinra",
+          "Cid Highwind",
+          "Vincent Valentine",
+          "Barret Wallace"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "Which Final Fantasy VII character has a gun in place of one arm?",
+        "answers": [
+          "Rufus Shinra",
+          "Cid Highwind",
+          "Vincent Valentine",
+          "Barret Wallace"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : résistante de Timber qui se rapproche de Squall ?",
+      "fr": {
+        "text": "Quelle résistante accompagne Squall dans Final Fantasy VIII ?",
+        "answers": [
+          "Tifa Lockhart",
+          "Linoa Heartilly",
+          "Aerith Gainsborough",
+          "Yuna"
+        ],
+        "correct": 1,
+        "editorialSource": "https://press.na.square-enix.com/en-US/SQUARE-ENIXS-FINAL-FANTASY-VIII-REMASTERED-AVAILABLE-NOW"
+      },
+      "en": {
+        "text": "Which resistance fighter accompanies Squall in Final Fantasy VIII?",
+        "answers": [
+          "Tifa Lockhart",
+          "Rinoa Heartilly",
+          "Aerith Gainsborough",
+          "Yuna"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Rinoa Heartilly ?",
+      "fr": {
+        "text": "De quelle région Yuffie est-elle originaire dans Final Fantasy VII ?",
+        "answers": [
+          "Nibelheim",
+          "Midgar",
+          "Wutai",
+          "Gongaga"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "Which region is Yuffie from in Final Fantasy VII?",
+        "answers": [
+          "Nibelheim",
+          "Midgar",
+          "Wutai",
+          "Gongaga"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : joueur de blitzball transporté dans le monde de Spira ?",
+      "fr": {
+        "text": "Quel joueur de blitzball venu de Zanarkand accompagne Yuna dans Final Fantasy X ?",
+        "answers": [
+          "Tidus",
+          "Cecil Harvey",
+          "Balthier",
+          "Bibi Orunitia"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.jp.square-enix.com/ffx_x-2HD/sp/character/chx_01.html"
+      },
+      "en": {
+        "text": "Which blitzball player from Zanarkand accompanies Yuna in Final Fantasy X?",
+        "answers": [
+          "Tidus",
+          "Cecil Harvey",
+          "Balthier",
+          "Vivi Ornitier"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Tidus ?",
+      "fr": {
+        "text": "Sur quelle monture en peluche Cait Sith se déplace-t-il dans Final Fantasy VII ?",
+        "answers": [
+          "Un chocobo",
+          "Un mog",
+          "Un tomberry",
+          "Un pampa"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "What stuffed mount does Cait Sith ride in Final Fantasy VII?",
+        "answers": [
+          "A chocobo",
+          "A moogle",
+          "A tonberry",
+          "A cactuar"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : invokeure qui entreprend un pèlerinage pour vaincre Sin ?",
+      "fr": {
+        "text": "Quelle invokeure effectue un pèlerinage pour vaincre Sin dans Final Fantasy X ?",
+        "answers": [
+          "Terra Branford",
+          "Linoa Heartilly",
+          "Lightning",
+          "Yuna"
+        ],
+        "correct": 3,
+        "editorialSource": "https://na.store.square-enix-games.com/final-fantasy-x-play-arts-kai-action-figure---yuna"
+      },
+      "en": {
+        "text": "Which summoner undertakes a pilgrimage to defeat Sin in Final Fantasy X?",
+        "answers": [
+          "Terra Branford",
+          "Rinoa Heartilly",
+          "Lightning",
+          "Yuna"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Yuna ?",
+      "fr": {
+        "text": "Quelle profession Cid Highwind exerce-t-il dans Final Fantasy VII ?",
+        "answers": [
+          "Pilote",
+          "Médecin",
+          "Avocat",
+          "Journaliste"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.square-enix.com/ffvii/en-us/games/rebirth/characters/"
+      },
+      "en": {
+        "text": "What is Cid Highwind's profession in Final Fantasy VII?",
+        "answers": [
+          "Pilot",
+          "Doctor",
+          "Lawyer",
+          "Journalist"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : soldate de Cocoon cherchant à sauver sa sœur Serah ?",
+      "fr": {
+        "text": "Quelle héroïne de la saga Final Fantasy XIII est la sœur de Serah Farron ?",
+        "answers": [
+          "Terra Branford",
+          "Yuna",
+          "Lightning",
+          "Tifa Lockhart"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.square-enix-games.com/en_US/games/final-fantasy-xiii-2"
+      },
+      "en": {
+        "text": "Which heroine in the Final Fantasy XIII saga is Serah Farron's sister?",
+        "answers": [
+          "Terra Branford",
+          "Yuna",
+          "Lightning",
+          "Tifa Lockhart"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Lightning ?",
+      "fr": {
+        "text": "Quelle nation militaire s'allie à Edea dans Final Fantasy VIII ?",
+        "answers": [
+          "Rosaria",
+          "Lucis",
+          "Alexandrie",
+          "Galbadia"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.square-enix-games.com/en_US/news/making-final-fantasy-viii-remastered"
+      },
+      "en": {
+        "text": "Which military nation allies with Edea in Final Fantasy VIII?",
+        "answers": [
+          "Rosaria",
+          "Lucis",
+          "Alexandria",
+          "Galbadia"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : prince héritier de Lucis lié au Cristal ?",
+      "fr": {
+        "text": "Quel prince héritier de Lucis est le héros de Final Fantasy XV ?",
+        "answers": [
+          "Cloud Strife",
+          "Noctis Lucis Caelum",
+          "Sephiroth",
+          "Squall Leonhart"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.jp.square-enix.com/ff15/character/noctis.html"
+      },
+      "en": {
+        "text": "Which crown prince of Lucis is the hero of Final Fantasy XV?",
+        "answers": [
+          "Cloud Strife",
+          "Noctis Lucis Caelum",
+          "Sephiroth",
+          "Squall Leonhart"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Noctis Lucis Caelum ?",
+      "fr": {
+        "text": "Quelle option de Final Fantasy VIII Remastered permet d'éviter les combats aléatoires ?",
+        "answers": [
+          "Le mode photo",
+          "La course automatique",
+          "La désactivation des rencontres",
+          "Le changement de costume"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.square-enix-games.com/en_US/news/making-final-fantasy-viii-remastered"
+      },
+      "en": {
+        "text": "Which Final Fantasy VIII Remastered option lets players avoid random battles?",
+        "answers": [
+          "Photo mode",
+          "Auto-run",
+          "Turning off encounters",
+          "Changing costume"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : conseiller de Noctis et cuisinier du groupe ?",
+      "fr": {
+        "text": "Quel compagnon de Noctis prépare les repas du groupe dans Final Fantasy XV ?",
+        "answers": [
+          "Ignis Scientia",
+          "Sephiroth",
+          "Squall Leonhart",
+          "Tidus"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.jp.square-enix.com/ff15/character/ignis/"
+      },
+      "en": {
+        "text": "Which companion cooks the party's meals in Final Fantasy XV?",
+        "answers": [
+          "Ignis Scientia",
+          "Sephiroth",
+          "Squall Leonhart",
+          "Tidus"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Ignis Scientia ?",
+      "fr": {
+        "text": "Dans quelle équipe Tidus joue-t-il au début de Final Fantasy X ?",
+        "answers": [
+          "Les Besaid Aurochs",
+          "Les Zanarkand Abes",
+          "Les Luca Goers",
+          "Les Al Bhed Psyches"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.jp.square-enix.com/ffx_x-2HD/sp/character/chx_01.html"
+      },
+      "en": {
+        "text": "Which team does Tidus play for at the beginning of Final Fantasy X?",
+        "answers": [
+          "Besaid Aurochs",
+          "Zanarkand Abes",
+          "Luca Goers",
+          "Al Bhed Psyches"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : Bouclier de Rosaria et Dominant d’Ifrit ?",
+      "fr": {
+        "text": "Quel héros de Final Fantasy XVI est le Dominant d'Ifrit ?",
+        "answers": [
+          "Noctis Lucis Caelum",
+          "Squall Leonhart",
+          "Tidus",
+          "Clive Rosfield"
+        ],
+        "correct": 3,
+        "editorialSource": "https://na.finalfantasyxvi.com/characters"
+      },
+      "en": {
+        "text": "Which Final Fantasy XVI hero is Ifrit's Dominant?",
+        "answers": [
+          "Noctis Lucis Caelum",
+          "Squall Leonhart",
+          "Tidus",
+          "Clive Rosfield"
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Clive Rosfield ?",
+      "fr": {
+        "text": "Quel est le nom du père de Tidus dans Final Fantasy X ?",
+        "answers": [
+          "Jecht",
+          "Auron",
+          "Braska",
+          "Seymour"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.jp.square-enix.com/ffx_x-2HD/sp/character/chx_01.html"
+      },
+      "en": {
+        "text": "What is Tidus's father's name in Final Fantasy X?",
+        "answers": [
+          "Jecht",
+          "Auron",
+          "Braska",
+          "Seymour"
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : jeune femme dotée de pouvoirs magiques et de sang d’Esper ?",
+      "fr": {
+        "text": "Quelle héroïne de Final Fantasy VI possède du sang d'Esper ?",
+        "answers": [
+          "Yuna",
+          "Linoa Heartilly",
+          "Terra Branford",
+          "Lightning"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.square-enix.com/ddff/en/character/04/"
+      },
+      "en": {
+        "text": "Which Final Fantasy VI heroine has Esper blood?",
+        "answers": [
+          "Yuna",
+          "Rinoa Heartilly",
+          "Terra Branford",
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Terra Branford ?",
+      "fr": {
+        "text": "Quel frère de Clive est le Dominant de Phénix dans Final Fantasy XVI ?",
+        "answers": [
+          "Barnabas",
+          "Dion",
+          "Hugo",
+          "Joshua"
+        ],
+        "correct": 3,
+        "editorialSource": "https://na.finalfantasyxvi.com/characters"
+      },
+      "en": {
+        "text": "Which brother of Clive is Phoenix's Dominant in Final Fantasy XVI?",
+        "answers": [
+          "Barnabas",
+          "Dion",
+          "Hugo",
+          "Joshua"
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : chevalier noir qui devient paladin ?",
+      "fr": {
+        "text": "Quel héros de Final Fantasy IV abandonne sa vocation de chevalier noir pour devenir paladin ?",
+        "answers": [
+          "Noctis Lucis Caelum",
+          "Cecil Harvey",
+          "Ignis Scientia",
+          "Clive Rosfield"
+        ],
+        "correct": 1,
+        "editorialSource": "https://fftcg.square-enix-games.com/na/news/dawn-of-heroes-card-of-the-week-cecil-20-075l-and-cecil-20-109h"
+      },
+      "en": {
+        "text": "Which Final Fantasy IV hero leaves his dark knight vocation to become a paladin?",
+        "answers": [
+          "Noctis Lucis Caelum",
+          "Cecil Harvey",
+          "Ignis Scientia",
+          "Clive Rosfield"
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Cecil Harvey ?",
+      "fr": {
+        "text": "Quel Primordial Jill Warrick incarne-t-elle dans Final Fantasy XVI ?",
+        "answers": [
+          "Titan",
+          "Garuda",
+          "Shiva",
+          "Bahamut"
+        ],
+        "correct": 2,
+        "editorialSource": "https://na.finalfantasyxvi.com/characters"
+      },
+      "en": {
+        "text": "Which Eikon does Jill Warrick embody in Final Fantasy XVI?",
+        "answers": [
+          "Titan",
+          "Garuda",
+          "Shiva",
+          "Bahamut"
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : pirate du ciel qui se présente comme le héros de l’histoire ?",
+      "fr": {
+        "text": "Quel pirate du ciel accompagne Vaan dans Final Fantasy XII ?",
+        "answers": [
+          "Balthier",
+          "Ignis Scientia",
+          "Clive Rosfield",
+          "Cecil Harvey"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.square-enix.com/ddff/en/character/14/"
+      },
+      "en": {
+        "text": "Which sky pirate accompanies Vaan in Final Fantasy XII?",
+        "answers": [
+          "Balthier",
+          "Ignis Scientia",
+          "Clive Rosfield",
+          "Cecil Harvey"
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Balthier ?",
+      "fr": {
+        "text": "Quel âge Clive a-t-il lorsqu'il remporte le tournoi ducal et devient Premier Bouclier de Rosalia ?",
+        "answers": [
+          "12 ans",
+          "15 ans",
+          "18 ans",
+          "21 ans"
+        ],
+        "correct": 1,
+        "editorialSource": "https://na.finalfantasyxvi.com/characters"
+      },
+      "en": {
+        "text": "How old is Clive when he wins the ducal tournament and becomes First Shield of Rosaria?",
+        "answers": [
+          "12",
+          "15",
+          "18",
+          "21"
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "originalText": "Dans « Final Fantasy », quel personnage correspond à cette description : jeune mage noir qui s’interroge sur son origine ?",
+      "fr": {
+        "text": "Quel jeune mage noir rejoint Djidane dans Final Fantasy IX ?",
+        "answers": [
+          "Balthier",
+          "Clive Rosfield",
+          "Cecil Harvey",
+          "Bibi Orunitia"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.square-enix-games.com/en_US/home/vivi-global-first-ld-weapon-dissidia-final-fantasy-opera-omnia"
+      },
+      "en": {
+        "text": "Which young black mage joins Zidane in Final Fantasy IX?",
+        "answers": [
+          "Balthier",
+          "Clive Rosfield",
+          "Cecil Harvey",
+          "Vivi Ornitier"
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "originalText": "Dans « Final Fantasy », quelle description correspond à Vivi Ornitier ?",
+      "fr": {
+        "text": "De combien d'années Joshua est-il plus jeune que Clive dans Final Fantasy XVI ?",
+        "answers": [
+          "Cinq",
+          "Deux",
+          "Huit",
+          "Dix"
+        ],
+        "correct": 0,
+        "editorialSource": "https://na.finalfantasyxvi.com/characters"
+      },
+      "en": {
+        "text": "How many years younger than Clive is Joshua in Final Fantasy XVI?",
+        "answers": [
+          "Five",
+          "Two",
+          "Eight",
+          "Ten"
+        ]
+      }
+    }
+  ]
+}
