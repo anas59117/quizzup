@@ -8,10 +8,14 @@ final class NativeAppearanceTests: XCTestCase {
         XCTAssertEqual(NativeAppearance.stored("system"), .system)
     }
 
-    func testFirstLaunchAndInvalidStorageDefaultToLightEvenOnADarkDevice() {
-        XCTAssertEqual(NativeAppearance.stored(nil), .light)
-        XCTAssertFalse(NativeAppearance.stored(nil).resolvedDark(systemDark: true))
-        XCTAssertEqual(NativeAppearance.stored("broken"), .light)
+    func testFirstLaunchAndInvalidStorageFollowTheDeviceAppearance() {
+        for value in [nil, "broken"] as [String?] {
+            let appearance = NativeAppearance.stored(value)
+            XCTAssertEqual(appearance, .system)
+            XCTAssertNil(appearance.explicitDark)
+            XCTAssertFalse(appearance.resolvedDark(systemDark: false))
+            XCTAssertTrue(appearance.resolvedDark(systemDark: true))
+        }
     }
 
     func testManualChoicesOverrideOppositeDeviceAppearance() {
