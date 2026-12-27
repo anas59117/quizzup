@@ -22,7 +22,7 @@ enum StoreCaptureConfiguration {
         let args = ProcessInfo.processInfo.arguments
         guard let index = args.firstIndex(of: "--store-capture-screen") else { return nil }
         let screens = [
-            "home", "home-empty", "home-return", "waiting", "faceoff", "question", "question-photo", "answer", "result",
+            "party-picker", "party-lobby", "party-question-3", "party-question-4", "home", "home-empty", "home-return", "waiting", "faceoff", "question", "question-photo", "answer", "result",
             "themes", "family", "detail", "detail-scrolled", "community", "community-compose", "settings",
             "messages", "messages-empty", "friend-search", "friend-search-empty", "friend-search-large", "profile", "profile-empty",
             "auth", "auth-restoring", "auth-email", "auth-email-keyboard", "auth-email-create", "auth-email-reset",
@@ -167,6 +167,36 @@ enum StoreCaptureConfiguration {
             )
             if let source, let url = GameSocket.absoluteImageURL(source) { NativeImageCache.shared.prefetch([url]) }
         }
+        if options.screen.hasPrefix("party-") {
+            game.connected = true
+            game.avatar = "robot"; game.name = "Alex"; game.score = 36
+            game.friends = [
+                .init(id: "party-lea", name: "Lea", avatar: "owl", online: true),
+                .init(id: "party-sami", name: "SamiLeChampionAvecUnNomTresLong", avatar: "fox", online: true),
+                .init(id: "party-ines", name: "Ines", avatar: "cat", online: true),
+                .init(id: "party-hugo", name: "Hugo", avatar: "robot", online: true)
+            ]
+            if options.screen == "party-lobby" {
+                game.privateRoom = NativePrivateRoom(categoryKey: "ligue_champions", maxPlayers: 4,
+                    invitations: [.init(id: "party-pending", code: "ABCDE", host: .init(id: "store-demo-alex", name: "Alex", avatar: "robot"),
+                        target: .init(id: "party-ines", name: "Ines", avatar: "cat"), categoryKey: "ligue_champions", status: .pending,
+                        createdAt: 1000, expiresAt: 9999999999999)],
+                    code: "ABCDE", players: [
+                        .init(id: "store-demo-alex", name: "Alex", avatar: "robot", connected: true, clientId: "store-demo-alex"),
+                        .init(id: "party-lea", name: "Lea", avatar: "owl", connected: true, clientId: "party-lea"),
+                        .init(id: "party-sami", name: "SamiLeChampionAvecUnNomTresLong", avatar: "fox", connected: true, clientId: "party-sami")
+                    ], isHost: true, canStart: true)
+            }
+            if options.screen.hasPrefix("party-question") {
+                game.opponents = [
+                    .init(id: "party-lea", name: "Lea", avatar: "owl", score: 32, answered: true),
+                    .init(id: "party-sami", name: "SamiLeChampionAvecUnNomTresLong", avatar: "fox", score: 28)
+                ]
+                if options.screen == "party-question-4" { game.opponents.append(.init(id: "party-ines", name: "Ines", avatar: "cat", score: 24)) }
+                game.selectedAnswer = 1; game.answerAccepted = true; game.answerCorrect = nil
+                game.answerPoints = 0; game.reveal = nil; game.answersVisible = true; game.answerInputOpen = false
+            }
+        }
         let levelUp = options.screen == "result-level-up"
         game.result = GameEnd(
             finalScore: 118, won: true, tie: false,
@@ -204,7 +234,7 @@ enum StoreCaptureConfiguration {
         case let screen where screen.hasPrefix("auth"): game.stage = .authGate
         case "waiting": game.stage = .waiting
         case "faceoff": game.stage = .roundIntro
-        case "question", "question-photo", "question-muted", "question-credit-details", "question-leave", "answer": game.stage = .question
+        case "party-question-3", "party-question-4", "question", "question-photo", "question-muted", "question-credit-details", "question-leave", "answer": game.stage = .question
         case "result", "result-level-up": game.stage = .finished
         default: game.stage = .home
         }

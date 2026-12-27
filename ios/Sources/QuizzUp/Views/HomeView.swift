@@ -57,6 +57,10 @@ struct HomeView: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            if tab == .home, !game.incomingRoomInvitations.isEmpty {
+                NativeRoomInvitationsView(onAccept: { roomMode = .join; showRoom = true })
+                    .padding(.horizontal, 16).padding(.top, 8)
+            }
             navigation
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             if !game.conversationOpen {
@@ -72,7 +76,7 @@ struct HomeView: View {
         }
         .sheet(isPresented: $showRoom) {
             NativeRoomSheet(category: nil, mode: roomMode)
-                .presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
+                .presentationDetents([.large]).presentationDragIndicator(.visible)
         }
         .onChange(of: path) { routes in
             if !routes.contains(.myPosts), game.community.leavePersonalFeed() {
@@ -89,7 +93,8 @@ struct HomeView: View {
             case "personal-posts": tab = .profile; path = [.myPosts]
             case "community", "community-compose", "community-suggestion", "community-discussion", "community-empty": path = [.community(nil)]
             case "settings", "settings-live": showSettings = true
-            case "room": roomMode = .join; showRoom = true
+            case "party-picker": roomMode = .create; showRoom = true
+            case "room", "party-lobby": roomMode = .join; showRoom = true
             case "play": showPlay = true
             case let screen? where screen.hasPrefix("thread"):
                 tab = .messages

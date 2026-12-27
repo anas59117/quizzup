@@ -282,3 +282,46 @@ struct NativeCommunityState {
         }
     }
 }
+
+// Additive public room invitation protocol; IDs are stable account client IDs.
+struct NativeRoomInvitation: Codable, Identifiable, Equatable {
+    enum Status: String, Codable { case pending, accepted, declined, cancelled, expired, unavailable }
+    struct Profile: Codable, Equatable { let id: String; let name: String; let avatar: String }
+    let id: String
+    let code: String
+    let host: Profile
+    let target: Profile
+    var categoryKey: String?
+    let status: Status
+    let createdAt: Double
+    let expiresAt: Double
+
+    static func errorMessage(_ code: String?, french: Bool) -> String {
+        switch code {
+        case "INVALID_SELECTION": return french ? "Choisis de 1 à 3 amis différents." : "Choose 1 to 3 different friends."
+        case "NOT_FRIENDS": return french ? "Vous devez être amis pour jouer ensemble." : "You must be friends to play together."
+        case "ROOM_FULL": return french ? "Les quatre places sont réservées. Remplace une invitation." : "All four seats are reserved. Replace an invitation."
+        case "ALREADY_PLAYING": return french ? "Une partie est déjà en cours." : "A game is already in progress."
+        case "HOST_ONLY": return french ? "Seul l’hôte peut modifier la partie." : "Only the host can edit the party."
+        case "RATE_LIMITED": return french ? "Patiente un instant puis réessaie." : "Wait a moment and try again."
+        default: return french ? "Cette invitation ou cette partie n’est plus disponible." : "This invitation or party is no longer available."
+        }
+    }
+}
+
+struct NativePrivateRoom: Codable {
+    struct Player: Codable, Identifiable {
+        let id: String
+        let name: String
+        let avatar: String
+        let connected: Bool
+        var clientId: String? = nil
+    }
+    var categoryKey: String? = nil
+    var maxPlayers: Int? = nil
+    var invitations: [NativeRoomInvitation]? = nil
+    let code: String
+    let players: [Player]
+    let isHost: Bool
+    let canStart: Bool
+}

@@ -34,6 +34,7 @@ struct NativeMessagesView: View {
                         Text(error).font(.subheadline).foregroundColor(accent).padding(.top, 12)
                             .accessibilityAddTraits(.updatesFrequently)
                     }
+                    NativeRoomInvitationsView(onAccept: { roomSheet = .join })
                     if !game.friendRequests.isEmpty { requests.padding(.top, 14) }
                     if game.inboxLoading {
                         Text(fr ? "Chargement des échanges…" : "Loading conversations…")
@@ -246,7 +247,7 @@ struct NativeFriendInviteButtons: View {
 
     var body: some View {
         HStack(spacing: 10) {
-            action(fr ? "Inviter un ami" : "Invite a friend", filled: true, handler: onInvite)
+            action(fr ? "Inviter des amis" : "Invite friends", filled: true, handler: onInvite)
             action(fr ? "J’ai un code" : "I have a code", filled: false, handler: onJoin)
         }
     }
