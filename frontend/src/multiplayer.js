@@ -60,7 +60,7 @@ export function PlayerHud({ me, others = [], revealing = false }) {
   return (
     <div className={`hud-strip duel-hud${all.length > 2 ? ' duel-hud--group' : ''}${all.length === 1 ? ' duel-hud--solo' : ''}`}>
       {all.map((p) => {
-        const known = typeof p.correct === 'boolean' && (p.mine || revealing) && p.answered;
+        const known = typeof p.correct === 'boolean' && (revealing || (p.mine && all.length < 3)) && p.answered;
         const timedOut = revealing && !p.answered;
         const status = p.connected === false ? (lang === 'en' ? 'Reconnecting…' : 'Reconnexion…')
           : known ? (p.correct ? t('answerCorrect') : t('answerIncorrect'))
@@ -82,7 +82,7 @@ export function PlayerHud({ me, others = [], revealing = false }) {
               </svg>}
               <div className="hud-chip-ava"><PlayerAvatar avatar={p.avatar} /></div>
               {state !== 'waiting' && <span className={`hud-chip-mark ${state}`} aria-hidden="true">
-                {known ? (p.correct ? '✓' : '✕') : timedOut || state === 'disconnected' ? '—' : '•'}
+                {known ? (p.correct ? '✓' : '✕') : timedOut || state === 'disconnected' ? '—' : all.length > 2 ? '✓' : '•'}
               </span>}
             </div>
             <div className="hud-chip-name" title={p.name}>{p.name || t('you')}</div>

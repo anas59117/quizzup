@@ -84,6 +84,7 @@ struct HomeView: View {
             }
         }
         .onAppear {
+            if game.recoveringPrivateRoom { roomMode = .join; showRoom = true }
             if game.returnToThemes { tab = .themes; game.returnToThemes = false }
             #if DEBUG && STORE_CAPTURE
             switch StoreCaptureConfiguration.options?.screen {

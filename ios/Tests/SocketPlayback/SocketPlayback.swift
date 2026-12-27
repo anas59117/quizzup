@@ -35,6 +35,23 @@ enum StoreCaptureConfiguration { static let enabled = true }
             "isHost":true, "canStart":false, "invitations":[incoming]])
         check(party.privateRoom?.players[0].clientId == "stable-host" && party.privateRoom?.invitations?.count == 1,
               "Room snapshots retain stable membership and pending reservations")
+        party.disconnect(preservingRoom: true)
+        party.stage = .error
+        party.dismissPrivateRoomScreen()
+        check(party.recoveringPrivateRoom && party.roomScreenOpen && party.privateRoom?.code == "ABCDE",
+              "A transport failure and disappearing sheet preserve room recovery intent")
+        party.retryConnection()
+        check(party.stage == .home && party.recoveringPrivateRoom && party.roomScreenOpen,
+              "Retry returns home with the lobby restoration intent intact")
+        try partyReceive(["type":"identified", "roomReconnected":false])
+        check(!party.recoveringPrivateRoom && party.privateRoom == nil && party.roomError != nil,
+              "Expired room recovery releases stale membership and shows an actionable error")
+        party.roomScreenOpen = true
+        try partyReceive(["type":"room_update", "code":"ABCDE", "players":[], "isHost":true, "canStart":false])
+        party.disconnect(preservingRoom: true)
+        party.leavePrivateRoom()
+        check(!party.recoveringPrivateRoom && !party.roomScreenOpen && party.privateRoom == nil,
+              "Explicitly leaving still cancels recovery after a network interruption")
         party.opponents = [.init(id: "one", name: "One", avatar: "owl"), .init(id: "two", name: "Two", avatar: "fox")]
         party.question = Question(round: 1, totalRounds: 6, question: "Question", category: "Science", icon: "", answers: ["A", "B"], timeLimit: 10, isBonus: false, image: nil, credit: nil)
         party.score = 12

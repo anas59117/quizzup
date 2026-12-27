@@ -90,6 +90,7 @@ final class GameSocket: ObservableObject {
     @Published var roomPending = false
     @Published var roomError: String?
     var roomScreenOpen = false
+    @Published var recoveringPrivateRoom = false
     @Published var friends: [NativeFriend] = []
     @Published var friendRequests: [NativeFriend] = []
     @Published var friendSearch = NativeFriendSearchState()
@@ -175,7 +176,10 @@ final class GameSocket: ObservableObject {
         guard !StoreCaptureConfiguration.enabled else { return }
         let payload = NativeQuizLanguage.payload(payload, language: lang)
         if connected { send(payload); return }
-        pendingAction = payload
+        // Background refreshes must not replace an explicit join/invitation
+        // while authentication is still opening the transport.
+        let passive = ["room_invites_list", "leaderboard_list"].contains(payload["type"] as? String ?? "")
+        if !passive || pendingAction == nil { pendingAction = payload }
         guard task == nil, let authManager else { ensureConnected(); return }
         let key = generation
         Task {
@@ -272,7 +276,7 @@ final class GameSocket: ObservableObject {
             Task { @MainActor in
                 guard let self, self.generation == key else { return }
                 switch result {
-                case .failure: self.disconnect(); self.stage = .error
+                case .failure: self.disconnect(preservingRoom: self.roomScreenOpen); self.stage = .error
                 case .success(let message):
                     if case .data(let data) = message { self.handle(data) }
                     if case .string(let str) = message, let data = str.data(using: .utf8) { self.handle(data) }
@@ -327,8 +331,10 @@ final class GameSocket: ObservableObject {
         case "room_created", "room_update":
             guard roomScreenOpen else { _ = send(["type": "leave_room"]); return }
             privateRoom = try? decoder.decode(NativePrivateRoom.self, from: data)
+            recoveringPrivateRoom = false
             roomPending = false; roomInvitationAction = nil; roomError = nil
         case "room_left", "room_closed", "room_not_found", "room_unavailable", "room_full":
+            recoveringPrivateRoom = false
             privateRoom = nil; roomPending = false; roomInvitationAction = nil
             if type != "room_left" {
                 roomError = lang == "fr" ? "Ce salon n’est plus disponible." : "This room is unavailable."
@@ -342,6 +348,10 @@ final class GameSocket: ObservableObject {
             myId = obj["playerId"] as? String
         case "identified":
             connected = true; socialError = nil
+            if recoveringPrivateRoom, obj["roomReconnected"] as? Bool == false {
+                recoveringPrivateRoom = false; privateRoom = nil; roomPending = false
+                roomError = lang == "fr" ? "Cette partie entre amis n’est plus disponible." : "This friend party is no longer available."
+            }
             if let profile = obj["profile"] as? [String: Any] {
                 clientId = profile["id"] as? String
                 if let value = profile["name"] as? String { name = value }
@@ -691,11 +701,18 @@ final class GameSocket: ObservableObject {
         connect(action)
     }
     func leavePrivateRoom() {
+        roomScreenOpen = false; recoveringPrivateRoom = false
         if ["create_room", "join_room", "accept_room_invite"].contains(pendingAction?["type"] as? String ?? "") {
             pendingAction = nil
         }
         if privateRoom != nil || roomPending { _ = send(["type": "leave_room"]) }
         privateRoom = nil; roomPending = false; roomError = nil
+    }
+    func dismissPrivateRoomScreen() {
+        // An error screen temporarily removes the sheet; that is not consent
+        // to abandon the server's reconnect grace period.
+        guard !recoveringPrivateRoom else { return }
+        leavePrivateRoom()
     }
     func startPrivateRoom(_ room: NativePrivateRoom) {
         guard room.isHost, room.canStart, !roomPending else { return }
@@ -817,7 +834,9 @@ final class GameSocket: ObservableObject {
               let body = try JSONSerialization.jsonObject(with: data) as? [String: Any], body["ok"] as? Bool == true else { throw URLError(.badServerResponse) }
     }
 
-    func disconnect() {
+    func disconnect(preservingRoom: Bool = false) {
+        let keepRoom = preservingRoom && roomScreenOpen
+        recoveringPrivateRoom = keepRoom
         if duelAction != nil { failDuelAction() }
         if stage == .join, let clientId {
             profileDraft = (clientId, name, avatar)
@@ -833,7 +852,8 @@ final class GameSocket: ObservableObject {
         onboardingLaunch = nil; onboardingProgressionVisible = false
         pendingPlaySheetLaunch = nil
         restoringSession = false
-        roomPending = false; roomInvitationAction = nil; privateRoom = nil; roomError = nil
+        roomPending = false; roomInvitationAction = nil; roomError = nil
+        if !keepRoom { privateRoom = nil; roomScreenOpen = false }
         inboxLoading = false; historyLoading = false; pendingMessageID = nil
         if friendSearch.loading || !friendSearch.sending.isEmpty {
             friendSearch.requestID = nil; friendSearch.loading = false

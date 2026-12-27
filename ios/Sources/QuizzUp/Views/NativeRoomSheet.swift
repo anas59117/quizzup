@@ -30,7 +30,7 @@ struct NativeRoomSheet: View {
                     Text(room == nil ? (mode == .create ? copy("Jouer avec des amis", "Play with friends") : copy("Invitations", "Invitations")) : copy("Partie entre amis", "Friend party"))
                         .font(.title2.bold()).accessibilityAddTraits(.isHeader)
                     Spacer(minLength: 4)
-                    Button { if room != nil { confirmingLeave = true } else { dismiss() } } label: {
+                    Button { if room != nil { confirmingLeave = true } else { game.leavePrivateRoom(); dismiss() } } label: {
                         Image(systemName: "xmark").frame(width: 44, height: 44)
                     }.accessibilityLabel(copy("Fermer", "Close"))
                 }
@@ -63,14 +63,14 @@ struct NativeRoomSheet: View {
             chosenCategory = category; game.roomScreenOpen = true
             game.requestRoomInvitations(); game.requestProfile()
         }
-        .onDisappear { game.roomScreenOpen = false; game.leavePrivateRoom() }
+        .onDisappear { game.dismissPrivateRoomScreen() }
         .onChange(of: game.stage) { stage in if stage == .roundIntro || stage == .question { dismiss() } }
         .onChange(of: game.privateRoom?.code) { _ in selected = []; addingFriends = false }
         .onChange(of: game.roomPending) { pending in
             if !pending, game.roomError == nil { selected = [] }
         }
         .confirmationDialog(copy("Quitter la partie entre amis ?", "Leave this friend party?"), isPresented: $confirmingLeave, titleVisibility: .visible) {
-            Button(copy("Quitter", "Leave"), role: .destructive) { dismiss() }
+            Button(copy("Quitter", "Leave"), role: .destructive) { game.leavePrivateRoom(); dismiss() }
             Button(copy("Annuler", "Cancel"), role: .cancel) {}
         } message: { Text(copy("Si tu es l’hôte, la partie sera fermée.", "If you are the host, the party will close.")) }
         .sheet(isPresented: $choosingTheme) {
@@ -162,7 +162,7 @@ struct NativeRoomSheet: View {
                     seat(name: player.name, avatar: player.avatar,
                          status: player.connected ? copy("Présent", "Joined") : copy("Reconnexion…", "Reconnecting…"), present: player.connected)
                 }
-                ForEach((room.invitations ?? []).filter { $0.status != .accepted && $0.status != .cancelled }.suffix(max(0, 4 - room.players.count))) { invitation in
+                ForEach(lobbyInvitations(room)) { invitation in
                     VStack(spacing: 4) {
                         seat(name: invitation.target.name, avatar: invitation.target.avatar, status: invitationLabel(invitation.status), present: false)
                         if room.isHost {
@@ -194,6 +194,17 @@ struct NativeRoomSheet: View {
         case .expired: return copy("Invitation expirée", "Invitation expired")
         default: return copy("Indisponible", "Unavailable")
         }
+    }
+    private func lobbyInvitations(_ room: NativePrivateRoom) -> [NativeRoomInvitation] {
+        let joined = Set(room.players.compactMap(\.clientId))
+        let candidates = (room.invitations ?? []).filter {
+            !joined.contains($0.target.id) && $0.status != .accepted && $0.status != .cancelled
+        }.sorted {
+            if ($0.status == .pending) != ($1.status == .pending) { return $0.status == .pending }
+            return $0.createdAt > $1.createdAt
+        }
+        var seen = Set<String>()
+        return Array(candidates.filter { seen.insert($0.target.id).inserted }.prefix(max(0, 4 - room.players.count)))
     }
     private func seat(name: String, avatar: String, status: String, present: Bool) -> some View {
         VStack(spacing: 6) {

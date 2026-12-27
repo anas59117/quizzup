@@ -28,6 +28,10 @@ on:
         description: 'Review profile and progression on standard and compact iPhones in parallel'
         type: boolean
         default: false
+      party_review:
+        description: 'Review friend selection, invitation lobby and three/four-player quiz'
+        type: boolean
+        default: false
       avatar_review:
         description: 'Review starter avatar selection in light and dark mode'
         type: boolean
@@ -61,7 +65,7 @@ permissions:
   contents: read
 
 env:
-  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || inputs.feedback_review || inputs.mastery_review || inputs.duel_thread_review || inputs.duel_thread_large_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
+  VISUAL_REVIEW: ${{ inputs.visual_review || inputs.party_review || inputs.profile_review || inputs.onboarding_review || inputs.avatar_review || inputs.friend_search_review || inputs.feedback_review || inputs.mastery_review || inputs.duel_thread_review || inputs.duel_thread_large_review || startsWith(github.ref_name, 'codex/ios-visual-parity-') }}
 
 concurrency:
   group: quizzup-store-captures-${{ github.ref }}
@@ -139,6 +143,9 @@ jobs:
         if: env.VISUAL_REVIEW == 'true'
         run: |
           CAPTURE_ARGS=(--visual-review)
+          if [[ "${{ inputs.party_review }}" == 'true' ]]; then
+            CAPTURE_ARGS+=(--party-review)
+          fi
           if [[ "${{ inputs.duel_thread_large_review }}" == 'true' ]]; then
             CAPTURE_ARGS+=(--duel-thread-review --duel-thread-large-review)
           fi

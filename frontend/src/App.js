@@ -27,9 +27,9 @@ import { SkipLink } from './SkipLink';
 import { HomeLoading } from './HomeLoading';
 import { useBrowseMotion } from './useBrowseMotion';
 import { usePlayers, PlayerSheet, topicLabel } from './players';
-import { RoomLobby } from './multiplayer';
+import { FriendPartyPicker, FriendPartyLobby, PartyInvitationList, mergeRoomInvitation } from './FriendParty';
 import { useTheme, TopControls, BrowseHeader, NavBar, ErrorScreen, Toast } from './ui';
-import { HomeContent, EnterCodeContent, CategoriesContent, CategoryPreviewContent, ProfileContent, LeaderboardContent, WaitingContent, RoundIntroContent, QuestionContent, FinishedContent, ShopContent } from './screens';
+import { HomeContent, CategoriesContent, CategoryPreviewContent, ProfileContent, LeaderboardContent, WaitingContent, RoundIntroContent, QuestionContent, FinishedContent, ShopContent } from './screens';
 import { CATEGORIES as CATS_V4 } from './ui';
 import { initAds, adsEnabled, countFinishedGame, interstitialThen, requestRewardOffer } from './ads';
 import { useI18n } from './i18n';
@@ -52,7 +52,7 @@ const LazyMatchHistory = lazy(() => import('./MatchHistory').then(m => ({ defaul
 
 const LIVE_SESSION_KEY = 'quizzup-live-session';
 const HISTORY_KEY = 'quizzup';
-const BROWSABLE_STAGES = new Set(['home', 'feed', 'categories', 'profile', 'leaderboard', 'enter_code', 'shop', 'friends', 'league', 'seasonpass', 'tournament', 'category_preview', 'messages', 'history']);
+const BROWSABLE_STAGES = new Set(['home', 'feed', 'categories', 'profile', 'leaderboard', 'enter_code', 'party_select', 'shop', 'friends', 'league', 'seasonpass', 'tournament', 'category_preview', 'messages', 'history']);
 const SESSION_STAGES = new Set(['waiting', 'room_wait', 'playing', 'finished', 'error']);
 
 function browserLocation(stage, family) {
@@ -144,6 +144,10 @@ function AppContent() {
   const matchTallyRef = useRef({ correct: 0, answered: 0, rounds: 0, totalMs: 0 });
   const questionShownAtRef = useRef(0);
   const [room, setRoom] = useState(null); // { code, players, isHost, canStart }
+  const [roomInvitations, setRoomInvitations] = useState([]);
+  const [partyCategory, setPartyCategory] = useState(null);
+  const [partyError, setPartyError] = useState(null);
+  const [partyEditingRoom, setPartyEditingRoom] = useState(false);
   const [intro, setIntro] = useState(null);
   const [question, setQuestion] = useState(null);
   const activeRoundRef = useRef(0);
@@ -156,9 +160,7 @@ function AppContent() {
   const [result, setResult] = useState(null);
   const [rematchWaiting, setRematchWaiting] = useState(false);
   const [rematchStarting, setRematchStarting] = useState(false);
-  const [joinCode, setJoinCode] = useState('');
-  const [joinError, setJoinError] = useState(false);
-  const [copied, setCopied] = useState(false);
+  const [, setJoinError] = useState(false);
   const [firebaseUser, setFirebaseUser] = useState(null);
   const [linking, setLinking] = useState(false);
   const [pending, setPending] = useState(false);
@@ -171,7 +173,6 @@ function AppContent() {
   const tickRef = useRef(null);
   // Keeps preloading <img> objects alive until their download finishes.
   const preloadedImagesRef = useRef(new Map());
-  const copyTimerRef = useRef(null);
   const pendingTimerRef = useRef(null);
   const toastTimerRef = useRef(null);
   const bootNameRef = useRef(name);
@@ -228,7 +229,7 @@ function AppContent() {
     // probe. Most returning users have no active match, so only an already
     // visible playing screen requires a missing match to be fatal.
     expectGameRecovery: stage === 'playing',
-    expectRoomRecovery: stage === 'room_wait',
+    expectRoomRecovery: stage === 'room_wait' || (stage === 'party_select' && partyEditingRoom && !!room),
     recoverGameOnIdentify: (
       stage === 'playing'
       || (stage === 'join' && bootSessionRef.current === 'game')
@@ -237,6 +238,7 @@ function AppContent() {
       !skipRoomRecovery
       && (
         stage === 'room_wait'
+        || (stage === 'party_select' && partyEditingRoom && !!room)
         || (stage === 'join' && bootSessionRef.current === 'room')
       )
     ),
@@ -322,7 +324,6 @@ function AppContent() {
 
   useEffect(() => () => {
     if (tickRef.current) clearInterval(tickRef.current);
-    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
     if (pendingTimerRef.current) clearTimeout(pendingTimerRef.current);
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
   }, []);
@@ -382,6 +383,7 @@ function AppContent() {
         setMyId(data.playerId);
         break;
       case 'identified':
+        sendSocket({ type: 'room_invites_list' });
         if (data.profile?.name) setName(data.profile.name);
         if (data.profile?.avatar) setAvatar(data.profile.avatar);
         social.handleMessage(data);
@@ -489,14 +491,31 @@ function AppContent() {
         break;
       case 'room_created':
       case 'room_update':
+        if (stage === 'playing') break;
         setSkipRoomRecovery(false);
         bootSessionRef.current = 'room';
         writeLiveSession('room');
         clearPending();
-        setRoom({ code: data.code, players: data.players, isHost: data.isHost, canStart: data.canStart });
+        setRoom({ code: data.code, players: data.players, isHost: data.isHost, canStart: data.canStart, categoryKey: data.categoryKey ?? null, invitations: data.invitations || [] });
+        setPartyError(null);
         setJoinError(false);
-        setStage('room_wait');
+        if (!(stage === 'party_select' && partyEditingRoom && data.type === 'room_update')) setStage('room_wait');
         break;
+      case 'room_invite':
+        setRoomInvitations(items => mergeRoomInvitation(items, data.invitation));
+        clearPending();
+        break;
+      case 'room_invites':
+        setRoomInvitations(data.invitations || []);
+        break;
+      case 'room_invite_error': {
+        clearPending();
+        const key = ({ INVALID_SELECTION: 'partyErrorSelection', NOT_FRIENDS: 'partyErrorFriends', ROOM_FULL: 'partyErrorFull', ROOM_UNAVAILABLE: 'partyErrorUnavailable', ALREADY_PLAYING: 'partyErrorBusy', INVITE_UNAVAILABLE: 'partyErrorUnavailable', HOST_ONLY: 'partyErrorHost', RATE_LIMITED: 'partyErrorRate' })[data.code] || 'partyErrorUnavailable';
+        setPartyError(t(key));
+        showToast(t(key), 'error');
+        sendSocket({ type: 'room_invites_list' });
+        break;
+      }
       case 'room_not_found':
       case 'room_unavailable':
       case 'room_full':
@@ -884,21 +903,46 @@ function AppContent() {
 
   function createRoom(category = null) {
     if (pending) return;
-    beginPending();
-    connect({ type: 'create_room', category: typeof category === 'string' ? category : null });
+    setPartyCategory(typeof category === 'string' ? category : null);
+    setPartyEditingRoom(false);
+    setPartyError(null);
+    setStage('party_select');
   }
 
   function openFriendCode() {
     setJoinError(false);
-    setJoinCode('');
+    setPartyError(null);
+    connect({ type: 'room_invites_list' });
     setStage('enter_code');
   }
 
-  function joinRoom(code) {
-    if (!code || code.trim().length < 4 || pending) return;
-    setJoinError(false);
+  function invitePartyFriends(friendIds) {
+    if (pending || !friendIds.length) return;
     beginPending();
-    connect({ type: 'join_room', code: code.trim().toUpperCase() });
+    setPartyError(null);
+    if (partyEditingRoom) setStage('room_wait');
+    connect(partyEditingRoom && room ? { type: 'invite_room', code: room.code, friendIds } : { type: 'create_room', category: partyCategory, friendIds, presentationVersion: 1 });
+  }
+
+  function acceptPartyInvitation(invitationId) {
+    if (pending || !BROWSABLE_STAGES.has(stage) || room) return;
+    beginPending();
+    connect({ type: 'accept_room_invite', invitationId, name, avatar, presentationVersion: 1 });
+  }
+
+  function declinePartyInvitation(invitationId) {
+    if (pending) return;
+    beginPending();
+    connect({ type: 'decline_room_invite', invitationId });
+  }
+
+  function editPartyFriends(invitation) {
+    if (!room?.isHost || pending) return;
+    if (invitation?.status === 'pending') connect({ type: 'cancel_room_invite', code: room.code, invitationId: invitation.id });
+    setPartyCategory(room.categoryKey);
+    setPartyEditingRoom(true);
+    setPartyError(null);
+    setStage('party_select');
   }
 
   function startRoomMatch() {
@@ -1136,10 +1180,24 @@ function AppContent() {
     );
   }
 
+  const partyAlerts = BROWSABLE_STAGES.has(stage) && !['enter_code', 'party_select'].includes(stage) && !room
+    ? <PartyInvitationList invitations={roomInvitations} onAccept={acceptPartyInvitation} onDecline={declinePartyInvitation} pending={pending} compact /> : null;
+
+  if (stage === 'party_select') {
+    const excludedIds = partyEditingRoom && room ? [...room.players.map(player => player.clientId), ...room.invitations.filter(invite => invite.status === 'pending').map(invite => invite.target.id)] : [];
+    const maxSelection = partyEditingRoom && room ? Math.max(0, 4 - excludedIds.length) : 3;
+    return <div className="app app-party"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
+      <FriendPartyPicker friends={social.friends} categoryKey={partyEditingRoom ? room?.categoryKey : partyCategory}
+        onCategoryChange={partyEditingRoom ? undefined : setPartyCategory} onInvite={invitePartyFriends}
+        onBack={() => { setPartyError(null); setStage(partyEditingRoom && room ? 'room_wait' : 'home'); }}
+        onFindFriends={() => setStage('friends')} pending={pending} error={partyError} maxSelection={maxSelection} excludedIds={excludedIds} />
+    </div>;
+  }
+
   if (stage === 'home' || stage === 'shop') {
     return (
       <div className="app app-nav app-top app-home">
-        <Toast toast={toast} onDismiss={dismissToast} />
+        <Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <NotificationContainer notifications={notifications} onDismiss={removeNotification} />
         <HomeContent
           controls={<TopControls {...topProps} home />}
@@ -1164,22 +1222,6 @@ function AppContent() {
   }
 
   if (stage === 'room_wait' && room) {
-    const copyCode = async () => {
-      try {
-        await navigator.clipboard.writeText(room.code);
-        setCopied(true);
-        if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
-        copyTimerRef.current = setTimeout(() => { setCopied(false); copyTimerRef.current = null; }, 1500);
-      } catch { showToast(t('roomCopyUnavailable'), 'error'); }
-    };
-    const shareCode = async () => {
-      if (!navigator.share) { await copyCode(); return; }
-      try {
-        await navigator.share({ title: 'QuizzUp', text: t('roomInviteMessage', { code: room.code }), url: window.location.origin });
-      } catch (error) {
-        if (error?.name !== 'AbortError') await copyCode();
-      }
-    };
     const cancel = () => {
       // If the socket is alive, leave explicitly and keep the authenticated
       // connection. If it is already down, cancel the scheduled reconnect so
@@ -1192,28 +1234,30 @@ function AppContent() {
       setStage('home');
     };
     return (
-      <div className="app"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />
-        <RoomLobby
-          code={room.code} players={room.players} isHost={room.isHost} canStart={room.canStart}
-          onStart={startRoomMatch} onCancel={cancel} copied={copied} onCopyCode={copyCode} onShareCode={shareCode}
+      <div className="app app-party"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
+        <FriendPartyLobby {...room} myId={myId} pending={pending} error={partyError}
+          onStart={startRoomMatch} onCancel={cancel} onReplace={editPartyFriends} onAddFriends={() => editPartyFriends()}
+          onCancelInvite={invitationId => { beginPending(); connect({ type: 'cancel_room_invite', code: room.code, invitationId }); }}
+          onCategoryChange={category => { beginPending(); connect({ type: 'update_room', code: room.code, category }); }}
         />
       </div>);
   }
 
   if (stage === 'enter_code') {
     return (
-      <div className="app"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />
-        <EnterCodeContent
-          joinCode={joinCode} setJoinCode={setJoinCode} joinError={joinError} setJoinError={setJoinError}
-          joinRoom={joinRoom} onBack={() => setStage('home')} pending={pending}
-        />
+      <div className="app app-party"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
+        <main className="container party-screen" id="main-content">
+          <button type="button" className="party-link" onClick={() => setStage('home')}>{t('back')}</button>
+          <PartyInvitationList invitations={roomInvitations} onAccept={acceptPartyInvitation} onDecline={declinePartyInvitation} pending={pending} />
+          {partyError && <p className="party-error" role="alert">{partyError}</p>}
+        </main>
       </div>);
   }
 
   if (stage === 'categories') {
     return (
       <div className="app app-nav app-top app-themes">
-        <Toast toast={toast} onDismiss={dismissToast} />
+        <Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <CategoriesContent controls={<TopControls {...topProps} home onCommunity={() => openCommunity()} />} startWithCategory={previewCategory} onBack={() => setStage('home')}
           family={categoryFamily} onSelectFamily={setCategoryFamily} pending={pending} />
         <NavBar active="categories" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />
@@ -1225,7 +1269,7 @@ function AppContent() {
     const previewCat = CATS_V4.find((cat) => cat.key === matchCategory);
     return (
       <div className="app app-nav app-top app-category-preview">
-        <Toast toast={toast} onDismiss={dismissToast} />
+        <Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <CategoryPreviewContent
           controls={<TopControls {...topProps} home />}
           category={previewCat}
@@ -1246,13 +1290,13 @@ function AppContent() {
     );
   }
 
-  if (stage === 'messages') return <div className={`app app-top app-messenger${!social.activeConversationId && !social.activeAsyncChallengeId ? ' app-nav messenger-inbox-nav' : ''}`}><Toast toast={toast} onDismiss={dismissToast} /><Suspense fallback={<HomeLoading />}><LazyMessenger ownAvatar={avatar} social={social} onBack={() => setStage('home')} onOpenPlayer={players.open} onInviteFriend={createRoom} onJoinFriend={openFriendCode} pending={pending} initialPeerId={messagePeer} initialChallengePeer={messageChallengePeer} onChallengeOpened={clearMessageChallenge} /></Suspense>{!social.activeConversationId && !social.activeAsyncChallengeId && <NavBar active="messages" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />}<PlayerSheet players={players} social={social} onSelectTopic={openTopic} onMessage={openMessages} onChallenge={openPlayerChallenge} /></div>;
+  if (stage === 'messages') return <div className={`app app-top app-messenger${!social.activeConversationId && !social.activeAsyncChallengeId ? ' app-nav messenger-inbox-nav' : ''}`}><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}<Suspense fallback={<HomeLoading />}><LazyMessenger ownAvatar={avatar} social={social} onBack={() => setStage('home')} onOpenPlayer={players.open} onInviteFriend={createRoom} onJoinFriend={openFriendCode} pending={pending} initialPeerId={messagePeer} initialChallengePeer={messageChallengePeer} onChallengeOpened={clearMessageChallenge} /></Suspense>{!social.activeConversationId && !social.activeAsyncChallengeId && <NavBar active="messages" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />}<PlayerSheet players={players} social={social} onSelectTopic={openTopic} onMessage={openMessages} onChallenge={openPlayerChallenge} /></div>;
   if (stage === 'history') return <div className="app app-nav app-top"><Suspense fallback={<HomeLoading />}><LazyMatchHistory history={history} onBack={() => setStage('profile')} onOpenPlayer={players.open} onMessage={openMessages} friends={social.friends} /></Suspense><PlayerSheet players={players} social={social} onSelectTopic={openTopic} onMessage={openMessages} onChallenge={openPlayerChallenge} /><NavBar active="profile" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} /></div>;
 
   if (stage === 'feed') {
     return (
       <div className={`app app-nav app-community${communityInThread ? " community-in-thread" : ""}`}>
-        <Toast toast={toast} onDismiss={dismissToast} />
+        <Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <main id="main-content" tabIndex={-1} aria-labelledby="community-title" className="community-main">
           <Suspense fallback={<HomeLoading />}>
             <LazyFeedScreen
@@ -1276,7 +1320,7 @@ function AppContent() {
 
   if (stage === 'profile') {
     return (
-      <div className="app app-nav app-top app-profile"><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app app-nav app-top app-profile"><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <NotificationContainer notifications={notifications} onDismiss={removeNotification} />
         <ProfileContent
           controls={<TopControls {...topProps} home onCommunity={() => openCommunity()} />}
@@ -1302,7 +1346,7 @@ function AppContent() {
 
   if (stage === 'shop') {
     return (
-      <div className="app app-nav app-top app-shop"><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app app-nav app-top app-shop"><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <ShopContent
           controls={<TopControls {...topProps} />}
           avatar={avatar} name={name} stats={statsHook.stats}
@@ -1315,7 +1359,7 @@ function AppContent() {
 
   if (stage === 'leaderboard') {
     return (
-      <div className="app app-nav app-top"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app app-nav app-top"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <LeaderboardContent
           board={leaderboard}
           loading={leaderboardLoading}
@@ -1331,7 +1375,7 @@ function AppContent() {
 
   if (stage === 'friends') {
     return (
-      <div className="app app-nav app-top app-friends"><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app app-nav app-top app-friends"><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <div className="container friends-page">
           <BrowseHeader controls={<TopControls {...topProps} />} />
           <div className="friends-header">
@@ -1347,7 +1391,7 @@ function AppContent() {
 
   if (stage === 'league') {
     return (
-      <div className="app app-nav app-top app-progression"><BrowseHeader controls={<TopControls {...topProps} home onCommunity={() => openCommunity()} />} /><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app app-nav app-top app-progression"><BrowseHeader controls={<TopControls {...topProps} home onCommunity={() => openCommunity()} />} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <LeagueContent league={league} onBack={() => setStage('profile')} onPlay={() => quickMatch('duel')} t={t} />
         <NavBar active="profile" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />
       </div>);
@@ -1355,7 +1399,7 @@ function AppContent() {
 
   if (stage === 'seasonpass') {
     return (
-      <div className="app app-nav app-top app-progression"><BrowseHeader controls={<TopControls {...topProps} home onCommunity={() => openCommunity()} />} /><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app app-nav app-top app-progression"><BrowseHeader controls={<TopControls {...topProps} home onCommunity={() => openCommunity()} />} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <SeasonPassPanel pass={seasonPass} onBack={() => setStage('profile')} t={t} />
         <NavBar active="profile" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />
       </div>);
@@ -1363,7 +1407,7 @@ function AppContent() {
 
   if (stage === 'playing' && reconnecting) {
     return (
-      <div className="app game-bg"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app game-bg"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <div className="container center">
           <h2 className="logo">{t('reconnecting')}</h2>
           <p className="tagline">{t('reconnectHold')}</p>
@@ -1374,7 +1418,7 @@ function AppContent() {
 
   if (stage === 'waiting') {
     return (
-      <div className="app game-bg app-matchmaking"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app game-bg app-matchmaking"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <WaitingContent
           avatar={avatar} frame={statsHook.stats.frame} name={name} level={statsHook.stats.level}
           categoryKey={matchCategory}
@@ -1386,14 +1430,14 @@ function AppContent() {
 
   if (stage === 'playing' && !question) {
     return (
-      <div className="app game-bg"><TopControls {...topProps} playing /><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app game-bg"><TopControls {...topProps} playing /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <RoundIntroContent intro={intro || { round: 1, category: CATS_V4.find(cat => cat.key === matchCategory)?.label || t('randomTopic') }} totalRounds={totalRounds} opponents={opponents} avatar={avatar} frame={statsHook.stats.frame} name={name} level={statsHook.stats.level} />
       </div>);
   }
 
   if (stage === 'playing' && question) {
     return (
-      <div className="app game-bg app-question"><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app game-bg app-question"><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <QuestionContent
           question={question} timeLeft={timeLeft} reveal={reveal} selected={selected} answer={answer}
           opponents={opponents} avatar={avatar} frame={statsHook.stats.frame} name={name} score={score}
@@ -1423,7 +1467,7 @@ function AppContent() {
 
   if (stage === 'error') {
     return (
-      <div className="app"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />
+      <div className="app"><TopControls {...topProps} /><Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <ErrorScreen reason={fatalReason} code={fatalCode} onRetry={() => window.location.reload()} />
       </div>);
   }
@@ -1432,7 +1476,7 @@ function AppContent() {
     return (
       <div className="app app-nav app-top app-progression">
         <BrowseHeader controls={<TopControls {...topProps} home onCommunity={() => openCommunity()} />} />
-        <Toast toast={toast} onDismiss={dismissToast} />
+        <Toast toast={toast} onDismiss={dismissToast} />{partyAlerts}
         <TournamentPage onBack={() => setStage('profile')} onPlay={() => quickMatch('duel')} />
         <NavBar active="profile" onNav={onNav} onQuickMatch={quickMatch} onInviteFriend={createRoom} onJoinFriend={openFriendCode} unreadCount={social.unreadCount} pending={pending} />
       </div>

@@ -18,6 +18,7 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
   const sr = !!reveal;
   // answer_ack = instant feedback (no `others` array yet); full round_result has `others`.
   const isInstantAck = sr && !Array.isArray(reveal.others);
+  const groupAck = opponents.length > 1 && isInstantAck;
   const timing = useRoundTiming(question, !sr || isInstantAck);
   const ownAnswer = sr && Object.prototype.hasOwnProperty.call(reveal, 'yourAnswer') ? reveal.yourAnswer : selected;
   const pct = Math.max(0, Math.min(100, (timeLeft / question.timeLimit) * 100));
@@ -38,7 +39,7 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
   const feedbackRoundRef = useRef(null);
   const { triggerCorrect, triggerWrong, triggerOpponentAnswer, resetCombo, triggerTick } = gf;
   React.useEffect(() => {
-    if (reveal && feedbackRoundRef.current !== roundKey) {
+    if (reveal && !groupAck && feedbackRoundRef.current !== roundKey) {
       feedbackRoundRef.current = roundKey;
 
       if (reveal.yourCorrect) {
@@ -51,7 +52,7 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
       }
 
     }
-  }, [reveal, ownAnswer, roundKey, triggerCorrect, triggerWrong]);
+  }, [reveal, groupAck, ownAnswer, roundKey, triggerCorrect, triggerWrong]);
 
   // Arrival is independent of your own acknowledgment. Each opponent pops
   // once per round even if the final result repeats the answered flag.
@@ -83,7 +84,9 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
 
   const ansCls = (idx) => {
     let base = '';
-    if (sr && isInstantAck) {
+    if (groupAck) {
+      base = idx === ownAnswer ? 'answer selected' : 'answer';
+    } else if (sr && isInstantAck) {
       // Instant ack: only highlight YOUR answer (green/red), others stay neutral
       if (idx === ownAnswer) {
         base = reveal.yourCorrect ? 'answer correct' : 'answer wrong';
@@ -98,7 +101,7 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
     }
     if (sr && !isInstantAck && idx !== reveal.correctIndex) base += ' duel-answer-exit';
     // Add animation classes
-    if (sr && idx === ownAnswer) {
+    if (sr && !groupAck && idx === ownAnswer) {
       if (reveal.yourCorrect) base += ' duel-answer-confirmed';
       else base += ' duel-answer-missed';
     }
@@ -108,7 +111,7 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
   const total = question.totalRounds || 10;
   const correctAnswer = sr && !isInstantAck ? question.answers[reveal.correctIndex] : null;
   const maxScore = (Math.max(1, total) + 1) * 20;
-  const confirmedScore = Number.isFinite(reveal?.yourScore) ? reveal.yourScore : score;
+  const confirmedScore = groupAck ? Math.max(0, (Number.isFinite(reveal?.yourScore) ? reveal.yourScore : score) - (reveal.pointsEarned || 0)) : Number.isFinite(reveal?.yourScore) ? reveal.yourScore : score;
   const railPlayers = [{ id: 'me', name: t('you'), score: confirmedScore, mine: true }, ...opponents];
 
   return (
@@ -118,9 +121,9 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
         <span style={{ '--timer-progress': `${sr && !isInstantAck ? 100 : pct}%` }} className={`hud-timer ${timeLeft <= 3 && !sr ? 'urgent' : ''}`}>{sr && !isInstantAck ? '\u2713' : timeLeft}</span>
       </div>
       <PlayerHud
-        me={{ avatar, frame, name, score: Number.isFinite(reveal?.yourScore) ? reveal.yourScore : score,
+        me={{ avatar, frame, name, score: confirmedScore,
           answered: sr ? ownAnswer != null : selected != null, correct: sr ? reveal.yourCorrect : undefined,
-          pointsEarned: sr ? reveal.pointsEarned : undefined, maxPoints: question.isBonus ? 40 : 20 }}
+          pointsEarned: sr && !groupAck ? reveal.pointsEarned : undefined, maxPoints: question.isBonus ? 40 : 20 }}
         others={opponents}
         revealing={sr && !isInstantAck}
       />
@@ -171,7 +174,7 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
                 disabled={!timing.canAnswer || question.expired || selected !== null || sr}
               >
                 <span className="answer-text">{a}</span>
-                {sr && ((isInstantAck && idx === ownAnswer) || (!isInstantAck && (idx === reveal.correctIndex || idx === ownAnswer))) && (
+                {sr && !groupAck && ((isInstantAck && idx === ownAnswer) || (!isInstantAck && (idx === reveal.correctIndex || idx === ownAnswer))) && (
                   <span className="answer-result-icon" aria-label={(!isInstantAck ? idx === reveal.correctIndex : reveal.yourCorrect) ? t('answerCorrect') : t('answerIncorrect')}>
                     {(!isInstantAck ? idx === reveal.correctIndex : reveal.yourCorrect) ? '✓' : '✕'}
                   </span>
@@ -189,8 +192,8 @@ export function QuestionContent({ question, timeLeft, reveal, selected, answer, 
       </div>
       </div>
       <div className="game-footer">
-      <div className={`reveal-note mobile-answer-feedback${sr ? (reveal.yourCorrect ? ' is-correct' : ' is-wrong') : ''}`} role="status" aria-live="polite" aria-atomic="true">
-        {sr ? <>
+      <div className={`reveal-note mobile-answer-feedback${sr && !groupAck ? (reveal.yourCorrect ? ' is-correct' : ' is-wrong') : ''}`} role="status" aria-live="polite" aria-atomic="true">
+        {groupAck ? <><strong>{t('partyAnswerRegistered')}</strong><span>{t('partyAnsweredCount', { n: 1 + opponents.filter(player => player.answered).length, total: opponents.length + 1 })}</span></> : sr ? <>
           <strong>{reveal.yourCorrect ? t('answerCorrect') : reveal.timedOut && selected === null ? t('timeUp') : t('answerIncorrect')}</strong>
           {reveal.yourCorrect && <span>{t('ptsEarned', { n: reveal.pointsEarned || 0 })}</span>}
           {!reveal.yourCorrect && correctAnswer != null && <span>{t('answerWas', { answer: correctAnswer })}</span>}
