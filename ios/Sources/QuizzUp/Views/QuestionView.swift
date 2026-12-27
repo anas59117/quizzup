@@ -138,7 +138,7 @@ struct QuestionView: View {
         let group = game.opponents.count > 1
         let timer = NativeDuelTimer(seconds: game.timeLeft, limit: question.timeLimit,
                                    revealing: game.reveal != nil, compact: compact)
-            .accessibilityLabel(game.answerAccepted && game.reveal == nil ? (group ? copy("Temps restant pour les autres joueurs", "Time remaining for other players") : copy("Temps restant pour l’adversaire", "Time remaining for your opponent")) : game.t("time"))
+            .accessibilityLabel(game.answerAccepted && game.reveal == nil ? (group ? copy("Temps restant pour les autres joueurs", "Time remaining for other players") : copy("Temps restant pour lâ€™adversaire", "Time remaining for your opponent")) : game.t("time"))
 
         return VStack(spacing: 8) {
             if group {
@@ -181,7 +181,7 @@ struct QuestionView: View {
             .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
             .overlay(RoundedRectangle(cornerRadius: 12).stroke(mine ? NativeDuelColors.mine : Color.white.opacity(0.35), lineWidth: 2))
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel(name + ", \(score) " + copy("points", "points") + (answered ? ", " + copy("Réponse enregistrée", "Answer recorded") : ""))
+            .accessibilityLabel(name + ", \(score) " + copy("points", "points") + (answered ? ", " + copy("RÃ©ponse enregistrÃ©e", "Answer recorded") : ""))
     }
 
     private func player(avatar: String, name: String, score: Int, answered: Bool, correct: Bool?, points: Int? = nil,
@@ -296,9 +296,9 @@ struct QuestionView: View {
             }.font(.caption)
         } else if game.selectedAnswer != nil {
             VStack(alignment: .leading, spacing: 4) {
-                Text(copy("Réponse enregistrée", "Answer recorded")).fontWeight(.bold)
+                Text(copy("RÃ©ponse enregistrÃ©e", "Answer recorded")).fontWeight(.bold)
                 if game.opponents.count > 1 {
-                    Text(copy("\(game.opponents.filter(\.answered).count + 1)/\(game.opponents.count + 1) joueurs ont répondu", "\(game.opponents.filter(\.answered).count + 1)/\(game.opponents.count + 1) players answered"))
+                    Text(copy("\(game.opponents.filter(\.answered).count + 1)/\(game.opponents.count + 1) joueurs ont rÃ©pondu", "\(game.opponents.filter(\.answered).count + 1)/\(game.opponents.count + 1) players answered"))
                 }
             }.font(.caption).foregroundColor(NativeDuelColors.secondary)
         } else {

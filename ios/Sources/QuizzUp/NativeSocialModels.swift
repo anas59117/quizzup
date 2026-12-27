@@ -298,13 +298,13 @@ struct NativeRoomInvitation: Codable, Identifiable, Equatable {
 
     static func errorMessage(_ code: String?, french: Bool) -> String {
         switch code {
-        case "INVALID_SELECTION": return french ? "Choisis de 1 à 3 amis différents." : "Choose 1 to 3 different friends."
-        case "NOT_FRIENDS": return french ? "Vous devez être amis pour jouer ensemble." : "You must be friends to play together."
-        case "ROOM_FULL": return french ? "Les quatre places sont réservées. Remplace une invitation." : "All four seats are reserved. Replace an invitation."
-        case "ALREADY_PLAYING": return french ? "Une partie est déjà en cours." : "A game is already in progress."
-        case "HOST_ONLY": return french ? "Seul l’hôte peut modifier la partie." : "Only the host can edit the party."
-        case "RATE_LIMITED": return french ? "Patiente un instant puis réessaie." : "Wait a moment and try again."
-        default: return french ? "Cette invitation ou cette partie n’est plus disponible." : "This invitation or party is no longer available."
+        case "INVALID_SELECTION": return french ? "Choisis de 1 Ã  3 amis diffÃ©rents." : "Choose 1 to 3 different friends."
+        case "NOT_FRIENDS": return french ? "Vous devez Ãªtre amis pour jouer ensemble." : "You must be friends to play together."
+        case "ROOM_FULL": return french ? "Les quatre places sont rÃ©servÃ©es. Remplace une invitation." : "All four seats are reserved. Replace an invitation."
+        case "ALREADY_PLAYING": return french ? "Une partie est dÃ©jÃ  en cours." : "A game is already in progress."
+        case "HOST_ONLY": return french ? "Seul lâ€™hÃ´te peut modifier la partie." : "Only the host can edit the party."
+        case "RATE_LIMITED": return french ? "Patiente un instant puis rÃ©essaie." : "Wait a moment and try again."
+        default: return french ? "Cette invitation ou cette partie nâ€™est plus disponible." : "This invitation or party is no longer available."
         }
     }
 }
