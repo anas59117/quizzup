@@ -169,7 +169,9 @@ struct QuestionView: View {
     }
 
     private func partyScore(avatar: String, name: String, score: Int, mine: Bool, answered: Bool) -> some View {
-        HStack(spacing: 8) {
+        let answerStatus = answered ? ", " + copy("Réponse enregistrée", "Answer recorded") : ""
+        let scoreLabel = "\(name), \(score) " + copy("points", "points") + answerStatus
+        return HStack(spacing: 8) {
             NativePlayerPortrait(avatar: avatar, size: 40)
             VStack(alignment: .leading, spacing: 2) {
                 Text(name).font(.subheadline.bold()).lineLimit(1).truncationMode(.tail)
@@ -181,7 +183,7 @@ struct QuestionView: View {
             .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
             .overlay(RoundedRectangle(cornerRadius: 12).stroke(mine ? NativeDuelColors.mine : Color.white.opacity(0.35), lineWidth: 2))
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel(name + ", \(score) " + copy("points", "points") + (answered ? ", " + copy("Réponse enregistrée", "Answer recorded") : ""))
+            .accessibilityLabel(scoreLabel)
     }
 
     private func player(avatar: String, name: String, score: Int, answered: Bool, correct: Bool?, points: Int? = nil,
