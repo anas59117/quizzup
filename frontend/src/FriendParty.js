@@ -116,7 +116,7 @@ export function FriendPartyLobby({ players = [], invitations = [], isHost, canSt
         <div className="lobby-ava"><PlayerAvatar avatar={invite.target.avatar} /></div><strong title={invite.target.name}>{invite.target.name}</strong><span className="party-seat-status">{t(statusKey(invite.status))}</span>
         {isHost && <div className="party-seat-actions"><button type="button" className="party-outline" disabled={pending} onClick={() => onReplace(invite)}>{t('partyReplace')}</button>{invite.status === 'pending' && <button type="button" className="party-link" disabled={pending} onClick={() => onCancelInvite(invite.id)}>{t('cancel')}</button>}</div>}
       </article>)}
-      {isHost && available > 0 && <button type="button" className="party-seat party-seat-add" onClick={onAddFriends} disabled={pending}><Icon name="users" size={32} /><span>{t('partyAddFriends')}</span></button>}
+      {isHost && available > 0 && players.length + seats.length < 4 && <button type="button" className="party-seat party-seat-add" onClick={onAddFriends} disabled={pending}><Icon name="users" size={32} /><span>{t('partyAddFriends')}</span></button>}
     </div>
     <p className="party-rules">{t('partyRules')}</p>
     {error && <p className="party-error" role="alert">{error}</p>}

@@ -109,6 +109,8 @@ test('declined and unavailable invitations stay explained without ghost accepted
   render(<FriendPartyLobby players={players.slice(0, 2)} invitations={[invite('declined'), invite('unavailable', friends[3]), invite('accepted', friends[1])]} isHost />);
   expect(container.textContent).toContain('Invitation refusée'); expect(container.textContent).toContain('Indisponible');
   expect(container.querySelectorAll('.party-seat:not(button)')).toHaveLength(4);
+  expect(container.querySelectorAll('.party-seat')).toHaveLength(4);
+  expect(button('Remplacer')).toBeDefined();
   expect(button('Lancer à 2').disabled).toBe(true);
 });
 
