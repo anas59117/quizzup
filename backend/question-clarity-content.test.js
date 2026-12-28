@@ -51,9 +51,14 @@ test('all 1012 association repairs are direct bilingual questions with four dist
 });
 
 test('unrelated questions and advanced additions keep the pre-repair catalog digest', () => {
+  // The separately tested wording batch intentionally edits forty other rows.
+  // Restore their exact snapshots here so this older baseline stays meaningful.
+  const wording = require('./data/wording-patches/20261228.json').edits;
   const untouched = Object.fromEntries(Object.entries(CATEGORIES).map(([key, category]) => {
     const changed = new Set((patches[key] || []).map(edit => edit.index));
-    return [key, { ...category, questions: category.questions.filter((q, index) => !changed.has(index)) }];
+    const originals = new Map(wording.filter(edit => edit.topic === key).map(edit => [edit.index, edit.original]));
+    return [key, { ...category, questions: category.questions.map((q, index) => originals.get(index) || q)
+      .filter((q, index) => !changed.has(index)) }];
   }));
   const corpus = buildTranslationCorpus(untouched, { fingerprintQuestion,
     excludedTopicKeys: Object.keys(untouched).filter(isReleaseExcludedTopic) });

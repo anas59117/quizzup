@@ -24,16 +24,17 @@
     "format": "date"
   },
   {
-    "text": "Quel repère correspond à la Constitution fédérale ?",
+    "text": "En quelle année la Constitution des États-Unis a-t-elle été signée ?",
     "answers": [
-      "1803",
-      "1861-1865",
-      "le 13e amendement",
+      "1776",
+      "1789",
+      "1791",
       "1787"
     ],
     "correct": 3,
     "fact": "legacy-03",
-    "format": "date"
+    "format": "date",
+    "editorialSource": "https://www.archives.gov/founding-docs/constitution"
   },
   {
     "text": "À quelle date, quel lieu ou quelle notion associe-t-on l'achat de la Louisiane ?",
@@ -412,26 +413,28 @@
     "fact": "legacy-43"
   },
   {
-    "text": "À quelle date, quel lieu ou quelle notion associe-t-on la Cour suprême ?",
+    "text": "En 2026, combien de juges siègent à la Cour suprême des États-Unis lorsque tous les postes sont pourvus ?",
     "answers": [
-      "neuf juges lorsque tous les sièges sont pourvus",
-      "le Sénat et la Chambre des représentants",
-      "les cinquante États",
-      "1776"
+      "Neuf",
+      "Sept",
+      "Onze",
+      "Treize"
     ],
     "correct": 0,
-    "fact": "legacy-45"
+    "fact": "legacy-45",
+    "editorialSource": "https://www.supremecourt.gov/about/justices.aspx"
   },
   {
-    "text": "Quel repère correspond à la Cour suprême ?",
+    "text": "Comment appelle-t-on l’ensemble formé par le Sénat et la Chambre des représentants aux États-Unis ?",
     "answers": [
-      "le Sénat et la Chambre des représentants",
-      "neuf juges lorsque tous les sièges sont pourvus",
-      "les cinquante États",
-      "1776"
+      "Le Cabinet",
+      "Le Congrès",
+      "La Cour suprême",
+      "Le Collège électoral"
     ],
     "correct": 1,
-    "fact": "legacy-45"
+    "fact": "wording-20261228-etats_unis_culture_generale-38",
+    "editorialSource": "https://www.whitehouse.gov/about-the-white-house/our-government/the-legislative-branch/"
   },
   {
     "text": "À quelle date, quel lieu ou quelle notion associe-t-on le Congrès ?",

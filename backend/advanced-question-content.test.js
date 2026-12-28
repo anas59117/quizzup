@@ -124,8 +124,10 @@ test('editorial source URLs never reveal answers in async challenge payloads', a
 });
 
 test('legacy catalog matches the reviewed clarity corrections without changing the advanced additions', () => {
+  const wording = require('./data/wording-patches/20261228.json').edits;
   const legacy = Object.fromEntries(Object.entries(CATEGORIES).map(([key, category]) => [key, {
-    ...category, questions: packs[key] ? category.questions.slice(0, -packs[key].length) : category.questions,
+    ...category, questions: (packs[key] ? category.questions.slice(0, -packs[key].length) : category.questions)
+      .map((q, index) => wording.find(edit => edit.topic === key && edit.index === index)?.original || q),
   }]));
   const corpus = buildTranslationCorpus(legacy, { fingerprintQuestion,
     excludedTopicKeys: Object.keys(legacy).filter(isReleaseExcludedTopic) });

@@ -121,6 +121,14 @@ function loadReviewedTranslationOverrides(corpus) {
         answers: Object.fromEntries(fr.answers.map((answer, i) => [answer, en.answers[i]])) };
     }
   }
+  // Keep the forty wording repairs when rebuilding a scoped translation draft.
+  // Their old fingerprints remain in the packaged dictionary for saved games.
+  for (const { fr, en } of require('../data/wording-patches/20261228.json').edits) {
+    const fingerprint = fingerprintQuestion(fr);
+    if (!included.has(fingerprint)) continue;
+    questions[fingerprint] = { text: en.text,
+      answers: Object.fromEntries(fr.answers.map((answer, i) => [answer, en.answers[i]])) };
+  }
   for (const rows of Object.values(require('../advanced-question-content'))) {
     for (const { fr, en } of rows) {
       const fingerprint = fingerprintQuestion(fr);
