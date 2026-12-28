@@ -1,37 +1,108 @@
 {
   "strings": {
     "Gríma Langue-de-Serpent": "Gríma Wormtongue",
-    "Plan Dalí": "Dalí Plan", "Cinquième Rashō": "Fifth Rashō", "Deuxième Rashō": "Second Rashō",
-    "Premier Rashō": "First Rashō", "Quatrième Rashō": "Fourth Rashō", "Troisième Rashō": "Third Rashō",
-    "La Niña": "La Niña", "Le Hōōden": "The Hōōden", "Le Kaikō": "The Kaikō", "Le Kantō": "Kantō",
-    "Le Paraguaná": "Paraguaná", "Le Paraná": "Paraná", "Le Tünel": "The Tünel", "Le colón": "The colón",
-    "Le córdoba": "The córdoba", "Le forró": "Forró", "Le kendō": "Kendō", "Le kidō": "Kidō", "Le kipá": "The kipá",
-    "Les Zenúes": "The Zenú people", "L’Âne": "The Donkey", "l'Âne": "the Donkey", "Remod'île": "Island Designer",
-    "180 × 90 pieds": "180 × 90 feet", "185 × 85 pieds": "185 × 85 feet", "1920 × 1080 pixels": "1920 × 1080 pixels",
-    "200 × 100 pieds": "200 × 100 feet", "200 × 85 pieds": "200 × 85 feet", "1er-2 octobre 1936": "1–2 October 1936",
-    "Buñol en Espagne": "Buñol, Spain", "Des masques de Dalí": "Dalí masks", "La Casa Batlló": "Casa Batlló",
-    "La Fábrica": "La Fábrica", "La San Sebastián": "San Sebastián", "La víbora": "The víbora",
-    "Le Clásico": "El Clásico", "Le Hōgyoku": "The Hōgyoku", "Le Maracanã": "The Maracanã",
-    "Le Metrobüs": "The Metrobüs", "Le Río Uruguay": "The Uruguay River", "Le São Francisco": "The São Francisco River",
-    "Le Sōkyoku": "The Sōkyoku", "Le Yucatán": "Yucatán", "Le chachachá": "Cha-cha-cha", "Le clan Hyūga": "The Hyūga clan",
-    "Le guaraná": "Guaraná", "Le guaraní": "Guaraní", "le guaraní": "Guaraní", "Le jūdō": "Jūdō",
-    "Le lac Poopó": "Lake Poopó", "Le nuage (☁️)": "The cloud (☁️)", "Le palais Güell": "Palau Güell",
-    "Le parc Güell": "Park Güell", "Le shōgi": "Shōgi", "Le shōjo": "Shōjo", "Les frères Hyūga": "The Hyūga brothers",
-    "Mol et Sørum": "Mol and Sørum", "Ryō et Kaori": "Ryō and Kaori", "Stade Maracanã": "Maracanã Stadium",
-    "Α (alpha)": "Α (alpha)", "π × d": "π × d", "π × r": "π × r", "元 (yuan)": "元 (yuan)", "円 (en)": "円 (yen)",
-    "Adieu Ryō-san": "Farewell, Ryō-san", "Borger et Büthe": "Borger and Büthe", "Deportivo La Corogne": "Deportivo La Coruña",
-    "L'Académie Yūei": "U.A. High School", "L'Agent Ryō": "Agent Ryō", "L'État Chimú": "The Chimú state",
-    "L'île Tenrō": "Tenrō Island", "La Guerre de Kantō": "The Kantō War", "La Seleção": "The Seleção",
-    "La culture Chavín": "The Chavín culture", "La rivière Iguazú": "The Iguazú River", "Le Gento Kōken": "Gento Kōken",
-    "Le Haleakalā": "Haleakalā", "Le Huascarán": "Huascarán", "Le Kantō Manji": "Kantō Manji",
-    "Le Kōshien final": "The Kōshien final", "Le Mineirão": "The Mineirão", "Le Prix Kōdansha": "The Kōdansha Award",
-    "Le prix Kōdansha": "The Kōdansha Award", "Le Rabinal Achí": "Rabinal Achí", "Le Superclásico": "The Superclásico",
-    "Le São Paulo FC": "São Paulo FC", "Le Tōzai News": "The Tōzai News", "Le bandit Tajōmaru": "The bandit Tajōmaru",
-    "Le danzón": "Danzón", "Le lac Gatún": "Lake Gatún", "Le lac Junín": "Lake Junín", "Le lycée Hakuhō": "Hakuhō High School",
-    "Le lycée Shōhoku": "Shōhoku High School", "Le prix Puskás": "The Puskás Award", "Le trophée Puskás": "The Puskás trophy",
-    "Le stade Maracanã": "Maracanã Stadium", "Les Galácticos": "The Galácticos", "Marta et Lucía": "Marta and Lucía",
-    "Opération Weserübung": "Operation Weserübung", "Pentacampeão uniquement": "Pentacampeão only",
-    "Ran et Rindō": "Ran and Rindō", "Reyes et Agüero": "Reyes and Agüero",
+    "Plan Dalí": "Dalí Plan",
+    "Cinquième Rashō": "Fifth Rashō",
+    "Deuxième Rashō": "Second Rashō",
+    "Premier Rashō": "First Rashō",
+    "Quatrième Rashō": "Fourth Rashō",
+    "Troisième Rashō": "Third Rashō",
+    "La Niña": "La Niña",
+    "Le Hōōden": "The Hōōden",
+    "Le Kaikō": "The Kaikō",
+    "Le Kantō": "Kantō",
+    "Le Paraguaná": "Paraguaná",
+    "Le Paraná": "Paraná",
+    "Le Tünel": "The Tünel",
+    "Le colón": "The colón",
+    "Le córdoba": "The córdoba",
+    "Le forró": "Forró",
+    "Le kendō": "Kendō",
+    "Le kidō": "Kidō",
+    "Le kipá": "The kipá",
+    "Les Zenúes": "The Zenú people",
+    "L’Âne": "The Donkey",
+    "l'Âne": "the Donkey",
+    "Remod'île": "Island Designer",
+    "180 × 90 pieds": "180 × 90 feet",
+    "185 × 85 pieds": "185 × 85 feet",
+    "1920 × 1080 pixels": "1920 × 1080 pixels",
+    "200 × 100 pieds": "200 × 100 feet",
+    "200 × 85 pieds": "200 × 85 feet",
+    "1er-2 octobre 1936": "1–2 October 1936",
+    "Buñol en Espagne": "Buñol, Spain",
+    "Des masques de Dalí": "Dalí masks",
+    "La Casa Batlló": "Casa Batlló",
+    "La Fábrica": "La Fábrica",
+    "La San Sebastián": "San Sebastián",
+    "La víbora": "The víbora",
+    "Le Clásico": "El Clásico",
+    "Le Hōgyoku": "The Hōgyoku",
+    "Le Maracanã": "The Maracanã",
+    "Le Metrobüs": "The Metrobüs",
+    "Le Río Uruguay": "The Uruguay River",
+    "Le São Francisco": "The São Francisco River",
+    "Le Sōkyoku": "The Sōkyoku",
+    "Le Yucatán": "Yucatán",
+    "Le chachachá": "Cha-cha-cha",
+    "Le clan Hyūga": "The Hyūga clan",
+    "Le guaraná": "Guaraná",
+    "Le guaraní": "Guaraní",
+    "le guaraní": "Guaraní",
+    "Le jūdō": "Jūdō",
+    "Le lac Poopó": "Lake Poopó",
+    "Le nuage (☁️)": "The cloud (☁️)",
+    "Le palais Güell": "Palau Güell",
+    "Le parc Güell": "Park Güell",
+    "Le shōgi": "Shōgi",
+    "Le shōjo": "Shōjo",
+    "Les frères Hyūga": "The Hyūga brothers",
+    "Mol et Sørum": "Mol and Sørum",
+    "Ryō et Kaori": "Ryō and Kaori",
+    "Stade Maracanã": "Maracanã Stadium",
+    "Α (alpha)": "Α (alpha)",
+    "π × d": "π × d",
+    "π × r": "π × r",
+    "元 (yuan)": "元 (yuan)",
+    "円 (en)": "円 (yen)",
+    "Adieu Ryō-san": "Farewell, Ryō-san",
+    "Borger et Büthe": "Borger and Büthe",
+    "Deportivo La Corogne": "Deportivo La Coruña",
+    "L'Académie Yūei": "U.A. High School",
+    "L'Agent Ryō": "Agent Ryō",
+    "L'État Chimú": "The Chimú state",
+    "L'île Tenrō": "Tenrō Island",
+    "La Guerre de Kantō": "The Kantō War",
+    "La Seleção": "The Seleção",
+    "La culture Chavín": "The Chavín culture",
+    "La rivière Iguazú": "The Iguazú River",
+    "Le Gento Kōken": "Gento Kōken",
+    "Le Haleakalā": "Haleakalā",
+    "Le Huascarán": "Huascarán",
+    "Le Kantō Manji": "Kantō Manji",
+    "Le Kōshien final": "The Kōshien final",
+    "Le Mineirão": "The Mineirão",
+    "Le Prix Kōdansha": "The Kōdansha Award",
+    "Le prix Kōdansha": "The Kōdansha Award",
+    "Le Rabinal Achí": "Rabinal Achí",
+    "Le Superclásico": "The Superclásico",
+    "Le São Paulo FC": "São Paulo FC",
+    "Le Tōzai News": "The Tōzai News",
+    "Le bandit Tajōmaru": "The bandit Tajōmaru",
+    "Le danzón": "Danzón",
+    "Le lac Gatún": "Lake Gatún",
+    "Le lac Junín": "Lake Junín",
+    "Le lycée Hakuhō": "Hakuhō High School",
+    "Le lycée Shōhoku": "Shōhoku High School",
+    "Le prix Puskás": "The Puskás Award",
+    "Le trophée Puskás": "The Puskás trophy",
+    "Le stade Maracanã": "Maracanã Stadium",
+    "Les Galácticos": "The Galácticos",
+    "Marta et Lucía": "Marta and Lucía",
+    "Opération Weserübung": "Operation Weserübung",
+    "Pentacampeão uniquement": "Pentacampeão only",
+    "Ran et Rindō": "Ran and Rindō",
+    "Reyes et Agüero": "Reyes and Agüero",
     "Öland": "Öland",
     "Åland": "Åland",
     "Combien de planètes compte le système solaire ?": "How many planets are in the Solar System?",
@@ -113,9 +184,13 @@
   "topics": {
     "astro_boy": {
       "strings": {
-        "1 000 chevaux": "1,000 horsepower", "100 000 chevaux": "100,000 horsepower",
-        "250 000 chevaux": "250,000 horsepower", "500 000 chevaux": "500,000 horsepower",
-        "10 chevaux": "10 horsepower", "1 million de chevaux": "1 million horsepower", "10 millions de chevaux": "10 million horsepower"
+        "1 000 chevaux": "1,000 horsepower",
+        "100 000 chevaux": "100,000 horsepower",
+        "250 000 chevaux": "250,000 horsepower",
+        "500 000 chevaux": "500,000 horsepower",
+        "10 chevaux": "10 horsepower",
+        "1 million de chevaux": "1 million horsepower",
+        "10 millions de chevaux": "10 million horsepower"
       }
     },
     "corps_humain": {
@@ -389,46 +464,3633 @@
   "questions": {
     "c89ec8bff428c258320bc087dcfff5da5ac9c6ba751471c1ac3ce1288960dc9d": {
       "text": "What is Eratosthenes' method for finding prime numbers called?",
-      "answers": { "Le crible d'Ératosthène": "The sieve of Eratosthenes", "L'algorithme d'Euclide": "The Euclidean algorithm", "Le triangle de Pascal": "Pascal's triangle", "La suite de Fibonacci": "The Fibonacci sequence" }
+      "answers": {
+        "Le crible d'Ératosthène": "The sieve of Eratosthenes",
+        "L'algorithme d'Euclide": "The Euclidean algorithm",
+        "Le triangle de Pascal": "Pascal's triangle",
+        "La suite de Fibonacci": "The Fibonacci sequence"
+      }
     },
     "0d87dc78e6f4e25b76e0a40daad66f78bdf5c672e862556651769d97655c1700": {
       "text": "Which animal is the symbol of Slytherin house?"
     },
     "534b65593049712d2834231170b0d2eebffd42ab113cc33affe737bf91066a7d": {
       "text": "What is the name of the ship players jump from at the start of a match?",
-      "answers": { "Le Vaisseau de Largage": "The dropship", "Le Trident": "The Trident", "Le Titan": "The Titan", "L'Arche": "The Ark" }
+      "answers": {
+        "Le Vaisseau de Largage": "The dropship",
+        "Le Trident": "The Trident",
+        "Le Titan": "The Titan",
+        "L'Arche": "The Ark"
+      }
     },
     "05f9b6960fbe836bdffd23c9bd530d7cfa5c408a51c5d5c4e3cd6a313f3fca69": {
       "text": "What are auroras in the Southern Hemisphere called?",
-      "answers": { "Les aurores australes": "Southern lights (aurora australis)", "Les aurores boréales": "Northern lights", "Les nuages noctulescents": "Noctilucent clouds", "Les arcs-en-ciel lunaires": "Moonbows" }
+      "answers": {
+        "Les aurores australes": "Southern lights (aurora australis)",
+        "Les aurores boréales": "Northern lights",
+        "Les nuages noctulescents": "Noctilucent clouds",
+        "Les arcs-en-ciel lunaires": "Moonbows"
+      }
     },
     "478c68c395114708f9a8a0f4fbb01ad6dfd8fcc56c4500294ddebb7586e5995d": {
-      "answers": { "Le Gant d'Or": "Golden Glove award", "Le Golden Glove": "Golden Glove" }
+      "answers": {
+        "Le Gant d'Or": "Golden Glove award",
+        "Le Golden Glove": "Golden Glove"
+      }
     },
     "321979a63eb69ce8e1a6239a070ec59f65e4b3520314395e8791f8d6595477fe": {
-      "answers": { "La hanoukkia": "The Hanukkah menorah" }
+      "answers": {
+        "La hanoukkia": "The Hanukkah menorah"
+      }
     },
     "13b1d1258c661d913f82a1a8fb94dd0a658dd9c9a907a72d08f3890ac084260d": {
-      "answers": { "Les hématies": "Erythrocytes" }
+      "answers": {
+        "Les hématies": "Erythrocytes"
+      }
     },
     "8acabd5811996fa1d8695c2f798be3e56adaecac954a98a170efc469d42b9d77": {
-      "answers": { "Golgo Vacances": "Golgo Vacation" }
+      "answers": {
+        "Golgo Vacances": "Golgo Vacation"
+      }
     },
     "b2d572bf9d4d2a75b8bd63376e9b36aa9306dcfae2be769aa43d62e8b3274109": {
-      "answers": { "Fédération francophone de rugby": "French-speaking Rugby Federation", "Fédération française de rugby": "French Rugby Federation" }
+      "answers": {
+        "Fédération francophone de rugby": "French-speaking Rugby Federation",
+        "Fédération française de rugby": "French Rugby Federation"
+      }
     },
     "3f801c3b90960bf2e224627953e2101bca0000065d3f4f6db2c85cd89c8a4963": {
-      "answers": { "Des pois": "Peas", "Des haricots": "Common beans", "Des lentilles": "Lentils", "Des fèves": "Broad beans" }
+      "answers": {
+        "Des pois": "Peas",
+        "Des haricots": "Common beans",
+        "Des lentilles": "Lentils",
+        "Des fèves": "Broad beans"
+      }
     },
     "576f02391085368452abdb46e056e86418846526d292708cfeb93624709980f0": {
       "text": "Which category of offences does France's tribunal correctionnel generally try?",
-      "answers": { "Les délits": "Délits (intermediate offences)", "Les crimes": "Crimes (serious offences)", "Les contraventions": "Contraventions (minor offences)", "Les litiges civils": "Civil disputes" }
+      "answers": {
+        "Les délits": "Délits (intermediate offences)",
+        "Les crimes": "Crimes (serious offences)",
+        "Les contraventions": "Contraventions (minor offences)",
+        "Les litiges civils": "Civil disputes"
+      }
     },
     "3cba6d44b68cf9edf45c4941db01412eb17c6d0ce1d92430c0d416ab0eecb973": {
       "answers": {
         "Le noyau": "The nucleus"
       }
+    },
+    "b175b6f9291fd37e64165ae465f1266c33a76ef26734147f264340459b65e722": {
+      "text": "Where did Tottenham finish in the Premier League in the 2015-2016 season?",
+      "answers": {
+        "3ème": "3rd",
+        "2ème": "2nd",
+        "4ème": "4th",
+        "5ème": "5th"
+      }
+    },
+    "09718e06dd8cc39c7e174651700552d38c168a17ba851695cce03cf2b821b52f": {
+      "text": "Who was the first Black manager in the history of the English Premier League?",
+      "answers": {
+        "Ruud Gullit": "Ruud Gullit",
+        "Chris Hughton": "Chris Hughton",
+        "Paul Ince": "Paul Ince",
+        "Patrick Vieira": "Patrick Vieira"
+      }
+    },
+    "29dddbc14fa40ab2b80ca700aa1b65a20982d50ab20960100b2eaf52d4e8b982": {
+      "text": "Which goalkeeper holds the Serie A record for consecutive minutes without conceding?",
+      "answers": {
+        "Sebastiano Rossi": "Sebastiano Rossi",
+        "Gianluigi Buffon": "Gianluigi Buffon",
+        "Dino Zoff": "Dino Zoff",
+        "Walter Zenga": "Walter Zenga"
+      }
+    },
+    "d9a9998694feaff82aa1e6fd5702919377a8f2bbb9e73b4430294fabeec338c9": {
+      "text": "Which goalkeeper became in 2018 the oldest player ever to appear in a World Cup match?",
+      "answers": {
+        "Essam El-Hadary": "Essam El-Hadary",
+        "Gianluigi Buffon": "Gianluigi Buffon",
+        "Dino Zoff": "Dino Zoff",
+        "Faryd Mondragón": "Faryd Mondragón"
+      }
+    },
+    "22ff4ec427861cf9131d58844786800408f5e6b91828802cad8beb42eda44c79": {
+      "text": "Which Mexican goalkeeper was the first player to appear at five World Cups, from 1950 to 1966?",
+      "answers": {
+        "Antonio Carbajal": "Antonio Carbajal",
+        "Guillermo Ochoa": "Guillermo Ochoa",
+        "Jorge Campos": "Jorge Campos",
+        "Oswaldo Sánchez": "Oswaldo Sánchez"
+      }
+    },
+    "a8ed53ba6d5218236f0d6544752dafc67aca1a5a7b58fdb962be6ddf080f8da9": {
+      "text": "Which Senegalese goalkeeper won the Champions League with Chelsea in 2021?",
+      "answers": {
+        "Édouard Mendy": "Édouard Mendy",
+        "Alfred Gomis": "Alfred Gomis",
+        "Khadim N'Diaye": "Khadim N'Diaye",
+        "Abdoulaye Diallo": "Abdoulaye Diallo"
+      }
+    },
+    "dfd2fceb12266b635cd646167ef0b76a596c7609209030321b0d4fdc6f2b8726": {
+      "text": "Which Turkish goalkeeper was named in the 2002 World Cup All-Star Team?",
+      "answers": {
+        "Rüştü Reçber": "Rüştü Reçber",
+        "Volkan Demirel": "Volkan Demirel",
+        "Tuncay Şanlı": "Tuncay Şanlı",
+        "Hakan Şükür": "Hakan Şükür"
+      }
+    },
+    "01e4dd6bdea91429cd3617bc76c8170fb6729216a03fccc444c9eae4e8705a2a": {
+      "text": "Which club did the Brazilian Ronaldo leave to join Real Madrid in 2002?",
+      "answers": {
+        "Le FC Barcelone": "FC Barcelona",
+        "Le PSV Eindhoven": "PSV Eindhoven",
+        "L'Inter Milan": "Inter Milan",
+        "Le Milan AC": "AC Milan"
+      }
+    },
+    "e5938943d452fa8391e1eabd00160a3515656afb0db1004639981f068ca707bf": {
+      "text": "Which Belgian striker did Chelsea bring back in 2021 by buying him from Inter Milan?",
+      "answers": {
+        "Michy Batshuayi": "Michy Batshuayi",
+        "Christian Benteke": "Christian Benteke",
+        "Romelu Lukaku": "Romelu Lukaku",
+        "Divock Origi": "Divock Origi"
+      }
+    },
+    "f07ca2bd67aea9085c545b358c31b4e707bbe216a41545b9ed8c656a428178cb": {
+      "text": "Which player holds the record for the most expensive transfer in football history?",
+      "answers": {
+        "Neymar": "Neymar",
+        "Kylian Mbappé": "Kylian Mbappé",
+        "Philippe Coutinho": "Philippe Coutinho",
+        "Alexander Isak": "Alexander Isak"
+      }
+    },
+    "9dc4502230099e2d54ef28bf23e6594e893c8d3b87c92a0ad81906e464d2c8f5": {
+      "text": "Which Scot became in 1893 the first player transferred for 100 pounds?",
+      "answers": {
+        "Alf Common": "Alf Common",
+        "David Jack": "David Jack",
+        "Jack Reynolds": "Jack Reynolds",
+        "Willie Groves": "Willie Groves"
+      }
+    },
+    "cc2029d26d6c9461841039c9657845cab336068476e11db18894791368349bc0": {
+      "text": "Who was the first player transferred for 1,000 pounds, from Sunderland to Middlesbrough?",
+      "answers": {
+        "Willie Groves": "Willie Groves",
+        "David Jack": "David Jack",
+        "Alf Common": "Alf Common",
+        "Bob Kelly": "Bob Kelly"
+      }
+    },
+    "504bbca539983e95a11c9887ea71f083e1648117d6350369fe3364d548da6bc2": {
+      "text": "Which player did Arsenal buy from Bolton in 1928, the first five-figure transfer in pounds?",
+      "answers": {
+        "David Jack": "David Jack",
+        "Alex James": "Alex James",
+        "Cliff Bastin": "Cliff Bastin",
+        "Charlie Buchan": "Charlie Buchan"
+      }
+    },
+    "2e7fa955952f30696bf578cd1dc65f107b5b23723b009f569f882694edea9c77": {
+      "text": "Which club signed Bernabé Ferreyra for a record fee in 1932?",
+      "answers": {
+        "Boca Juniors": "Boca Juniors",
+        "River Plate": "River Plate",
+        "Racing Club": "Racing Club",
+        "Peñarol": "Peñarol"
+      }
+    },
+    "c61f7fb54a441e4c79a4a37e5921594a41d5029cd06a048511c09e7ac1e869b9": {
+      "text": "Which club did Andrea Pirlo leave to join Juventus on a free transfer in 2011?",
+      "answers": {
+        "AC Milan": "AC Milan",
+        "Inter Milan": "Inter Milan",
+        "Brescia": "Brescia",
+        "AS Rome": "Roma"
+      }
+    },
+    "0b4111ec53a7f611068e458c0360bd15d34c1e4fd4955e87208498eaffdee5fe": {
+      "text": "In what year did Trevor Francis become the first British player transferred for 1 million pounds?",
+      "answers": {
+        "1970": "1970",
+        "1975": "1975",
+        "1979": "1979",
+        "1982": "1982"
+      }
+    },
+    "9afde60bf6dee7574bd1a24fcd032c7842d8daa0e1a3b831c27015d7d005e19f": {
+      "text": "Which Italian became in 1975 the first player in the world to cost 1 million pounds, joining Napoli?",
+      "answers": {
+        "Pietro Anastasi": "Pietro Anastasi",
+        "Gianni Rivera": "Gianni Rivera",
+        "Paolo Rossi": "Paolo Rossi",
+        "Giuseppe Savoldi": "Giuseppe Savoldi"
+      }
+    },
+    "64e16acdcf1b63cc6548b7f350d6820abfc89557aa4c880dc340e47633be1786": {
+      "text": "Which club signed Alan Shearer for a world record fee in 1996?",
+      "answers": {
+        "Manchester United": "Manchester United",
+        "Newcastle United": "Newcastle United",
+        "Blackburn Rovers": "Blackburn Rovers",
+        "Liverpool": "Liverpool"
+      }
+    },
+    "04bba6d6eb8e4448fa5ed9a13ed8c037809124ad0a8aff241884909c76f14f73": {
+      "text": "How much did Manchester United pay for Harry Maguire, then a record for a defender?",
+      "answers": {
+        "70 millions de livres": "70 million pounds",
+        "60 millions de livres": "60 million pounds",
+        "80 millions de livres": "80 million pounds",
+        "95 millions de livres": "95 million pounds"
+      }
+    },
+    "906ef5aae6c7695ded10b36c8646e416fe9a05e45bcce70727d0ce35e29ddf36": {
+      "text": "How much did Liverpool pay Southampton for Virgil van Dijk?",
+      "answers": {
+        "75 millions de livres": "75 million pounds",
+        "55 millions de livres": "55 million pounds",
+        "65 millions de livres": "65 million pounds",
+        "90 millions de livres": "90 million pounds"
+      }
+    },
+    "150a34aa5f5dcc25e5be279f116f6c1fd96adf5bac9c5aded504af8ec08e53cb": {
+      "text": "For roughly what fee did Juventus buy Cristiano Ronaldo in 2018?",
+      "answers": {
+        "60 millions d'euros": "60 million euros",
+        "100 millions d'euros": "100 million euros",
+        "150 millions d'euros": "150 million euros",
+        "180 millions d'euros": "180 million euros"
+      }
+    },
+    "d788835a672f9530dab335e8623422f338645cf4f14b2397a12e89b80731aab2": {
+      "text": "Which player did Bayern sign on a free in 2014 after his Dortmund contract ran out?",
+      "answers": {
+        "Mats Hummels": "Mats Hummels",
+        "Mario Götze": "Mario Götze",
+        "Robert Lewandowski": "Robert Lewandowski",
+        "Ilkay Gündoğan": "Ilkay Gündoğan"
+      }
+    },
+    "4bbcba31a5a89bfb80c496a9df3a4cb08132b988ea24b8a7a9adef03e8ce6e75": {
+      "text": "Which defender left Tottenham on a free for rivals Arsenal in 2001?",
+      "answers": {
+        "Sol Campbell": "Sol Campbell",
+        "Ledley King": "Ledley King",
+        "William Gallas": "William Gallas",
+        "Ashley Cole": "Ashley Cole"
+      }
+    },
+    "b87f7c80d78b09c07e57f95ce019dc6739cfb20635f13596a0c92bdfd149651e": {
+      "text": "How much did Chelsea pay Inter to bring back Romelu Lukaku in 2021?",
+      "answers": {
+        "75 millions de livres": "75 million pounds",
+        "97,5 millions de livres": "97.5 million pounds",
+        "60 millions de livres": "60 million pounds",
+        "125 millions de livres": "125 million pounds"
+      }
+    },
+    "18fefd08228414281fb9340ef7c5a0a538cb1fe793b3035b9c40095e4da7ffc8": {
+      "text": "Which Brazilian moved from São Paulo to Real Betis in 1998 for a world record fee?",
+      "answers": {
+        "Denílson": "Denílson",
+        "Rivaldo": "Rivaldo",
+        "Romário": "Romário",
+        "Edmundo": "Edmundo"
+      }
+    },
+    "1138d1b5b9d5155e59f9691c17169fc60c310322d4d99df8f7b6daabd2d47b50": {
+      "text": "Which forward did Newcastle buy from Real Sociedad in 2022?",
+      "answers": {
+        "Anthony Gordon": "Anthony Gordon",
+        "Yoane Wissa": "Yoane Wissa",
+        "Alexander Isak": "Alexander Isak",
+        "Callum Wilson": "Callum Wilson"
+      }
+    },
+    "03982144d47f7e207ed0406fa9cb6e35201d73a88499124ea27371976a2fabf7": {
+      "text": "Which forward did Liverpool buy from Newcastle in 2025 for a British record 125 million pounds?",
+      "answers": {
+        "Hugo Ekitike": "Hugo Ekitike",
+        "Alexander Isak": "Alexander Isak",
+        "Viktor Gyökeres": "Viktor Gyökeres",
+        "Benjamin Šeško": "Benjamin Šeško"
+      }
+    },
+    "9a917a722e50159723428ffe3c01afd1eded12b725f9b5a7c314f82677ef37bb": {
+      "text": "Which German midfielder did Liverpool sign from Bayer Leverkusen in 2025?",
+      "answers": {
+        "Jamal Musiala": "Jamal Musiala",
+        "Kai Havertz": "Kai Havertz",
+        "Julian Brandt": "Julian Brandt",
+        "Florian Wirtz": "Florian Wirtz"
+      }
+    },
+    "3f1a18eeda597ead2da4506c07ef01fe84c0617d5a4491b67c8e4dbe73566987": {
+      "text": "Which forward did Lazio sign from Parma in 2000, the first player to cost over 30 million pounds?",
+      "answers": {
+        "Christian Vieri": "Christian Vieri",
+        "Hernán Crespo": "Hernán Crespo",
+        "Marcelo Salas": "Marcelo Salas",
+        "Claudio López": "Claudio López"
+      }
+    },
+    "52d508db2a99174344a391dddab12bb501a2d45b443f78a8e3c4a97057f30e17": {
+      "text": "Which French player was represented by Mino Raiola?",
+      "answers": {
+        "Antoine Griezmann": "Antoine Griezmann",
+        "Karim Benzema": "Karim Benzema",
+        "Paul Pogba": "Paul Pogba",
+        "Ousmane Dembélé": "Ousmane Dembélé"
+      }
+    },
+    "f2540766e58f6ccdd2a49a1fd3dae6499bf9f5f96efcf765a04bfbd21b507379": {
+      "text": "Which forward did Inter sign from Lazio in 1999 for a record 28 million pounds?",
+      "answers": {
+        "Christian Vieri": "Christian Vieri",
+        "Hernán Crespo": "Hernán Crespo",
+        "Ronaldo": "Ronaldo",
+        "Adriano": "Adriano"
+      }
+    },
+    "48f52c635746ecabda99bedea106c8c850f2071cc60ce0145a0cc5c51b32d9e2": {
+      "text": "Who broke the world record moving from Marseille to AC Milan in 1992, the first 10 million pound player?",
+      "answers": {
+        "Chris Waddle": "Chris Waddle",
+        "Abedi Pelé": "Abedi Pelé",
+        "Jean-Pierre Papin": "Jean-Pierre Papin",
+        "Basile Boli": "Basile Boli"
+      }
+    },
+    "66edc644b64c962f24ec0a0ac985d92aeba4168b4ef97f34a26408c19bd93b0e": {
+      "text": "Which player broke the world record twice, joining Barcelona and then Napoli?",
+      "answers": {
+        "Johan Cruyff": "Johan Cruyff",
+        "Zico": "Zico",
+        "Paulo Roberto Falcão": "Paulo Roberto Falcão",
+        "Diego Maradona": "Diego Maradona"
+      }
+    },
+    "6098998d6f77855897a1fa7b298fa692d92b36d7de2a3dc74fe20235e83641b2": {
+      "text": "Which player did Juventus sign from Sampdoria for a world record fee in 1992?",
+      "answers": {
+        "Gianluca Vialli": "Gianluca Vialli",
+        "Gianluigi Lentini": "Gianluigi Lentini",
+        "Roberto Mancini": "Roberto Mancini",
+        "Fabrizio Ravanelli": "Fabrizio Ravanelli"
+      }
+    },
+    "1a9b8246a1a5af00ec62ec6831dad65bc5da01bf0cbb52c771bddd9e03d168a2": {
+      "text": "What was Erling Haaland's release clause when he moved to Manchester City?",
+      "answers": {
+        "75 millions d'euros": "75 million euros",
+        "90 millions d'euros": "90 million euros",
+        "60 millions d'euros": "60 million euros",
+        "150 millions d'euros": "150 million euros"
+      }
+    },
+    "b64e878e76842666d186fd26b8d8f29481376ce45fb8d0c376e48d4997094eb7": {
+      "text": "Which forward did Bayern sign from Tottenham in 2023 for a Bundesliga record fee?",
+      "answers": {
+        "Sadio Mané": "Sadio Mané",
+        "Harry Kane": "Harry Kane",
+        "Victor Osimhen": "Victor Osimhen",
+        "Randal Kolo Muani": "Randal Kolo Muani"
+      }
+    },
+    "41085bc56c0da196f1f6973ab69156aa7d2d76a15b2ae78420e609493f3dd6eb": {
+      "text": "Which winger left Manchester City for Chelsea in the summer of 2022?",
+      "answers": {
+        "Riyad Mahrez": "Riyad Mahrez",
+        "Gabriel Jesus": "Gabriel Jesus",
+        "Raheem Sterling": "Raheem Sterling",
+        "Leroy Sané": "Leroy Sané"
+      }
+    },
+    "3b8c19c75c85be220168cff3fad409efc6e120b40039d9857c60c423c3857529": {
+      "text": "Which English midfielder did Real Madrid buy from Borussia Dortmund in 2023?",
+      "answers": {
+        "Declan Rice": "Declan Rice",
+        "Jude Bellingham": "Jude Bellingham",
+        "Mason Mount": "Mason Mount",
+        "Phil Foden": "Phil Foden"
+      }
+    },
+    "225fd0c025617cbddef0513642c9966ddf6bbaebb92a71b221641da8f38df9e1": {
+      "text": "Who in 1961 became the first player sold for more than 100,000 pounds, from Barcelona to Inter?",
+      "answers": {
+        "Omar Sívori": "Omar Sívori",
+        "José Altafini": "José Altafini",
+        "Luis Suárez Miramontes": "Luis Suárez Miramontes",
+        "Ladislao Kubala": "Ladislao Kubala"
+      }
+    },
+    "1b878fc5955d443027bd5bd7edae43728e95db26cf12f9103b49cf09099b4676": {
+      "text": "Which club did Real Madrid pay to sign Kaká in 2009?",
+      "answers": {
+        "Inter Milan": "Inter Milan",
+        "São Paulo": "São Paulo",
+        "Juventus": "Juventus",
+        "AC Milan": "AC Milan"
+      }
+    },
+    "8961587f0aea442df096a5feac9aeca3c91ef7b905b97728cb0a85e692d5d81f": {
+      "text": "Which player did Manchester City sign from Real Madrid in 2008 for a British record?",
+      "answers": {
+        "Robinho": "Robinho",
+        "Kaká": "Kaká",
+        "Sergio Agüero": "Sergio Agüero",
+        "Carlos Tevez": "Carlos Tevez"
+      }
+    },
+    "e42c3392c6d4593c4894a28ddb69358c9c2eaddc25299e646bbb3f8201cea25c": {
+      "text": "Which striker did Liverpool buy from Newcastle in January 2011, the day Fernando Torres left?",
+      "answers": {
+        "Peter Crouch": "Peter Crouch",
+        "Andy Carroll": "Andy Carroll",
+        "Daniel Sturridge": "Daniel Sturridge",
+        "Demba Ba": "Demba Ba"
+      }
+    },
+    "d645d930b76feddfd08c3fee2cd200572080ee9281be42fa5893ff6025308cd0": {
+      "text": "Which club bought Fernando Torres from Liverpool for 50 million pounds in 2011?",
+      "answers": {
+        "Chelsea": "Chelsea",
+        "Manchester City": "Manchester City",
+        "Manchester United": "Manchester United",
+        "Arsenal": "Arsenal"
+      }
+    },
+    "24bc8cdf61a258c80e4993a8ee87d58a718a9dc688ed24a8c760980e686efba5": {
+      "text": "Which player is the most expensive signing in La Liga history?",
+      "answers": {
+        "Philippe Coutinho": "Philippe Coutinho",
+        "Eden Hazard": "Eden Hazard",
+        "Antoine Griezmann": "Antoine Griezmann",
+        "João Félix": "João Félix"
+      }
+    },
+    "db7cf52eb08f4f3dbffcd56cbfed4aeb0ade3ea91830df754aaba29ee055bf5b": {
+      "text": "Which player joined PSG on a free from AC Milan in 2021?",
+      "answers": {
+        "Franck Kessié": "Franck Kessié",
+        "Hakan Çalhanoğlu": "Hakan Çalhanoğlu",
+        "Gianluigi Donnarumma": "Gianluigi Donnarumma",
+        "Alessio Romagnoli": "Alessio Romagnoli"
+      }
+    },
+    "2c4ddc45f33e4e0cd85d21e49085503f259642ad4e370fad6827e36ff84009d5": {
+      "text": "Which defender left Bayern on a free for Real Madrid in 2021?",
+      "answers": {
+        "Jérôme Boateng": "Jérôme Boateng",
+        "David Alaba": "David Alaba",
+        "Niklas Süle": "Niklas Süle",
+        "Javi Martínez": "Javi Martínez"
+      }
+    },
+    "b0ee44a7226bd161503d47e874e66a9b8ab590337dbdb61c50331bd4b81ec327": {
+      "text": "Which goalkeeper did Liverpool buy from Roma in 2018, briefly a world record for the position?",
+      "answers": {
+        "Ederson": "Ederson",
+        "Wojciech Szczęsny": "Wojciech Szczęsny",
+        "Alisson Becker": "Alisson Becker",
+        "Bernd Leno": "Bernd Leno"
+      }
+    },
+    "09f0b9297374a3b410a46b37a59c155cb4d917ad0159566ae7c86021a9e32d3e": {
+      "text": "Which French club did Jean-Marc Bosman want to join in 1990?",
+      "answers": {
+        "Dunkerque": "Dunkirk",
+        "Lille": "Lille",
+        "Valenciennes": "Valenciennes",
+        "Sedan": "Sedan"
+      }
+    },
+    "5bb2560603cfe71f297107f90bd80b97e6d4d5d9d4fc39a27905122ab52736f7": {
+      "text": "Which player did AC Milan sign from Torino in 1992 for a world record fee?",
+      "answers": {
+        "Jean-Pierre Papin": "Jean-Pierre Papin",
+        "Gianluigi Lentini": "Gianluigi Lentini",
+        "Dejan Savićević": "Dejan Savićević",
+        "Zvonimir Boban": "Zvonimir Boban"
+      }
+    },
+    "60cea5485ffc8f857a79a0ef545395938b0011103a3bd0732dc1bc2ddee2ff4d": {
+      "text": "Which character is the son of Kent and Jodi?",
+      "answers": {
+        "Sam": "Sam",
+        "Alex": "Alex",
+        "Sebastian": "Sebastian",
+        "Jas": "Jas"
+      }
+    },
+    "8d8c930c2d38c5f26bc030c941f0582898f64d247db20ab4f59e7b7f27576a0e": {
+      "text": "Which Spanish attacking midfielder and 2010 world champion played ten seasons at Manchester City?",
+      "answers": {
+        "Juan Mata": "Juan Mata",
+        "David Silva": "David Silva",
+        "Santi Cazorla": "Santi Cazorla",
+        "Cesc Fàbregas": "Cesc Fàbregas"
+      }
+    },
+    "07f4521975b75c8d995cb6a6f1573b2b80483e2303b20a86e58d5d11c08f3395": {
+      "text": "Which Spanish defender, formerly of Real Valladolid, captained Real Madrid in the early 2000s?",
+      "answers": {
+        "Carlos Marchena": "Carlos Marchena",
+        "Sergio Ramos": "Sergio Ramos",
+        "Fernando Hierro": "Fernando Hierro",
+        "Carles Puyol": "Carles Puyol"
+      }
+    },
+    "e15fac57640daa9b008199835273d8218728b9838b352f80d85cc6596702763c": {
+      "text": "How many men's World Cups has Spain won after the 2026 edition?",
+      "answers": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4"
+      }
+    },
+    "6235d1c37e0a29bea3882b427e84ca9749bc89e452b65b22df87c533855989c1": {
+      "text": "In what year did Spain win its very first World Cup?",
+      "answers": {
+        "2002": "2002",
+        "2006": "2006",
+        "2010": "2010",
+        "2014": "2014"
+      }
+    },
+    "4b8c2327bba77afcbc784976f14ec6f6c8f6c558c42933920e0254a5ef336e83": {
+      "text": "Who was named player of the tournament at Euro 2008?",
+      "answers": {
+        "David Villa": "David Villa",
+        "Andrés Iniesta": "Andrés Iniesta",
+        "Marcos Senna": "Marcos Senna",
+        "Xavi": "Xavi"
+      }
+    },
+    "66912c9217c44f7da935b1d982a99a12b776a5ea240536196e4e88cf3596257f": {
+      "text": "How many caps does Sergio Ramos have for Spain, a national record?",
+      "answers": {
+        "157": "157",
+        "167": "167",
+        "180": "180",
+        "196": "196"
+      }
+    },
+    "00cad9ba790e90deefc785d067e81ccec4d24451cc08c5c4c0c0ca14bec6a301": {
+      "text": "At which World Cup were holders Spain knocked out in the group stage?",
+      "answers": {
+        "2006": "2006",
+        "2014": "2014",
+        "2018": "2018",
+        "2022": "2022"
+      }
+    },
+    "bc19f593d8a1f23bbd515113ec5c871d57a941991c98ae53a353e11333a82c5f": {
+      "text": "Who scored the only goal of the 2010 World Cup semi-final against Germany?",
+      "answers": {
+        "Carles Puyol": "Carles Puyol",
+        "David Villa": "David Villa",
+        "Xabi Alonso": "Xabi Alonso",
+        "Gerard Piqué": "Gerard Piqué"
+      }
+    },
+    "bdda1a6bd0a767a6a23db7b69a0d3adc4629c580cf4dde81fc12e8e456eb0a65": {
+      "text": "Which left-back scored the second goal in the Euro 2012 final?",
+      "answers": {
+        "Joan Capdevila": "Joan Capdevila",
+        "Jordi Alba": "Jordi Alba",
+        "Álvaro Arbeloa": "Álvaro Arbeloa",
+        "Nacho Monreal": "Nacho Monreal"
+      }
+    },
+    "0f13f18ed373fd62d2156fea2a2c32261dabc2eaea60f913846efd19c812d715": {
+      "text": "Which English referee took charge of the 2010 World Cup final?",
+      "answers": {
+        "Graham Poll": "Graham Poll",
+        "Mike Dean": "Mike Dean",
+        "Howard Webb": "Howard Webb",
+        "Mark Clattenburg": "Mark Clattenburg"
+      }
+    },
+    "def0b7f834e850547d5f7538e2362423a20e7b9cee3495bc1e3b8dd580cee12e": {
+      "text": "Who was in goal for the Netherlands in the 2010 World Cup final?",
+      "answers": {
+        "Edwin van der Sar": "Edwin van der Sar",
+        "Tim Krul": "Tim Krul",
+        "Michel Vorm": "Michel Vorm",
+        "Maarten Stekelenburg": "Maarten Stekelenburg"
+      }
+    },
+    "20af4d4b5fa1cc70f152a424cc4641f87b4e258f552dc3b8c62e0c142f2817d8": {
+      "text": "Which team beat Spain in its opening match of the 2010 World Cup?",
+      "answers": {
+        "Suisse": "Switzerland",
+        "Chili": "Chile",
+        "Honduras": "Honduras",
+        "Paraguay": "Paraguay"
+      }
+    },
+    "b9b6b6f66d578bf8275d1019e5eeba64dec4446ebc529bcec5d8372f046ca391": {
+      "text": "Against which team did Spain win 1-0 in the 2010 World Cup quarter-final?",
+      "answers": {
+        "Portugal": "Portugal",
+        "Paraguay": "Paraguay",
+        "Chili": "Chile",
+        "Uruguay": "Uruguay"
+      }
+    },
+    "4825436d22a826f47b157376cae7e5d4d523ae88d82b5512e0e69785cdcdd392": {
+      "text": "Which team did Spain beat in the 2026 World Cup final?",
+      "answers": {
+        "France": "France",
+        "Argentine": "Argentina",
+        "Angleterre": "England",
+        "Brésil": "Brazil"
+      }
+    },
+    "9628dd246356334b06e1a5f170688a0d10026490ce5c7c5fd6c81e7b3193f1c5": {
+      "text": "Who scored the winning goal in the 2026 World Cup final?",
+      "answers": {
+        "Lamine Yamal": "Lamine Yamal",
+        "Mikel Oyarzabal": "Mikel Oyarzabal",
+        "Ferran Torres": "Ferran Torres",
+        "Dani Olmo": "Dani Olmo"
+      }
+    },
+    "3456a69bf395d43f80d8c3a67b7796fe2caf0a9cf1b251ef4c6f8c12c2c7cd30": {
+      "text": "Who captained Spain during the 2026 World Cup?",
+      "answers": {
+        "Unai Simón": "Unai Simón",
+        "Álvaro Morata": "Álvaro Morata",
+        "Dani Carvajal": "Dani Carvajal",
+        "Rodri": "Rodri"
+      }
+    },
+    "dad361eaeb7c77d594984f66b9eee4ef8b5a4efa6597a5555f4fc65963ee67f4": {
+      "text": "Which team did Spain eliminate 2-0 in the 2026 World Cup semi-final?",
+      "answers": {
+        "France": "France",
+        "Portugal": "Portugal",
+        "Belgique": "Belgium",
+        "Angleterre": "England"
+      }
+    },
+    "a4a14ec5e3d756932c16fec842cda59fe05f0f876f5cb883b56be9f0fb60fb9e": {
+      "text": "Who scored the only goal of the Euro 2008 final?",
+      "answers": {
+        "David Villa": "David Villa",
+        "Fernando Torres": "Fernando Torres",
+        "Cesc Fàbregas": "Cesc Fàbregas",
+        "David Silva": "David Silva"
+      }
+    },
+    "ef861680d18c0c24a87d6214610ae3d6e1e50432b146bb45d5e3acc9792efd14": {
+      "text": "Which goalkeeper set a record in 2026 of six consecutive World Cup matches without conceding?",
+      "answers": {
+        "David Raya": "David Raya",
+        "Joan García": "Joan García",
+        "Unai Simón": "Unai Simón",
+        "Álex Remiro": "Álex Remiro"
+      }
+    },
+    "51668144ff48957d92e973d464fb66ed7a9a351cdd93df30b2dbff57514a1d3e": {
+      "text": "In which minute of extra time did Andrés Iniesta score in the 2010 World Cup final?",
+      "answers": {
+        "93e": "93rd",
+        "116e": "116th",
+        "105e": "105th",
+        "120e": "120th"
+      }
+    },
+    "a184e7dc692feb2606da4fc2686ea5a64212bd67ec5a303210da209b4b9abdab": {
+      "text": "Which Brazilian-born Spaniard anchored midfield at Euro 2008?",
+      "answers": {
+        "Donato": "Donato",
+        "Catanha": "Catanha",
+        "Thiago Motta": "Thiago Motta",
+        "Marcos Senna": "Marcos Senna"
+      }
+    },
+    "77444f002b7ada5143012f5c1d8072366024eee87438929c391e8a7d485b870a": {
+      "text": "What world-record unbeaten run, in matches, did Spain set as of 2026?",
+      "answers": {
+        "31": "31",
+        "35": "35",
+        "37": "37",
+        "43": "43"
+      }
+    },
+    "d93e016188c92b8d882e7c3157cb73b87d01a7aba210f58ae50d9e7f95f55e85": {
+      "text": "Which goalkeeper won the Golden Glove at the 2010 World Cup?",
+      "answers": {
+        "Manuel Neuer": "Manuel Neuer",
+        "Maarten Stekelenburg": "Maarten Stekelenburg",
+        "Iker Casillas": "Iker Casillas",
+        "Fernando Muslera": "Fernando Muslera"
+      }
+    },
+    "b29c5694b01b9b6e70bce9c725c0e033ae0197d2d26bd170d2ab62a31ad3dbc1": {
+      "text": "Who converted the decisive penalty against Italy in the Euro 2008 quarter-final?",
+      "answers": {
+        "David Villa": "David Villa",
+        "Marcos Senna": "Marcos Senna",
+        "Santi Cazorla": "Santi Cazorla",
+        "Cesc Fàbregas": "Cesc Fàbregas"
+      }
+    },
+    "8e6f74cb6e8753aa925eeb3bf40920b2c66f9af22cc78917cbbaffc91d0d7720": {
+      "text": "Which forward became in 2012 the first player to score in two European Championship finals?",
+      "answers": {
+        "Fernando Torres": "Fernando Torres",
+        "David Villa": "David Villa",
+        "Pedro": "Pedro",
+        "Fernando Llorente": "Fernando Llorente"
+      }
+    },
+    "1c987d447b700d2f3754bb7e95c6169933248a4653d4a40edcc740af541d8d05": {
+      "text": "Who scored the fourth goal of the Euro 2012 final?",
+      "answers": {
+        "David Silva": "David Silva",
+        "Juan Mata": "Juan Mata",
+        "Jordi Alba": "Jordi Alba",
+        "Pedro": "Pedro"
+      }
+    },
+    "5a926505acbc0f0f51a3d236a389b72fc0073e17c91504d6d9b5c84fce6d6e81": {
+      "text": "Which team eliminated Spain in the round of 16 of the 2022 World Cup?",
+      "answers": {
+        "Japon": "Japan",
+        "Croatie": "Croatia",
+        "Maroc": "Morocco",
+        "Argentine": "Argentina"
+      }
+    },
+    "9467a489333b4115807762cd51b5b6a126002dbcda287edc06ed5f956ff38903": {
+      "text": "By what score did Spain beat Costa Rica at the 2022 World Cup?",
+      "answers": {
+        "7-0": "7-0",
+        "5-0": "5-0",
+        "6-1": "6-1",
+        "4-0": "4-0"
+      }
+    },
+    "e7fc57c603cb017d877a78a9a0cca1b808caca453b3ad4fe3ea2c2aae232f4dc": {
+      "text": "Who scored against France in the Euro 2024 semi-final, becoming the tournament's youngest scorer?",
+      "answers": {
+        "Dani Olmo": "Dani Olmo",
+        "Lamine Yamal": "Lamine Yamal",
+        "Nico Williams": "Nico Williams",
+        "Fabián Ruiz": "Fabián Ruiz"
+      }
+    },
+    "9c6a645859347d62f0f418a653fda8464787d29536270099bb10e447d61334de": {
+      "text": "Who scored the late winner in the Euro 2024 final?",
+      "answers": {
+        "Mikel Merino": "Mikel Merino",
+        "Dani Olmo": "Dani Olmo",
+        "Mikel Oyarzabal": "Mikel Oyarzabal",
+        "Nico Williams": "Nico Williams"
+      }
+    },
+    "5ad791ee4137deff0f84c1161aba6ab9c367e21a653d698f6de5e79872e48864": {
+      "text": "Who opened the scoring for Spain in the Euro 2024 final?",
+      "answers": {
+        "Álvaro Morata": "Álvaro Morata",
+        "Rodri": "Rodri",
+        "Fabián Ruiz": "Fabián Ruiz",
+        "Nico Williams": "Nico Williams"
+      }
+    },
+    "39204bc3438eb9c6f6a6fb1a71f525422c43ffad0005b98c0ef87ce059f3640f": {
+      "text": "Which English player equalised against Spain in the Euro 2024 final?",
+      "answers": {
+        "Jude Bellingham": "Jude Bellingham",
+        "Cole Palmer": "Cole Palmer",
+        "Ollie Watkins": "Ollie Watkins",
+        "Harry Kane": "Harry Kane"
+      }
+    },
+    "96d042d32847453350dd2063b354dda51a7c214e3a30ccbcabe7dfabc0e4a1d8": {
+      "text": "Which head coach was sacked on the eve of the 2018 World Cup after his move to Real Madrid was announced?",
+      "answers": {
+        "Luis Enrique": "Luis Enrique",
+        "Robert Moreno": "Robert Moreno",
+        "Julen Lopetegui": "Julen Lopetegui",
+        "Fernando Hierro": "Fernando Hierro"
+      }
+    },
+    "050c65838df9f0409c82b67a77ba8c868f7597959a89dfdd946b059a2d68caff": {
+      "text": "Who stepped in as emergency head coach for the 2018 World Cup?",
+      "answers": {
+        "Fernando Hierro": "Fernando Hierro",
+        "Albert Celades": "Albert Celades",
+        "Vicente del Bosque": "Vicente del Bosque",
+        "Míchel": "Míchel"
+      }
+    },
+    "052d06613ce4aee854b859ed0d8c7fa859079bc70ae30b4b6f9ea563414b1568": {
+      "text": "Which host nation knocked Spain out on penalties at the 2018 World Cup?",
+      "answers": {
+        "Ukraine": "Ukraine",
+        "Russie": "Russia",
+        "Japon": "Japan",
+        "Qatar": "Qatar"
+      }
+    },
+    "e38eb06646dd83a5cd773f5dbf4f665571f5301d6f8a52a20409c7ef91820b57": {
+      "text": "Which team eliminated Spain on penalties in the 2002 World Cup quarter-final?",
+      "answers": {
+        "Japon": "Japan",
+        "Turquie": "Turkey",
+        "Corée du Sud": "South Korea",
+        "Sénégal": "Senegal"
+      }
+    },
+    "57680d6332a5bee1ca3b801c82b4ec3d6f9e853c155703cbdff7540409fd0292": {
+      "text": "Which Spanish player had his nose broken by Mauro Tassotti's elbow at the 1994 World Cup?",
+      "answers": {
+        "Luis Enrique": "Luis Enrique",
+        "Julio Salinas": "Julio Salinas",
+        "Fernando Hierro": "Fernando Hierro",
+        "José Luis Caminero": "José Luis Caminero"
+      }
+    },
+    "299313a42df3c1df13c4c1bcc308b29e103977d77bf38db6455f6e65cac6acdb": {
+      "text": "Against which team did Spain win 12-1 in 1983 to qualify for the European Championship?",
+      "answers": {
+        "Chypre": "Cyprus",
+        "Malte": "Malta",
+        "Luxembourg": "Luxembourg",
+        "Islande": "Iceland"
+      }
+    },
+    "958cb4ab652703aab970305cb87063959a6b26231f43b17fafc94adf38a82ddb": {
+      "text": "Which team beat Spain in the Euro 1984 final?",
+      "answers": {
+        "Danemark": "Denmark",
+        "Allemagne de l'Ouest": "West Germany",
+        "Portugal": "Portugal",
+        "France": "France"
+      }
+    },
+    "d1b2459a40dcf4b5d32ec5124ce7bb5b31cd983c7125429d00b9c52fb1f0d511": {
+      "text": "Who is the youngest player ever capped by Spain, at 16 years and 57 days?",
+      "answers": {
+        "Lamine Yamal": "Lamine Yamal",
+        "Ansu Fati": "Ansu Fati",
+        "Gavi": "Gavi",
+        "Pau Cubarsí": "Pau Cubarsí"
+      }
+    },
+    "0cbbf7f7290d23049de9c8f28b4a83bb988c0ee1c8c325f8830fc41e94a44f2b": {
+      "text": "Against which team did Lamine Yamal win his first cap in 2023?",
+      "answers": {
+        "Chypre": "Cyprus",
+        "Géorgie": "Georgia",
+        "Écosse": "Scotland",
+        "Norvège": "Norway"
+      }
+    },
+    "449e1b4e0f6014f3970e17178a5c0ff391b4edbaee9998acd819dcfb4cb4b56c": {
+      "text": "Which player scored six goals in one match against Bulgaria in 1933, a national team record?",
+      "answers": {
+        "Telmo Zarra": "Telmo Zarra",
+        "Isidro Lángara": "Isidro Lángara",
+        "Luis Regueiro": "Luis Regueiro",
+        "Chacho": "Chacho"
+      }
+    },
+    "20e5cf299d19de7bc55f56f5de3167441334c93fbb33574c7acb09a0d4100c24": {
+      "text": "Who was named player of the tournament at Euro 2024?",
+      "answers": {
+        "Dani Olmo": "Dani Olmo",
+        "Rodri": "Rodri",
+        "Lamine Yamal": "Lamine Yamal",
+        "Nico Williams": "Nico Williams"
+      }
+    },
+    "4eb6ab147f4bc985cc71d58d92943fb278de1b67a12a98391215d34157cd38d6": {
+      "text": "Who was named man of the match in the Euro 2024 final?",
+      "answers": {
+        "Nico Williams": "Nico Williams",
+        "Rodri": "Rodri",
+        "Marc Cucurella": "Marc Cucurella",
+        "Mikel Oyarzabal": "Mikel Oyarzabal"
+      }
+    },
+    "792f25de3bb3897c39103cf53fc295485893b39b595443dfc8b572dee26bb15e": {
+      "text": "In which city did Spain play its first official match, in 1920?",
+      "answers": {
+        "Paris": "Paris",
+        "Anvers": "Antwerp",
+        "Madrid": "Madrid",
+        "Lisbonne": "Lisbon"
+      }
+    },
+    "82adea4c11dc94d92bd3cf32c298082ed958cea9afb83ef438d7d4b944c5503e": {
+      "text": "Which team did Spain face in its first official match at the 1920 Olympics?",
+      "answers": {
+        "Belgique": "Belgium",
+        "Italie": "Italy",
+        "Danemark": "Denmark",
+        "Suède": "Sweden"
+      }
+    },
+    "f05dd950a8edc936d5aba6468b151471bb30b88fb233cab9a8a9ada51b7eeb72": {
+      "text": "Who scored Spain's famous goal against England at the 1950 World Cup?",
+      "answers": {
+        "Telmo Zarra": "Telmo Zarra",
+        "Estanislao Basora": "Estanislao Basora",
+        "César Rodríguez": "César Rodríguez",
+        "Silvestre Igoa": "Silvestre Igoa"
+      }
+    },
+    "2f3ff42f7331db6488f35d7e4e9e58c2741d2239f27da53e0f7ccd4dfc0a1598": {
+      "text": "Which goalkeeper, who fumbled a Platini free kick, was in goal for Spain in the Euro 1984 final?",
+      "answers": {
+        "Andoni Zubizarreta": "Andoni Zubizarreta",
+        "Luis Arconada": "Luis Arconada",
+        "Francisco Buyo": "Francisco Buyo",
+        "José Ángel Iribar": "José Ángel Iribar"
+      }
+    },
+    "1391ff4dfc17c5f7df618e1ff7c96c6a61b898a46c74f4066000a64a28749c7d": {
+      "text": "Who headed the winning goal in the Euro 1964 final?",
+      "answers": {
+        "Amancio": "Amancio",
+        "Jesús Pereda": "Jesús Pereda",
+        "Marcelino": "Marcelino",
+        "Luis Suárez": "Luis Suárez"
+      }
+    },
+    "c4e1d4b49113aa4934d6052a33edae4f97c3a3e1935b96de297a181ca41a70b3": {
+      "text": "Which team did Spain beat in the Euro 1964 final?",
+      "answers": {
+        "Hongrie": "Hungary",
+        "Danemark": "Denmark",
+        "Italie": "Italy",
+        "Union soviétique": "Soviet Union"
+      }
+    },
+    "2bb36ee50c79ab284a9f54fad7031250f7cd81869f437a3134ff7cc46de931ad": {
+      "text": "In which stadium did Spain win the 1992 Olympic final?",
+      "answers": {
+        "Camp Nou": "Camp Nou",
+        "Santiago Bernabéu": "Santiago Bernabéu",
+        "Mestalla": "Mestalla",
+        "Stade olympique de Montjuïc": "Montjuïc Olympic Stadium"
+      }
+    },
+    "3506d70cf369441f2290300003c8cc1863d0e6eb27027a055bf7d26a5dd41381": {
+      "text": "Which team did Spain beat in the 2024 Olympic final in Paris?",
+      "answers": {
+        "Maroc": "Morocco",
+        "Égypte": "Egypt",
+        "France": "France",
+        "Argentine": "Argentina"
+      }
+    },
+    "9342fc2b6af8014d9ab35a87c3bead0ede46015099a44418569193493cb39d5a": {
+      "text": "How many goals did David Villa score at the 2010 World Cup?",
+      "answers": {
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7"
+      }
+    },
+    "5accb2b8ea07ce78bd1cfd8553817f00a84ef1d44768050f24217aef3e1a06df": {
+      "text": "Who was the only Spaniard to win the men's Ballon d'Or before Rodri?",
+      "answers": {
+        "Raúl": "Raúl",
+        "Andrés Iniesta": "Andrés Iniesta",
+        "Luis Suárez Miramontes": "Luis Suárez Miramontes",
+        "Emilio Butragueño": "Emilio Butragueño"
+      }
+    },
+    "cfeb93db09cff28c7c1a015d593526ee7c0468d4031b3c00db92e4f34387505c": {
+      "text": "Which coach led Spain to the 1964 European title?",
+      "answers": {
+        "Helenio Herrera": "Helenio Herrera",
+        "Domènec Balmanya": "Domènec Balmanya",
+        "Miguel Muñoz": "Miguel Muñoz",
+        "José Villalonga": "José Villalonga"
+      }
+    },
+    "5e093cf4d8a3842c53f4a6c46543c2c309e9a71ac7e397d1c585dc8d20b676c8": {
+      "text": "Which forward nicknamed \"The Vulture\" scored four goals against Denmark at the 1986 World Cup?",
+      "answers": {
+        "Emilio Butragueño": "Emilio Butragueño",
+        "Julio Salinas": "Julio Salinas",
+        "Míchel": "Míchel",
+        "Santillana": "Santillana"
+      }
+    },
+    "94816a2375b227dddc554f00ad501f0394d8aedd9edcae0cdaefc4e29d1c2bf1": {
+      "text": "Which goalkeeper held Spain's caps record, with 126, before Casillas overtook it?",
+      "answers": {
+        "Luis Arconada": "Luis Arconada",
+        "Andoni Zubizarreta": "Andoni Zubizarreta",
+        "Santiago Cañizares": "Santiago Cañizares",
+        "José Ángel Iribar": "José Ángel Iribar"
+      }
+    },
+    "2dcfae384b3bc90c35e7ab4dba759471ebfee89eefe63c0e00e19225ca2cd844": {
+      "text": "On what day was Sport Lisboa, the forerunner of Benfica, founded?",
+      "answers": {
+        "28 février 1904": "28 February 1904",
+        "13 septembre 1908": "13 September 1908",
+        "1er janvier 1905": "1 January 1905",
+        "19 mai 1907": "19 May 1907"
+      }
+    },
+    "bb42081107d027fb2f54c4dc3c78e2ea209de4611a275a0f8990ae4087434f70": {
+      "text": "In what kind of business was the club's founding meeting held in 1904?",
+      "answers": {
+        "Une boulangerie": "A bakery",
+        "Une pharmacie": "A pharmacy",
+        "Une librairie": "A bookshop",
+        "Une brasserie": "A brewery"
+      }
+    },
+    "32f7df29db57cbe1029a6ce7068e746bfc48ae3bf333cb9699dec94ee3466e69": {
+      "text": "Who was appointed the first president of Sport Lisboa?",
+      "answers": {
+        "Cosme Damião": "Cosme Damião",
+        "Manuel Gourlade": "Manuel Gourlade",
+        "José Rosa Rodrigues": "José Rosa Rodrigues",
+        "Daniel dos Santos Brito": "Daniel dos Santos Brito"
+      }
+    },
+    "c66dc251189123216377410cbf53bd07cb1dc8c37fc4dcd4a583fff47a9070f0": {
+      "text": "In which year did the merger with Grupo Sport Benfica give the club its current name?",
+      "answers": {
+        "1904": "1904",
+        "1908": "1908",
+        "1913": "1913",
+        "1925": "1925"
+      }
+    },
+    "7cd223390670018efae0a10e12d8e68a484089f48a60f517f0ddb2540ea6a9a7": {
+      "text": "Which Grupo Sport Benfica symbol was added to the crest at the merger?",
+      "answers": {
+        "Une couronne": "A crown",
+        "Une roue de bicyclette": "A bicycle wheel",
+        "Un ancre": "An anchor",
+        "Une étoile": "A star"
+      }
+    },
+    "138364816e8ecdd359217ed837bd5715c76fb4a34df72c6b270d8d5d02adf582": {
+      "text": "What is Benfica's Latin motto?",
+      "answers": {
+        "Veni, vidi, vici": "Veni, vidi, vici",
+        "Per aspera ad astra": "Per aspera ad astra",
+        "E pluribus unum": "E pluribus unum",
+        "Citius, altius, fortius": "Citius, altius, fortius"
+      }
+    },
+    "5f1141ac8e2f116b9c10a152425a2c58ece35398d38ad1ef0552bfb8941a8bc3": {
+      "text": "What is the name of the club's live mascot, an eagle?",
+      "answers": {
+        "Gloria": "Gloria",
+        "Esperança": "Esperança",
+        "Liberdade": "Liberdade",
+        "Vitória": "Vitória"
+      }
+    },
+    "b12a96574390fbf720ff0a207b7ec0834e66bbf796746be461e4c9b8c0ed8931": {
+      "text": "Which Portuguese nickname, linked to the shirt colour, refers to Benfica's players?",
+      "answers": {
+        "Os Encarnados": "Os Encarnados",
+        "Os Leões": "Os Leões",
+        "Os Dragões": "Os Dragões",
+        "Os Verdes": "Os Verdes"
+      }
+    },
+    "add8113a3183cfd53082820aa076527c2e187dda7429d6837bd3aa46ca9736ee": {
+      "text": "How many league titles does each star above the crest represent?",
+      "answers": {
+        "Cinq titres": "Five titles",
+        "Dix titres": "Ten titles",
+        "Trois titres": "Three titles",
+        "Vingt titres": "Twenty titles"
+      }
+    },
+    "188f879020b6455cbf3e795fcd4867fafa60a592be7f6cbb145d2c10d511ee1d": {
+      "text": "What is the name of Benfica's anthem?",
+      "answers": {
+        "Glorioso Benfica": "Glorioso Benfica",
+        "Águias ao Alto": "Águias ao Alto",
+        "Ser Benfiquista": "Ser Benfiquista",
+        "Vermelho e Branco": "Vermelho e Branco"
+      }
+    },
+    "149a70a641d5de2ae59992b6c4155ea553c86543381d5c169d6b1509218b3a6f": {
+      "text": "What are Benfica supporters called?",
+      "answers": {
+        "Portistas": "Portistas",
+        "Sportinguistas": "Sportinguistas",
+        "Bracarenses": "Bracarenses",
+        "Benfiquistas": "Benfiquistas"
+      }
+    },
+    "e13b88376aaf96da0f3df25ce102a61c0dded6d4298a9b4ecc0a481fa4eda415": {
+      "text": "Which coach holds Benfica's longevity record, with 18 consecutive years?",
+      "answers": {
+        "Cosme Damião": "Cosme Damião",
+        "Otto Glória": "Otto Glória",
+        "Jorge Jesus": "Jorge Jesus",
+        "János Biri": "János Biri"
+      }
+    },
+    "7e075b7b93585e59188ffc6d5a3f465bfa15160daa0d7f33d9b6ecbf7ad6215c": {
+      "text": "Which international trophy did Benfica win in 1950?",
+      "answers": {
+        "La Coupe Mitropa": "Mitropa Cup",
+        "La Coupe Latine": "Latin Cup",
+        "La Coupe des villes de foires": "Inter-Cities Fairs Cup",
+        "La Coupe Rio": "Copa Rio"
+      }
+    },
+    "713a97821ff19c3c78835284da7b655caceb4c8231d96129c182b57b51037215": {
+      "text": "Against which club did Benfica win the 1950 Latin Cup final?",
+      "answers": {
+        "Lazio": "Lazio",
+        "Atlético Madrid": "Atlético Madrid",
+        "Bordeaux": "Bordeaux",
+        "Torino": "Torino"
+      }
+    },
+    "d1b6e480b0c17db9461024e6959adb63b4c7abbd5cb8b187106f483d6bd57640": {
+      "text": "In which year did Benfica move into the first Estádio da Luz?",
+      "answers": {
+        "1925": "1925",
+        "1940": "1940",
+        "1954": "1954",
+        "1960": "1960"
+      }
+    },
+    "f74c2a74fd0db18f7b16e8dc470587384f64f4024b36f970c033c9a963c64cbd": {
+      "text": "What was the name of the first stadium Benfica owned, opened in 1925?",
+      "answers": {
+        "Estádio das Amoreiras": "Estádio das Amoreiras",
+        "Estádio do Campo Grande": "Estádio do Campo Grande",
+        "Campo da Feiteira": "Campo da Feiteira",
+        "Campo de Sete Rios": "Campo de Sete Rios"
+      }
+    },
+    "a858a88c726f42624e16f8672c7a7999778c2822063342f95fb85bb09ab5bc08": {
+      "text": "Which Hungarian coach gave Benfica its two European Cups?",
+      "answers": {
+        "Lajos Baróti": "Lajos Baróti",
+        "Béla Guttmann": "Béla Guttmann",
+        "Lippo Hertzka": "Lippo Hertzka",
+        "Gusztáv Sebes": "Gusztáv Sebes"
+      }
+    },
+    "87f962a937236aa26bb91c2cd5eddd738b9539c04b97aa800f5efef5dafb4014": {
+      "text": "In which city was the 1961 European Cup final won by Benfica played?",
+      "answers": {
+        "Bruxelles": "Brussels",
+        "Stuttgart": "Stuttgart",
+        "Berne": "Bern",
+        "Vienne": "Vienna"
+      }
+    },
+    "32ac7cbf92ba1680613436a59202dea81b58c34d92eaca65fca9da59408124c7": {
+      "text": "Which club did Benfica beat 3-2 in its first European Cup final in 1961?",
+      "answers": {
+        "Hambourg": "Hamburg",
+        "Juventus": "Juventus",
+        "Stade de Reims": "Stade de Reims",
+        "FC Barcelone": "FC Barcelona"
+      }
+    },
+    "b601a0f220e20f564454336b217537ff5a668173e53be20a3ac378186c5f9433": {
+      "text": "Which striker, nicknamed “Golden Head”, scored in the 1961 final?",
+      "answers": {
+        "José Águas": "José Águas",
+        "José Torres": "José Torres",
+        "António Simões": "António Simões",
+        "Domiciano Cavém": "Domiciano Cavém"
+      }
+    },
+    "c3c0ebbea71516ae45a8c1a1f0271a1e452e3cb7012a8e2fea751a77e81ce399": {
+      "text": "What injury did Mário Coluna suffer early in the 1961 final?",
+      "answers": {
+        "Une épaule démise": "A dislocated shoulder",
+        "Le nez cassé": "A broken nose",
+        "Une côte fêlée": "A cracked rib",
+        "Une cheville foulée": "A sprained ankle"
+      }
+    },
+    "d095ac7379f4ad82751814ce25696a0d76f26e33d5b939d6b88876c175f98c2f": {
+      "text": "In which city did Benfica retain its European title in 1962?",
+      "answers": {
+        "Londres": "London",
+        "Milan": "Milan",
+        "Amsterdam": "Amsterdam",
+        "Glasgow": "Glasgow"
+      }
+    },
+    "dd1f8beac3140d54a4114e07c96df153b7d6fa85970f612ad1ca2d0f1bd57bf3": {
+      "text": "By what score did Benfica win the 1962 final?",
+      "answers": {
+        "4-2": "4-2",
+        "3-1": "3-1",
+        "4-3": "4-3",
+        "5-3": "5-3"
+      }
+    },
+    "bfc53e1af9a3f19a18dbcf629c1f6bceaa4e538299df0d08b5c7796217e54292": {
+      "text": "Which Real Madrid player scored a hat-trick against Benfica in the 1962 final?",
+      "answers": {
+        "Ferenc Puskás": "Ferenc Puskás",
+        "Alfredo Di Stéfano": "Alfredo Di Stéfano",
+        "Francisco Gento": "Francisco Gento",
+        "Luis del Sol": "Luis del Sol"
+      }
+    },
+    "853e8b2a7428b1892a2c2327d46701cbc5f9df46ebba15249b2cf2517c9f249b": {
+      "text": "Which English club did Benfica knock out in the 1961-1962 European Cup semi-finals?",
+      "answers": {
+        "Burnley": "Burnley",
+        "Tottenham Hotspur": "Tottenham Hotspur",
+        "Ipswich Town": "Ipswich Town",
+        "Manchester United": "Manchester United"
+      }
+    },
+    "e8b9b2d7592ea13114cc3ae081fe8177eb589459e48d35932763e82f4c7edb3d": {
+      "text": "Which German club did Benfica beat 6-0 in a 1962 quarter-final second leg?",
+      "answers": {
+        "Hambourg": "Hamburg",
+        "Eintracht Francfort": "Eintracht Frankfurt",
+        "FC Nuremberg": "1. FC Nürnberg",
+        "Schalke 04": "Schalke 04"
+      }
+    },
+    "45b62b0f5174b54e44d7cd2fb7dcde47fc0158a8e77f74964e4bb159500962cd": {
+      "text": "Which club beat Benfica in the 1961 Intercontinental Cup?",
+      "answers": {
+        "Santos": "Santos",
+        "Boca Juniors": "Boca Juniors",
+        "Palmeiras": "Palmeiras",
+        "Peñarol": "Peñarol"
+      }
+    },
+    "0e4177199359748805e9a3c8adefce24ec885174cad8db0dc848c872384fd8c6": {
+      "text": "Against which club did Benfica lose the 1963 European Cup final?",
+      "answers": {
+        "AC Milan": "AC Milan",
+        "Inter Milan": "Inter Milan",
+        "Manchester United": "Manchester United",
+        "PSV Eindhoven": "PSV Eindhoven"
+      }
+    },
+    "dd8ada63d5b4119f20848c21cc7afce497dbdd449c2ec0e1fabecc7b5b22672a": {
+      "text": "Which club beat Benfica in the 1968 European Cup final?",
+      "answers": {
+        "Celtic": "Celtic",
+        "Manchester United": "Manchester United",
+        "Ajax": "Ajax",
+        "Feyenoord": "Feyenoord"
+      }
+    },
+    "f6c04a26bcf4f86cde2ceca6d1343688148f2335572723eea56dfd83842f117f": {
+      "text": "Which club beat Benfica in the 1988 European Cup final?",
+      "answers": {
+        "Steaua Bucarest": "Steaua Bucharest",
+        "AC Milan": "AC Milan",
+        "PSV Eindhoven": "PSV Eindhoven",
+        "FC Porto": "FC Porto"
+      }
+    },
+    "579494f135c5f6e948b4ebfb460b79c64516951e167d098c93a99c76a61b1f58": {
+      "text": "Which Belgian club beat Benfica in the 1983 UEFA Cup final?",
+      "answers": {
+        "Club Bruges": "Club Brugge",
+        "Standard de Liège": "Standard Liège",
+        "KV Malines": "KV Mechelen",
+        "Anderlecht": "Anderlecht"
+      }
+    },
+    "7203e5d8ae7f5bca06a859f712bf820f1fac4d7fb96fccff056b3de332af55b5": {
+      "text": "Which Swedish coach led Benfica to the 1983 UEFA Cup final?",
+      "answers": {
+        "Sven-Göran Eriksson": "Sven-Göran Eriksson",
+        "Nils Liedholm": "Nils Liedholm",
+        "Lars Lagerbäck": "Lars Lagerbäck",
+        "Roy Hodgson": "Roy Hodgson"
+      }
+    },
+    "ada1878858a0d0e68388428680183f65a2b9b0d478c8c827fe5be20f7af9ecf5": {
+      "text": "Which Luxembourg club did Benfica crush with 18 aggregate goals in 1965-1966?",
+      "answers": {
+        "Jeunesse d'Esch": "Jeunesse d'Esch",
+        "Stade Dudelange": "Stade Dudelange",
+        "Aris Bonnevoie": "Aris Bonnevoie",
+        "Spora": "Spora"
+      }
+    },
+    "4ea06149cab0428f2af30e4da9548ebbd65220a2dd0dcc40d9d768078eccb949": {
+      "text": "Which club inflicted Benfica's heaviest European defeat, 7-0, in 1999?",
+      "answers": {
+        "Barcelone": "Barcelona",
+        "Bâle": "Basel",
+        "Celta Vigo": "Celta Vigo",
+        "Valence": "Valencia"
+      }
+    },
+    "45d735024faa30acf8a2f81d5a546a026d724c698678339fcd054dcc746a49e1": {
+      "text": "How many consecutive league matches did Benfica win between 1971 and 1973, a European record?",
+      "answers": {
+        "23": "23",
+        "26": "26",
+        "29": "29",
+        "34": "34"
+      }
+    },
+    "da38338100ba9091c35d1baf2326be1bd5672b01f1e46b747d34c67fe385d780": {
+      "text": "In which season did Benfica first become unbeaten champions?",
+      "answers": {
+        "1972-1973": "1972-1973",
+        "1963-1964": "1963-1964",
+        "1980-1981": "1980-1981",
+        "1990-1991": "1990-1991"
+      }
+    },
+    "d026a32d258b16a38418ac71ff867439a1b6bab964e430dcf78ec9ce2ef7113c": {
+      "text": "Which player holds Benfica's record of 575 official appearances?",
+      "answers": {
+        "Luisão": "Luisão",
+        "Nené": "Nené",
+        "Eusébio": "Eusébio",
+        "Mário Coluna": "Mário Coluna"
+      }
+    },
+    "5ec6706c4df41b165035ad93edd69f8535e50ed496780bf2ed2a01ffbed16a44": {
+      "text": "In which country was Eusébio born?",
+      "answers": {
+        "Angola": "Angola",
+        "Cap-Vert": "Cape Verde",
+        "Mozambique": "Mozambique",
+        "Guinée-Bissau": "Guinea-Bissau"
+      }
+    },
+    "04b7af40070dad58b1c82b177df34d5de31f17ae2aceeb4f1093e66825f7532d": {
+      "text": "Which feline nickname was given to Eusébio?",
+      "answers": {
+        "Le Lion indomptable": "The Indomitable Lion",
+        "Le Tigre": "The Tiger",
+        "Le Jaguar": "The Jaguar",
+        "La Panthère noire": "The Black Panther"
+      }
+    },
+    "6c73dd46d9cec5a8b00e53d834ce60f1f2cb69df4bc7cff0b151d9a011f5337a": {
+      "text": "In which year did Eusébio win the Ballon d'Or?",
+      "answers": {
+        "1962": "1962",
+        "1965": "1965",
+        "1966": "1966",
+        "1968": "1968"
+      }
+    },
+    "56868b6e10c29e9e28b31fd1074bef74a3ab7ddc412ffb54688150dfb3e76f84": {
+      "text": "How many goals did Eusébio score at the 1966 World Cup?",
+      "answers": {
+        "Six": "Six",
+        "Neuf": "Nine",
+        "Sept": "Seven",
+        "Onze": "Eleven"
+      }
+    },
+    "664536b4b6979a73a7907943e854b244cea8ca60f1c4c68f3f235fc7bf820b35": {
+      "text": "How many goals did Eusébio score in official matches for Benfica?",
+      "answers": {
+        "317": "317",
+        "373": "373",
+        "473": "473",
+        "573": "573"
+      }
+    },
+    "c1bbd85dc7fe1e3a754664a1db6a588c5ad0a5cbbe73882e7eba2861b65e64ef": {
+      "text": "What was Mário Coluna's nickname?",
+      "answers": {
+        "La Perle noire": "The Black Pearl",
+        "Le Professeur": "The Professor",
+        "Le Général": "The General",
+        "Le Monstre sacré": "The Sacred Monster"
+      }
+    },
+    "3fcb44db17e95b67bae247bd602b5d9c5d132cac8e0ff33c42b53f5c37c9bc6e": {
+      "text": "After whom is the Benfica museum, opened in 2013, named?",
+      "answers": {
+        "Cosme Damião": "Cosme Damião",
+        "Béla Guttmann": "Béla Guttmann",
+        "Eusébio": "Eusébio",
+        "Mário Coluna": "Mário Coluna"
+      }
+    },
+    "36c157078ba1072cb61c07a159a30ac2e0bab6c7cbde4ec4f0d212b18d99b352": {
+      "text": "In which town is the Benfica Campus training centre?",
+      "answers": {
+        "Sintra": "Sintra",
+        "Seixal": "Seixal",
+        "Oeiras": "Oeiras",
+        "Cascais": "Cascais"
+      }
+    },
+    "7e9c7273f10d3bbb4b0f3626a2cc11343b5ad270286b3180b6583949f00fb40b": {
+      "text": "In which year was the current Estádio da Luz opened?",
+      "answers": {
+        "2001": "2001",
+        "2002": "2002",
+        "2003": "2003",
+        "2004": "2004"
+      }
+    },
+    "904d84c839df296eb392ea02ced337cc7530d778681756145e848387b1786480": {
+      "text": "Which Uruguayan club did Benfica face to open the new stadium?",
+      "answers": {
+        "Peñarol": "Peñarol",
+        "Danubio": "Danubio",
+        "Defensor": "Defensor",
+        "Nacional": "Nacional"
+      }
+    },
+    "48c27ab7e50706535b30b8f905955eb53b99c6c25d374cee06363f0132248c8c": {
+      "text": "Who scored the very first goal at the new Estádio da Luz?",
+      "answers": {
+        "Nuno Gomes": "Nuno Gomes",
+        "Simão Sabrosa": "Simão Sabrosa",
+        "Pierre van Hooijdonk": "Pierre van Hooijdonk",
+        "Tiago": "Tiago"
+      }
+    },
+    "0f456537f905978c1411ea729949332c18f8682b38ecae00263c548a091b8a49": {
+      "text": "Which Euro 2004 event took place at the Estádio da Luz?",
+      "answers": {
+        "Le match d'ouverture": "The opening match",
+        "La finale": "The final",
+        "Une demi-finale Grèce-Tchéquie": "The Greece v Czech Republic semi-final",
+        "Le match pour la troisième place": "The third-place match"
+      }
+    },
+    "fa35bf36c2a1186006b28c427c6ac68a92fbf85c3e085e1e37e7073167bc7573": {
+      "text": "Which squad number did Benfica retire in memory of Miklós Fehér?",
+      "answers": {
+        "9": "9",
+        "17": "17",
+        "29": "29",
+        "33": "33"
+      }
+    },
+    "b24b31c1256d14bfcbcf669b95e9e1d95191f1fcaf047d8a2bb9f20a03b78fa0": {
+      "text": "What nationality was striker Miklós Fehér?",
+      "answers": {
+        "Roumaine": "Romanian",
+        "Autrichienne": "Austrian",
+        "Slovaque": "Slovak",
+        "Hongroise": "Hungarian"
+      }
+    },
+    "1fb3a83a22fba8cd3750fed90c9aebc6a6e364b55bdb32743d9ca5237bceb0be": {
+      "text": "Which Italian coach brought the league title back to Benfica in 2005?",
+      "answers": {
+        "Giovanni Trapattoni": "Giovanni Trapattoni",
+        "Fabio Capello": "Fabio Capello",
+        "Alberto Zaccheroni": "Alberto Zaccheroni",
+        "Claudio Ranieri": "Claudio Ranieri"
+      }
+    },
+    "83819fe3eb5e8ed0ca24364b1466e85f7695717e91fc5602f0230b654b61fe44": {
+      "text": "Which reigning European champions did Benfica knock out 3-0 on aggregate in 2005-2006?",
+      "answers": {
+        "FC Porto": "FC Porto",
+        "Liverpool": "Liverpool",
+        "AC Milan": "AC Milan",
+        "FC Barcelone": "FC Barcelona"
+      }
+    },
+    "4a2b4379cc71a9f807c93867fac0b360cee0de0ba2fc8bb006c8c4f8d66242cd": {
+      "text": "Which Portuguese coach managed Benfica from 2009 to 2015?",
+      "answers": {
+        "Rui Vitória": "Rui Vitória",
+        "José Mourinho": "José Mourinho",
+        "Jorge Jesus": "Jorge Jesus",
+        "Fernando Santos": "Fernando Santos"
+      }
+    },
+    "ec44e4e02f78c5d039381906237bdacd1e7a5334fb0cc8a901e993832964b1e4": {
+      "text": "In which season did Benfica win the league, cup and league cup treble?",
+      "answers": {
+        "2009-2010": "2009-2010",
+        "2016-2017": "2016-2017",
+        "2018-2019": "2018-2019",
+        "2013-2014": "2013-2014"
+      }
+    },
+    "8cb6e8882fe78c057e2a8b39c2cf5c2b99babb9ea40a448edaeea50711f5be23": {
+      "text": "Under which coach did Benfica complete its first run of four consecutive league titles?",
+      "answers": {
+        "Rui Vitória": "Rui Vitória",
+        "Bruno Lage": "Bruno Lage",
+        "Roger Schmidt": "Roger Schmidt",
+        "Toni": "Toni"
+      }
+    },
+    "d30eedeb224b50b82f7fbbd8e8c467652f65ddfdb2bab3bb0bf31e1da13dec16": {
+      "text": "Which German coach led Benfica to the 2022-2023 title?",
+      "answers": {
+        "Julian Nagelsmann": "Julian Nagelsmann",
+        "Roger Schmidt": "Roger Schmidt",
+        "Marco Rose": "Marco Rose",
+        "Thomas Tuchel": "Thomas Tuchel"
+      }
+    },
+    "b1237e78aed1b8c290bb807fd2214affa80d2fc874a69131df68ab33e057f124": {
+      "text": "Who became Benfica president after a playing career as the club's playmaker?",
+      "answers": {
+        "Simão Sabrosa": "Simão Sabrosa",
+        "Nuno Gomes": "Nuno Gomes",
+        "Rui Costa": "Rui Costa",
+        "João Vieira Pinto": "João Vieira Pinto"
+      }
+    },
+    "1093ea27dc89b5bf85e78a924664b89b6ea542ed89a3297483dcd8f3e61a0967": {
+      "text": "Which Italian club did Rui Costa join after starting out at Benfica?",
+      "answers": {
+        "Parme": "Parma",
+        "Lazio": "Lazio",
+        "Juventus": "Juventus",
+        "Fiorentina": "Fiorentina"
+      }
+    },
+    "6790a9e88eff75f94df17e9d77ce8eb04355b9b83c54791754ac3aef47a41037": {
+      "text": "Which Belgian goalkeeper, the first Yashin Award winner at the 1994 World Cup, played for Benfica?",
+      "answers": {
+        "Michel Preud'homme": "Michel Preud'homme",
+        "Jean-Marie Pfaff": "Jean-Marie Pfaff",
+        "Gilbert Bodart": "Gilbert Bodart",
+        "Filip De Wilde": "Filip De Wilde"
+      }
+    },
+    "19cfba6b6d9a7894bc76bc7dbb03dac2a965218b6c9a6c7d27a49c937cab9476": {
+      "text": "Which Brazilian defender holds the record for most trophies won with Benfica?",
+      "answers": {
+        "David Luiz": "David Luiz",
+        "Luisão": "Luisão",
+        "Jardel": "Jardel",
+        "Garay": "Garay"
+      }
+    },
+    "92c833814e26e1f5a914b6dcc3ca8a988b58393cdb83397c85ca02194f3c89d3": {
+      "text": "Which Paraguayan striker, nicknamed “Tacuara”, scored nearly 200 goals for Benfica?",
+      "answers": {
+        "Roque Santa Cruz": "Roque Santa Cruz",
+        "Salvador Cabañas": "Salvador Cabañas",
+        "Óscar Cardozo": "Óscar Cardozo",
+        "Nelson Haedo Valdez": "Nelson Haedo Valdez"
+      }
+    },
+    "e570750aec4603be741d1dd094f902222420c91192e363fc099acec1fec2ece2": {
+      "text": "Which Argentine playmaker nicknamed “El Mago” spent five years at Benfica?",
+      "answers": {
+        "Juan Román Riquelme": "Juan Román Riquelme",
+        "Andrés D'Alessandro": "Andrés D'Alessandro",
+        "Ariel Ortega": "Ariel Ortega",
+        "Pablo Aimar": "Pablo Aimar"
+      }
+    },
+    "62741a4ad35b7763ef3a3b26073bd00d79cada5dc23a2769f5438f62c30b1bf9": {
+      "text": "What was the nickname of Argentine forward Javier Saviola?",
+      "answers": {
+        "El Conejo": "El Conejo",
+        "El Apache": "El Apache",
+        "El Pipita": "El Pipita",
+        "El Kun": "El Kun"
+      }
+    },
+    "5a5dcd837e0a87c202d025b0414e4d2671ba92b199927e2506c16ca0fe08f1f4": {
+      "text": "From which Argentine club did Ángel Di María join Benfica in 2007?",
+      "answers": {
+        "River Plate": "River Plate",
+        "Rosario Central": "Rosario Central",
+        "Newell's Old Boys": "Newell's Old Boys",
+        "Boca Juniors": "Boca Juniors"
+      }
+    },
+    "76b00a8c64d962887d9693b1cc7d60c52dbdab9b7e06726365f1b2783ecbebdf": {
+      "text": "Which English club signed David Luiz from Benfica in January 2011?",
+      "answers": {
+        "Arsenal": "Arsenal",
+        "Manchester City": "Manchester City",
+        "Chelsea": "Chelsea",
+        "Liverpool": "Liverpool"
+      }
+    },
+    "1ec857d4735c5f8f2b4482a0872a2124af4d9d6f08e29eb719751346b72e8a9f": {
+      "text": "Which player's transfer brought Nemanja Matić to Benfica in 2011 as part of a swap?",
+      "answers": {
+        "Celui de Ramires": "Ramires's",
+        "Celui de Di María": "Di María's",
+        "Celui de Fábio Coentrão": "Fábio Coentrão's",
+        "Celui de David Luiz": "David Luiz's"
+      }
+    },
+    "20f9049f69f496ead9e788824d22ff058a1b654186f2e626870c41cd934d794f": {
+      "text": "Which Brazilian midfielder left Benfica for Chelsea in summer 2010 after a single season?",
+      "answers": {
+        "Ramires": "Ramires",
+        "Oscar": "Oscar",
+        "Lucas Leiva": "Lucas Leiva",
+        "Elias": "Elias"
+      }
+    },
+    "e0676134da79fd498a90a8d0a192040cce0fab5ff712d11782ae35aa9f74b812": {
+      "text": "Which Portuguese left-back did Real Madrid sign from Benfica in 2011?",
+      "answers": {
+        "Antunes": "Antunes",
+        "Fábio Coentrão": "Fábio Coentrão",
+        "Raphaël Guerreiro": "Raphaël Guerreiro",
+        "Eliseu": "Eliseu"
+      }
+    },
+    "6e271a57286ad1619d5721b7b441c4aaad50c34a343034cb91715f951b232407": {
+      "text": "Which Russian club paid about 40 million euros for Axel Witsel in 2012?",
+      "answers": {
+        "CSKA Moscou": "CSKA Moscow",
+        "Spartak Moscou": "Spartak Moscow",
+        "Zénith Saint-Pétersbourg": "Zenit Saint Petersburg",
+        "Lokomotiv Moscou": "Lokomotiv Moscow"
+      }
+    },
+    "ee0cdef2cd7fa6cc97b3b41b6c2bab4722b743899024c8f31fe5017141efc385": {
+      "text": "Which goalkeeper did Benfica sell to Atlético Madrid in 2014?",
+      "answers": {
+        "Júlio César": "Júlio César",
+        "Artur Moraes": "Artur Moraes",
+        "Paulo Lopes": "Paulo Lopes",
+        "Jan Oblak": "Jan Oblak"
+      }
+    },
+    "3da84d86daf9e694b731754211f92887219f41c8dd32fd1af70b00e7b1d7f597": {
+      "text": "Which Serbian winger joined Liverpool after the 2014 treble?",
+      "answers": {
+        "Lazar Marković": "Lazar Marković",
+        "Filip Đuričić": "Filip Đuričić",
+        "Miralem Sulejmani": "Miralem Sulejmani",
+        "Andrija Živković": "Andrija Živković"
+      }
+    },
+    "7ad62bcba1aaf7fb4b428cc0e884b35d9b80de468898417e90007735024b34bf": {
+      "text": "Which Brazilian striker, signed from Valencia in 2014, was named league player of the year in 2015 and 2016?",
+      "answers": {
+        "Lima": "Lima",
+        "Jonas": "Jonas",
+        "Derley": "Derley",
+        "Talisca": "Talisca"
+      }
+    },
+    "281a8fb33fe87c399b5916af3a5af1bd5f49eaa7bd0d90cdd5f6b4d787a675c7": {
+      "text": "Which club did goalkeeper Ederson join when he left Benfica in 2017?",
+      "answers": {
+        "Manchester United": "Manchester United",
+        "Liverpool": "Liverpool",
+        "Manchester City": "Manchester City",
+        "Chelsea": "Chelsea"
+      }
+    },
+    "9260dcaae21e466f28d40acd3ebc3ad504466cbf001aff5fdd2416ebf3a1c28f": {
+      "text": "From which Portuguese club did goalkeeper Ederson return to Benfica in 2015?",
+      "answers": {
+        "Braga": "Braga",
+        "Marítimo": "Marítimo",
+        "Boavista": "Boavista",
+        "Rio Ave": "Rio Ave"
+      }
+    },
+    "ff6d39241d021b3ae0d97696e9ac70dd2ce985c9ca98fafc0ffa0f5a4f29fde6": {
+      "text": "Which English club signed Victor Lindelöf in July 2017?",
+      "answers": {
+        "Manchester United": "Manchester United",
+        "Arsenal": "Arsenal",
+        "Tottenham": "Tottenham",
+        "Everton": "Everton"
+      }
+    },
+    "76aafe444c92192bb47057309fb63623a92e0cafc28d5f97ab0746539404674b": {
+      "text": "Which German club signed Renato Sanches in 2016?",
+      "answers": {
+        "Borussia Dortmund": "Borussia Dortmund",
+        "Bayern Munich": "Bayern Munich",
+        "Wolfsburg": "Wolfsburg",
+        "Schalke 04": "Schalke 04"
+      }
+    },
+    "3de5fdd1c04088e944522d8e44c93101db38ed4aeb1a1bd022796ca540152dc0": {
+      "text": "Which Mexican striker spent three years at Benfica before moving to Wolverhampton in 2018?",
+      "answers": {
+        "Javier Hernández": "Javier Hernández",
+        "Hirving Lozano": "Hirving Lozano",
+        "Raúl Jiménez": "Raúl Jiménez",
+        "Carlos Vela": "Carlos Vela"
+      }
+    },
+    "a7e370c52ee366ba13c38eaf6747cff282ac1e3dbbc5954c922e34634c462c73": {
+      "text": "Which club did Rúben Dias join in September 2020?",
+      "answers": {
+        "Paris Saint-Germain": "Paris Saint-Germain",
+        "Bayern Munich": "Bayern Munich",
+        "Manchester United": "Manchester United",
+        "Manchester City": "Manchester City"
+      }
+    },
+    "574a8585a4365d79940931e77ac4420d377b754ef3df8997787e8a2820a2555f": {
+      "text": "How much did Atlético Madrid pay for João Félix in 2019?",
+      "answers": {
+        "126 millions d'euros": "126 million euros",
+        "80 millions d'euros": "80 million euros",
+        "100 millions d'euros": "100 million euros",
+        "150 millions d'euros": "150 million euros"
+      }
+    },
+    "2c35bd4a0727dd6957b1feeb2f86b82f476b85d7c0f67fed19760fc167e3dc67": {
+      "text": "From which Spanish second-division club did Benfica sign Darwin Núñez in 2020?",
+      "answers": {
+        "Huesca": "Huesca",
+        "Almería": "Almería",
+        "Las Palmas": "Las Palmas",
+        "Real Saragosse": "Real Zaragoza"
+      }
+    },
+    "7cb49afdb0b92423d500da8a65d83be59b179fb415773f6d9dd97dc73931dcab": {
+      "text": "Which English club bought Enzo Fernández from Benfica in January 2023?",
+      "answers": {
+        "Liverpool": "Liverpool",
+        "Arsenal": "Arsenal",
+        "Chelsea": "Chelsea",
+        "Newcastle": "Newcastle"
+      }
+    },
+    "8bb6e5e19ffe51a75784bd296da0e1ca7721377e4d23e0e1fe750b4243b989c7": {
+      "text": "Which German club did Alejandro Grimaldo join on a free transfer in 2023?",
+      "answers": {
+        "Bayern Munich": "Bayern Munich",
+        "RB Leipzig": "RB Leipzig",
+        "Eintracht Francfort": "Eintracht Frankfurt",
+        "Bayer Leverkusen": "Bayer Leverkusen"
+      }
+    },
+    "cd41fa0fa0050e03e4ceeea729d8e5bc46efd30cbb5dae53360143160c20bf2f": {
+      "text": "Which Benfica academy striker joined Paris Saint-Germain in 2023?",
+      "answers": {
+        "Gonçalo Ramos": "Gonçalo Ramos",
+        "Henrique Araújo": "Henrique Araújo",
+        "Pedro Neto": "Pedro Neto",
+        "Rafael Leão": "Rafael Leão"
+      }
+    },
+    "ba90bcf515a26503ad6a0ff5dcccee53b33968f30293618b784da675e387608b": {
+      "text": "From which Ukrainian club did goalkeeper Anatoliy Trubin arrive in 2023?",
+      "answers": {
+        "Dynamo Kyiv": "Dynamo Kyiv",
+        "Shakhtar Donetsk": "Shakhtar Donetsk",
+        "Dnipro": "Dnipro",
+        "Zorya Louhansk": "Zorya Luhansk"
+      }
+    },
+    "d755b00b555fca20fc74b6ba9b055ad9a434c411b397faf4b7cb6352fadac84d": {
+      "text": "To which club did eight players leave in 1907, sparking a great rivalry?",
+      "answers": {
+        "FC Porto": "FC Porto",
+        "Sporting CP": "Sporting CP",
+        "Belenenses": "Belenenses",
+        "Boavista": "Boavista"
+      }
+    },
+    "9886e6c105ff112c467a2caabf3027b506029bc07a07007e7790fd59c246346e": {
+      "text": "Which coach led Benfica to its first three consecutive league titles in the 1930s?",
+      "answers": {
+        "János Biri": "János Biri",
+        "Ted Smith": "Ted Smith",
+        "Lippo Hertzka": "Lippo Hertzka",
+        "Otto Glória": "Otto Glória"
+      }
+    },
+    "f0a9d3046bb971926847ffe608666252b6d3ae1eaf2193b92d32b812f5d521e0": {
+      "text": "What is the match between Benfica and FC Porto called?",
+      "answers": {
+        "Le Superclásico": "The Superclásico",
+        "Le derby éternel": "The eternal derby",
+        "Le Derby della Capitale": "The Derby della Capitale",
+        "O Clássico": "O Clássico"
+      }
+    },
+    "7d5339fb16e863df6ca9104baefa1f8182739336dd83659c2581dfc51afb2d59": {
+      "text": "Which coach took over mid-season in 2018-2019 and won the 37th title?",
+      "answers": {
+        "Bruno Lage": "Bruno Lage",
+        "Rui Vitória": "Rui Vitória",
+        "Nélson Veríssimo": "Nélson Veríssimo",
+        "Jorge Jesus": "Jorge Jesus"
+      }
+    },
+    "2720165fe4c0bc8ba4c50273935bb020ce880d3d58a5757ccd13e7071ea08780": {
+      "text": "What is Bruno Mars's birth name?",
+      "answers": {
+        "Peter Gene Hernandez": "Peter Gene Hernandez",
+        "Peter James Bayot": "Peter James Bayot",
+        "Bruno Rafael Hernandez": "Bruno Rafael Hernandez",
+        "Eric Peter Hernandez": "Eric Peter Hernandez"
+      }
+    },
+    "0ad02b62c55833593f9f0800fc5eca21bf82ad28db588b1d1785368c506ffdf4": {
+      "text": "In which year was Bruno Mars born?",
+      "answers": {
+        "1983": "1983",
+        "1985": "1985",
+        "1987": "1987",
+        "1989": "1989"
+      }
+    },
+    "436039d73e73aab6153dd030a6f950769770e6f3ad45ffe29ab1b54375946964": {
+      "text": "In which Honolulu neighbourhood was Bruno Mars raised?",
+      "answers": {
+        "Kalihi": "Kalihi",
+        "Waikīkī": "Waikīkī",
+        "Manoa": "Manoa",
+        "Kaimuki": "Kaimuki"
+      }
+    },
+    "3bcd8af494d0bb780ff27051913565d2980875c84cc75e849037e84d73fdf2a7": {
+      "text": "Which professional wrestler inspired his childhood nickname?",
+      "answers": {
+        "Bruno Segura": "Bruno Segura",
+        "Bruno Lauer": "Bruno Lauer",
+        "Brutus Beefcake": "Brutus Beefcake",
+        "Bruno Sammartino": "Bruno Sammartino"
+      }
+    },
+    "0a25dc9daf1c5f85c35d4c7caa9d4d8028cc6dcf7de195c650547ee353e342fd": {
+      "text": "From which country had Bruno Mars's mother emigrated?",
+      "answers": {
+        "Les Philippines": "The Philippines",
+        "Porto Rico": "Puerto Rico",
+        "Le Portugal": "Portugal",
+        "Le Japon": "Japan"
+      }
+    },
+    "0953a6c563925065dcc42a9b85cd2d2549728fad69564ba3ff70593d2b76afb9": {
+      "text": "Where was his percussionist father originally from?",
+      "answers": {
+        "Miami": "Miami",
+        "New York (Brooklyn)": "New York (Brooklyn)",
+        "Chicago": "Chicago",
+        "Los Angeles": "Los Angeles"
+      }
+    },
+    "55de3513a899142aaf36f68c10e4ca9e89b517fd2b3bd2e5d26202c5886c2093": {
+      "text": "What was the name of the family band he sang with from age four?",
+      "answers": {
+        "The Hula Kids": "The Hula Kids",
+        "The School Boys": "The School Boys",
+        "The Love Notes": "The Love Notes",
+        "The Waikiki Five": "The Waikiki Five"
+      }
+    },
+    "edfeefb534b86198bccafe8c915403f76fdced579fd1c3f6b7d5561981c00fc3": {
+      "text": "Which legend did Bruno Mars impersonate on stage as a child in Hawaii?",
+      "answers": {
+        "Little Richard": "Little Richard",
+        "James Brown": "James Brown",
+        "Chuck Berry": "Chuck Berry",
+        "Elvis Presley": "Elvis Presley"
+      }
+    },
+    "bfb1c05b3d127f5c72c83605b693ffdbfa5d58e4a64dc2b5eed265ca215b6658": {
+      "text": "In which 1992 film does young Bruno Mars make a cameo?",
+      "answers": {
+        "Honeymoon in Vegas": "Honeymoon in Vegas",
+        "Sister Act": "Sister Act",
+        "Home Alone 2": "Home Alone 2",
+        "The Bodyguard": "The Bodyguard"
+      }
+    },
+    "8cd98c031d16275645ae99b8b52105ace727e30086a37f8440f1628961a3e36f": {
+      "text": "In which group did he sing at high school in Honolulu?",
+      "answers": {
+        "Sex Panther": "Sex Panther",
+        "The School Boys": "The School Boys",
+        "The Love Notes": "The Love Notes",
+        "The Hooligans": "The Hooligans"
+      }
+    },
+    "e1ecd9e2f7873895b9a636cbb3c760a52d2d22df15f544da29ae71c07d28f24c": {
+      "text": "In which year did he move to Los Angeles after high school?",
+      "answers": {
+        "2001": "2001",
+        "2003": "2003",
+        "2005": "2005",
+        "2007": "2007"
+      }
+    },
+    "b5d28c7a08539320beb6ab6887a34fd92f5d3c4f28ba29eb4c2d462b9a80e5dd": {
+      "text": "Which label signed him in 2004 and dropped him less than a year later?",
+      "answers": {
+        "Def Jam": "Def Jam",
+        "Atlantic": "Atlantic",
+        "Interscope": "Interscope",
+        "Motown": "Motown"
+      }
+    },
+    "3faeb5efa57dc4451bb27f6bb525f0ca96f370c9e0150301d44bede58be6cb05": {
+      "text": "Which producer mentored him during his early days in Los Angeles?",
+      "answers": {
+        "Steve Lindsey": "Steve Lindsey",
+        "Jimmy Iovine": "Jimmy Iovine",
+        "Mike Lynn": "Mike Lynn",
+        "Keith Harris": "Keith Harris"
+      }
+    },
+    "cb4125a1cd50f1652a195ebd51c86bc1deddf71fb369b4efbed2e740742528d7": {
+      "text": "What was the cover band he formed with Jeff Bhasker and his brother?",
+      "answers": {
+        "The School Boys": "The School Boys",
+        "Sex Panther": "Sex Panther",
+        "The Smeezingtons": "The Smeezingtons",
+        "Gorilla": "Gorilla"
+      }
+    },
+    "b987ae066ecb5194d51e31ad05832fef37c01d0fc8a028bb4dc03b4e49540209": {
+      "text": "Which instrument does his brother Eric play in the Hooligans?",
+      "answers": {
+        "De la basse": "Bass",
+        "De la guitare": "Guitar",
+        "De la batterie": "Drums",
+        "Du trombone": "Trombone"
+      }
+    },
+    "3704481d95fcf2ff2d5e95f1d7a28b1615a7e1a198fee020c9b1e999b9917ab6": {
+      "text": "To which reunited boy band did he sell the song “Lost” in 2008?",
+      "answers": {
+        "New Edition": "New Edition",
+        "O-Town": "O-Town",
+        "LFO": "LFO",
+        "Menudo": "Menudo"
+      }
+    },
+    "dd823a93a591dce323b85b4a64d8d8f4bd4af8d7990c48777a2a56499a62f619": {
+      "text": "Which 2009 Flo Rida hit did he co-write?",
+      "answers": {
+        "Right Round": "Right Round",
+        "Low": "Low",
+        "Club Can't Handle Me": "Club Can't Handle Me",
+        "Whistle": "Whistle"
+      }
+    },
+    "42c8fda7ef03909910455d41b33cb6fac5124447b8ad386a8a51e978514a7025": {
+      "text": "Which Sugababes song did he co-write in 2009?",
+      "answers": {
+        "About a Girl": "About a Girl",
+        "Get Sexy": "Get Sexy",
+        "Push the Button": "Push the Button",
+        "Freak Like Me": "Freak Like Me"
+      }
+    },
+    "2edbf64afda807eb3e8e76fec7756bfbe081e8ee96a0aa0ad514836df453a2ad": {
+      "text": "What was the name of his production team with Philip Lawrence and Ari Levine?",
+      "answers": {
+        "The Stereotypes": "The Stereotypes",
+        "The Neptunes": "The Neptunes",
+        "The Smeezingtons": "The Smeezingtons",
+        "The Messengers": "The Messengers"
+      }
+    },
+    "badd7bef4f02509e6299bd6522ccc6d83e6eb1d45b2c781965a4509874003f75": {
+      "text": "With which rapper did he score his first US number one as a featured artist?",
+      "answers": {
+        "Travie McCoy": "Travie McCoy",
+        "Lil Wayne": "Lil Wayne",
+        "Flo Rida": "Flo Rida",
+        "B.o.B": "B.o.B"
+      }
+    },
+    "5ad3404c80b6be570eadf8ac44e4a5c08e5ca715b082d0d816b04ec6cb27830e": {
+      "text": "On which 2010 Travie McCoy track does he sing the hook?",
+      "answers": {
+        "Billionaire": "Billionaire",
+        "One at a Time": "One at a Time",
+        "Need You": "Need You",
+        "We'll Be Alright": "We'll Be Alright"
+      }
+    },
+    "f6ff080333ac45c85e2bd3f690a3634ff199f2d13eccf41ba9f3c47b4d23d9c3": {
+      "text": "What is the title of his debut EP, released in May 2010?",
+      "answers": {
+        "Doo-Wops & Hooligans": "Doo-Wops & Hooligans",
+        "It's Better If You Don't Understand": "It's Better If You Don't Understand",
+        "Somewhere in Brooklyn": "Somewhere in Brooklyn",
+        "Earth to Mars": "Earth to Mars"
+      }
+    },
+    "f1768b2a86649e6dc8b57a7523b4f30a15f3470ca67f3f13d74ad225e3bca475": {
+      "text": "Which 2010 CeeLo Green hit did he co-write?",
+      "answers": {
+        "Crazy": "Crazy",
+        "Bright Lights Bigger City": "Bright Lights Bigger City",
+        "Fool for You": "Fool for You",
+        "Forget You": "Forget You"
+      }
+    },
+    "a053d8538dd75de57e27e96f7e9688830260dd6d2ab950546bbed189d4b32bf6": {
+      "text": "What is the title of Bruno Mars's debut album?",
+      "answers": {
+        "Unorthodox Jukebox": "Unorthodox Jukebox",
+        "24K Magic": "24K Magic",
+        "Doo-Wops & Hooligans": "Doo-Wops & Hooligans",
+        "The Romantic": "The Romantic"
+      }
+    },
+    "4859560e410d898dfdb044e011b596ab233c26ec59ef8899c5908e4bf2cbabcf": {
+      "text": "In which year was his debut album released?",
+      "answers": {
+        "2008": "2008",
+        "2009": "2009",
+        "2010": "2010",
+        "2011": "2011"
+      }
+    },
+    "7914f8386547b0b92e3f2b39d309ca87f07ef2788816e16f861ed603c74e102f": {
+      "text": "According to him, who are the “hooligans” in his debut album title meant for?",
+      "answers": {
+        "Les femmes": "Women",
+        "Les hommes": "Men",
+        "Ses musiciens": "His musicians",
+        "Ses frères et sœurs": "His siblings"
+      }
+    },
+    "1c62d3e378c72c08cfba934a69aaed1dee5df45117e639b38cf733c308ca0447": {
+      "text": "What was the lead single from his debut album?",
+      "answers": {
+        "Grenade": "Grenade",
+        "Marry You": "Marry You",
+        "The Lazy Song": "The Lazy Song",
+        "Just the Way You Are": "Just the Way You Are"
+      }
+    },
+    "0da0d6db92cc7e35822bc152ffd1097e02eace47af72a718ab3a2a82838b4a10": {
+      "text": "Which song earned him his first Grammy, in 2011?",
+      "answers": {
+        "Just the Way You Are": "Just the Way You Are",
+        "Nothin' on You": "Nothin' on You",
+        "Grenade": "Grenade",
+        "Billionaire": "Billionaire"
+      }
+    },
+    "6a6dc1abaf14711045c136b351d7a03e9964fed117a2b850d6ff4d09b872ca2f": {
+      "text": "Which debut-album single about doing nothing all day topped the UK chart?",
+      "answers": {
+        "Count on Me": "Count on Me",
+        "The Lazy Song": "The Lazy Song",
+        "Talking to the Moon": "Talking to the Moon",
+        "Marry You": "Marry You"
+      }
+    },
+    "2b5fbf6a48f00fc04be01ba282e6c1698f9f126db8dbdfed1608ba12e4f43bc3": {
+      "text": "In which country was “Talking to the Moon” released as a single and topped the charts?",
+      "answers": {
+        "Japon": "Japan",
+        "Mexique": "Mexico",
+        "Brésil": "Brazil",
+        "Indonésie": "Indonesia"
+      }
+    },
+    "61b70085e7924495c1de8c42a72f27eccdc19a7606f126c6f4064b247a46f012": {
+      "text": "For which film saga did he record “It Will Rain” in 2011?",
+      "answers": {
+        "Hunger Games": "The Hunger Games",
+        "Harry Potter": "Harry Potter",
+        "Divergente": "Divergent",
+        "Twilight": "Twilight"
+      }
+    },
+    "7a02959e99544cd29a77bfb6bbc62a6b991a790b26cda83ea3f4f83718ffdaa6": {
+      "text": "On which Bad Meets Evil single does he sing the hook?",
+      "answers": {
+        "Fast Lane": "Fast Lane",
+        "Lighters": "Lighters",
+        "Above the Law": "Above the Law",
+        "A Kiss": "A Kiss"
+      }
+    },
+    "4fd33eed40f5198b51bdc33d1c0b7a53d485a147d2038e9bc6780eef5da19f22": {
+      "text": "With which two rappers did he sing “Young, Wild & Free”?",
+      "answers": {
+        "B.o.B et T.I.": "B.o.B and T.I.",
+        "Kanye West et Jay-Z": "Kanye West and Jay-Z",
+        "Wiz Khalifa et Snoop Dogg": "Wiz Khalifa and Snoop Dogg",
+        "Tyga et 2 Chainz": "Tyga and 2 Chainz"
+      }
+    },
+    "c26849b166629e604515623aac544621843fbcb0c9eef7b1053c7f90760d51ec": {
+      "text": "On which track does he collaborate with Lil Wayne?",
+      "answers": {
+        "Lighters": "Lighters",
+        "How to Love": "How to Love",
+        "Gorilla": "Gorilla",
+        "Mirror": "Mirror"
+      }
+    },
+    "5fe4d9b625f929dde7b926e166045bc15a93a03938ad9acff0fab138f31a3cbf": {
+      "text": "For which band did he open to promote his debut album?",
+      "answers": {
+        "Maroon 5": "Maroon 5",
+        "Coldplay": "Coldplay",
+        "The Script": "The Script",
+        "Train": "Train"
+      }
+    },
+    "86654be519890e203f56fcfe499ba224f88fa30be7ed9c4309782f01393a729f": {
+      "text": "With which singer did he co-headline a tour in 2011?",
+      "answers": {
+        "Katy Perry": "Katy Perry",
+        "Janelle Monáe": "Janelle Monáe",
+        "Alicia Keys": "Alicia Keys",
+        "Jessie J": "Jessie J"
+      }
+    },
+    "09db6578d8af66641d72eb99089df831a9b6644b3a319be3de5699036a18054f": {
+      "text": "What is the title of his second album, released in 2012?",
+      "answers": {
+        "Moonshine Jungle": "Moonshine Jungle",
+        "24K Magic": "24K Magic",
+        "Unorthodox Jukebox": "Unorthodox Jukebox",
+        "Gorilla": "Gorilla"
+      }
+    },
+    "fd3e7fbadb0ea15e78dec80daeee203cc55f8f7e8e7195e4fae9166e661230bd": {
+      "text": "Which single launched his second album?",
+      "answers": {
+        "Treasure": "Treasure",
+        "When I Was Your Man": "When I Was Your Man",
+        "Young Girls": "Young Girls",
+        "Locked Out of Heaven": "Locked Out of Heaven"
+      }
+    },
+    "50b5c912755e80c4dbad887c3f36ae43f3017591b08827cea34eacfbf1dc82c6": {
+      "text": "The sound of “Locked Out of Heaven” has often been compared to which band?",
+      "answers": {
+        "The Police": "The Police",
+        "The Clash": "The Clash",
+        "Toto": "Toto",
+        "Genesis": "Genesis"
+      }
+    },
+    "e97fd5aa23dfe4f72648fecd3cc08523b88246fd6b3cccd6f7eab93de09f1472": {
+      "text": "Which piano ballad from the second album is about regrets over an ex?",
+      "answers": {
+        "Young Girls": "Young Girls",
+        "When I Was Your Man": "When I Was Your Man",
+        "Grenade": "Grenade",
+        "Talking to the Moon": "Talking to the Moon"
+      }
+    },
+    "acf6f99db561a223326d5cc99b07c7d8d86efb17827a1472c152e6022df25ad7": {
+      "text": "Which singer, alongside Ed Sheeran on “Blow”, already had a strong country career?",
+      "answers": {
+        "Luke Combs": "Luke Combs",
+        "Morgan Wallen": "Morgan Wallen",
+        "Keith Urban": "Keith Urban",
+        "Chris Stapleton": "Chris Stapleton"
+      }
+    },
+    "46d7bfd04f0ab462fad3a0044241bf28dab2e5624e1150656d26c541c5c5d031": {
+      "text": "In which country did the explicit lyrics of “Gorilla” cause controversy?",
+      "answers": {
+        "Canada": "Canada",
+        "Royaume-Uni": "United Kingdom",
+        "Japon": "Japan",
+        "Australie": "Australia"
+      }
+    },
+    "f64f51c0d7a7ed3666e4b2c07814784d34abd5651a9f2abe1dd64e46286a549d": {
+      "text": "On which 2013 Major Lazer track does he sing?",
+      "answers": {
+        "Bubble Butt": "Bubble Butt",
+        "Lean On": "Lean On",
+        "Watch Out for This": "Watch Out for This",
+        "Get Free": "Get Free"
+      }
+    },
+    "7fe6203d09b891804586548ec6f490254b8e3f4f707dabd66ce694bdec9a552f": {
+      "text": "Which band guested on his Super Bowl XLVIII show in 2014?",
+      "answers": {
+        "Coldplay": "Coldplay",
+        "Maroon 5": "Maroon 5",
+        "Red Hot Chili Peppers": "Red Hot Chili Peppers",
+        "Foo Fighters": "Foo Fighters"
+      }
+    },
+    "1d9b99a0a322db37b505d1b4b870d000021ff8cd72e3170b239a1c7169df1235": {
+      "text": "About how many viewers watched his Super Bowl XLVIII show?",
+      "answers": {
+        "60 millions": "60 million",
+        "115 millions": "115 million",
+        "200 millions": "200 million",
+        "80 millions": "80 million"
+      }
+    },
+    "9f723f91552a820236d72e09f99637f98c5c3ab1b0a11219358b8086c141da7e": {
+      "text": "Which band headlined Super Bowl 50, where he was a guest?",
+      "answers": {
+        "U2": "U2",
+        "The Weeknd": "The Weeknd",
+        "Imagine Dragons": "Imagine Dragons",
+        "Coldplay": "Coldplay"
+      }
+    },
+    "a1482cdd1caa1bc89b751d20ea414d86c7c35d3548956577912873ee152f6ad7": {
+      "text": "Which singer joined him as a guest at Super Bowl 50?",
+      "answers": {
+        "Beyoncé": "Beyoncé",
+        "Rihanna": "Rihanna",
+        "Lady Gaga": "Lady Gaga",
+        "Katy Perry": "Katy Perry"
+      }
+    },
+    "22165f6f8aaaa060a859f6b987dd4bfbf83bd3f5d3fae582a15c49c2d74e5f41": {
+      "text": "Which album won him the Best Pop Vocal Album Grammy in 2014?",
+      "answers": {
+        "Doo-Wops & Hooligans": "Doo-Wops & Hooligans",
+        "Unorthodox Jukebox": "Unorthodox Jukebox",
+        "24K Magic": "24K Magic",
+        "An Evening with Silk Sonic": "An Evening with Silk Sonic"
+      }
+    },
+    "29b003bc3ed21429d6dfba9396fb83e557fb82e36a5a6d559ed611234de02b53": {
+      "text": "Which character does he voice in “Rio 2”?",
+      "answers": {
+        "Nigel": "Nigel",
+        "Nico": "Nico",
+        "Roberto": "Roberto",
+        "Pedro": "Pedro"
+      }
+    },
+    "16f3b9babfd697aaa410adde2e948729659af7e1d89cb0f6b60f0b67806792a6": {
+      "text": "Which song did he record for the “Rio 2” soundtrack?",
+      "answers": {
+        "Real in Rio": "Real in Rio",
+        "What Is Love": "What Is Love",
+        "Beautiful Creatures": "Beautiful Creatures",
+        "Welcome Back": "Welcome Back"
+      }
+    },
+    "7944bb6c64236e2d30f86280a544cf65d09a17590d7937f4e0753e76370fad18": {
+      "text": "Which British producer released “Uptown Funk” featuring Bruno Mars?",
+      "answers": {
+        "Calvin Harris": "Calvin Harris",
+        "Mark Ronson": "Mark Ronson",
+        "Fraser T. Smith": "Fraser T. Smith",
+        "Naughty Boy": "Naughty Boy"
+      }
+    },
+    "7af715b4ab8a52cc4837d193bda32cecaefaf6b62af01f9712cb23f2e8fe9cd4": {
+      "text": "How many weeks did “Uptown Funk” top the Billboard Hot 100?",
+      "answers": {
+        "10": "10",
+        "12": "12",
+        "14": "14",
+        "19": "19"
+      }
+    },
+    "bb1c62e221ed081251f9e6e30793b52074156b3dad775e8af3ff37b2c780c209": {
+      "text": "Which major Grammy did “Uptown Funk” win in 2016?",
+      "answers": {
+        "Chanson de l'année": "Song of the Year",
+        "Album de l'année": "Album of the Year",
+        "Meilleur nouvel artiste": "Best New Artist",
+        "Enregistrement de l'année": "Record of the Year"
+      }
+    },
+    "e678847ab8c6b7043f07ec203b2d938da6fb05ed9a0ccda95671ab27c6330733": {
+      "text": "Which Adele song did he co-write, earning him a share of the 2017 Album of the Year Grammy?",
+      "answers": {
+        "All I Ask": "All I Ask",
+        "Hello": "Hello",
+        "When We Were Young": "When We Were Young",
+        "Send My Love": "Send My Love"
+      }
+    },
+    "61423cbdd50b0b6d433c844adffe5cde77eb790b3a9dad780f4385f7711fe220": {
+      "text": "What is the title of his third album, released in 2016?",
+      "answers": {
+        "Unorthodox Jukebox": "Unorthodox Jukebox",
+        "XXIV": "XXIV",
+        "24K Magic": "24K Magic",
+        "Funk Magic": "Funk Magic"
+      }
+    },
+    "09ed3a53879801f0ab6a43d1cbf40ae5427b7d717a5db2fbc16eec5113a2f899": {
+      "text": "Which production team replaced the Smeezingtons for his third album?",
+      "answers": {
+        "The Stereotypes": "The Stereotypes",
+        "Silk Sonic": "Silk Sonic",
+        "Gorilla Management": "Gorilla Management",
+        "Shampoo Press & Curl": "Shampoo Press & Curl"
+      }
+    },
+    "6d9e80410a2df0522db24b0919aa12e00482b6b5f9d0a1246f83a8c5f843b0dc": {
+      "text": "Which late-1980s style shaped the sound of his third album?",
+      "answers": {
+        "New jack swing": "New jack swing",
+        "Grunge": "Grunge",
+        "House de Chicago": "Chicago house",
+        "Britpop": "Britpop"
+      }
+    },
+    "09c1195b2175282cd77665e86556ae3b3a94f12526bab5ac028ec9350415ac77": {
+      "text": "With which rapper did he release the “Finesse” remix?",
+      "answers": {
+        "Nicki Minaj": "Nicki Minaj",
+        "Cardi B": "Cardi B",
+        "Missy Elliott": "Missy Elliott",
+        "Sexyy Red": "Sexyy Red"
+      }
+    },
+    "22390a3d9635084fb5ca0f5622b161bf276e2be8085c5b6a5f8ebe7a92b1f1cd": {
+      "text": "Which song from 24K Magic reached number one on the Billboard Hot 100?",
+      "answers": {
+        "24K Magic": "24K Magic",
+        "Finesse": "Finesse",
+        "Versace on the Floor": "Versace on the Floor",
+        "That's What I Like": "That's What I Like"
+      }
+    },
+    "5fad25c98391035177d12e2c336023e055e27c923e7015c60a23f152cd3d696a": {
+      "text": "Which top award did 24K Magic win at the 2018 Grammys?",
+      "answers": {
+        "Album de l'année": "Album of the Year",
+        "Meilleur album pop vocal": "Best Pop Vocal Album",
+        "Meilleur nouvel artiste": "Best New Artist",
+        "Meilleur album rap": "Best Rap Album"
+      }
+    },
+    "38ea70ca6ca76743d5633c2bb8021e00957c8c1932cb5cabdadd758d5341809a": {
+      "text": "Which of his songs won Song of the Year at the 2018 Grammys?",
+      "answers": {
+        "24K Magic": "24K Magic",
+        "That's What I Like": "That's What I Like",
+        "Finesse": "Finesse",
+        "Versace on the Floor": "Versace on the Floor"
+      }
+    },
+    "32553d20b9ed53d7a3a7f1d6684ec58b48de296f9f15fe2005715d579f5dce0f": {
+      "text": "What was his 2017-2018 world tour called?",
+      "answers": {
+        "Moonshine Jungle Tour": "Moonshine Jungle Tour",
+        "The Romantic Tour": "The Romantic Tour",
+        "24K Magic World Tour": "24K Magic World Tour",
+        "Doo-Wops & Hooligans Tour": "Doo-Wops & Hooligans Tour"
+      }
+    },
+    "90961d9daad7481f5c309a80425ba33a04f2667d6d1bd58f1cfd40f12fe0098a": {
+      "text": "What was the tour he ran from 2013 to 2014 called?",
+      "answers": {
+        "24K Magic World Tour": "24K Magic World Tour",
+        "Doo-Wops & Hooligans Tour": "Doo-Wops & Hooligans Tour",
+        "Unorthodox Tour": "Unorthodox Tour",
+        "Moonshine Jungle Tour": "Moonshine Jungle Tour"
+      }
+    },
+    "5e0556fe8047c3aa6a52118e1409b1519fecbd12f95525e7aeb89545c489f18e": {
+      "text": "In which legendary venue was his 2017 CBS special filmed?",
+      "answers": {
+        "L'Apollo": "The Apollo",
+        "Le Carnegie Hall": "Carnegie Hall",
+        "Le Radio City Music Hall": "Radio City Music Hall",
+        "Le Hollywood Bowl": "The Hollywood Bowl"
+      }
+    },
+    "14c69a56d9115a398df826ed9dd435dcfd0ebb9654a00ae19764b5be03b56985": {
+      "text": "In which city is his Park MGM residency held?",
+      "answers": {
+        "Atlantic City": "Atlantic City",
+        "Las Vegas": "Las Vegas",
+        "Reno": "Reno",
+        "Los Angeles": "Los Angeles"
+      }
+    },
+    "54bcd7c35c2122af587d2e238898ba955e8e276ba86f2ab8c44d385a6fe07a91": {
+      "text": "Which Chic album did he work on, according to Nile Rodgers?",
+      "answers": {
+        "C'est Chic": "C'est Chic",
+        "Risqué": "Risqué",
+        "It's About Time": "It's About Time",
+        "Real People": "Real People"
+      }
+    },
+    "7c5ed84f731e8e4ef89b2325c14298f0b1bc2457f14d1258a4592a3afa932ad0": {
+      "text": "With which artists did he record “Wake Up in the Sky” in 2018?",
+      "answers": {
+        "Migos et Drake": "Migos and Drake",
+        "Wiz Khalifa et Snoop Dogg": "Wiz Khalifa and Snoop Dogg",
+        "Travis Scott et Quavo": "Travis Scott and Quavo",
+        "Gucci Mane et Kodak Black": "Gucci Mane and Kodak Black"
+      }
+    },
+    "30f4046863e6c99c3d333f839bcf1f9e9af3bb23b141faca36ea208f00ffb7cf": {
+      "text": "Which 2019 song reunited Bruno Mars and Cardi B?",
+      "answers": {
+        "Please Me": "Please Me",
+        "I Like It": "I Like It",
+        "Money": "Money",
+        "Up": "Up"
+      }
+    },
+    "00a19932a75cfb67e4f404fad4229468d1d14ed77074d541f7a49c739d602de3": {
+      "text": "On which Ed Sheeran album does the collaboration “Blow” appear?",
+      "answers": {
+        "Divide": "Divide",
+        "Equals": "Equals",
+        "No.6 Collaborations Project": "No.6 Collaborations Project",
+        "Multiply": "Multiply"
+      }
+    },
+    "f076c4b2052e70a9af2810548205ae971e381b627c8fab96db2fec3c3e0a2cce": {
+      "text": "With which artist does he form the duo Silk Sonic?",
+      "answers": {
+        "Thundercat": "Thundercat",
+        "Kendrick Lamar": "Kendrick Lamar",
+        "Anderson .Paak": "Anderson .Paak",
+        "Charlie Wilson": "Charlie Wilson"
+      }
+    },
+    "8ce0a135695dcdb4b2eaf710ecadd84e088ff655b4b8980d6ea945b062599894": {
+      "text": "Which Parliament-Funkadelic bassist hosts the Silk Sonic album?",
+      "answers": {
+        "George Clinton": "George Clinton",
+        "Larry Graham": "Larry Graham",
+        "Thundercat": "Thundercat",
+        "Bootsy Collins": "Bootsy Collins"
+      }
+    },
+    "06ded7a88c78d798a7fc32062db355c44ba69ec716ab504a4867970f44a18146": {
+      "text": "Which producer primarily co-produced “An Evening with Silk Sonic” with Bruno Mars?",
+      "answers": {
+        "D'Mile": "D'Mile",
+        "Babyface": "Babyface",
+        "Mark Ronson": "Mark Ronson",
+        "Pharrell Williams": "Pharrell Williams"
+      }
+    },
+    "32a5ee97c1eeca0de87d1730c2be3b4820aa85ca3e4a9102221755d6da8c3e17": {
+      "text": "What was Silk Sonic's first single, in 2021?",
+      "answers": {
+        "Skate": "Skate",
+        "Leave the Door Open": "Leave the Door Open",
+        "Smokin Out the Window": "Smokin Out the Window",
+        "After Last Night": "After Last Night"
+      }
+    },
+    "a17dc7c7d23d30143423d36d1808f7a80263b65ee2452d95cb4b7ab9b8af7fa7": {
+      "text": "Silk Sonic's cover “Love's Train” was originally by which band?",
+      "answers": {
+        "Earth, Wind & Fire": "Earth, Wind & Fire",
+        "The O'Jays": "The O'Jays",
+        "Con Funk Shun": "Con Funk Shun",
+        "The Gap Band": "The Gap Band"
+      }
+    },
+    "651ad34657e26c4866f4324a35af19996b055485b2a7be3f51631a0b0d0102c3": {
+      "text": "Which Silk Sonic song features Thundercat and Bootsy Collins?",
+      "answers": {
+        "Skate": "Skate",
+        "Fly as Me": "Fly as Me",
+        "Put on a Smile": "Put on a Smile",
+        "After Last Night": "After Last Night"
+      }
+    },
+    "caf51e1fe870e810d707ed1bc3e933ecacac536f6fa50d48c6f865b3631f95fb": {
+      "text": "Which song won Silk Sonic the 2022 Record of the Year Grammy?",
+      "answers": {
+        "Leave the Door Open": "Leave the Door Open",
+        "Skate": "Skate",
+        "Smokin Out the Window": "Smokin Out the Window",
+        "Fly as Me": "Fly as Me"
+      }
+    },
+    "e5de70fac0dea26e07cadc90b2b107f20c6f48e35b9ddc18fd880e6f32f5648e": {
+      "text": "With which company was he set to make a music-themed film, announced in 2020?",
+      "answers": {
+        "Netflix": "Netflix",
+        "Disney": "Disney",
+        "Universal": "Universal",
+        "Paramount": "Paramount"
+      }
+    },
+    "63dda5497d5c2b8f3536ed7e50dec1dbc724e0c950122fa591e68623584aa5cc": {
+      "text": "With which writer-producer was he working on his album in early 2020?",
+      "answers": {
+        "Jimmy Jam": "Jimmy Jam",
+        "Teddy Riley": "Teddy Riley",
+        "Babyface": "Babyface",
+        "Quincy Jones": "Quincy Jones"
+      }
+    },
+    "54bdb024aea76de267aff1604d2e281a44f644e75f68b4891b4b41782c569a04": {
+      "text": "With which singer did he release “Die with a Smile” in 2024?",
+      "answers": {
+        "Adele": "Adele",
+        "Ariana Grande": "Ariana Grande",
+        "Billie Eilish": "Billie Eilish",
+        "Lady Gaga": "Lady Gaga"
+      }
+    },
+    "0b9c558590ce3ff491429a066de7a33b97aeb92b5788d66b739be3adbe0d3b31": {
+      "text": "With which BLACKPINK singer did he record “APT.”?",
+      "answers": {
+        "Rosé": "Rosé",
+        "Lisa": "Lisa",
+        "Jennie": "Jennie",
+        "Jisoo": "Jisoo"
+      }
+    },
+    "b0e8099f2e3840f4b5bd6eccc09bd956fecf03d952e0aaa6f42e6f632423eebd": {
+      "text": "With which rapper did he release “Fat Juicy & Wet” in 2025?",
+      "answers": {
+        "GloRilla": "GloRilla",
+        "Latto": "Latto",
+        "Sexyy Red": "Sexyy Red",
+        "Doechii": "Doechii"
+      }
+    },
+    "3bd5b40fd6a2c0cc04f1ae2b0dc799b00011e742ab94285ab41471c8d24e94e9": {
+      "text": "In which video game did he headline a music season in 2025?",
+      "answers": {
+        "Roblox": "Roblox",
+        "Just Dance": "Just Dance",
+        "Rocket League": "Rocket League",
+        "Fortnite": "Fortnite"
+      }
+    },
+    "ac75f19b0e03b8d511599532cfb55504f139670964fd3202386cb64aa1748a6b": {
+      "text": "What is the title of his solo album released in February 2026?",
+      "answers": {
+        "The Romantic": "The Romantic",
+        "Collaborations": "Collaborations",
+        "The Lover": "The Lover",
+        "Risk It All": "Risk It All"
+      }
+    },
+    "e741530e60252212a2f1b7fa9e2d7924393602be07095e1eaf9874425cad5655": {
+      "text": "Which 2026 single debuted at number one on the Hot 100, a first for him?",
+      "answers": {
+        "Risk It All": "Risk It All",
+        "I Just Might": "I Just Might",
+        "Dance with Me": "Dance with Me",
+        "On My Soul": "On My Soul"
+      }
+    },
+    "5c6bddc4db847d58e74076db51db23a17060e02d8831ab7f08e4d9e034160a4f": {
+      "text": "With which Colombian artist did he release “Still” in 2026?",
+      "answers": {
+        "Shakira": "Shakira",
+        "Kali Uchis": "Kali Uchis",
+        "Karol G": "Karol G",
+        "Young Miko": "Young Miko"
+      }
+    },
+    "fe7c7d04833de1ef005b207a5b91e8ac5da159046f4da994d38e4fc2105ba399": {
+      "text": "Which Las Vegas avenue was renamed in his honour?",
+      "answers": {
+        "Harmon Avenue": "Harmon Avenue",
+        "Flamingo Road": "Flamingo Road",
+        "Tropicana Avenue": "Tropicana Avenue",
+        "Park Avenue": "Park Avenue"
+      }
+    },
+    "dec93a6539c93122d52539b435f4e406941e2b6ac7234baa3575b507836df4c6": {
+      "text": "Of which event was he the ambassador in 2026?",
+      "answers": {
+        "Le Record Store Day": "Record Store Day",
+        "La Fête de la musique": "Fête de la Musique",
+        "Le Jazz Day": "Jazz Day",
+        "Le Met Gala": "The Met Gala"
+      }
+    },
+    "660e83ce6e6d776d50264da8d66a06f27c68acea5b3263304d570fd60ea1151e": {
+      "text": "What is Bruno Mars's voice type?",
+      "answers": {
+        "Baryton": "Baritone",
+        "Ténor": "Tenor",
+        "Basse": "Bass",
+        "Contre-ténor": "Countertenor"
+      }
+    },
+    "1f425d97841769115a0fc50df94287927b603b6c06d9f0f8120d750971e28b8a": {
+      "text": "Which artist inspired him to start playing guitar?",
+      "answers": {
+        "Carlos Santana": "Carlos Santana",
+        "Chuck Berry": "Chuck Berry",
+        "Jimi Hendrix": "Jimi Hendrix",
+        "Prince": "Prince"
+      }
+    },
+    "2164f1675d8d826587b1f7767b2540725a1892f9138f20c869741751cb90769d": {
+      "text": "Which James Brown performance does he watch before going on stage?",
+      "answers": {
+        "Live at the Apollo": "Live at the Apollo",
+        "Sex Machine Live": "Sex Machine Live",
+        "The Big TNT Show": "The Big TNT Show",
+        "Le T.A.M.I. Show": "The T.A.M.I. Show"
+      }
+    },
+    "4b601bbd68741ede57c33000df4df43aa741fb90d7b00e4d8104c3e66047161d": {
+      "text": "On which TV show did he appear at age six?",
+      "answers": {
+        "The Tonight Show": "The Tonight Show",
+        "The Oprah Winfrey Show": "The Oprah Winfrey Show",
+        "The Arsenio Hall Show": "The Arsenio Hall Show",
+        "Star Search": "Star Search"
+      }
+    },
+    "bf5289c48d772da33d62a23848e611e352d149feec6e65dcd28140d5ec21daed": {
+      "text": "At which Honolulu hotel did he perform as a child with his family?",
+      "answers": {
+        "Hilton Hawaiian Village": "Hilton Hawaiian Village",
+        "Royal Hawaiian": "Royal Hawaiian",
+        "Moana Surfrider": "Moana Surfrider",
+        "Sheraton Waikiki": "Sheraton Waikiki"
+      }
+    },
+    "37e6345d618d0005236c7a45f2254fd65831670f25d75753c082aa842f2a612e": {
+      "text": "The executive who brought him to Los Angeles worked for which producer's label?",
+      "answers": {
+        "Dr. Dre": "Dr. Dre",
+        "Timbaland": "Timbaland",
+        "Diddy": "Diddy",
+        "Jermaine Dupri": "Jermaine Dupri"
+      }
+    },
+    "c446df734554cb657c6eb8b3a22e2ec1fd79e70d021e6c2687ee34c190c86fdc": {
+      "text": "Who introduced him to Aaron Bay-Schuck, his future A&R manager at Atlantic?",
+      "answers": {
+        "Brandon Creed": "Brandon Creed",
+        "Philip Lawrence": "Philip Lawrence",
+        "Keith Harris": "Keith Harris",
+        "Ari Levine": "Ari Levine"
+      }
+    },
+    "7cc5b4fcb4b0c1e79afc52306b10d0e47186115b04840e01f49420491ce18b12": {
+      "text": "With which co-director did he make the “Lazy Song” video?",
+      "answers": {
+        "Hiro Murai": "Hiro Murai",
+        "Ben Winston": "Ben Winston",
+        "Cameron Duddy": "Cameron Duddy",
+        "Florent Dechard": "Florent Dechard"
+      }
+    },
+    "ca65d6f5f2e717205656d525dc28e5a6538835208663efd85e796fc135e0eafa": {
+      "text": "Who has been the Hooligans' bass player since 2010?",
+      "answers": {
+        "Phredley Brown": "Phredley Brown",
+        "Kameron Whalum": "Kameron Whalum",
+        "John Fossitt": "John Fossitt",
+        "Jamareo Artis": "Jamareo Artis"
+      }
+    },
+    "1198539a659a06102ace8d5ed9f91a63cebf835e8f2efb93e0a6197f0522d8dd": {
+      "text": "Which RIAA certification milestone was he the first artist to reach?",
+      "answers": {
+        "Six chansons certifiées diamant": "Six diamond-certified songs",
+        "Six albums certifiés diamant": "Six diamond-certified albums",
+        "Vingt chansons certifiées diamant": "Twenty diamond-certified songs",
+        "Dix albums certifiés platine": "Ten platinum albums"
+      }
+    },
+    "c6c5615f788ac1aa4044c4d04f249d7bd058f1ea13f97007725f5fc3bd2e4ada": {
+      "text": "Which MTV VMA did he win for the “Treasure” video?",
+      "answers": {
+        "Meilleure vidéo pop": "Best Pop Video",
+        "Meilleure chorégraphie": "Best Choreography",
+        "Meilleure réalisation": "Best Direction",
+        "Vidéo de l'année": "Video of the Year"
+      }
+    },
+    "506aac58bc179f2bc7203892972aea9a286cef779621fda042a00a005ac04672": {
+      "text": "Which Senegalese defender left Napoli for Chelsea in 2022?",
+      "answers": {
+        "Abdou Diallo": "Abdou Diallo",
+        "Pape Abou Cissé": "Pape Abou Cissé",
+        "Formose Mendy": "Formose Mendy",
+        "Kalidou Koulibaly": "Kalidou Koulibaly"
+      }
+    },
+    "6775e3ec35db25da55603935c1996ae499eccfd871ec434874e9a6b2c888004d": {
+      "text": "Which rapper does Post Malone feature on “Enemies” from “Hollywood's Bleeding”?",
+      "answers": {
+        "Lil Baby": "Lil Baby",
+        "DaBaby": "DaBaby",
+        "Meek Mill": "Meek Mill",
+        "Future": "Future"
+      }
+    },
+    "f3c971633562968d76d1c947739e4c02e00eeca7f95632305dfe254e2d5d95d2": {
+      "text": "Which Australian actress plays the courtesan Satine in “Moulin Rouge!”?",
+      "answers": {
+        "Nicole Kidman": "Nicole Kidman",
+        "Cate Blanchett": "Cate Blanchett",
+        "Margot Robbie": "Margot Robbie",
+        "Naomi Watts": "Naomi Watts"
+      }
+    },
+    "4e3c3a6e5cff52b018c3bbbffa616c5f942cb2654bf23c1eb2ae5019527b7d26": {
+      "text": "Which rap group from Villiers-le-Bel brings together the brothers Lino and Calbo?",
+      "answers": {
+        "Ärsenik": "Ärsenik",
+        "Expression Direkt": "Expression Direkt",
+        "La Cliqua": "La Cliqua",
+        "La Rumeur": "La Rumeur"
+      }
+    },
+    "90291777d041d74ea56fe43a566ef839a8b51aacf5ae8f94a14e9ac25347c386": {
+      "text": "Who holds membership number 1 at Galatasaray and was the club's first president?",
+      "answers": {
+        "Ali Sami Yen": "Ali Sami Yen",
+        "Tevfik Fikret": "Tevfik Fikret",
+        "Selim Sırrı Tarcan": "Selim Sırrı Tarcan",
+        "Burhan Felek": "Burhan Felek"
+      }
+    },
+    "27c0591693d109f4b927d1a10daccccd765ac1b8d9adb866f8cc880d459f8c57": {
+      "text": "Against the crew of which British ship did Galatasaray settle on red and yellow in 1908?",
+      "answers": {
+        "HMS Victory": "HMS Victory",
+        "HMS Barham": "HMS Barham",
+        "HMS Hood": "HMS Hood",
+        "HMS Belfast": "HMS Belfast"
+      }
+    },
+    "e06c215672e979328875ac49673b36ee345d056bc19137deaf9a1404a54949e0": {
+      "text": "Before red and yellow, what were Galatasaray's colours?",
+      "answers": {
+        "Noir et blanc": "Black and white",
+        "Bleu et jaune": "Blue and yellow",
+        "Rouge et blanc": "Red and white",
+        "Vert et blanc": "Green and white"
+      }
+    },
+    "21382ca17abcf5da4440a58a4b06e13bc77be0836f38087d0e0e3360b85e8c6a": {
+      "text": "Which flower, offered to Sultan Bayezid II, inspired Galatasaray's colours?",
+      "answers": {
+        "La tulipe": "The tulip",
+        "Le jasmin": "Jasmine",
+        "L'œillet": "The carnation",
+        "La rose": "The rose"
+      }
+    },
+    "62376d672e573b75c3e0ccb0b453510a8a7f52a0371aa08150e732d719aba9b9": {
+      "text": "Which animal appeared on Galatasaray's very first emblem, with a football in its beak?",
+      "answers": {
+        "Un aigle": "An eagle",
+        "Un canari": "A canary",
+        "Un faucon": "A falcon",
+        "Un coq": "A rooster"
+      }
+    },
+    "88f22428b696f23b30963221ee2214db332251739b0b4607ba3c5489bae74da3": {
+      "text": "Who designed the Galatasaray crest made of two Arabic letters?",
+      "answers": {
+        "Şevki Ege": "Şevki Ege",
+        "Ayetullah Emin": "Ayetullah Emin",
+        "Asım Tevfik": "Asım Tevfik",
+        "Abidin Daver": "Abidin Daver"
+      }
+    },
+    "e1b3435318a8acbdf87a92cbc1082440be91d60c8ecf0183d8b9044804ee9139": {
+      "text": "In which season did Galatasaray win its first Istanbul League title?",
+      "answers": {
+        "1905-1906": "1905-1906",
+        "1914-1915": "1914-1915",
+        "1908-1909": "1908-1909",
+        "1921-1922": "1921-1922"
+      }
+    },
+    "81c731c568cb3dcb9c42958f540c0c3b9c825524c4773155cc23846301810cd5": {
+      "text": "The fans' “Cim-Bom” cry comes from a slogan of which Swiss club?",
+      "answers": {
+        "Young Boys": "Young Boys",
+        "Grasshopper": "Grasshopper",
+        "FC Bâle": "FC Basel",
+        "Servette": "Servette"
+      }
+    },
+    "786c28e2f2b0e3f0ee4e891ec3e224de83337b3be6182e1a5f5731bf816eb1fe": {
+      "text": "Which song has been played at the stadium after Galatasaray goals since 1992?",
+      "answers": {
+        "I Will Survive": "I Will Survive",
+        "We Are the Champions": "We Are the Champions",
+        "Seven Nation Army": "Seven Nation Army",
+        "Freed from Desire": "Freed from Desire"
+      }
+    },
+    "77257b159dd910f5d6d56d87e3c5ec079d30a03d6b87c77edc11a0a7d9dd0f56": {
+      "text": "In which Istanbul neighbourhood was the old Ali Sami Yen Stadium?",
+      "answers": {
+        "Kadıköy": "Kadıköy",
+        "Mecidiyeköy": "Mecidiyeköy",
+        "Üsküdar": "Üsküdar",
+        "Bakırköy": "Bakırköy"
+      }
+    },
+    "b8708974d8e5f1f93172b8fa9619577cd197e61b33200b7860a321d46c728b05": {
+      "text": "In which year was Ali Sami Yen Stadium opened?",
+      "answers": {
+        "1952": "1952",
+        "1958": "1958",
+        "1964": "1964",
+        "1971": "1971"
+      }
+    },
+    "81ed42e4c8b40768ea2665625bbcda656d48d6eba33743553cf1b7de0697e112": {
+      "text": "Which Guinness record did the roof of Rams Park earn?",
+      "answers": {
+        "Le plus grand toit rétractable": "Largest retractable roof",
+        "Le plus grand écran suspendu": "Largest suspended screen",
+        "La plus longue poutre d'un stade": "Longest stadium beam",
+        "La plus forte production solaire d'un stade": "Highest solar power output of a stadium"
+      }
+    },
+    "b9a1281606cdf3a052ffd3710acaf38c9b90ea525646ebe2351e67e6583589e8": {
+      "text": "Which world record did Galatasaray fans set in March 2011?",
+      "answers": {
+        "La plus grande mosaïque humaine": "Largest human mosaic",
+        "La clameur la plus forte dans un stade": "Loudest crowd roar in a stadium",
+        "Le plus long chant sans interruption": "Longest non-stop chant",
+        "Le plus grand drapeau déployé": "Largest flag unfurled"
+      }
+    },
+    "a66a245e91985b1c1c44560d488e23fda8866be20208683e188ac2ba480c8459": {
+      "text": "What is the derby between Galatasaray and Fenerbahçe called?",
+      "answers": {
+        "Le derby du Bosphore d'or": "The Golden Bosphorus derby",
+        "Le derby des sultans": "The Sultans' derby",
+        "Le derby intercontinental": "The Intercontinental derby",
+        "Le derby des deux mers": "The Two Seas derby"
+      }
+    },
+    "60da9fed04df93ab7ba171b3eb27dd9ba6360dd9340461ad1e39953efdb3b5e1": {
+      "text": "Which Galatasaray player-turned-coach was nicknamed “Baba”?",
+      "answers": {
+        "Eşfak Aykaç": "Eşfak Aykaç",
+        "Coşkun Özarı": "Coşkun Özarı",
+        "Suat Mamat": "Suat Mamat",
+        "Gündüz Kılıç": "Gündüz Kılıç"
+      }
+    },
+    "bc2d1e4da212564f85a728f433a9913e867188fb07fe53c369b3718225ea69a4": {
+      "text": "Which Galatasaray goalkeeper was nicknamed “the Panther of Berlin”?",
+      "answers": {
+        "Turgay Şeren": "Turgay Şeren",
+        "Zoran Simović": "Zoran Simović",
+        "Hayrettin Demirbaş": "Hayrettin Demirbaş",
+        "Yasin Özdenak": "Yasin Özdenak"
+      }
+    },
+    "873340cadb832ee6198b888c0e0e1a995f6d44d5ce372291e3a4b020f31a49d5": {
+      "text": "Which striker do Galatasaray fans call “the Uncrowned King”?",
+      "answers": {
+        "Tanju Çolak": "Tanju Çolak",
+        "Metin Oktay": "Metin Oktay",
+        "Hakan Şükür": "Hakan Şükür",
+        "Ümit Karan": "Ümit Karan"
+      }
+    },
+    "4f65dc78a3d6036a8031c762722615cebd7efe36bc644db7d2c888477ffb96b2": {
+      "text": "What was Metin Oktay given when he signed his contract in 1955?",
+      "answers": {
+        "Un appartement": "A flat",
+        "Une montre en or": "A gold watch",
+        "Une voiture Chevrolet": "A Chevrolet car",
+        "Un terrain à İzmir": "A plot of land in İzmir"
+      }
+    },
+    "b5c1ac48ca0aab38d2ed61d9867db36cfa40cf4a977ca48bd91d1ce467c1465b": {
+      "text": "Which Italian club did Metin Oktay play for in 1961-1962?",
+      "answers": {
+        "Bologne": "Bologna",
+        "Torino": "Torino",
+        "Catane": "Catania",
+        "Palerme": "Palermo"
+      }
+    },
+    "0fd2861d9b40540876a0dbd43142417aac79dabcf3ea8211208d7d362843413a": {
+      "text": "How many Turkish league goals did Metin Oktay score in 1962-1963?",
+      "answers": {
+        "27": "27",
+        "31": "31",
+        "38": "38",
+        "44": "44"
+      }
+    },
+    "a2527c12d4cb418f2fb6f3f5939a38f408fc0765cfc5a928222ec3632b4cb869": {
+      "text": "From which club did Tanju Çolak join Galatasaray in 1987?",
+      "answers": {
+        "Bursaspor": "Bursaspor",
+        "Samsunspor": "Samsunspor",
+        "Trabzonspor": "Trabzonspor",
+        "Eskişehirspor": "Eskişehirspor"
+      }
+    },
+    "14f9486df674e1f9eec0d59d5dca162fec83464adcfd71b34b72ec1390294ba2": {
+      "text": "Which Galatasaray player won the 1988 European Golden Boot?",
+      "answers": {
+        "Cevad Prekazi": "Cevad Prekazi",
+        "Uğur Tütüneker": "Uğur Tütüneker",
+        "Tanju Çolak": "Tanju Çolak",
+        "Erdal Keser": "Erdal Keser"
+      }
+    },
+    "3bfb20179518c6f93115c48b8e06a68ed1c6e60a694f7453dea984943424bc9a": {
+      "text": "Which German coach brought the league title back to Galatasaray in 1987?",
+      "answers": {
+        "Karl-Heinz Feldkamp": "Karl-Heinz Feldkamp",
+        "Sepp Piontek": "Sepp Piontek",
+        "Reinhard Saftig": "Reinhard Saftig",
+        "Jupp Derwall": "Jupp Derwall"
+      }
+    },
+    "1b95963c77a2d8d95d75f124d7cd62973e0b9f849a8298a26ff062db56e5887f": {
+      "text": "Which club knocked Galatasaray out in the 1988-1989 European Cup semi-finals?",
+      "answers": {
+        "Steaua Bucarest": "Steaua Bucharest",
+        "AC Milan": "AC Milan",
+        "Real Madrid": "Real Madrid",
+        "AS Monaco": "AS Monaco"
+      }
+    },
+    "9d6dd3bca955907de2b522ed6cfc1878f11db82cd4c828a5203ace6be491b138": {
+      "text": "Which English club did Galatasaray eliminate on away goals in the 1993-1994 Champions League?",
+      "answers": {
+        "Arsenal": "Arsenal",
+        "Manchester United": "Manchester United",
+        "Liverpool": "Liverpool",
+        "Blackburn Rovers": "Blackburn Rovers"
+      }
+    },
+    "0f9e35d29a3109daf177c95d536cffee655f254b24a459a147486efe4720701c": {
+      "text": "From which club did Fatih Terim join Galatasaray as a player in 1974?",
+      "answers": {
+        "Göztepe": "Göztepe",
+        "Ankaragücü": "Ankaragücü",
+        "Adana Demirspor": "Adana Demirspor",
+        "Altay": "Altay"
+      }
+    },
+    "d918eac6e6b7b626e8282384f400a057863c184b8bce5bf5571887fa566ddc8e": {
+      "text": "What position did Fatih Terim play when he arrived at Galatasaray?",
+      "answers": {
+        "Gardien": "Goalkeeper",
+        "Avant-centre": "Centre-forward",
+        "Ailier": "Winger",
+        "Libéro": "Sweeper"
+      }
+    },
+    "9c1cc46e27fd0186f11e3cc14a3086298fefb40237961db49f5c4b2adec059fd": {
+      "text": "For which Italian club did Fatih Terim leave Galatasaray in 2000?",
+      "answers": {
+        "La Fiorentina": "Fiorentina",
+        "Le Milan AC": "AC Milan",
+        "La Lazio": "Lazio",
+        "Parme": "Parma"
+      }
+    },
+    "57327502c351df2464d9aa848e1fb5f29ef93086dd3d6033b7f9d7e2d955ccda": {
+      "text": "Which coach succeeded Fatih Terim in June 2000?",
+      "answers": {
+        "Graeme Souness": "Graeme Souness",
+        "Mircea Lucescu": "Mircea Lucescu",
+        "Eric Gerets": "Eric Gerets",
+        "Karl-Heinz Feldkamp": "Karl-Heinz Feldkamp"
+      }
+    },
+    "e20255e83aaf918253dff936b929db7c5608c8d3821154affdf99b29afd72462": {
+      "text": "From which club did Gheorghe Hagi join Galatasaray in 1996?",
+      "answers": {
+        "Real Madrid": "Real Madrid",
+        "Brescia": "Brescia",
+        "FC Barcelone": "FC Barcelona",
+        "Steaua Bucarest": "Steaua Bucharest"
+      }
+    },
+    "9c07c8bd59bb21d61a8473fc1b146033c147df524724e9a88b9026221c3623ce": {
+      "text": "What nickname did Galatasaray fans give Gheorghe Hagi?",
+      "answers": {
+        "El Matador": "El Matador",
+        "Le Sultan": "The Sultan",
+        "L'Empereur": "The Emperor",
+        "Comandante": "Comandante"
+      }
+    },
+    "45ab4b4a631a51811334d02001507ad1f8e88dcdba88201ec920274d306f6546": {
+      "text": "From which club did Romanian defender Gheorghe Popescu arrive in 1997?",
+      "answers": {
+        "FC Barcelone": "FC Barcelona",
+        "PSV Eindhoven": "PSV Eindhoven",
+        "Tottenham": "Tottenham",
+        "Lecce": "Lecce"
+      }
+    },
+    "c73339f31f0f21792a047fd3cdf0253300f0586b6b587d53870ef95ec1a183dc": {
+      "text": "During which tournament did Taffarel sign for Galatasaray in June 1998?",
+      "answers": {
+        "La Copa América": "The Copa América",
+        "La Coupe du monde en France": "The World Cup in France",
+        "L'Euro en Belgique": "The Euro in Belgium",
+        "La Coupe des confédérations": "The Confederations Cup"
+      }
+    },
+    "a14bdfbff4e7ff3f8b732490c83859bd6b281259ee1ae77990a2d951f6e856f0": {
+      "text": "In which stadium was the 2000 UEFA Cup final won by Galatasaray played?",
+      "answers": {
+        "Le Stade Louis-II": "Stade Louis II",
+        "Le De Kuip": "De Kuip",
+        "Le Parken Stadium": "Parken Stadium",
+        "Le Hampden Park": "Hampden Park"
+      }
+    },
+    "a418126c3c1bf557bdb3dcf4418ebae1a26b6549cb4923adc4e3dab34597f8c5": {
+      "text": "What was the score of the 2000 UEFA Cup final at the end of extra time?",
+      "answers": {
+        "1-1": "1-1",
+        "2-2": "2-2",
+        "1-0": "1-0",
+        "0-0": "0-0"
+      }
+    },
+    "e71a0a835db859431609453e4eb4f957c0c983092475ec0ca5157b44fc00b827": {
+      "text": "Which Galatasaray player was sent off during the 2000 UEFA Cup final?",
+      "answers": {
+        "Gheorghe Hagi": "Gheorghe Hagi",
+        "Bülent Korkmaz": "Bülent Korkmaz",
+        "Okan Buruk": "Okan Buruk",
+        "Capone": "Capone"
+      }
+    },
+    "ebd0f64de668f8a03155e51853d722afe9cc9ab093a35cb93ef7d1dc80374371": {
+      "text": "Who scored Galatasaray's first penalty in the 2000 UEFA Cup final shoot-out?",
+      "answers": {
+        "Ümit Davala": "Ümit Davala",
+        "Ergün Penbe": "Ergün Penbe",
+        "Hakan Şükür": "Hakan Şükür",
+        "Arif Erdem": "Arif Erdem"
+      }
+    },
+    "0057cdd54c6855239f48c1b7192dce3c9fe3c6a38bebf24c3dbb4d5c68dfb4eb": {
+      "text": "Who scored the decisive penalty against Arsenal in the 2000 UEFA Cup final?",
+      "answers": {
+        "Hakan Şükür": "Hakan Şükür",
+        "Ümit Davala": "Ümit Davala",
+        "Gheorghe Popescu": "Gheorghe Popescu",
+        "Ergün Penbe": "Ergün Penbe"
+      }
+    },
+    "22e94aa653ccbc25afe94ee8b70b35897cbe8ac764cec76126e7a4b24a236de4": {
+      "text": "Which captain finished the 2000 UEFA Cup final with a dislocated shoulder?",
+      "answers": {
+        "Fatih Akyel": "Fatih Akyel",
+        "Emre Belözoğlu": "Emre Belözoğlu",
+        "Suat Kaya": "Suat Kaya",
+        "Bülent Korkmaz": "Bülent Korkmaz"
+      }
+    },
+    "472d6850bfe4e1c3cfa753cf7dd89da6dfbd484c56891df835c041bbc6b4f910": {
+      "text": "Who was named man of the match in the 2000 UEFA Cup final?",
+      "answers": {
+        "Cláudio Taffarel": "Cláudio Taffarel",
+        "Gheorghe Popescu": "Gheorghe Popescu",
+        "Arif Erdem": "Arif Erdem",
+        "David Seaman": "David Seaman"
+      }
+    },
+    "28220dcad4215f87f93f9e166552ae78d20f1c2dae7f8bf26a78ef246cb26ae4": {
+      "text": "Which Italian club did Galatasaray eliminate in the third round of the 1999-2000 UEFA Cup?",
+      "answers": {
+        "La Juventus": "Juventus",
+        "Bologne": "Bologna",
+        "L'AS Rome": "AS Roma",
+        "L'Udinese": "Udinese"
+      }
+    },
+    "fca540aa161b4b83e091e9b1c11307c5f9b2a1016017bafe36b25135e7382c42": {
+      "text": "Which German club did Galatasaray eliminate on the way to the 2000 UEFA Cup?",
+      "answers": {
+        "Werder Brême": "Werder Bremen",
+        "Bayer Leverkusen": "Bayer Leverkusen",
+        "Borussia Dortmund": "Borussia Dortmund",
+        "Schalke 04": "Schalke 04"
+      }
+    },
+    "7829ab73bcabca5ccc2927db2c3d7da5114d11fe5807edcd93a5f17397f7c841": {
+      "text": "Which Spanish club did Galatasaray beat in the 2000 UEFA Cup quarter-finals?",
+      "answers": {
+        "Celta Vigo": "Celta Vigo",
+        "Atlético Madrid": "Atlético Madrid",
+        "Deportivo La Corogne": "Deportivo La Coruña",
+        "Majorque": "Mallorca"
+      }
+    },
+    "6311e80b8dd8f81da45f7d556050354f968d3f8bc9261641950e2897f10b3954": {
+      "text": "Which club did Galatasaray eliminate in the 2000 UEFA Cup semi-finals?",
+      "answers": {
+        "Leeds United": "Leeds United",
+        "RC Lens": "RC Lens",
+        "Werder Brême": "Werder Bremen",
+        "Arsenal": "Arsenal"
+      }
+    },
+    "d277ada88f0be7f7e8689bf6674eaf1ba49050acc927fcfdce647acb12666dfa": {
+      "text": "Which club did Galatasaray beat in the 2000 Turkish Cup final?",
+      "answers": {
+        "Beşiktaş": "Beşiktaş",
+        "Antalyaspor": "Antalyaspor",
+        "Gençlerbirliği": "Gençlerbirliği",
+        "Trabzonspor": "Trabzonspor"
+      }
+    },
+    "5fece45685483a41b8344d4deb909dccec3b0179c9a43f1d518ff250f51ee333": {
+      "text": "In which city did Galatasaray win the 2000 UEFA Super Cup?",
+      "answers": {
+        "Genève": "Geneva",
+        "Nyon": "Nyon",
+        "Monaco": "Monaco",
+        "Lyon": "Lyon"
+      }
+    },
+    "a69c55b0af4b949c6bb8e8c22ee1983315fe960f611190dff76559a46e2dd926": {
+      "text": "Who scored both Galatasaray goals in the 2000 UEFA Super Cup?",
+      "answers": {
+        "Hakan Ünsal": "Hakan Ünsal",
+        "Ümit Karan": "Ümit Karan",
+        "Hasan Şaş": "Hasan Şaş",
+        "Mário Jardel": "Mário Jardel"
+      }
+    },
+    "73200bdc404a710ce320969dcabb617edb04a6bc1c6abacf088d3287d04742de": {
+      "text": "Who was named man of the match in the 2000 UEFA Super Cup?",
+      "answers": {
+        "Okan Buruk": "Okan Buruk",
+        "Mário Jardel": "Mário Jardel",
+        "Gheorghe Hagi": "Gheorghe Hagi",
+        "Cláudio Taffarel": "Cláudio Taffarel"
+      }
+    },
+    "06374abcc0ae6a4c819f485aa84a5c509d92ab12195bb35015252296a6459783": {
+      "text": "From which club did Mário Jardel join Galatasaray in 2000?",
+      "answers": {
+        "Sporting CP": "Sporting CP",
+        "FC Porto": "FC Porto",
+        "Grêmio": "Grêmio",
+        "Benfica": "Benfica"
+      }
+    },
+    "c8afa3c9c35b8a057e236ae0897b30e7db86f3783aae954aa5d7f0652b1f801d": {
+      "text": "How many goals did Mário Jardel score on his league debut for Galatasaray?",
+      "answers": {
+        "Deux": "Two",
+        "Trois": "Three",
+        "Cinq": "Five",
+        "Quatre": "Four"
+      }
+    },
+    "8c6571d9732397efc3d57c2fd1abb96b689bc7f981fe7344181485b68fd15cc5": {
+      "text": "What nickname was given to Hakan Şükür?",
+      "answers": {
+        "Le Roi sans couronne": "The Uncrowned King",
+        "L'Aigle d'Anatolie": "The Eagle of Anatolia",
+        "Le Lion de Florya": "The Lion of Florya",
+        "Le Taureau du Bosphore": "The Bull of the Bosphorus"
+      }
+    },
+    "e771cd27e898d57354a7191aeedfc4886aa0b28b19c5649354f693e6fdddce53": {
+      "text": "At which club did Hakan Şükür begin his professional career?",
+      "answers": {
+        "Sakaryaspor": "Sakaryaspor",
+        "Bursaspor": "Bursaspor",
+        "Kocaelispor": "Kocaelispor",
+        "Ankaragücü": "Ankaragücü"
+      }
+    },
+    "212f38b3b96d37cbbdc03603b3b944137235920d987acd50fa826cab564eb804": {
+      "text": "Which Italian club did Hakan Şükür join in 2000?",
+      "answers": {
+        "Parme": "Parma",
+        "Le Torino": "Torino",
+        "L'Inter Milan": "Inter Milan",
+        "La Lazio": "Lazio"
+      }
+    },
+    "2f940ad84a70b45408ec98aa89b58aed83156f7f6ef096271071b6bb6706c984": {
+      "text": "From which French club did Franck Ribéry arrive at Galatasaray in 2005?",
+      "answers": {
+        "Brest": "Brest",
+        "Boulogne": "Boulogne",
+        "Alès": "Alès",
+        "Metz": "Metz"
+      }
+    },
+    "99f57e91acc13a28c5f94d67772d12a2a51413a25f3823128e247359e66ffcb6": {
+      "text": "What nickname did Galatasaray fans give Franck Ribéry?",
+      "answers": {
+        "Ferraribery": "Ferraribery",
+        "Le Petit Sultan": "The Little Sultan",
+        "Scarface": "Scarface",
+        "Kaiser Franck": "Kaiser Franck"
+      }
+    },
+    "8f31686c39a423ea0fe8f98ea74435c03b09dbac4622b4e46077a6bf1fc51e45": {
+      "text": "How long did Harry Kewell take to score after coming on for his debut?",
+      "answers": {
+        "5 minutes": "5 minutes",
+        "20 secondes": "20 seconds",
+        "2 minutes": "2 minutes",
+        "45 minutes": "45 minutes"
+      }
+    },
+    "3b5836d90ec24ec5d5b5c4c594e894be9ecd0697667b6975449cd13be143d0b7": {
+      "text": "From which club did Milan Baroš join Galatasaray in 2008?",
+      "answers": {
+        "Liverpool": "Liverpool",
+        "Portsmouth": "Portsmouth",
+        "Lyon": "Lyon",
+        "Aston Villa": "Aston Villa"
+      }
+    },
+    "c51fe6ab7e50a097ac05c919856d4bc16a2d9e68aee1a3daae22deed268876d9": {
+      "text": "Which coach promoted Arda Turan to the Galatasaray first team?",
+      "answers": {
+        "Eric Gerets": "Eric Gerets",
+        "Fatih Terim": "Fatih Terim",
+        "Karl-Heinz Feldkamp": "Karl-Heinz Feldkamp",
+        "Gheorghe Hagi": "Gheorghe Hagi"
+      }
+    },
+    "490482ae6f7bce19363e1187a9da581092d560788235d2d59efe88ce5df0a82a": {
+      "text": "To which club was Arda Turan loaned in the 2005-2006 season?",
+      "answers": {
+        "Manisaspor": "Manisaspor",
+        "Sivasspor": "Sivasspor",
+        "Konyaspor": "Konyaspor",
+        "Denizlispor": "Denizlispor"
+      }
+    },
+    "1508b25f191e281bd61c233e5464a0588ced6f2b242540725a447483a056027d": {
+      "text": "Which Dutch defender, a European champion with Ajax, spent a few months at Galatasaray in 2003?",
+      "answers": {
+        "Michael Reiziger": "Michael Reiziger",
+        "Frank de Boer": "Frank de Boer",
+        "Winston Bogarde": "Winston Bogarde",
+        "Jaap Stam": "Jaap Stam"
+      }
+    },
+    "3ade828f1c5ac837e4fada2f79c6609071fdf9ae3f27af1e752c844c6b96e10f": {
+      "text": "From which English club did Johan Elmander arrive on a free transfer in 2011?",
+      "answers": {
+        "Fulham": "Fulham",
+        "Wigan Athletic": "Wigan Athletic",
+        "Bolton Wanderers": "Bolton Wanderers",
+        "Birmingham City": "Birmingham City"
+      }
+    },
+    "a792e8672463e519052506d67750dfe750781ea75047871ed3e3af10ee883078": {
+      "text": "From which club did Fernando Muslera join Galatasaray in 2011?",
+      "answers": {
+        "Nacional": "Nacional",
+        "Udinese": "Udinese",
+        "Palerme": "Palermo",
+        "Lazio": "Lazio"
+      }
+    },
+    "f4206448664cceef6abd2d2230411c0a50201317d59a9669aeaef9e77e65dd7f": {
+      "text": "Which player went the other way when Muslera moved to Galatasaray?",
+      "answers": {
+        "Lorik Cana": "Lorik Cana",
+        "Lucas Neill": "Lucas Neill",
+        "Harry Kewell": "Harry Kewell",
+        "Juan Pablo Pino": "Juan Pablo Pino"
+      }
+    },
+    "4d8cdb0e250a37dd0a25a1b385c4a2cdb35df5a3be229df01c6b2efaab753b4d": {
+      "text": "How did goalkeeper Muslera score his first goal for Galatasaray in 2012?",
+      "answers": {
+        "De la tête sur corner": "With a header from a corner",
+        "Sur un long dégagement": "From a long clearance",
+        "Sur penalty": "From a penalty",
+        "Sur coup franc direct": "From a direct free kick"
+      }
+    },
+    "6bd6bd5c6baec0526ffaa2f5de9dfa4ba25c84588cd4fbaaaa8ac4bed2c254ac": {
+      "text": "Which club loaned Felipe Melo to Galatasaray in 2011?",
+      "answers": {
+        "La Fiorentina": "Fiorentina",
+        "La Juventus": "Juventus",
+        "L'Inter Milan": "Inter Milan",
+        "Almería": "Almería"
+      }
+    },
+    "cabbf1b5cfb815759c4b61dd6cc4e4ffe9e21906d1e3e02642b468ddcf83a2ac": {
+      "text": "From which Turkish club did Burak Yılmaz join Galatasaray in 2012?",
+      "answers": {
+        "Antalyaspor": "Antalyaspor",
+        "Eskişehirspor": "Eskişehirspor",
+        "Trabzonspor": "Trabzonspor",
+        "Manisaspor": "Manisaspor"
+      }
+    },
+    "84cb2f5132c40458868376ba35f8cfd6d01ff97cf0d75298e751d37f8d9f9109": {
+      "text": "From which Chinese club did Didier Drogba arrive in 2013?",
+      "answers": {
+        "Guangzhou Evergrande": "Guangzhou Evergrande",
+        "Beijing Guoan": "Beijing Guoan",
+        "Shandong Luneng": "Shandong Luneng",
+        "Shanghai Shenhua": "Shanghai Shenhua"
+      }
+    },
+    "cbd457e1f1ab47cf0b3e154bae6eb0fa1f434e1555765bf043ba99ed9d1b0b9d": {
+      "text": "Against which club did Drogba score his first Champions League goal for Galatasaray?",
+      "answers": {
+        "Real Madrid": "Real Madrid",
+        "Schalke 04": "Schalke 04",
+        "Juventus": "Juventus",
+        "Manchester United": "Manchester United"
+      }
+    },
+    "6f87d7decc2bcef7e991d3f9f92213869c6f4359ec991b7e903bdc9be4b103b2": {
+      "text": "Against which club did Wesley Sneijder score the Champions League qualifying winner in December 2013?",
+      "answers": {
+        "Real Madrid": "Real Madrid",
+        "Juventus": "Juventus",
+        "Chelsea": "Chelsea",
+        "Copenhague": "Copenhagen"
+      }
+    },
+    "5d264df2092394d07095441da7f6d486202b450b54ff8c68e59c6a81c34b303c": {
+      "text": "Against which club did Sneijder score the only goal of the 2014 Turkish Cup final?",
+      "answers": {
+        "Fenerbahçe": "Fenerbahçe",
+        "Bursaspor": "Bursaspor",
+        "Eskişehirspor": "Eskişehirspor",
+        "Kayserispor": "Kayserispor"
+      }
+    },
+    "ffed7e6768991bfb07e09ccf24c3dcfb0110a8a042b1d1c17d3bd502a92b6dd7": {
+      "text": "From which club did Lukas Podolski join Galatasaray in 2015?",
+      "answers": {
+        "Bayern Munich": "Bayern Munich",
+        "Inter Milan": "Inter Milan",
+        "FC Cologne": "FC Köln",
+        "Arsenal": "Arsenal"
+      }
+    },
+    "0d2250c97fb72d877b1a258c62196bbbda26a76f34d2c1b335c700800483cfc4": {
+      "text": "Who scored the only goal of the 2016 Turkish Cup final against Fenerbahçe?",
+      "answers": {
+        "Lukas Podolski": "Lukas Podolski",
+        "Wesley Sneijder": "Wesley Sneijder",
+        "Burak Yılmaz": "Burak Yılmaz",
+        "Selçuk İnan": "Selçuk İnan"
+      }
+    },
+    "43646f7c28b841b51e4bb70e2d2d6dcd2250c035edb84e6dd6df963e0a7d1359": {
+      "text": "Which French striker was Galatasaray's top scorer in the 2018 title season?",
+      "answers": {
+        "Lionel Carole": "Lionel Carole",
+        "Bafétimbi Gomis": "Bafétimbi Gomis",
+        "Sofiane Feghouli": "Sofiane Feghouli",
+        "Nicolas Anelka": "Nicolas Anelka"
+      }
+    },
+    "732afb5cb74afe844c4ad7530e76d0d13e740afab51d5a4eb3b683731ec9ef1f": {
+      "text": "Against which English club did Mauro Icardi score the winner in a 3-2 away victory in 2023?",
+      "answers": {
+        "Liverpool": "Liverpool",
+        "Arsenal": "Arsenal",
+        "Manchester United": "Manchester United",
+        "Tottenham": "Tottenham"
+      }
+    },
+    "095beee4d057423321d70a35992852bbae7cae6ecf768759696ea174c761b70e": {
+      "text": "Which club loaned Mauro Icardi to Galatasaray in 2022?",
+      "answers": {
+        "Inter Milan": "Inter Milan",
+        "Sampdoria": "Sampdoria",
+        "Juventus": "Juventus",
+        "Paris Saint-Germain": "Paris Saint-Germain"
+      }
+    },
+    "f413b4f73b2dc321a70a4abf90d8836a78f30e70e59279b785ad5867f1ca43f7": {
+      "text": "Which club loaned Victor Osimhen to Galatasaray in 2024?",
+      "answers": {
+        "Naples": "Napoli",
+        "Lille": "Lille",
+        "Wolfsburg": "Wolfsburg",
+        "Chelsea": "Chelsea"
+      }
+    },
+    "c110928a7ab23614d886e48bd1fbe015f56eafdb85dcc9f3a47b91afebc855ee": {
+      "text": "Whose record for most goals in a season by a foreigner in Turkey did Osimhen break in 2025?",
+      "answers": {
+        "Celui de Gomis": "Gomis's",
+        "Celui de Jardel": "Jardel's",
+        "Celui d'Alex de Souza": "Alex de Souza's",
+        "Celui de Demba Ba": "Demba Ba's"
+      }
+    },
+    "da13b630e20469be78c6f3d6212c749e00f393d7013cf84aca95221c95260b82": {
+      "text": "Which club did coach Okan Buruk lead to its first league title in 2020?",
+      "answers": {
+        "Sivasspor": "Sivasspor",
+        "Alanyaspor": "Alanyaspor",
+        "İstanbul Başakşehir": "İstanbul Başakşehir",
+        "Göztepe": "Göztepe"
+      }
+    },
+    "72c1d34b3aaa35ab404bbe3c44dcb81205297fc76a381c39bcbac4971d0a6102": {
+      "text": "Which team did Galatasaray beat 2-0 in the first match in its history?",
+      "answers": {
+        "Moda FC": "Moda FC",
+        "Cadi-Keuy FC": "Cadi-Keuy FC",
+        "Elpis": "Elpis",
+        "Imogene": "Imogene"
+      }
+    },
+    "d14b5c9a7a9822743eca8b23bcfe386ce96c77a8d37ef940c5039249702a58ec": {
+      "text": "What does the name “Galatasaray” literally mean?",
+      "answers": {
+        "La tour de Galata": "Galata Tower",
+        "Le port de Galata": "Galata Harbour",
+        "Le palais de Galata": "Galata Palace",
+        "La colline de Galata": "Galata Hill"
+      }
+    },
+    "d00b2c325142c0f56d70362fa739c3d39da1b3a33c96b8cdbeb768bca43a0e6e": {
+      "text": "Which stadium, built in 1921, hosted all Istanbul clubs until it was demolished in 1940?",
+      "answers": {
+        "Le stade İnönü": "İnönü Stadium",
+        "Le stade Şeref": "Şeref Stadium",
+        "Le stade Vefa": "Vefa Stadium",
+        "Le stade de Taksim": "Taksim Stadium"
+      }
+    },
+    "89248e12ed32c97fccdc4a9eb38d866fa394842bff14adf773f269defb977352": {
+      "text": "Which national team had Jupp Derwall led to the Euro 1980 title before joining Galatasaray?",
+      "answers": {
+        "L'Allemagne de l'Ouest": "West Germany",
+        "L'Autriche": "Austria",
+        "La Suisse": "Switzerland",
+        "Les Pays-Bas": "The Netherlands"
+      }
+    },
+    "a2ee63b5c75c33afc0594b2889a2c50f27568f9643cedb14681a04cfdcbb26ae": {
+      "text": "What was the nationality of the coach who led Galatasaray to the 2000 UEFA Super Cup?",
+      "answers": {
+        "Italienne": "Italian",
+        "Roumaine": "Romanian",
+        "Allemande": "German",
+        "Turque": "Turkish"
+      }
+    },
+    "6086c55382a73a210c1c471b1190b36f7191180fe9256551c9c51c6cf8d82fd9": {
+      "text": "Which rival did Mircea Lucescu join after leaving Galatasaray in 2002?",
+      "answers": {
+        "Fenerbahçe": "Fenerbahçe",
+        "Trabzonspor": "Trabzonspor",
+        "Beşiktaş": "Beşiktaş",
+        "Bursaspor": "Bursaspor"
+      }
+    },
+    "6ce7a5c741e91f432b1659b6f2c115b8c6559d7f143a25a9287629a356ecf1d8": {
+      "text": "Which song is played at the stadium when Mauro Icardi scores?",
+      "answers": {
+        "Sen Olsan Bari": "Sen Olsan Bari",
+        "Gerçekleri Tarih Yazar": "Gerçekleri Tarih Yazar",
+        "Şımarık": "Şımarık",
+        "Aşkın Olayım": "Aşkın Olayım"
+      }
+    },
+    "e151908c401ab64ca05c569e11917bd1f3d6a3a3ddab2fcb94f723bbc30385da": {
+      "text": "To which club did Johan Elmander return after Galatasaray in 2014?",
+      "answers": {
+        "Brøndby": "Brøndby",
+        "Feyenoord": "Feyenoord",
+        "Toulouse": "Toulouse",
+        "NAC Breda": "NAC Breda"
+      }
+    },
+    "80aeea319d6813de121b8936ea2729a46d9c678307caba0a8b4e92371fbd4d4e": {
+      "text": "Which German midfielder was suspended for the 2002 World Cup final?",
+      "answers": {
+        "Michael Ballack": "Michael Ballack",
+        "Torsten Frings": "Torsten Frings",
+        "Dietmar Hamann": "Dietmar Hamann",
+        "Jens Jeremies": "Jens Jeremies"
+      }
+    },
+    "7862b254bd8249eb3ab2c0cc9ad4555a7e9961c96bb760b18561cce826f9887e": {
+      "text": "After the 2026 edition, which player holds the record for most goals at World Cup finals?",
+      "answers": {
+        "Kylian Mbappé": "Kylian Mbappé",
+        "Miroslav Klose": "Miroslav Klose",
+        "Lionel Messi": "Lionel Messi",
+        "Ronaldo Nazário": "Ronaldo Nazário"
+      }
+    },
+    "a4391b27923c2cda7432736c190c4437c5ad0a260a9d6d9aeebbdf9328536f70": {
+      "text": "How many teams took part in the 2026 World Cup finals, up from 32 before?",
+      "answers": {
+        "36": "36",
+        "40": "40",
+        "48": "48",
+        "56": "56"
+      }
+    },
+    "b2665c126b77220cf50ee46de205731ae67dc7a798e24b9eb4c98b090ac56758": {
+      "text": "Which was the first European team to win a World Cup held in the Americas?",
+      "answers": {
+        "L'Allemagne en 2014": "Germany in 2014",
+        "L'Italie en 1970": "Italy in 1970",
+        "L'Espagne en 2026": "Spain in 2026",
+        "La France en 1986": "France in 1986"
+      }
+    },
+    "5fc074f7251b6d42feeaeb2534ad7b0ae1c748c65a3bdd914c4489816aba7eaa": {
+      "text": "Which team lost the 1974, 1978 and 2010 World Cup finals and has never won the trophy?",
+      "answers": {
+        "La Hongrie": "Hungary",
+        "La Tchécoslovaquie": "Czechoslovakia",
+        "Les Pays-Bas": "The Netherlands",
+        "La Suède": "Sweden"
+      }
+    },
+    "a30d2bcc719ea5576ba12c313ddd0b26220ff33869b751dfdd79fc74456d12d5": {
+      "text": "How many World Cup tournaments have Lionel Messi and Cristiano Ronaldo played in, a record after 2026?",
+      "answers": {
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7"
+      }
+    },
+    "be1c1611e34619939ef7ecd440a26c5581d8e1da11c2311dcee1d352fcb9095f": {
+      "text": "Which Cameroonian, like Zinedine Zidane, received two red cards at World Cups?",
+      "answers": {
+        "Samuel Eto'o": "Samuel Eto'o",
+        "Rigobert Song": "Rigobert Song",
+        "Patrick M'Boma": "Patrick M'Boma",
+        "Marc-Vivien Foé": "Marc-Vivien Foé"
+      }
+    },
+    "68a5b535b0a7fc7fbf71e9699be7ad8193ed3f02343e5dd4b6f20f507a4fa6be": {
+      "text": "Which country, making its debut in 2026, is the least populous ever to play at a World Cup?",
+      "answers": {
+        "Islande": "Iceland",
+        "Cap-Vert": "Cape Verde",
+        "Trinité-et-Tobago": "Trinidad and Tobago",
+        "Curaçao": "Curaçao"
+      }
+    },
+    "47c91fa751abf684894e5622658869528cc49ade272e4ca6b86baeb631a408cc": {
+      "text": "After 2026, which player holds the record for most World Cup matches, with 34?",
+      "answers": {
+        "Lothar Matthäus": "Lothar Matthäus",
+        "Cristiano Ronaldo": "Cristiano Ronaldo",
+        "Miroslav Klose": "Miroslav Klose",
+        "Lionel Messi": "Lionel Messi"
+      }
+    },
+    "70718ab230e7dfe135551d64d4a5c811b0b8a5c87d9fb31ac05bf4a8fd4393ec": {
+      "text": "Against which team did France draw 0-0 at the 2002 World Cup?",
+      "answers": {
+        "Le Sénégal": "Senegal",
+        "Le Danemark": "Denmark",
+        "La Suisse": "Switzerland",
+        "L'Uruguay": "Uruguay"
+      }
     }
   },
-  "reviewSources": ["https://www.service-public.gouv.fr/particuliers/vosdroits/F1157", "https://science.nasa.gov/sun/auroras/", "https://www.ea.com/games/apex-legends/apex-legends/seasons/amped"]
+  "reviewSources": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F1157",
+    "https://science.nasa.gov/sun/auroras/",
+    "https://www.ea.com/games/apex-legends/apex-legends/seasons/amped"
+  ]
 }

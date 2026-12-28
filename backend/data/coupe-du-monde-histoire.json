@@ -400,14 +400,15 @@
     "correct": 1
   },
   {
-    "text": "Quel joueur allemand est, à fin 2025, le meilleur buteur de l'histoire des phases finales de Coupe du Monde ?",
+    "text": "Quel joueur détient, après l'édition 2026, le record de buts en phases finales de Coupe du Monde ?",
     "answers": [
-      "Gerd Müller",
+      "Kylian Mbappé",
       "Miroslav Klose",
-      "Thomas Müller",
-      "Karl-Heinz Rummenigge"
+      "Lionel Messi",
+      "Ronaldo Nazário"
     ],
-    "correct": 1
+    "correct": 0,
+    "difficulty": "expert"
   },
   {
     "text": "Combien de buts Miroslav Klose inscrit-il au total sur l'ensemble de ses phases finales de Coupe du Monde ?",
@@ -510,14 +511,15 @@
     "correct": 1
   },
   {
-    "text": "Combien d'équipes participeront à la phase finale de la Coupe du Monde 2026, contre 32 auparavant ?",
+    "text": "Combien d'équipes ont participé à la phase finale de la Coupe du Monde 2026, contre 32 auparavant ?",
     "answers": [
       "36",
       "40",
-      "48",
-      "56"
+      "56",
+      "48"
     ],
-    "correct": 2
+    "correct": 3,
+    "difficulty": "hard"
   },
   {
     "text": "En 1950, quel résultat surprise reste connu sous le nom de « Maracanazo » ?",
@@ -720,14 +722,15 @@
     "correct": 2
   },
   {
-    "text": "Quelle est la seule sélection européenne à avoir remporté une Coupe du Monde disputée sur le continent américain ?",
+    "text": "Quelle fut la première sélection européenne à remporter une Coupe du Monde disputée sur le continent américain ?",
     "answers": [
-      "L'Italie en 1970",
       "L'Allemagne en 2014",
-      "L'Espagne en 1994",
+      "L'Italie en 1970",
+      "L'Espagne en 2026",
       "La France en 1986"
     ],
-    "correct": 1
+    "correct": 0,
+    "difficulty": "expert"
   },
   {
     "text": "Quel pays remporte la Coupe du Monde 2010, sa toute première, en battant les Pays-Bas en finale ?",
@@ -740,14 +743,15 @@
     "correct": 1
   },
   {
-    "text": "Quel est le seul joueur néerlandais à avoir disputé trois finales de Coupe du Monde sans jamais la remporter (1974, 1978, en tant que légende du foot total) ?",
+    "text": "Quelle sélection a perdu les finales de Coupe du Monde 1974, 1978 et 2010 sans jamais avoir remporté le trophée ?",
     "answers": [
-      "Marco van Basten",
-      "Johan Cruyff",
-      "Dennis Bergkamp",
-      "Ruud Gullit"
+      "La Hongrie",
+      "La Tchécoslovaquie",
+      "Les Pays-Bas",
+      "La Suède"
     ],
-    "correct": 1
+    "correct": 2,
+    "difficulty": "hard"
   },
   {
     "text": "Comment appelle-t-on le style de jeu néerlandais des années 1970, basé sur la mobilité et la polyvalence collective ?",
@@ -1000,15 +1004,15 @@
     "correct": 2
   },
   {
-    "text": "Quel joueur détient le record du nombre de Coupes du Monde disputées en tant que joueur (5 éditions) ?",
+    "text": "À combien d'éditions de la Coupe du Monde Lionel Messi et Cristiano Ronaldo ont-ils joué, un record après 2026 ?",
     "answers": [
-      "Lionel Messi",
-      "Cristiano Ronaldo",
-      "Antonio Carbajal",
-      "Lothar Matthäus"
+      "6",
+      "4",
+      "5",
+      "7"
     ],
-    "correct": 3,
-    "difficulty": "difficile"
+    "correct": 0,
+    "difficulty": "hard"
   },
   {
     "text": "Quel pays organise la Coupe du Monde 1934 ?",
@@ -1319,15 +1323,15 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quel joueur a reçu le plus de cartons rouges dans l'histoire de la Coupe du Monde ?",
+    "text": "Quel Camerounais, comme Zinédine Zidane, a reçu deux cartons rouges en Coupe du Monde ?",
     "answers": [
+      "Samuel Eto'o",
       "Rigobert Song",
-      "Zinédine Zidane",
-      "Pablo Mastroeni",
-      "Diego Maradona"
+      "Patrick M'Boma",
+      "Marc-Vivien Foé"
     ],
-    "correct": 0,
-    "difficulty": "difficile"
+    "correct": 1,
+    "difficulty": "expert"
   },
   {
     "text": "Quel stade accueille la finale de la Coupe du Monde 2022 ?",
@@ -1385,15 +1389,15 @@
     "difficulty": "facile"
   },
   {
-    "text": "Quel est le plus petit pays (en population) à avoir participé à une phase finale de Coupe du Monde ?",
+    "text": "Quel pays, qui a fait ses débuts en 2026, est le moins peuplé à avoir disputé une Coupe du Monde ?",
     "answers": [
       "Islande",
+      "Cap-Vert",
       "Trinité-et-Tobago",
-      "Curaçao",
-      "Haïti"
+      "Curaçao"
     ],
-    "correct": 0,
-    "difficulty": "difficile"
+    "correct": 3,
+    "difficulty": "expert"
   },
   {
     "text": "En 1950, quel joueur américain inscrit le but de la victoire surprise des États-Unis contre l'Angleterre ?",
@@ -1429,15 +1433,15 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel joueur détient le record du nombre de sélections en Coupe du Monde (25 matchs) ?",
+    "text": "Quel joueur détient, après 2026, le record de matchs disputés en Coupe du Monde, avec 34 rencontres ?",
     "answers": [
+      "Lothar Matthäus",
+      "Cristiano Ronaldo",
       "Miroslav Klose",
-      "Cafu",
-      "Paolo Maldini",
-      "Lothar Matthäus"
+      "Lionel Messi"
     ],
     "correct": 3,
-    "difficulty": "difficile"
+    "difficulty": "expert"
   },
   {
     "text": "Quel entraîneur français mène le Brésil au titre en 1970 ?",
