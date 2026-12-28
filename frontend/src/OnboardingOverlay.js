@@ -9,7 +9,6 @@ import SFX from './sounds';
 import { BrandLogo } from './Brand';
 
 const ONBOARDING_KEY = 'quizzup-onboarded';
-const ONBOARDING_NAME_KEY = 'quizzup-name';
 
 function useLocalStorage(key, initial) {
   const [value, setValue] = useState(() => {
@@ -26,7 +25,7 @@ export function useOnboarding() {
   return { isFirstTime, markDone };
 }
 
-export function OnboardingOverlay({ onComplete, defaultName }) {
+export function OnboardingOverlay({ onComplete, defaultName, saving = false, error = '' }) {
   const { t } = useI18n();
   const [step, setStep] = useState(0);
   const [name, setName] = useState(defaultName.replace(/^Joueur\d+/, ''));
@@ -60,11 +59,9 @@ export function OnboardingOverlay({ onComplete, defaultName }) {
   }, [step]);
 
   const handleFinish = () => {
-    if (canProceedName) {
-      try { localStorage.setItem(ONBOARDING_NAME_KEY, name.trim()); } catch {}
-    }
+    if (saving || !canProceedName) return;
     SFX.gameStart?.() || SFX.correct();
-    onComplete(name.trim() || defaultName);
+    onComplete(name.trim());
   };
 
   const handleNext = () => {
@@ -158,8 +155,12 @@ export function OnboardingOverlay({ onComplete, defaultName }) {
               <div className="onb-feat">⚔️ <span>{t('onbFeat3')}</span></div>
             </div>
             {dots}
-            <button className="onb-btn primary large" onClick={handleFinish}>
-              {t('onbPlayFirst')}
+            {error && <>
+              <p className="onb-hint" role="alert">{error}</p>
+              <button className="onb-btn secondary" onClick={() => setStep(0)} disabled={saving}>{t('onbBack')}</button>
+            </>}
+            <button className="onb-btn primary large" onClick={handleFinish} disabled={saving} aria-busy={saving}>
+              {saving ? t('saving') : t('onbPlayFirst')}
             </button>
           </>
         )}

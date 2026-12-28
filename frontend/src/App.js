@@ -35,6 +35,7 @@ import { initAds, adsEnabled, countFinishedGame, interstitialThen, requestReward
 import { useI18n } from './i18n';
 import { useGameSocket } from './useGameSocket';
 import { OnboardingOverlay, useOnboarding } from './OnboardingOverlay';
+import { createOnboardingProfileController } from './OnboardingProfile';
 import { useDailyStreak } from './DailyStreak';
 import { ChallengeReceiver } from './ChallengeLink';
 import { useNotifications, NotificationContainer } from './NotificationSystem';
@@ -252,6 +253,24 @@ function AppContent() {
     },
     onPendingClear: clearPending,
   });
+
+  const [onboardingSave, setOnboardingSave] = useState({ pending: false, error: null });
+  const onboardingSendRef = useRef(connect);
+  onboardingSendRef.current = connect;
+  const onboardingProfileRef = useRef(null);
+  if (!onboardingProfileRef.current) {
+    onboardingProfileRef.current = createOnboardingProfileController({
+      send: message => onboardingSendRef.current(message),
+      onState: setOnboardingSave,
+      onSaved: profile => {
+        setName(profile.name);
+        if (profile.avatar) setAvatar(profile.avatar);
+        markDone();
+        setShowOnboarding(false);
+      },
+    });
+  }
+  useEffect(() => () => onboardingProfileRef.current.dispose(), []);
 
   const leaveGame = useLeaveGame({ send: sendSocket, onLeft: data => {
     bootSessionRef.current = null; writeLiveSession(null); matchActionRef.current = null;
@@ -718,6 +737,7 @@ function AppContent() {
         }
         break;
       case 'profile_updated':
+        onboardingProfileRef.current.consume(data);
         clearPending();
         if (data.profile) {
           if (data.profile.name) setName(data.profile.name);
@@ -726,6 +746,7 @@ function AppContent() {
         showToast(t('profileUpdated'), 'success');
         break;
       case 'profile_update_failed': {
+        onboardingProfileRef.current.consume(data);
         clearPending();
         const key = { CONTENT_NOT_ALLOWED: 'contentNotAllowed', AVATAR_NOT_OWNED: 'avatarNotOwned' }[data.code];
         showToast(t(key || 'profileUpdateUnavailable'), 'error');
@@ -1166,14 +1187,9 @@ function AppContent() {
     return (
       <div className="app">
         <OnboardingOverlay
-          onComplete={(chosenName) => {
-            markDone();
-            setShowOnboarding(false);
-            if (chosenName) {
-              setName(chosenName);
-              try { localStorage.setItem('quizzup-name', chosenName); } catch {}
-            }
-          }}
+          onComplete={chosenName => onboardingProfileRef.current.request(chosenName, avatar)}
+          saving={onboardingSave.pending}
+          error={onboardingSave.error ? t({ CONTENT_NOT_ALLOWED: 'contentNotAllowed', INVALID_NAME: 'onbNameHint' }[onboardingSave.error] || 'profileUpdateUnavailable') : ''}
           defaultName={name}
         />
       </div>
