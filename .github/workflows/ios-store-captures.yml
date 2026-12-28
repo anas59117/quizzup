@@ -102,7 +102,7 @@ jobs:
             Tests/SocketPlayback/SocketPlayback.swift -o "$RUNNER_TEMP/native-socket-playback"
           "$RUNNER_TEMP/native-socket-playback"
       - name: Install XcodeGen
-        run: brew install xcodegen
+        run: bash scripts/install-xcodegen.sh
       - name: Generate simulator project
         run: xcodegen generate
       - name: Compile dedicated capture build without credentials
