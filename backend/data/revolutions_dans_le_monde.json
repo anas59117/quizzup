@@ -24,16 +24,17 @@
     "format": "date"
   },
   {
-    "text": "Quel repère révolutionnaire correspond à la Déclaration d'indépendance américaine ?",
+    "text": "En quelle année la Déclaration d’indépendance américaine a-t-elle été adoptée ?",
     "answers": [
-      "14 juillet 1789",
-      "1791-1804",
+      "1789",
+      "1804",
       "1848",
       "1776"
     ],
     "correct": 3,
     "fact": "legacy-03",
-    "format": "date"
+    "format": "date",
+    "editorialSource": "https://www.archives.gov/founding-docs/declaration"
   },
   {
     "text": "À quelle date, quel pays ou mouvement associe-t-on la prise de la Bastille ?",

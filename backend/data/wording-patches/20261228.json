@@ -1,0 +1,1423 @@
+{
+  "date": "2026-12-28",
+  "baselineCommit": "570468288fb6b6754527a0577e23e4a39519e674",
+  "method": "Forty targeted bilingual wording repairs; reviewed replacements of subjective prompts; legacy translations retained for saved games",
+  "questions": 40,
+  "untouchedQuestions": 40862,
+  "untouchedSourceDigest": "1589c329b3b17a78e853f1f215b4b1e5879f53230ccfb507cd3d5bf17bec36a3",
+  "edits": [
+    {
+      "topic": "biopics_celebres",
+      "index": 28,
+      "original": {
+        "text": "De quels mémoires le film est-il adapté ?",
+        "answers": [
+          "Ceux de Jane Hawking",
+          "Ceux de Stephen Hawking",
+          "Ceux de Roger Penrose",
+          "Ceux de Kip Thorne"
+        ],
+        "correct": 0,
+        "difficulty": "difficile"
+      },
+      "fr": {
+        "text": "De quels mémoires le film Une merveilleuse histoire du temps est-il adapté ?",
+        "answers": [
+          "Ceux de Jane Hawking",
+          "Ceux de Stephen Hawking",
+          "Ceux de Roger Penrose",
+          "Ceux de Kip Thorne"
+        ],
+        "correct": 0,
+        "difficulty": "difficile"
+      },
+      "en": {
+        "text": "Whose memoirs was The Theory of Everything adapted from?",
+        "answers": [
+          "Jane Hawking’s",
+          "Stephen Hawking’s",
+          "Roger Penrose’s",
+          "Kip Thorne’s"
+        ]
+      }
+    },
+    {
+      "topic": "biopics_celebres",
+      "index": 29,
+      "original": {
+        "text": "Quel Oscar Eddie Redmayne a-t-il gagné pour ce film ?",
+        "answers": [
+          "Meilleur acteur dans un second rôle",
+          "Meilleur acteur",
+          "Meilleur scénario adapté",
+          "Meilleur film"
+        ],
+        "correct": 1,
+        "difficulty": "expert"
+      },
+      "fr": {
+        "text": "Quel Oscar Eddie Redmayne a-t-il remporté pour Une merveilleuse histoire du temps ?",
+        "answers": [
+          "Meilleur acteur dans un second rôle",
+          "Meilleur acteur",
+          "Meilleur scénario adapté",
+          "Meilleur film"
+        ],
+        "correct": 1,
+        "difficulty": "expert",
+        "editorialSource": "https://www.oscars.org/oscars/ceremonies/2015"
+      },
+      "en": {
+        "text": "Which Oscar did Eddie Redmayne win for The Theory of Everything?",
+        "answers": [
+          "Best Supporting Actor",
+          "Best Actor",
+          "Best Adapted Screenplay",
+          "Best Picture"
+        ]
+      }
+    },
+    {
+      "topic": "biopics_celebres",
+      "index": 54,
+      "original": {
+        "text": "Quel Oscar Reese Witherspoon a-t-elle remporté pour ce film ?",
+        "answers": [
+          "Meilleure actrice dans un second rôle",
+          "Meilleure chanson",
+          "Meilleure actrice",
+          "Meilleur scénario"
+        ],
+        "correct": 2,
+        "difficulty": "expert"
+      },
+      "fr": {
+        "text": "Quel Oscar Reese Witherspoon a-t-elle remporté pour Walk the Line ?",
+        "answers": [
+          "Meilleure actrice dans un second rôle",
+          "Meilleure chanson",
+          "Meilleure actrice",
+          "Meilleur scénario"
+        ],
+        "correct": 2,
+        "difficulty": "expert",
+        "editorialSource": "https://www.oscars.org/oscars/ceremonies/2006"
+      },
+      "en": {
+        "text": "Which Oscar did Reese Witherspoon win for Walk the Line?",
+        "answers": [
+          "Best Supporting Actress",
+          "Best Original Song",
+          "Best Actress",
+          "Best Original Screenplay"
+        ]
+      }
+    },
+    {
+      "topic": "biopics_celebres",
+      "index": 63,
+      "original": {
+        "text": "Quel procédé narratif distingue le film ?",
+        "answers": [
+          "Une narration entièrement muette",
+          "Un récit en temps réel",
+          "Des images uniquement documentaires",
+          "Des entretiens contradictoires en faux documentaire"
+        ],
+        "correct": 3,
+        "difficulty": "difficile"
+      },
+      "fr": {
+        "text": "Quel procédé narratif caractérise Moi, Tonya ?",
+        "answers": [
+          "Une narration entièrement muette",
+          "Un récit en temps réel",
+          "Des images uniquement documentaires",
+          "Des entretiens contradictoires en faux documentaire"
+        ],
+        "correct": 3,
+        "difficulty": "difficile"
+      },
+      "en": {
+        "text": "Which storytelling device is used in I, Tonya?",
+        "answers": [
+          "An entirely silent narrative",
+          "A story told in real time",
+          "Only documentary footage",
+          "Conflicting mock-documentary interviews"
+        ]
+      }
+    },
+    {
+      "topic": "biopics_celebres",
+      "index": 94,
+      "original": {
+        "text": "Quel autre Oscar que celui de Robert De Niro le film a-t-il remporté ?",
+        "answers": [
+          "Meilleur film",
+          "Meilleure photographie",
+          "Meilleur montage",
+          "Meilleur scénario"
+        ],
+        "correct": 2,
+        "difficulty": "expert"
+      },
+      "fr": {
+        "text": "Outre celui du meilleur acteur remporté par Robert De Niro, quel Oscar Raging Bull a-t-il obtenu ?",
+        "answers": [
+          "Meilleur film",
+          "Meilleure photographie",
+          "Meilleur montage",
+          "Meilleur scénario"
+        ],
+        "correct": 2,
+        "difficulty": "expert",
+        "editorialSource": "https://www.oscars.org/oscars/ceremonies/1981"
+      },
+      "en": {
+        "text": "Besides Robert De Niro’s Best Actor award, which Oscar did Raging Bull win?",
+        "answers": [
+          "Best Picture",
+          "Best Cinematography",
+          "Best Film Editing",
+          "Best Original Screenplay"
+        ]
+      }
+    },
+    {
+      "topic": "merveilles_du_monde",
+      "index": 14,
+      "original": {
+        "text": "Comment Zeus était-il représenté dans cette œuvre monumentale ?",
+        "answers": [
+          "Debout avec un arc",
+          "À cheval",
+          "Assis sur un trône",
+          "Conduisant un char"
+        ],
+        "correct": 2,
+        "difficulty": "expert"
+      },
+      "fr": {
+        "text": "Dans la statue de Zeus à Olympie, dans quelle position le dieu était-il représenté ?",
+        "answers": [
+          "Debout avec un arc",
+          "À cheval",
+          "Assis sur un trône",
+          "Conduisant un char"
+        ],
+        "correct": 2,
+        "difficulty": "expert"
+      },
+      "en": {
+        "text": "In the statue of Zeus at Olympia, how was the god depicted?",
+        "answers": [
+          "Standing with a bow",
+          "On horseback",
+          "Seated on a throne",
+          "Driving a chariot"
+        ]
+      }
+    },
+    {
+      "topic": "bruno_mars",
+      "index": 25,
+      "original": {
+        "text": "Vers quel artiste les « hooligans » du titre de son premier album sont-ils destinés, selon lui ?",
+        "answers": [
+          "Les femmes",
+          "Les hommes",
+          "Ses musiciens",
+          "Ses frères et sœurs"
+        ],
+        "correct": 1,
+        "difficulty": "expert"
+      },
+      "fr": {
+        "text": "Selon Bruno Mars, à quel public le mot « Hooligans » s’adresse-t-il dans le titre Doo-Wops & Hooligans ?",
+        "answers": [
+          "Les femmes",
+          "Les hommes",
+          "Ses musiciens",
+          "Ses frères et sœurs"
+        ],
+        "correct": 1,
+        "difficulty": "expert",
+        "editorialSource": "https://en.wikipedia.org/wiki/Doo-Wops_%26_Hooligans"
+      },
+      "en": {
+        "text": "According to Bruno Mars, which audience does “Hooligans” address in the title Doo-Wops & Hooligans?",
+        "answers": [
+          "Women",
+          "Men",
+          "His backing musicians",
+          "His siblings"
+        ]
+      }
+    },
+    {
+      "topic": "ronaldinho",
+      "index": 0,
+      "original": {
+        "text": "Quel est le prénom complet le plus connu de Ronaldinho ?",
+        "answers": [
+          "Ronaldo de Assis Moreira",
+          "Rivaldo Vítor Borba",
+          "Ronaldo Luís Nazário",
+          "Romário de Souza"
+        ],
+        "correct": 0
+      },
+      "fr": {
+        "text": "Quel est le nom complet de Ronaldinho ?",
+        "answers": [
+          "Ronaldo de Assis Moreira",
+          "Rivaldo Vítor Borba",
+          "Ronaldo Luís Nazário",
+          "Romário de Souza"
+        ],
+        "correct": 0
+      },
+      "en": {
+        "text": "What is Ronaldinho’s full name?",
+        "answers": [
+          "Ronaldo de Assis Moreira",
+          "Rivaldo Vítor Borba",
+          "Ronaldo Luís Nazário",
+          "Romário de Souza"
+        ]
+      }
+    },
+    {
+      "topic": "lionel_messi",
+      "index": 29,
+      "original": {
+        "text": "Quel est le vrai prénom complet de Messi ?",
+        "answers": [
+          "Lionel Andrés Messi",
+          "Lionel Alejandro Messi",
+          "Lionel Fernando Messi",
+          "Lionel Gabriel Messi"
+        ],
+        "correct": 0
+      },
+      "fr": {
+        "text": "Quel est le nom complet de Lionel Messi ?",
+        "answers": [
+          "Lionel Andrés Messi",
+          "Lionel Alejandro Messi",
+          "Lionel Fernando Messi",
+          "Lionel Gabriel Messi"
+        ],
+        "correct": 0
+      },
+      "en": {
+        "text": "What is Lionel Messi’s full name?",
+        "answers": [
+          "Lionel Andrés Messi",
+          "Lionel Alejandro Messi",
+          "Lionel Fernando Messi",
+          "Lionel Gabriel Messi"
+        ]
+      }
+    },
+    {
+      "topic": "cristiano_ronaldo",
+      "index": 19,
+      "original": {
+        "text": "Quel est le vrai prénom complet de Cristiano Ronaldo ?",
+        "answers": [
+          "Cristiano Ronaldo dos Santos Aveiro",
+          "Cristiano Ronaldo Nazário",
+          "Cristiano Ronaldo Fernandes",
+          "Cristiano Ronaldo da Silva"
+        ],
+        "correct": 0
+      },
+      "fr": {
+        "text": "Quel est le nom complet de Cristiano Ronaldo ?",
+        "answers": [
+          "Cristiano Ronaldo dos Santos Aveiro",
+          "Cristiano Ronaldo Nazário",
+          "Cristiano Ronaldo Fernandes",
+          "Cristiano Ronaldo da Silva"
+        ],
+        "correct": 0
+      },
+      "en": {
+        "text": "What is Cristiano Ronaldo’s full name?",
+        "answers": [
+          "Cristiano Ronaldo dos Santos Aveiro",
+          "Cristiano Ronaldo Nazário",
+          "Cristiano Ronaldo Fernandes",
+          "Cristiano Ronaldo da Silva"
+        ]
+      }
+    },
+    {
+      "topic": "taylor_swift",
+      "index": 100,
+      "original": {
+        "text": "Quel est le prénom complet de Taylor Swift ?",
+        "answers": [
+          "Taylor Alison Swift",
+          "Taylor Marie Swift",
+          "Taylor Rose Swift",
+          "Taylor Ann Swift"
+        ],
+        "correct": 0,
+        "difficulty": "facile"
+      },
+      "fr": {
+        "text": "Quel est le nom complet de Taylor Swift ?",
+        "answers": [
+          "Taylor Alison Swift",
+          "Taylor Marie Swift",
+          "Taylor Rose Swift",
+          "Taylor Ann Swift"
+        ],
+        "correct": 0,
+        "difficulty": "facile"
+      },
+      "en": {
+        "text": "What is Taylor Swift’s full name?",
+        "answers": [
+          "Taylor Alison Swift",
+          "Taylor Marie Swift",
+          "Taylor Rose Swift",
+          "Taylor Ann Swift"
+        ]
+      }
+    },
+    {
+      "topic": "michael_jordan",
+      "index": 49,
+      "original": {
+        "text": "Quel est le prénom complet de Michael Jordan ?",
+        "answers": [
+          "Michael Joseph Jordan",
+          "Michael Jeffrey Jordan",
+          "Michael James Jordan",
+          "Michael John Jordan"
+        ],
+        "correct": 1
+      },
+      "fr": {
+        "text": "Quel est le nom complet de Michael Jordan ?",
+        "answers": [
+          "Michael Joseph Jordan",
+          "Michael Jeffrey Jordan",
+          "Michael James Jordan",
+          "Michael John Jordan"
+        ],
+        "correct": 1
+      },
+      "en": {
+        "text": "What is Michael Jordan’s full name?",
+        "answers": [
+          "Michael Joseph Jordan",
+          "Michael Jeffrey Jordan",
+          "Michael James Jordan",
+          "Michael John Jordan"
+        ]
+      }
+    },
+    {
+      "topic": "equipe_de_france_football",
+      "index": 124,
+      "original": {
+        "text": "Quel joueur italien Marco Materazzi a-t-il provoqué en finale 2006 ?",
+        "answers": [
+          "Thierry Henry",
+          "Patrick Vieira",
+          "Zinédine Zidane",
+          "David Trezeguet"
+        ],
+        "correct": 2,
+        "difficulty": "moyen"
+      },
+      "fr": {
+        "text": "Lors de la finale du Mondial 2006, quel joueur français a été provoqué par Marco Materazzi ?",
+        "answers": [
+          "Thierry Henry",
+          "Patrick Vieira",
+          "Zinédine Zidane",
+          "David Trezeguet"
+        ],
+        "correct": 2,
+        "difficulty": "moyen"
+      },
+      "en": {
+        "text": "In the 2006 World Cup final, which French player was provoked by Marco Materazzi?",
+        "answers": [
+          "Thierry Henry",
+          "Patrick Vieira",
+          "Zinedine Zidane",
+          "David Trezeguet"
+        ]
+      }
+    },
+    {
+      "topic": "mode_defiles",
+      "index": 1,
+      "original": {
+        "text": "Quel rythme ou saison est associé à Paris Fashion Week ?",
+        "answers": [
+          "Une édition annuelle",
+          "Deux grandes saisons annuelles",
+          "Deux éditions principales par an",
+          "Une édition tous les quatre ans"
+        ],
+        "correct": 1
+      },
+      "fr": {
+        "text": "Quelles saisons structurent les collections de prêt-à-porter féminin de la Fashion Week de Paris ?",
+        "answers": [
+          "Printemps-hiver et été-automne",
+          "Printemps-été et automne-hiver",
+          "Printemps-automne et été-hiver",
+          "Des collections sans distinction de saison"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.fhcm.paris/en/the-events-of-fhcm"
+      },
+      "en": {
+        "text": "Which seasons define the womenswear ready-to-wear collections at Paris Fashion Week?",
+        "answers": [
+          "Spring/Winter and Summer/Autumn",
+          "Spring/Summer and Autumn/Winter",
+          "Spring/Autumn and Summer/Winter",
+          "Collections with no seasonal distinction"
+        ]
+      }
+    },
+    {
+      "topic": "mode_defiles",
+      "index": 6,
+      "original": {
+        "text": "Quel rythme ou saison est associé à Milan Fashion Week ?",
+        "answers": [
+          "Une édition mensuelle",
+          "Une saison unique",
+          "Deux grandes saisons annuelles",
+          "Deux éditions par an"
+        ],
+        "correct": 2
+      },
+      "fr": {
+        "text": "Quelles saisons structurent les collections de prêt-à-porter féminin de la Fashion Week de Milan ?",
+        "answers": [
+          "Printemps-hiver et été-automne",
+          "Printemps-automne et été-hiver",
+          "Printemps-été et automne-hiver",
+          "Des collections sans distinction de saison"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fhcm.paris/en/the-events-of-fhcm"
+      },
+      "en": {
+        "text": "Which seasons define the womenswear ready-to-wear collections at Milan Fashion Week?",
+        "answers": [
+          "Spring/Winter and Summer/Autumn",
+          "Spring/Autumn and Summer/Winter",
+          "Spring/Summer and Autumn/Winter",
+          "Collections with no seasonal distinction"
+        ]
+      }
+    },
+    {
+      "topic": "mode_defiles",
+      "index": 11,
+      "original": {
+        "text": "Quel rythme ou saison est associé à London Fashion Week ?",
+        "answers": [
+          "Un gala annuel au printemps",
+          "Une édition annuelle",
+          "Deux éditions principales par an",
+          "Deux grandes saisons annuelles"
+        ],
+        "correct": 3
+      },
+      "fr": {
+        "text": "Quelles saisons structurent les collections de prêt-à-porter féminin de la Fashion Week de Londres ?",
+        "answers": [
+          "Printemps-hiver et été-automne",
+          "Printemps-automne et été-hiver",
+          "Des collections sans distinction de saison",
+          "Printemps-été et automne-hiver"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.fhcm.paris/en/the-events-of-fhcm"
+      },
+      "en": {
+        "text": "Which seasons define the womenswear ready-to-wear collections at London Fashion Week?",
+        "answers": [
+          "Spring/Winter and Summer/Autumn",
+          "Spring/Autumn and Summer/Winter",
+          "Collections with no seasonal distinction",
+          "Spring/Summer and Autumn/Winter"
+        ]
+      }
+    },
+    {
+      "topic": "mode_defiles",
+      "index": 16,
+      "original": {
+        "text": "Quel rythme ou saison est associé à New York Fashion Week ?",
+        "answers": [
+          "Deux grandes saisons annuelles",
+          "Une édition tous les quatre ans",
+          "Une édition mensuelle",
+          "Une saison unique"
+        ],
+        "correct": 0
+      },
+      "fr": {
+        "text": "Quelles saisons structurent les collections de prêt-à-porter féminin de la Fashion Week de New York ?",
+        "answers": [
+          "Printemps-été et automne-hiver",
+          "Printemps-hiver et été-automne",
+          "Printemps-automne et été-hiver",
+          "Des collections sans distinction de saison"
+        ],
+        "correct": 0,
+        "editorialSource": "https://www.fhcm.paris/en/the-events-of-fhcm"
+      },
+      "en": {
+        "text": "Which seasons define the womenswear ready-to-wear collections at New York Fashion Week?",
+        "answers": [
+          "Spring/Summer and Autumn/Winter",
+          "Spring/Winter and Summer/Autumn",
+          "Spring/Autumn and Summer/Winter",
+          "Collections with no seasonal distinction"
+        ]
+      }
+    },
+    {
+      "topic": "streamers_internationaux",
+      "index": 3,
+      "original": {
+        "text": "Quel collectif, club ou projet est associé à Ninja ?",
+        "answers": [
+          "Mogul Moves",
+          "OfflineTV and Friends",
+          "One True King",
+          "Mixer puis Twitch"
+        ],
+        "correct": 3
+      },
+      "fr": {
+        "text": "Quelle plateforme Ninja a-t-il rejointe pour diffuser en exclusivité en août 2019 ?",
+        "answers": [
+          "Twitch",
+          "YouTube Gaming",
+          "Facebook Gaming",
+          "Mixer"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.globenewswire.com/news-release/2019/08/01/1895868/0/en/Ninja-Comes-to-Microsoft-s-Mixer.html",
+        "fact": "wording-20261228-streamers_internationaux-4"
+      },
+      "en": {
+        "text": "Which platform did Ninja join to stream exclusively in August 2019?",
+        "answers": [
+          "Twitch",
+          "YouTube Gaming",
+          "Facebook Gaming",
+          "Mixer"
+        ]
+      }
+    },
+    {
+      "topic": "etats_unis_culture_generale",
+      "index": 2,
+      "original": {
+        "text": "Quel repère correspond à la Constitution fédérale ?",
+        "answers": [
+          "1803",
+          "1861-1865",
+          "le 13e amendement",
+          "1787"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "fr": {
+        "text": "En quelle année la Constitution des États-Unis a-t-elle été signée ?",
+        "answers": [
+          "1776",
+          "1789",
+          "1791",
+          "1787"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date",
+        "editorialSource": "https://www.archives.gov/founding-docs/constitution"
+      },
+      "en": {
+        "text": "In which year was the United States Constitution signed?",
+        "answers": [
+          "1776",
+          "1789",
+          "1791",
+          "1787"
+        ]
+      }
+    },
+    {
+      "topic": "etats_unis_culture_generale",
+      "index": 36,
+      "original": {
+        "text": "À quelle date, quel lieu ou quelle notion associe-t-on la Cour suprême ?",
+        "answers": [
+          "neuf juges lorsque tous les sièges sont pourvus",
+          "le Sénat et la Chambre des représentants",
+          "les cinquante États",
+          "1776"
+        ],
+        "correct": 0,
+        "fact": "legacy-45"
+      },
+      "fr": {
+        "text": "En 2026, combien de juges siègent à la Cour suprême des États-Unis lorsque tous les postes sont pourvus ?",
+        "answers": [
+          "Neuf",
+          "Sept",
+          "Onze",
+          "Treize"
+        ],
+        "correct": 0,
+        "fact": "legacy-45",
+        "editorialSource": "https://www.supremecourt.gov/about/justices.aspx"
+      },
+      "en": {
+        "text": "In 2026, how many justices sit on the US Supreme Court when all seats are filled?",
+        "answers": [
+          "Nine",
+          "Seven",
+          "Eleven",
+          "Thirteen"
+        ]
+      }
+    },
+    {
+      "topic": "etats_unis_culture_generale",
+      "index": 37,
+      "original": {
+        "text": "Quel repère correspond à la Cour suprême ?",
+        "answers": [
+          "le Sénat et la Chambre des représentants",
+          "neuf juges lorsque tous les sièges sont pourvus",
+          "les cinquante États",
+          "1776"
+        ],
+        "correct": 1,
+        "fact": "legacy-45"
+      },
+      "fr": {
+        "text": "Comment appelle-t-on l’ensemble formé par le Sénat et la Chambre des représentants aux États-Unis ?",
+        "answers": [
+          "Le Cabinet",
+          "Le Congrès",
+          "La Cour suprême",
+          "Le Collège électoral"
+        ],
+        "correct": 1,
+        "fact": "wording-20261228-etats_unis_culture_generale-38",
+        "editorialSource": "https://www.whitehouse.gov/about-the-white-house/our-government/the-legislative-branch/"
+      },
+      "en": {
+        "text": "What is the body made up of the US Senate and House of Representatives called?",
+        "answers": [
+          "The Cabinet",
+          "Congress",
+          "The Supreme Court",
+          "The Electoral College"
+        ]
+      }
+    },
+    {
+      "topic": "histoire_antique",
+      "index": 2,
+      "original": {
+        "text": "Quel repère historique correspond aux hiéroglyphes ?",
+        "answers": [
+          "Babylone",
+          "Athènes",
+          "Sparte",
+          "l'Égypte antique"
+        ],
+        "correct": 3,
+        "fact": "legacy-03"
+      },
+      "fr": {
+        "text": "Quelle civilisation antique utilisait les hiéroglyphes sur les murs des temples de Louxor et de Karnak ?",
+        "answers": [
+          "La civilisation babylonienne",
+          "La civilisation athénienne",
+          "La civilisation spartiate",
+          "La civilisation égyptienne"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "editorialSource": "https://whc.unesco.org/en/list/87/"
+      },
+      "en": {
+        "text": "Which ancient civilization used hieroglyphs on the walls of the temples at Luxor and Karnak?",
+        "answers": [
+          "Babylonian civilization",
+          "Athenian civilization",
+          "Spartan civilization",
+          "Egyptian civilization"
+        ]
+      }
+    },
+    {
+      "topic": "histoire_antique",
+      "index": 4,
+      "original": {
+        "text": "Quel repère historique correspond au code d'Hammurabi ?",
+        "answers": [
+          "Athènes",
+          "Babylone",
+          "Sparte",
+          "Rome et Carthage"
+        ],
+        "correct": 1,
+        "fact": "legacy-05"
+      },
+      "fr": {
+        "text": "À quelle cité mésopotamienne le Code d’Hammurabi est-il lié ?",
+        "answers": [
+          "Athènes",
+          "Babylone",
+          "Sparte",
+          "Rome"
+        ],
+        "correct": 1,
+        "fact": "legacy-05"
+      },
+      "en": {
+        "text": "Which Mesopotamian city is associated with the Code of Hammurabi?",
+        "answers": [
+          "Athens",
+          "Babylon",
+          "Sparta",
+          "Rome"
+        ]
+      }
+    },
+    {
+      "topic": "moyen_age",
+      "index": 2,
+      "original": {
+        "text": "Quel repère médiéval correspond au couronnement impérial de Charlemagne ?",
+        "answers": [
+          "1066",
+          "1095",
+          "1099",
+          "800"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "fr": {
+        "text": "En quelle année Charlemagne a-t-il été couronné empereur ?",
+        "answers": [
+          "1066",
+          "1095",
+          "1099",
+          "800"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "en": {
+        "text": "In which year was Charlemagne crowned emperor?",
+        "answers": [
+          "1066",
+          "1095",
+          "1099",
+          "800"
+        ]
+      }
+    },
+    {
+      "topic": "revolutions_dans_le_monde",
+      "index": 2,
+      "original": {
+        "text": "Quel repère révolutionnaire correspond à la Déclaration d'indépendance américaine ?",
+        "answers": [
+          "14 juillet 1789",
+          "1791-1804",
+          "1848",
+          "1776"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "fr": {
+        "text": "En quelle année la Déclaration d’indépendance américaine a-t-elle été adoptée ?",
+        "answers": [
+          "1789",
+          "1804",
+          "1848",
+          "1776"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date",
+        "editorialSource": "https://www.archives.gov/founding-docs/declaration"
+      },
+      "en": {
+        "text": "In which year was the US Declaration of Independence adopted?",
+        "answers": [
+          "1789",
+          "1804",
+          "1848",
+          "1776"
+        ]
+      }
+    },
+    {
+      "topic": "grandes_explorations",
+      "index": 2,
+      "original": {
+        "text": "Quel repère de l'histoire des explorations correspond au contournement du cap de Bonne-Espérance par Bartolomeu Dias ?",
+        "answers": [
+          "1498",
+          "1519-1522",
+          "1500",
+          "1488"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "fr": {
+        "text": "En quelle année Bartolomeu Dias a-t-il contourné le cap de Bonne-Espérance ?",
+        "answers": [
+          "1498",
+          "1522",
+          "1500",
+          "1488"
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "en": {
+        "text": "In which year did Bartolomeu Dias round the Cape of Good Hope?",
+        "answers": [
+          "1498",
+          "1522",
+          "1500",
+          "1488"
+        ]
+      }
+    },
+    {
+      "topic": "histoire_de_l_algerie",
+      "index": 2,
+      "original": {
+        "text": "Quel repère de l'histoire algérienne correspond au royaume numide de Massinissa ?",
+        "answers": [
+          "la période ottomane",
+          "1830",
+          "les années 1830 et 1840",
+          "le IIIe et le IIe siècle av. J.-C."
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "fr": {
+        "text": "À quels siècles avant notre ère le roi numide Massinissa a-t-il vécu ?",
+        "answers": [
+          "Aux IXe et VIIIe siècles av. J.-C.",
+          "Aux VIIe et VIe siècles av. J.-C.",
+          "Aux Ve et IVe siècles av. J.-C.",
+          "Aux IIIe et IIe siècles av. J.-C."
+        ],
+        "correct": 3,
+        "fact": "legacy-03",
+        "format": "date"
+      },
+      "en": {
+        "text": "In which centuries BC did the Numidian king Masinissa live?",
+        "answers": [
+          "The 9th and 8th centuries BC",
+          "The 7th and 6th centuries BC",
+          "The 5th and 4th centuries BC",
+          "The 3rd and 2nd centuries BC"
+        ]
+      }
+    },
+    {
+      "topic": "histoire_de_la_tunisie",
+      "index": 2,
+      "original": {
+        "text": "Quel repère de l'histoire tunisienne correspond à Hannibal Barca ?",
+        "answers": [
+          "146 av. J.-C.",
+          "l'Antiquité romaine",
+          "le VIIe siècle",
+          "la deuxième guerre punique"
+        ],
+        "correct": 3,
+        "fact": "legacy-03"
+      },
+      "fr": {
+        "text": "Durant quelle guerre Hannibal Barca a-t-il combattu Rome ?",
+        "answers": [
+          "La première guerre punique",
+          "La troisième guerre punique",
+          "La guerre du Péloponnèse",
+          "La deuxième guerre punique"
+        ],
+        "correct": 3,
+        "fact": "legacy-03"
+      },
+      "en": {
+        "text": "During which war did Hannibal Barca fight Rome?",
+        "answers": [
+          "The First Punic War",
+          "The Third Punic War",
+          "The Peloponnesian War",
+          "The Second Punic War"
+        ]
+      }
+    },
+    {
+      "topic": "inoxtag",
+      "index": 13,
+      "original": {
+        "text": "Quel YouTubeur est considéré comme le meilleur ami d'Inoxtag sur YouTube ?",
+        "answers": [
+          "Squeezie",
+          "Michou",
+          "TiboInShape",
+          "Locklear"
+        ],
+        "correct": 3
+      },
+      "fr": {
+        "text": "Quel manga Inoxtag a-t-il cocréé avec Basile Monnot et Charles Compain ?",
+        "answers": [
+          "Blitz",
+          "Dreamland",
+          "Radiant",
+          "Instinct"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.michel-lafon.fr/books/instinct---tome-3",
+        "fact": "wording-20261228-inoxtag-14"
+      },
+      "en": {
+        "text": "Which manga did Inoxtag co-create with Basile Monnot and Charles Compain?",
+        "answers": [
+          "Blitz",
+          "Dreamland",
+          "Radiant",
+          "Instinct"
+        ]
+      }
+    },
+    {
+      "topic": "inoxtag",
+      "index": 37,
+      "original": {
+        "text": "Quel autre YouTubeur a fait une vidéo de réaction au documentaire d'Inoxtag qui a buzzé ?",
+        "answers": [
+          "Squeezie",
+          "Sardoche",
+          "Léna Situations",
+          "Tous les gros créateurs en ont parlé"
+        ],
+        "correct": 3
+      },
+      "fr": {
+        "text": "Qui a réalisé Kaizen, le documentaire sur l’ascension de l’Everest par Inoxtag ?",
+        "answers": [
+          "Hugo Travers",
+          "Charles Villa",
+          "Alexandre Astier",
+          "Basile Monnot"
+        ],
+        "correct": 3,
+        "editorialSource": "https://www.film-documentaire.fr/4DACTION/w_fiche_film/73262",
+        "fact": "wording-20261228-inoxtag-38"
+      },
+      "en": {
+        "text": "Who directed Kaizen, the documentary about Inoxtag’s ascent of Everest?",
+        "answers": [
+          "Hugo Travers",
+          "Charles Villa",
+          "Alexandre Astier",
+          "Basile Monnot"
+        ]
+      }
+    },
+    {
+      "topic": "sdm",
+      "index": 41,
+      "original": {
+        "text": "Quel est l'emoji que les fans de SDM utilisent le plus ?",
+        "answers": [
+          "🎭",
+          "🚗",
+          "🦁",
+          "🌹"
+        ],
+        "correct": 1
+      },
+      "fr": {
+        "text": "Quel artiste est invité sur le morceau « Redescends » de SDM ?",
+        "answers": [
+          "Ninho",
+          "Tiakola",
+          "Gazo",
+          "Niska"
+        ],
+        "correct": 1,
+        "editorialSource": "https://music.apple.com/us/song/1654047116",
+        "fact": "wording-20261228-sdm-42"
+      },
+      "en": {
+        "text": "Which artist features on SDM’s track “Redescends”?",
+        "answers": [
+          "Ninho",
+          "Tiakola",
+          "Gazo",
+          "Niska"
+        ]
+      }
+    },
+    {
+      "topic": "aminematue",
+      "index": 6,
+      "original": {
+        "text": "Quel est le format vidéo le plus populaire d'AmineMaTue ?",
+        "answers": [
+          "Les tutoriels cuisine",
+          "Les documentaires",
+          "Les vidéos de réaction",
+          "Les cours de maths"
+        ],
+        "correct": 2
+      },
+      "fr": {
+        "text": "En 2022, quelles équipes de créateurs de contenu se sont affrontées au Eleven All Stars organisé par AmineMaTue ?",
+        "answers": [
+          "La France et l’Italie",
+          "La France et l’Allemagne",
+          "La France et l’Espagne",
+          "La France et le Portugal"
+        ],
+        "correct": 2,
+        "editorialSource": "https://fr.webedia-group.com/news/creators/webedia-partenaire-du-eleven-all-stars-damine",
+        "fact": "wording-20261228-aminematue-7"
+      },
+      "en": {
+        "text": "In 2022, which content-creator teams faced each other at Eleven All Stars, organized by AmineMaTue?",
+        "answers": [
+          "France and Italy",
+          "France and Germany",
+          "France and Spain",
+          "France and Portugal"
+        ]
+      }
+    },
+    {
+      "topic": "laylow",
+      "index": 14,
+      "original": {
+        "text": "Quel est le featuring le plus connu de l'album 'Trinity' ?",
+        "answers": [
+          "Joli Bébé ft. Rim'K",
+          "Megatron ft. SCH",
+          "Digital ft. Damso",
+          "Maladroit ft. Nekfeu"
+        ],
+        "correct": 0,
+        "difficulty": "moyen"
+      },
+      "fr": {
+        "text": "Quel rappeur est invité sur « BURNING MAN », un morceau de TRINITY de Laylow ?",
+        "answers": [
+          "Lomepal",
+          "SCH",
+          "Damso",
+          "Rim’K"
+        ],
+        "correct": 0,
+        "difficulty": "moyen",
+        "editorialSource": "https://www.youtube.com/watch?v=dAHxgrP-Mt8",
+        "fact": "wording-20261228-laylow-15"
+      },
+      "en": {
+        "text": "Which rapper features on “BURNING MAN” from Laylow’s TRINITY?",
+        "answers": [
+          "Lomepal",
+          "SCH",
+          "Damso",
+          "Rim’K"
+        ]
+      }
+    },
+    {
+      "topic": "plk",
+      "index": 50,
+      "original": {
+        "text": "Quel est le featuring le plus populaire de l'album 'Platinum' ?",
+        "answers": [
+          "Avec Gambi",
+          "Avec Ninho",
+          "Avec SCH",
+          "Avec Damso"
+        ],
+        "correct": 0,
+        "difficulty": "difficile"
+      },
+      "fr": {
+        "text": "Quel rappeur est invité sur « Hier », un morceau de Polak de PLK ?",
+        "answers": [
+          "SCH",
+          "Ninho",
+          "Gambi",
+          "Damso"
+        ],
+        "correct": 0,
+        "difficulty": "difficile",
+        "editorialSource": "https://music.apple.com/us/album/polak/1450493727",
+        "fact": "wording-20261228-plk-51"
+      },
+      "en": {
+        "text": "Which rapper features on “Hier” from PLK’s Polak?",
+        "answers": [
+          "SCH",
+          "Ninho",
+          "Gambi",
+          "Damso"
+        ]
+      }
+    },
+    {
+      "topic": "hamza",
+      "index": 34,
+      "original": {
+        "text": "Quel est le featuring le plus connu de Hamza ?",
+        "answers": [
+          "Avec Damso",
+          "Avec Booba",
+          "Avec PNL",
+          "Avec Gims"
+        ],
+        "correct": 0,
+        "difficulty": "facile"
+      },
+      "fr": {
+        "text": "Quel rappeur est invité sur le morceau « God Bless » de Hamza ?",
+        "answers": [
+          "Damso",
+          "Booba",
+          "PNL",
+          "Gims"
+        ],
+        "correct": 0,
+        "difficulty": "facile",
+        "editorialSource": "https://music.apple.com/us/song/1491050995",
+        "fact": "wording-20261228-hamza-35"
+      },
+      "en": {
+        "text": "Which rapper features on Hamza’s track “God Bless”?",
+        "answers": [
+          "Damso",
+          "Booba",
+          "PNL",
+          "Gims"
+        ]
+      }
+    },
+    {
+      "topic": "motogp",
+      "index": 83,
+      "original": {
+        "text": "Quel virage du circuit de Phillip Island est le plus connu ?",
+        "answers": [
+          "Turn 1",
+          "Lukey Heights",
+          "Siberia",
+          "Southern Loop"
+        ],
+        "correct": 1
+      },
+      "fr": {
+        "text": "Comment s’appelle le virage numéro 9 du circuit de Phillip Island ?",
+        "answers": [
+          "Turn 1",
+          "Lukey Heights",
+          "Siberia",
+          "Southern Loop"
+        ],
+        "correct": 1,
+        "editorialSource": "https://www.motogp.com.au/shop/products/lukey-heights-grandstand"
+      },
+      "en": {
+        "text": "What is the name of Turn 9 at Phillip Island?",
+        "answers": [
+          "Turn 1",
+          "Lukey Heights",
+          "Siberia",
+          "Southern Loop"
+        ]
+      }
+    },
+    {
+      "topic": "volleyball",
+      "index": 12,
+      "original": {
+        "text": "Quel joueur cubain est considéré comme le meilleur attaquant de l'histoire ?",
+        "answers": [
+          "Leonel Marshall",
+          "Mireya Luis",
+          "Joel Despaigne",
+          "Wilfredo León"
+        ],
+        "correct": 2
+      },
+      "fr": {
+        "text": "Quel volleyeur cubain est surnommé « El Diablo » ?",
+        "answers": [
+          "Leonel Marshall",
+          "Mireya Luis",
+          "Joel Despaigne",
+          "Wilfredo León"
+        ],
+        "correct": 2,
+        "editorialSource": "https://www.fairplaymenarini.com/news/a-el-diablo-joel-despaigne-spetta-il-premio-nella-categoria-fair-play"
+      },
+      "en": {
+        "text": "Which Cuban volleyball player is nicknamed “El Diablo”?",
+        "answers": [
+          "Leonel Marshall",
+          "Mireya Luis",
+          "Joel Despaigne",
+          "Wilfredo León"
+        ]
+      }
+    },
+    {
+      "topic": "grey_s_anatomy",
+      "index": 82,
+      "original": {
+        "text": "Quelle chanson est iconiquement associée à la série ?",
+        "answers": [
+          "How to Save a Life (The Fray)",
+          "Chasing Cars (Snow Patrol)",
+          "Breathe (Anna Nalick)",
+          "Toutes ces chansons sont iconiques de la série"
+        ],
+        "correct": 3,
+        "difficulty": "moyen"
+      },
+      "fr": {
+        "text": "Quel groupe interprète « How to Save a Life », une chanson utilisée dans Grey’s Anatomy ?",
+        "answers": [
+          "Snow Patrol",
+          "Coldplay",
+          "Keane",
+          "The Fray"
+        ],
+        "correct": 3,
+        "difficulty": "moyen",
+        "editorialSource": "https://music.apple.com/us/album/how-to-save-a-life/385629502",
+        "fact": "wording-20261228-grey_s_anatomy-83"
+      },
+      "en": {
+        "text": "Which band performs “How to Save a Life”, a song used in Grey’s Anatomy?",
+        "answers": [
+          "Snow Patrol",
+          "Coldplay",
+          "Keane",
+          "The Fray"
+        ]
+      }
+    },
+    {
+      "topic": "grey_s_anatomy",
+      "index": 83,
+      "original": {
+        "text": "Quel acteur/actrice est le seul membre du casting original encore présent à la saison 20 ?",
+        "answers": [
+          "Chandra Wilson (Miranda Bailey)",
+          "Ellen Pompeo",
+          "James Pickens Jr.",
+          "Les deux : Wilson et Pickens Jr."
+        ],
+        "correct": 3,
+        "difficulty": "difficile"
+      },
+      "fr": {
+        "text": "Dans Grey’s Anatomy, quels acteurs interprètent respectivement Miranda Bailey et Richard Webber ?",
+        "answers": [
+          "Ellen Pompeo et Patrick Dempsey",
+          "Sandra Oh et Justin Chambers",
+          "Chandra Wilson et Kevin McKidd",
+          "Chandra Wilson et James Pickens Jr."
+        ],
+        "correct": 3,
+        "difficulty": "difficile",
+        "editorialSource": "https://abc.com/cast/0c0146d4-7193-4c20-a9dc-64299bb65590",
+        "fact": "wording-20261228-grey_s_anatomy-84"
+      },
+      "en": {
+        "text": "In Grey’s Anatomy, who plays Miranda Bailey and Richard Webber, respectively?",
+        "answers": [
+          "Ellen Pompeo and Patrick Dempsey",
+          "Sandra Oh and Justin Chambers",
+          "Chandra Wilson and Kevin McKidd",
+          "Chandra Wilson and James Pickens Jr."
+        ]
+      }
+    },
+    {
+      "topic": "sherlock_holmes_enquetes",
+      "index": 1,
+      "original": {
+        "text": "Quel personnage ou client est associé à Une étude en rouge ?",
+        "answers": [
+          "Jabez Wilson",
+          "John Watson",
+          "Helen Stoner",
+          "Le professeur Moriarty"
+        ],
+        "correct": 1
+      },
+      "fr": {
+        "text": "Quel médecin rencontre Sherlock Holmes dans Une étude en rouge ?",
+        "answers": [
+          "Jabez Wilson",
+          "John Watson",
+          "Helen Stoner",
+          "Le professeur Moriarty"
+        ],
+        "correct": 1
+      },
+      "en": {
+        "text": "Which doctor meets Sherlock Holmes in A Study in Scarlet?",
+        "answers": [
+          "Jabez Wilson",
+          "John Watson",
+          "Helen Stoner",
+          "Le professeur Moriarty"
+        ]
+      }
+    }
+  ]
+}

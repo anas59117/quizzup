@@ -22,15 +22,16 @@
     "fact": "legacy-03"
   },
   {
-    "text": "Quel repère historique correspond aux hiéroglyphes ?",
+    "text": "Quelle civilisation antique utilisait les hiéroglyphes sur les murs des temples de Louxor et de Karnak ?",
     "answers": [
-      "Babylone",
-      "Athènes",
-      "Sparte",
-      "l'Égypte antique"
+      "La civilisation babylonienne",
+      "La civilisation athénienne",
+      "La civilisation spartiate",
+      "La civilisation égyptienne"
     ],
     "correct": 3,
-    "fact": "legacy-03"
+    "fact": "legacy-03",
+    "editorialSource": "https://whc.unesco.org/en/list/87/"
   },
   {
     "text": "À quelle civilisation, date ou lieu associe-t-on le code d'Hammurabi ?",
@@ -44,12 +45,12 @@
     "fact": "legacy-05"
   },
   {
-    "text": "Quel repère historique correspond au code d'Hammurabi ?",
+    "text": "À quelle cité mésopotamienne le Code d’Hammurabi est-il lié ?",
     "answers": [
       "Athènes",
       "Babylone",
       "Sparte",
-      "Rome et Carthage"
+      "Rome"
     ],
     "correct": 1,
     "fact": "legacy-05"
