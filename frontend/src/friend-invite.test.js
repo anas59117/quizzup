@@ -23,7 +23,7 @@ test('empty friends explains the real room invitation and calls actions only on 
   const invite = jest.fn(), join = jest.fn();
   render(<FriendsScreen social={social} onInviteFriend={invite} onJoinFriend={join} />);
   const buttons = [...container.querySelectorAll('.friend-invite-actions button')];
-  expect(buttons.map(b => b.textContent)).toEqual(['Inviter un ami', 'J’ai un code']);
+  expect(buttons.map(b => b.textContent)).toEqual(['Jouer avec des amis', 'Invitations reçues']);
   expect(container.textContent).toContain('salon privé');
   expect(invite).not.toHaveBeenCalled(); expect(join).not.toHaveBeenCalled();
   act(() => buttons[0].click()); act(() => buttons[1].click());
@@ -52,8 +52,8 @@ test('profile forwards room actions and localizes social counts in English', () 
   expect(counts.querySelector('button').textContent.trim()).toBe('0 friends');
   expect(counts.querySelector('span').textContent).toBe('2 players followed');
   const buttons = container.querySelectorAll('.friend-invite-actions button');
-  expect(buttons[0].textContent).toBe('Invite a friend');
-  expect(buttons[1].textContent).toBe('I have a code');
+  expect(buttons[0].textContent).toBe('Play with friends');
+  expect(buttons[1].textContent).toBe('Invitations received');
   act(() => buttons[0].click()); act(() => buttons[1].click());
   expect(invite).toHaveBeenCalledTimes(1); expect(join).toHaveBeenCalledTimes(1);
 });

@@ -371,7 +371,7 @@ struct NativePlaySheet: View {
                 row("Solo", subtitle: fr ? "Jouer à ton rythme" : "Play at your own pace") {
                     start(solo: true)
                 }
-                row(fr ? "Inviter un ami" : "Invite a friend", subtitle: fr ? "Créer une partie privée" : "Create a private game") {
+                row(fr ? "Inviter des amis" : "Invite friends", subtitle: fr ? "Créer une partie privée" : "Create a private game") {
                     roomMode = .create
                 }
                 row(fr ? "J’ai un code" : "I have a code", subtitle: fr ? "Rejoindre une partie" : "Join a game") {

@@ -74,7 +74,7 @@ test('home settings show one gear and put sound inside', () => {
 test('messages has current-page state and capped unread badge; play choices call real callbacks', () => {
   const quick=jest.fn(),invite=jest.fn(),join=jest.fn(); render(<NavBar active="messages" unreadCount={123} onNav={jest.fn()} onQuickMatch={quick} onInviteFriend={invite} onJoinFriend={join} />);
   expect(container.querySelector('[aria-current=page]').textContent).toContain('Messages'); expect(container.querySelector('.nav-unread').textContent).toBe('99+');
-  for (const label of ['Solo','Duel rapide','Inviter un ami','J’ai un code']) { act(()=>container.querySelector('.nav-bolt').click()); click(label); expect(document.querySelector('[role=dialog]')).toBeNull(); }
+  for (const label of ['Solo','Duel rapide','Jouer avec des amis','Invitations reçues']) { act(()=>container.querySelector('.nav-bolt').click()); click(label); expect(document.querySelector('[role=dialog]')).toBeNull(); }
   expect(quick.mock.calls).toEqual([['solo'],['duel']]); expect(invite).toHaveBeenCalledTimes(1); expect(join).toHaveBeenCalledTimes(1);
 });
 test('sheet traps focus and Escape restores trigger', () => {

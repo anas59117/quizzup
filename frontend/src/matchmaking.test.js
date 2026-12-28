@@ -262,7 +262,9 @@ test('reconnect retries cancellation, never the original join or solo action', (
   expect(socket.connect).not.toHaveBeenCalled();
   socket.send.mockClear();
   receive({ type: 'identified', queuedActionFlushed: true });
-  expect(socket.send).not.toHaveBeenCalled();
+  // Re-identification refreshes party invites, but never replays the original
+  // matchmaking action after the cancellation was already flushed.
+  expect(socket.send.mock.calls.map(([payload]) => payload)).toEqual([{ type: 'room_invites_list' }]);
   receive({ type: 'queue_cancelled' });
   expect(soloCalls()).toEqual([[{ type: 'solo', category: null }]]);
 });

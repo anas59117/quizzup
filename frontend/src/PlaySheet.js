@@ -40,8 +40,8 @@ export function PlaySheet({ onClose, onDuel, onSolo, onInvite, onJoin, pending }
       <header><h2 id={titleId}>{t('readyToPlay')}</h2><button type="button" onClick={onClose} aria-label={t('closeLabel')}>×</button></header>
       <button type="button" disabled={pending} onClick={onDuel}><strong>{t('quickDuel')}</strong><small>{t('findOpponent')}</small><span aria-hidden="true">→</span></button>
       <button type="button" disabled={pending} onClick={onSolo}><strong>Solo</strong><small>{t('playOwnPace')}</small><span aria-hidden="true">→</span></button>
-      <button type="button" disabled={pending} onClick={onInvite}><strong>{t('inviteFriend')}</strong><small>{t('createPrivateGame')}</small><span aria-hidden="true">→</span></button>
-      <button type="button" disabled={pending} onClick={onJoin}><strong>{t('haveFriendCode')}</strong><small>{t('joinGameLabel')}</small><span aria-hidden="true">→</span></button>
+      <button type="button" disabled={pending} onClick={onInvite}><strong>{t('partyPlayFriends')}</strong><small>{t('partyHomeHint')}</small><span aria-hidden="true">→</span></button>
+      <button type="button" disabled={pending} onClick={onJoin}><strong>{t('partyInvitations')}</strong><small>{t('joinGameLabel')}</small><span aria-hidden="true">→</span></button>
     </section>
   </div>, document.body);
 }

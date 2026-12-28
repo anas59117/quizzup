@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { getWebSocketUrl } from './backend';
 
 const QUESTION_ACTIONS = new Set([
-  'solo', 'join', 'create_room', 'join_room', 'start_room', 'rematch',
+  'solo', 'join', 'create_room', 'join_room', 'start_room', 'accept_room_invite', 'rematch',
   'challenge_create', 'challenge_respond', 'async_challenge_play', 'async_challenge_answer',
 ]);
 const questionLanguage = lang => lang === 'en' ? 'en' : 'fr';

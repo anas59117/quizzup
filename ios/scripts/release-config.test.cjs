@@ -6,6 +6,16 @@ const { spawnSync } = require('node:child_process');
 const root = path.resolve(__dirname, '../..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 
+test('native sources and receiver tests contain valid UTF-8 rather than Windows code-page bytes', () => {
+  const decoder = new TextDecoder('utf-8', { fatal: true });
+  for (const directory of ['ios/Sources', 'ios/Tests']) {
+    const base = path.join(root, directory);
+    for (const file of fs.readdirSync(base, { recursive: true }).filter(file => file.endsWith('.swift'))) {
+      assert.doesNotThrow(() => decoder.decode(fs.readFileSync(path.join(base, file))), `${directory}/${file}`);
+    }
+  }
+});
+
 test('fresh launch requests ATT independently of completed games and Google ad availability', () => {
   const manager = read('ios/Sources/QuizzUp/AdsManager.swift');
   const start = manager.split('func start() {')[1].split('private func refreshPrivacyRequirement')[0];
@@ -84,7 +94,7 @@ test('advertising update pins verified SDKs and keeps test creatives out of prod
   assert.match(project, /QuizzUpInterstitialUnitID: "ca-app-pub-8063787213241660\/1263426767"/);
   assert.doesNotMatch(project, /3940256099942544|QuizzUpAdsTestMode:\s*true/);
   assert.match(project, /NSUserTrackingUsageDescription:/);
-  assert.match(project, /MARKETING_VERSION: "1\.3\.0"/);
+  assert.match(project, /MARKETING_VERSION: "1\.4\.0"/);
   const manager = read('ios/Sources/QuizzUp/AdsManager.swift');
   assert.match(manager, /NativeAdEnvironment\.usesTestAds/);
   assert.match(manager, /#if STORE_CAPTURE/);

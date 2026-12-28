@@ -3,6 +3,33 @@ import XCTest
 @testable import QuizzUpNativeCore
 
 final class NativeSocialPayloadTests: XCTestCase {
+    func testFriendPartyInvitationRoundTripsStableIdentitiesAndStatuses() throws {
+        let source = #"{"id":"invite-1","code":"ABCDE","host":{"id":"stable-host","name":"Alex","avatar":"robot"},"target":{"id":"stable-friend","name":"Long friend name","avatar":"owl"},"categoryKey":"science","status":"pending","createdAt":1000,"expiresAt":2000}"#
+        let invitation = try JSONDecoder().decode(NativeRoomInvitation.self, from: Data(source.utf8))
+        XCTAssertEqual(invitation.host.id, "stable-host")
+        XCTAssertEqual(invitation.target.id, "stable-friend")
+        XCTAssertEqual(invitation.status, .pending)
+        XCTAssertEqual(try JSONDecoder().decode(NativeRoomInvitation.self, from: JSONEncoder().encode(invitation)), invitation)
+        for status in ["accepted", "declined", "cancelled", "expired", "unavailable"] {
+            let changed = try JSONDecoder().decode(NativeRoomInvitation.self, from: Data(source.replacingOccurrences(of: "pending", with: status).utf8))
+            XCTAssertEqual(changed.status.rawValue, status)
+        }
+    }
+
+    func testLegacyRoomStillDecodesWithoutInvitationFields() throws {
+        let room = try JSONDecoder().decode(NativePrivateRoom.self, from: Data(#"{"code":"ABCDE","players":[{"id":"socket-1","name":"Alex","avatar":"robot","connected":true}],"isHost":true,"canStart":false}"#.utf8))
+        XCTAssertNil(room.invitations)
+        XCTAssertNil(room.players.first?.clientId)
+        XCTAssertNil(room.categoryKey)
+        XCTAssertFalse(room.canStart)
+    }
+
+    func testInvitationErrorsHaveActionableLocalizedCopy() {
+        XCTAssertTrue(NativeRoomInvitation.errorMessage("ROOM_FULL", french: false).contains("Replace"))
+        XCTAssertTrue(NativeRoomInvitation.errorMessage("NOT_FRIENDS", french: true).contains("amis"))
+        XCTAssertFalse(NativeRoomInvitation.errorMessage("future-code", french: false).isEmpty)
+    }
+
     func testCanonicalCommentEvictionPreservesOldRootWhenItReceivesReply() {
         let roots = (0..<100).map { index in
             NativeCommunityReply(id: "root\(index)", authorId: "a", authorName: "A", authorAvatar: "cat", text: "Root", createdAt: Double(index))

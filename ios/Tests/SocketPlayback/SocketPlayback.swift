@@ -11,6 +11,57 @@ enum StoreCaptureConfiguration { static let enabled = true }
 @main struct SocketPlayback {
     @MainActor static func main() throws {
         let game = GameSocket()
+        let party = GameSocket()
+        party.stage = .question
+        let incoming: [String: Any] = ["id":"invite-1", "code":"ABCDE", "host":["id":"stable-host", "name":"Host", "avatar":"robot"],
+            "target":["id":"stable-target", "name":"Guest", "avatar":"owl"], "categoryKey":"science", "status":"pending", "createdAt":1000, "expiresAt":2000]
+        func partyReceive(_ object: [String: Any]) throws { party.handle(try JSONSerialization.data(withJSONObject: object)) }
+        try partyReceive(["type":"room_invite", "invitation":incoming])
+        try partyReceive(["type":"room_invite", "invitation":incoming])
+        check(party.incomingRoomInvitations.count == 1 && party.stage == .question && party.privateRoom == nil,
+              "Incoming party invites deduplicate without hijacking an active match")
+        party.respondToRoomInvitation(party.incomingRoomInvitations[0], accept: true)
+        check(!party.roomPending && party.stage == .question, "An active game cannot accept a party invite")
+        var declined = incoming; declined["status"] = "declined"
+        try partyReceive(["type":"room_invite", "invitation":declined])
+        check(party.incomingRoomInvitations.isEmpty, "Terminal invitation updates remove incoming actions")
+        party.roomPending = true; party.roomInvitationAction = "invite-1"
+        try partyReceive(["type":"room_invite_error", "code":"ROOM_FULL"])
+        check(!party.roomPending && party.roomInvitationAction == nil && party.roomError != nil,
+              "Invitation failures release loading without navigating away")
+        party.roomScreenOpen = true
+        try partyReceive(["type":"room_update", "code":"ABCDE", "categoryKey":"science", "maxPlayers":4,
+            "players":[["id":"socket-1", "clientId":"stable-host", "name":"Host", "avatar":"robot", "connected":true]],
+            "isHost":true, "canStart":false, "invitations":[incoming]])
+        check(party.privateRoom?.players[0].clientId == "stable-host" && party.privateRoom?.invitations?.count == 1,
+              "Room snapshots retain stable membership and pending reservations")
+        party.disconnect(preservingRoom: true)
+        party.stage = .error
+        party.dismissPrivateRoomScreen()
+        check(party.recoveringPrivateRoom && party.roomScreenOpen && party.privateRoom?.code == "ABCDE",
+              "A transport failure and disappearing sheet preserve room recovery intent")
+        party.retryConnection()
+        check(party.stage == .home && party.recoveringPrivateRoom && party.roomScreenOpen,
+              "Retry returns home with the lobby restoration intent intact")
+        try partyReceive(["type":"identified", "roomReconnected":false])
+        check(!party.recoveringPrivateRoom && party.privateRoom == nil && party.roomError != nil,
+              "Expired room recovery releases stale membership and shows an actionable error")
+        party.roomScreenOpen = true
+        try partyReceive(["type":"room_update", "code":"ABCDE", "players":[], "isHost":true, "canStart":false])
+        party.disconnect(preservingRoom: true)
+        party.leavePrivateRoom()
+        check(!party.recoveringPrivateRoom && !party.roomScreenOpen && party.privateRoom == nil,
+              "Explicitly leaving still cancels recovery after a network interruption")
+        party.opponents = [.init(id: "one", name: "One", avatar: "owl"), .init(id: "two", name: "Two", avatar: "fox")]
+        party.question = Question(round: 1, totalRounds: 6, question: "Question", category: "Science", icon: "", answers: ["A", "B"], timeLimit: 10, isBonus: false, image: nil, credit: nil)
+        party.score = 12
+        try partyReceive(["type":"answer_ack", "round":1, "yourAnswer":0, "yourCorrect":true, "yourScore":30, "pointsEarned":18])
+        check(party.answerAccepted && party.answerCorrect == nil && party.answerPoints == 0 && party.answerFeedback == nil && party.score == 12,
+              "Group acknowledgement remains neutral and keeps scores private until common reveal")
+        try partyReceive(["type":"round_result", "round":1, "correctIndex":0, "yourAnswer":0, "yourCorrect":true, "yourScore":30, "pointsEarned":18, "others":[]])
+        check(party.reveal?.yourCorrect == true && party.score == 30, "Common reveal publishes group correctness and score")
+        party.resetForSignOut()
+        check(party.incomingRoomInvitations.isEmpty && party.privateRoom == nil, "Account switches clear party state")
         let friendLookup = GameSocket()
         func lookupReceive(_ object: [String: Any]) throws {
             friendLookup.handle(try JSONSerialization.data(withJSONObject: object))

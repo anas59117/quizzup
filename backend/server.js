@@ -129,6 +129,13 @@ const waitingPlayers = [];
 // (random 6-10 s, so it feels like someone else just connected).
 const botMatchDelayMs = () => 6000 + Math.floor(Math.random() * 4000);
 const privateRooms = new Map();
+const roomInvitations = require('./room-invitations').createRoomInvitations({
+  roomOf: code => privateRooms.get(code), profileOf: social.profileOf,
+  areFriends: social.areFriends, blockedPair: userReports.blockedPair,
+  isBusy: id => isBusy(social.getWs(id)?.socialState?.playerId, id) || isWaiting(id),
+  notify: (id, invitation) => game.send(social.getWs(id), { type: 'room_invite', invitation }),
+  changed: room => broadcastRoomUpdate(room), maxPlayers: MAX_ROOM_PLAYERS,
+});
 const connectionsByIp = new Map();
 const roomByClient = new Map();
 const pendingPlayers = new Set();
@@ -172,6 +179,7 @@ const actionLimiters = {
   gameChat: new RateLimiter(10 * 1000, 12),
   roomJoin: new RateLimiter(30 * 1000, 10),
   roomJoinIp: new RateLimiter(30 * 1000, 30),
+  roomInvitation: new RateLimiter(60 * 1000, 40),
   feedList: new RateLimiter(10 * 1000, 10),
   leaderboardList: new RateLimiter(10 * 1000, 8),
   playerProfile: new RateLimiter(10 * 1000, 15),
@@ -327,6 +335,7 @@ async function handleIdentify(ws, data, state) {
   game.send(ws, { type: 'conversations_list', ...messaging.summaries(state.clientId) });
   game.send(ws, { type: 'friends_list', friends: social.getFriendsList(state.clientId) });
   game.send(ws, { type: 'friend_requests', requests: social.getPendingRequests(state.clientId) });
+  game.send(ws, { type: 'room_invites', invitations: roomInvitations.incoming(state.clientId) });
   game.send(ws, { type: 'stats', stats: fullStats(state.clientId) });
   game.send(ws, { type: 'feed_list', posts: posts.getFeed({ viewerId: state.clientId }) });
   const pending = notifications.take(state.clientId);
@@ -969,6 +978,7 @@ async function handleSocial(ws, data, state) {
     const targetId = String(data.targetId || '');
     if (clientId && targetId && social.areFriends(clientId, targetId)) {
       social.removeFriend(clientId, targetId);
+      roomInvitations.sweep();
       game.send(ws, { type: 'friend_removed', id: targetId });
       const targetWs = social.getWs(targetId);
       if (targetWs) game.send(targetWs, { type: 'friend_removed', id: clientId });
@@ -981,6 +991,7 @@ async function handleSocial(ws, data, state) {
 function roomView(room) {
   return room.players.map((p) => ({
     id: p.id,
+    clientId: p.clientId,
     name: p.name,
     avatar: p.avatar,
     connected: p.connected !== false,
@@ -988,8 +999,7 @@ function roomView(room) {
 }
 
 function roomCanStart(room) {
-  return room.players.length >= 2
-    && room.players.every((p) => p.connected !== false && p.ws && p.ws.readyState === 1);
+  return room.players.filter((p) => p.connected !== false && p.ws && p.ws.readyState === 1).length >= 2;
 }
 
 function findRoomSessionByClientId(clientId) {
@@ -1010,6 +1020,8 @@ function findRoomSessionByClientId(clientId) {
 function removeRoom(code, { notify = false, exceptPlayerId = null } = {}) {
   const room = privateRooms.get(code);
   if (!room) return null;
+
+  roomInvitations.close(code);
 
   privateRooms.delete(code);
   room.players.forEach((p) => {
@@ -1036,6 +1048,8 @@ function broadcastRoomUpdate(room) {
   room.players.forEach((p) => {
     game.send(p.ws, {
       type: 'room_update', code: room.code, players: view,
+      categoryKey: room.categoryKey ?? null, maxPlayers: MAX_ROOM_PLAYERS,
+      invitations: roomInvitations.list(room.code),
       isHost: p.id === hostId, canStart,
     });
   });
@@ -1075,6 +1089,7 @@ function disconnectRoomPlayer(clientId, ws) {
 
     current.room.players.splice(current.index, 1);
     roomByClient.delete(clientId);
+    roomInvitations.left(current.room, clientId);
     broadcastRoomUpdate(current.room);
   }, ROOM_RECONNECT_GRACE_MS);
 
@@ -1094,6 +1109,7 @@ function leaveRoomByClientId(clientId, exceptPlayerId = null) {
   } else {
     room.players.splice(index, 1);
     roomByClient.delete(clientId);
+    roomInvitations.left(room, clientId);
     broadcastRoomUpdate(room);
   }
   return true;
@@ -1196,13 +1212,14 @@ function handleGameplay(ws, data, state) {
   const gameplayTypes = new Set([
     'game_chat', 'solo', 'join', 'cancel_queue', 'answer', 'create_room', 'join_room',
     'start_room', 'leave_room', 'rematch', 'cancel_rematch', 'report', 'leave',
+    'invite_room', 'cancel_room_invite', 'accept_room_invite', 'decline_room_invite', 'room_invites_list', 'update_room',
   ]);
   if (gameplayTypes.has(data.type) && !requireAuth(ws, state)) return true;
   if (['solo', 'join', 'create_room'].includes(data.type) && isReleaseExcludedTopic(data.category)) {
     game.send(ws, { type: 'error', code: 'CATEGORY_UNAVAILABLE', message: 'Ce thème est indisponible.' });
     return true;
   }
-  if (['join', 'solo', 'create_room', 'join_room'].includes(data.type) && data.presentationVersion === 1) {
+  if (['join', 'solo', 'create_room', 'join_room', 'accept_room_invite'].includes(data.type) && data.presentationVersion === 1) {
     ws.presentationVersion = 1;
   }
   if (['join', 'solo', 'create_room'].includes(data.type)) {
@@ -1308,22 +1325,73 @@ function handleGameplay(ws, data, state) {
     return true;
   }
 
+  if (['invite_room', 'cancel_room_invite', 'accept_room_invite', 'decline_room_invite', 'room_invites_list', 'update_room'].includes(data.type)) {
+    const fail = code => game.send(ws, { type: 'room_invite_error', code });
+    if (!actionLimiters.roomInvitation.check(state.clientId)) { fail('RATE_LIMITED'); return true; }
+    try {
+      roomInvitations.sweep();
+      if (data.type === 'room_invites_list') {
+        game.send(ws, { type: 'room_invites', invitations: roomInvitations.incoming(state.clientId) });
+      } else if (data.type === 'decline_room_invite') {
+        roomInvitations.decline(state.clientId, data.invitationId);
+      } else if (data.type === 'accept_room_invite') {
+        const { room, joined } = roomInvitations.accepting(state.clientId, data.invitationId);
+        if (!joined) {
+          assertQuestionLanguageAvailable(ws.questionLanguage, room.categoryKey);
+          if (!contentAllowed(data.name)) { fail('INVALID_SELECTION'); return true; }
+          state.name = cleanDisplayName(data.name, state.name);
+          room.players.push({ ws, id: playerId, clientId: state.clientId, name: state.name,
+            avatar: gameplayAvatar(data, state), connected: true, reconnectTimer: null });
+          roomByClient.set(state.clientId, room.code);
+          roomInvitations.joined(room, state.clientId);
+        }
+        broadcastRoomUpdate(room);
+        roomInvitations.sweep();
+      } else {
+        const room = privateRooms.get(String(data.code || '').toUpperCase().trim());
+        if (!room) { fail('ROOM_UNAVAILABLE'); return true; }
+        if (room.players[0]?.clientId !== state.clientId || room.players[0]?.ws !== ws) { fail('HOST_ONLY'); return true; }
+        if (data.type === 'invite_room') roomInvitations.invite(room, state.clientId, data.friendIds);
+        if (data.type === 'cancel_room_invite') roomInvitations.cancel(room, state.clientId, data.invitationId);
+        if (data.type === 'update_room') {
+          if (data.category != null && !validCategoryKey(data.category)) { fail('INVALID_SELECTION'); return true; }
+          const category = validCategoryKey(data.category);
+          for (const p of room.players) assertQuestionLanguageAvailable(p.ws?.questionLanguage, category);
+          room.categoryKey = category;
+          roomInvitations.update(room);
+        }
+      }
+    } catch (error) {
+      if (isTranslationFailure(error)) throw error;
+      if (!['INVALID_SELECTION', 'NOT_FRIENDS', 'ROOM_FULL', 'ROOM_UNAVAILABLE', 'ALREADY_PLAYING', 'INVITE_UNAVAILABLE', 'HOST_ONLY'].includes(error.code)) throw error;
+      fail(error.code);
+    }
+    return true;
+  }
+
   if (data.type === 'create_room') {
+    if (data.friendIds !== undefined) {
+      if (!actionLimiters.roomInvitation.check(state.clientId)) { game.send(ws, { type: 'room_invite_error', code: 'RATE_LIMITED' }); return true; }
+    }
     const existingCode = roomByClient.get(state.clientId);
     const existing = existingCode && privateRooms.get(existingCode);
     if (existingCode && !existing) roomByClient.delete(state.clientId);
     if (existing) {
       const host = existing.players[0];
       if (host && host.id === playerId) {
-        game.send(ws, { type: 'room_created', code: existing.code, players: roomView(existing), isHost: true, canStart: roomCanStart(existing) });
+        game.send(ws, { type: 'room_created', code: existing.code, players: roomView(existing), isHost: true, canStart: roomCanStart(existing), categoryKey: existing.categoryKey ?? null, maxPlayers: MAX_ROOM_PLAYERS, invitations: roomInvitations.list(existing.code) });
       } else {
         game.send(ws, { type: 'already_playing' });
       }
       return true;
     }
     if (isBusy(playerId, state.clientId) || isWaiting(state.clientId)) {
-      game.send(ws, { type: 'already_playing' });
+      game.send(ws, data.friendIds !== undefined ? { type: 'room_invite_error', code: 'ALREADY_PLAYING' } : { type: 'already_playing' });
       return true;
+    }
+    if (data.friendIds !== undefined) {
+      try { roomInvitations.validate(state.clientId, data.friendIds); }
+      catch (error) { game.send(ws, { type: 'room_invite_error', code: error.code }); return true; }
     }
     if (!contentAllowed(data.name)) { game.send(ws, { type: 'profile_update_failed', code: 'CONTENT_NOT_ALLOWED' }); return true; }
     state.name = cleanDisplayName(data.name, state.name);
@@ -1340,7 +1408,8 @@ function handleGameplay(ws, data, state) {
     };
     privateRooms.set(code, room);
     roomByClient.set(state.clientId, code);
-    game.send(ws, { type: 'room_created', code, players: roomView(room), isHost: true, canStart: false });
+    if (data.friendIds !== undefined) roomInvitations.invite(room, state.clientId, data.friendIds);
+    game.send(ws, { type: 'room_created', code, players: roomView(room), isHost: true, canStart: false, categoryKey: room.categoryKey ?? null, maxPlayers: MAX_ROOM_PLAYERS, invitations: roomInvitations.list(code) });
     return true;
   }
 
@@ -1367,7 +1436,8 @@ function handleGameplay(ws, data, state) {
       game.send(ws, { type: 'already_playing' });
       return true;
     }
-    if (room.players.length >= MAX_ROOM_PLAYERS) { game.send(ws, { type: 'room_full' }); return true; }
+    roomInvitations.sweep();
+    if (roomInvitations.seats(room, state.clientId) >= MAX_ROOM_PLAYERS) { game.send(ws, { type: 'room_full' }); return true; }
     if (room.players.some(player => userReports.blockedPair(player.clientId, state.clientId))) {
       game.send(ws, { type: 'room_unavailable' }); return true;
     }
@@ -1379,6 +1449,7 @@ function handleGameplay(ws, data, state) {
       connected: true, reconnectTimer: null,
     });
     roomByClient.set(state.clientId, code);
+    roomInvitations.joined(room, state.clientId);
     broadcastRoomUpdate(room);
     return true;
   }
@@ -1388,12 +1459,13 @@ function handleGameplay(ws, data, state) {
     const room = privateRooms.get(code);
     if (!room || room.players[0].id !== playerId) return true;
     if (!roomCanStart(room) || room.players.length > MAX_ROOM_PLAYERS) return true;
-    if (room.players.some((p) => isGameBusy(p.id, p.clientId))) {
+    const participants = room.players.filter(p => p.connected !== false && p.ws && p.ws.readyState === 1);
+    if (participants.some((p) => isGameBusy(p.id, p.clientId))) {
       room.players.forEach((p) => game.send(p.ws, { type: 'already_playing' }));
       return true;
     }
     removeRoom(code);
-    startGameGuarded(room.players, room.categoryKey);
+    startGameGuarded(participants, room.categoryKey);
     return true;
   }
 
@@ -1536,6 +1608,7 @@ wss.on('connection', (ws, req) => {
       if (handleShop(ws, data, state)) return;
       if (handleFeed(ws, data, state)) return;
       handleGameplay(ws, data, state);
+      roomInvitations.sweep();
     } catch (err) {
       if (isTranslationFailure(err)) {
         game.send(ws, { type: 'error', code: err.code, message: err.code });
@@ -1730,6 +1803,7 @@ async function moderateUser(req, res, action) {
     }
     const ok = action === 'block' ? userReports.blockUser(uid, targetId)
       : userReports.reportUser(uid, targetId, targetName, reason);
+    if (action === 'block') roomInvitations.sweep();
     await flushAllJsonWriters();
     if (action === 'block') {
       game.send(social.getWs(uid), { type: 'friend_removed', id: targetId });
@@ -1821,6 +1895,7 @@ const heartbeatTimer = setInterval(() => {
 
 setInterval(() => {
   const now = Date.now();
+  roomInvitations.sweep();
   for (const [code, room] of privateRooms) {
     if (now - room.createdAt > ROOM_TTL_MS) {
       removeRoom(code, { notify: true });

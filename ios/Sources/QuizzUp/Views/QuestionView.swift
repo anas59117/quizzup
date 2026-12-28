@@ -119,16 +119,16 @@ struct QuestionView: View {
         .padding(.bottom, compact ? 12 : 24)
         .frame(minHeight: minimumHeight, alignment: hasPhoto ? .top : .center)
         .padding(.leading, 16)
-        .padding(.trailing, CGFloat(max(16, game.opponents.count * 9 + 7)))
+        .padding(.trailing, game.opponents.count > 1 ? 16 : CGFloat(max(16, game.opponents.count * 9 + 7)))
         .overlay(alignment: .leading) {
-            NativeScoreRail(score: game.score, maximum: scoreMaximum(question), color: NativeDuelColors.mine)
+            if game.opponents.count < 2 { NativeScoreRail(score: game.score, maximum: scoreMaximum(question), color: NativeDuelColors.mine) }
         }
         .overlay(alignment: .trailing) {
-            HStack(spacing: 1) {
+            if game.opponents.count < 2 { HStack(spacing: 1) {
                 ForEach(game.opponents.reversed()) { opponent in
                     NativeScoreRail(score: opponent.score, maximum: scoreMaximum(question), color: NativeDuelColors.other)
                 }
-            }
+            } }
         }
     }
 
@@ -138,10 +138,18 @@ struct QuestionView: View {
         let group = game.opponents.count > 1
         let timer = NativeDuelTimer(seconds: game.timeLeft, limit: question.timeLimit,
                                    revealing: game.reveal != nil, compact: compact)
-            .accessibilityLabel(game.answerAccepted && game.reveal == nil ? copy("Temps restant pour l’adversaire", "Time remaining for your opponent") : game.t("time"))
+            .accessibilityLabel(game.answerAccepted && game.reveal == nil ? (group ? copy("Temps restant pour les autres joueurs", "Time remaining for other players") : copy("Temps restant pour l’adversaire", "Time remaining for your opponent")) : game.t("time"))
 
         return VStack(spacing: 8) {
-            if group { timer }
+            if group {
+                LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+                    partyScore(avatar: game.avatar, name: game.name, score: game.score, mine: true, answered: game.selectedAnswer != nil)
+                    ForEach(game.opponents) { opponent in
+                        partyScore(avatar: opponent.avatar, name: opponent.name, score: opponent.score, mine: false, answered: opponent.answered)
+                    }
+                }
+                timer
+            } else {
             HStack(alignment: .top, spacing: group ? 6 : 7) {
                 let answered = game.reveal.map { $0.yourAnswer != nil } ?? (game.selectedAnswer != nil)
                 let correct = game.reveal?.yourCorrect ?? (game.answerAccepted ? game.answerCorrect : nil)
@@ -156,7 +164,26 @@ struct QuestionView: View {
                 }
             }
             .frame(minHeight: compact ? 58 : 72, alignment: .top)
+            }
         }
+    }
+
+    private func partyScore(avatar: String, name: String, score: Int, mine: Bool, answered: Bool) -> some View {
+        let answerStatus = answered ? ", " + copy("Réponse enregistrée", "Answer recorded") : ""
+        let scoreLabel = "\(name), \(score) " + copy("points", "points") + answerStatus
+        return HStack(spacing: 8) {
+            NativePlayerPortrait(avatar: avatar, size: 40)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(name).font(.subheadline.bold()).lineLimit(1).truncationMode(.tail)
+                if mine { Text(game.t("you")).font(.caption2).foregroundColor(NativeDuelColors.secondary) }
+            }.frame(maxWidth: .infinity, alignment: .leading)
+            if answered { Image(systemName: "checkmark").font(.caption.bold()).accessibilityHidden(true) }
+            Text("\(score)").font(.title3.bold()).monospacedDigit().fixedSize()
+        }.padding(8).frame(maxWidth: .infinity, minHeight: 62)
+            .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(mine ? NativeDuelColors.mine : Color.white.opacity(0.35), lineWidth: 2))
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(scoreLabel)
     }
 
     private func player(avatar: String, name: String, score: Int, answered: Bool, correct: Bool?, points: Int? = nil,
@@ -263,14 +290,19 @@ struct QuestionView: View {
                     Text(copy("La bonne réponse était :", "The correct answer was:") + " " + question.answers[reveal.correctIndex])
                 }
             }.font(.caption)
-        } else if game.answerAccepted, let correct = game.answerCorrect {
+        } else if game.opponents.count < 2, game.answerAccepted, let correct = game.answerCorrect {
             VStack(alignment: .leading, spacing: 4) {
                 Text(correct ? correctAnswer : wrongAnswer)
                     .fontWeight(.bold).foregroundColor(correct ? NativeDuelColors.correct : NativeDuelColors.wrong)
                 if correct { Text(game.t("ptsEarned", ["n": "\(game.answerPoints)"])) }
             }.font(.caption)
         } else if game.selectedAnswer != nil {
-            Text(submitted).font(.caption).foregroundColor(NativeDuelColors.secondary)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(copy("Réponse enregistrée", "Answer recorded")).fontWeight(.bold)
+                if game.opponents.count > 1 {
+                    Text(copy("\(game.opponents.filter(\.answered).count + 1)/\(game.opponents.count + 1) joueurs ont répondu", "\(game.opponents.filter(\.answered).count + 1)/\(game.opponents.count + 1) players answered"))
+                }
+            }.font(.caption).foregroundColor(NativeDuelColors.secondary)
         } else {
             Color.clear.frame(height: 1).accessibilityHidden(true)
         }
@@ -279,7 +311,7 @@ struct QuestionView: View {
     private func style(for index: Int) -> AnswerButtonStyle {
         guard let reveal = game.reveal else {
             guard game.selectedAnswer == index else { return .normal }
-            if game.answerAccepted, let correct = game.answerCorrect { return correct ? .correct : .wrong }
+            if game.opponents.count < 2, game.answerAccepted, let correct = game.answerCorrect { return correct ? .correct : .wrong }
             return .selected
         }
         if index == reveal.correctIndex { return .correct }

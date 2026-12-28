@@ -4,7 +4,7 @@ enum NativeQuizLanguage {
     static func normalized(_ language: String?) -> String { language == "en" ? "en" : "fr" }
 
     private static let localizedActions: Set<String> = [
-        "identify", "solo", "join", "create_room", "join_room", "start_room", "rematch",
+        "identify", "solo", "join", "create_room", "join_room", "accept_room_invite", "start_room", "rematch",
         "challenge_create", "challenge_respond", "set_language"
     ]
 

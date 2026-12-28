@@ -37,7 +37,7 @@ const FEATURED_TOPICS = FEATURED_TOPIC_KEYS
 // Direction: warm editorial — red ground, ivory navigation and existing topic worlds.
 // Rules: quiet controls, equal covers, real personal and community content.
 // Signature: four equal topic covers lead directly into a compact discovery shelf.
-export function HomeContent({ startWithCategory, onSeeAll, pending, stats, controls, onOpenCommunity, communityPost }) {
+export function HomeContent({ startWithCategory, onSeeAll, pending, stats, controls, onOpenCommunity, communityPost, createRoom }) {
   const { t, lang } = useI18n();
   const personalKeys = [...new Set([...(stats?.followedThemes || []), ...(stats?.recentThemes || []).map(topic => topic.key), ...[...(stats?.topics || [])].sort((a,b) => (b.updatedAt || 0) - (a.updatedAt || 0)).map(topic => topic.key)])];
   const personalThemes = personalKeys.map(key => CATEGORIES.find(c => c.key === key)).filter(Boolean);
@@ -49,6 +49,7 @@ export function HomeContent({ startWithCategory, onSeeAll, pending, stats, contr
       <div className="home-actions"><button type="button" className="home-action" onClick={() => onOpenCommunity?.()} aria-label={t('communityTitle')}><Icon name="users" size={24} /></button><button type="button" className="home-action" onClick={() => onSeeAll?.(null, true)} aria-label={t('searchPlaceholder')}><Icon name="search" size={24} /></button>{controls}</div>
     </header>
     <h1 id="home-title" tabIndex={-1} className="screen-reader-only">{t('homeTitle')}</h1>
+    <button type="button" className="home-party-entry" onClick={() => createRoom?.()} disabled={pending}><Icon name="users" /><span><strong>{t('partyPlayFriends')}</strong><small>{t('partyHomeHint')}</small></span><Icon name="arrow" /></button>
     <section aria-labelledby="home-my-themes" className="home-personal-section">
       <div className="section-head-v4"><h2 id="home-my-themes" className="section-title-v4">{t('myThemesSection')}</h2><button className="section-edit" onClick={() => onSeeAll?.()}>{t('seeAll')} <Icon name="arrow" size={16} /></button></div>
       {!personalThemes.length && <p className="home-starter-label">{t('suggestionsToStart')}</p>}

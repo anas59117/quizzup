@@ -80,7 +80,7 @@ test('closing the quiz mode chooser starts nothing and restores focus', () => {
   expect(document.activeElement).toBe(play);
 });
 
-test.each([['Inviter un ami', 'onInvite'], ['J’ai un code', 'onJoin']])('quiz chooser routes %s without starting matchmaking', (label, callback) => {
+test.each([['Jouer avec des amis', 'onInvite'], ['Invitations reçues', 'onJoin']])('quiz chooser routes %s without starting matchmaking', (label, callback) => {
   const onPlay = jest.fn(), action = jest.fn();
   render('spider_man', { onPlay, [callback]: action });
   act(() => container.querySelector('.cp-play').click());
