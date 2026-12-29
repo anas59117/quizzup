@@ -285,15 +285,19 @@
     padding-right: max(12px, env(safe-area-inset-right));
   }
   .app .top-controls.mobile-controls { position: absolute; }
-  .app.app-nav { padding-bottom: calc(112px + var(--safe-bottom)) !important; }
+  .app.app-nav { padding-bottom: calc(96px + var(--safe-bottom)) !important; }
   .navbar {
-    bottom: max(8px, env(safe-area-inset-bottom));
-    width: calc(100% - 16px);
+    left: 0;
+    bottom: 0 !important;
+    width: 100%;
+    height: calc(72px + var(--safe-bottom));
+    transform: none;
+    border-radius: 0;
     grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-    padding: 6px 4px 8px !important;
+    padding: 6px max(4px, var(--safe-right)) calc(8px + var(--safe-bottom)) max(4px, var(--safe-left)) !important;
     gap: 0 !important;
   }
-  .navbar .nav-bolt { width: 48px !important; height: 54px !important; justify-self: center; border-radius: 18px !important; }
+  .navbar .nav-bolt { width: 48px !important; height: 54px !important; justify-self: center; border-radius: 15px !important; transform: none !important; }
   .navbar .nav-item .nav-lbl { font-size: 11px !important; }
 
   .app.app-question {

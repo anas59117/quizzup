@@ -40,11 +40,7 @@
 }
 .tile-v4__cover { z-index: 3; object-fit: var(--cover-fit, cover); background: #141217; }
 .tile-cover-img { object-fit: var(--cover-fit, cover) !important; }
-/* Every cover keeps the standard bottom title and its local contrast fade. */
-.home-refined .topic-tile-wrap:has(.tile-v4--poster) .personal-theme-level {
-  left: 8px; bottom: 8px; padding: 4px 7px; border-radius: 8px;
-  background: #141217d9; color: #fff; text-shadow: none;
-}
+/* Catalog posters retain their title fade; home cards have a separate caption. */
 .tile-v4__shade { z-index: 5; }
 .tile-v4__caption { z-index: 6; }
 .tile-v4:focus-visible { outline: 3px solid #ffdd55; outline-offset: 3px; }
@@ -115,7 +111,7 @@
 :root[data-theme='dark'] .community-composer textarea::placeholder,
 :root[data-theme='dark'] .community-screen input::placeholder { color: var(--browse-muted) !important; }
 
-/* Quiz detail: approved immersive composition, one continuous themed canvas. */
+/* Quiz detail: compact artwork and content on the original themed canvas. */
 .app.app-category-preview.app-nav { background: var(--cp-canvas, #721027) !important; padding-top: 0 !important; }
 .app-category-preview .category-preview-v4.cp-detail {
   --cp-ink: #fff8f3; --cp-muted: #f1d8de; --cp-line: #ffffff29;
@@ -139,7 +135,7 @@
 .app-category-preview .cp-detail .cp-icon-btn[aria-pressed='true'] { color: #ffdc52 !important; border-color: #ffdc5280; }
 .app-category-preview .category-preview-v4.cp-detail > .cp-visual {
   position: relative; width: 100% !important; max-width: none !important;
-  height: calc(clamp(280px, 43svh, 374px) + var(--safe-top));
+  height: calc(215px + var(--safe-top));
   margin: 0 !important; padding: 0 !important; border-radius: 0; overflow: hidden; isolation: isolate;
   background: var(--cp-tint);
 }
@@ -159,7 +155,7 @@
 }
 .cp-detail .cp-cover-fallback { height: 100%; display: flex; align-items: center; justify-content: center; gap: 20px; color: #fff5e5; }
 .cp-detail .cp-cover-fallback span { font-size: 80px; font-weight: 800; letter-spacing: -.06em; }
-.cp-detail .cp-content { position: relative; z-index: 5; margin-top: -20px; padding: 0 max(24px, var(--safe-right)) 0 max(24px, var(--safe-left)); }
+.cp-detail .cp-content { position: relative; z-index: 5; margin-top: -6px; padding: 0 max(20px, var(--safe-right)) 0 max(20px, var(--safe-left)); }
 .app-category-preview .category-preview-v4.cp-detail .cp-hero { padding: 0 !important; margin: 0 !important; }
 .app-category-preview .cp-detail .cp-eyebrow {
   display: block !important; background: none !important; padding: 0 !important; margin: 0 0 10px !important; border-radius: 0 !important;
@@ -168,16 +164,19 @@
 }
 .app-category-preview .category-preview-v4.cp-detail .cp-title {
   margin: 0 !important; color: var(--cp-ink) !important; font-family: var(--v4-font-ui) !important;
-  font-size: clamp(32px, 9.7vw, 42px) !important; line-height: 1.07 !important; font-weight: 800 !important;
+  font-size: clamp(28px, 8.4vw, 34px) !important; line-height: 1.08 !important; font-weight: 800 !important;
   letter-spacing: -.04em !important; text-transform: none !important; text-shadow: none !important;
   -webkit-text-stroke: 0 !important; overflow-wrap: anywhere;
 }
 .app-category-preview .category-preview-v4.cp-detail .cp-info {
   display: block; -webkit-line-clamp: unset; overflow: visible; max-width: 42ch;
-  margin: 12px 0 0 !important; color: var(--cp-muted) !important; font-size: 14px !important; line-height: 1.55;
+  margin: 10px 0 0 !important; color: var(--cp-muted) !important; font-size: 14px !important; line-height: 1.5;
   font-family: var(--v4-font-ui); text-wrap: pretty;
 }
-.app-category-preview .category-preview-v4.cp-detail .cp-cta { display: flex; gap: 10px; margin: 22px 0 0 !important; }
+.app-category-preview .category-preview-v4.cp-detail .cp-cta { display: flex; gap: 10px; margin: 16px 0 0 !important; }
+.app-category-preview .cp-detail .cp-mastery { margin: 16px 0 0; padding: 14px; }
+.app-category-preview .cp-detail .mastery-status { gap: 6px; }
+.app-category-preview .cp-detail .mastery-status strong { font-size: 16px; }
 .app-category-preview .cp-detail .cp-play {
   flex: 1; min-width: 0; min-height: 56px; padding: 14px 12px; gap: 10px;
   background: #ffdc52 !important; color: #34220c !important; font-size: 16px; font-weight: 750;
@@ -216,7 +215,6 @@
 .cp-detail .cp-play:focus-visible { outline-color: #fff8f3; }
 .app.app-category-preview > .navbar {
   background: #291b24 !important; border: 1px solid #ffffff20; box-shadow: 0 8px 25px #33061535;
-  bottom: max(8px, var(--safe-bottom));
 }
 .app.app-category-preview > .navbar .nav-item { color: #d3bdc6 !important; }
 .app.app-category-preview > .navbar .nav-item.active { color: #ffe296 !important; }

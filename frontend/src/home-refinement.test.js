@@ -33,6 +33,30 @@ test('personal topics precede distinct discovery and expose only known topic lev
   expect([...container.querySelectorAll('.personal-theme-level')].map(el=>el.textContent)).toEqual(['Niveau 5','Niveau 3']);
   const all = [...container.querySelectorAll('.tile-v4')].map(el=>el.dataset.topic); expect(new Set(all).size).toBe(all.length);
 });
+
+test('home names and real levels share a clickable caption outside the artwork', () => {
+  const open = jest.fn();
+  render(<HomeContent startWithCategory={open} stats={{ followedThemes: ['culture_fr', 'rap_fr'], topics: [{ key: 'culture_fr', level: 2 }] }} />);
+  const card = container.querySelector('button[data-topic="culture_fr"]');
+  const caption = card.querySelector('.tile-v4__caption');
+  expect(caption.querySelector('.tile-v4__label').textContent).toBe('Culture Générale FR');
+  expect(caption.querySelector('.personal-theme-level').textContent).toBe('Niveau 2');
+  expect(card.querySelector('.tile-v4__art').contains(caption)).toBe(false);
+  expect(container.querySelectorAll('.personal-theme-level')).toHaveLength(1);
+  act(() => caption.querySelector('.personal-theme-level').click());
+  expect(open).toHaveBeenCalledWith('culture_fr');
+});
+
+test('a failed home cover retains its separate title and quiz action', () => {
+  const open = jest.fn();
+  render(<HomeContent startWithCategory={open} stats={{ followedThemes: ['rap_fr'] }} />);
+  const card = container.querySelector('button[data-topic="rap_fr"]');
+  act(() => card.querySelector('img').dispatchEvent(new Event('error')));
+  expect(card.querySelector('img')).toBeNull();
+  expect(card.querySelector('.tile-v4__caption').textContent).toContain('Rap Français');
+  act(() => card.click());
+  expect(open).toHaveBeenCalledWith('rap_fr');
+});
 test('community teaser uses real content and opens its post', () => {
   const open=jest.fn(); render(<HomeContent stats={{}} communityPost={{id:'real',authorName:'Nadia',authorAvatar:'fox',category:'rap_fr',text:'Ton meilleur concert ?',commentsCount:7}} onOpenCommunity={open} />);
   expect(container.querySelector('.home-community-teaser').textContent).toContain('Nadia');

@@ -104,7 +104,7 @@ function topicMark(label) {
  *  - featured: when true, render as 2:1 hero with subtitle
  *  - priority: high for the first row, eager for the next, lazy elsewhere
  */
-export const CategoryTileV4 = memo(function CategoryTileV4({ c, onClick, disabled, featured, priority = 'lazy' }) {
+export const CategoryTileV4 = memo(function CategoryTileV4({ c, onClick, disabled, featured, priority = 'lazy', captionBelow = false, levelLabel }) {
   const i18n = useOptionalI18n();
   const title = localizedTopicTitle(c, i18n?.lang || 'fr');
   const typo = TOPIC_TYPO[c.key];
@@ -122,6 +122,7 @@ export const CategoryTileV4 = memo(function CategoryTileV4({ c, onClick, disable
     hasCover && cover.embeddedTitle ? 'tile-v4--poster' : '',
     hasCover && cover.localizedTitle ? 'tile-v4--localized' : '',
     featured ? 'tile-v4--featured' : '',
+    captionBelow ? 'tile-v4--caption-below' : '',
   ].filter(Boolean).join(' ');
 
   const coverStyle = cover ? { '--cover-focal': cover.focal, '--cover-fit': cover.fit || 'cover' } : undefined;
@@ -136,6 +137,7 @@ export const CategoryTileV4 = memo(function CategoryTileV4({ c, onClick, disable
       style={coverStyle}
       aria-label={title}
     >
+      <div className="tile-v4__art" aria-hidden="true">
       {/* Background world (gradient per topic or family) */}
       <div className="tile-v4__bg" aria-hidden="true" />
 
@@ -197,10 +199,12 @@ export const CategoryTileV4 = memo(function CategoryTileV4({ c, onClick, disable
 
       {/* Dark gradient for text readability */}
       <div className="tile-v4__shade" aria-hidden="true" />
+      </div>
 
       {/* Label + featured meta */}
       <div className="tile-v4__caption">
         <div className="tile-v4__label">{cover?.displayTitle || title}</div>
+        {captionBelow && levelLabel && <span className="personal-theme-level">{levelLabel}</span>}
         {featured && (
           <div className="tile-v4__meta">
             <span className="tile-v4__pill">{c.descShort || c.desc || c.label}</span>
