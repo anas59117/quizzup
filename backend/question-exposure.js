@@ -20,6 +20,7 @@ function selection(clientIds, categoryKey) {
   const tier = q => !all.has(keyOf(q)) ? 0 : recent.has(keyOf(q)) ? 2 : 1;
   return {
     targetSkill:ratings.length ? .25+.65*(ratings.reduce((a,b)=>a+b,0)/ratings.length) : null,
+    unseen(items) { return items.filter(q => !all.has(keyOf(q))); },
     avoidRecent(items, remaining) {
       const cooled = items.filter(q => tier(q) < 2);
       return cooled.length >= remaining ? cooled : items;
