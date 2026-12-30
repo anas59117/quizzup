@@ -56,6 +56,88 @@ test('small exhausted pools remain playable, prefer oldest reviews and never rep
   delete questions.CATEGORIES.exhausted_test;
 });
 
+test('a new player receives unseen nearby questions before older ideal-band questions', () => {
+  const key = 'nearby_exposure_test';
+  const bank = Array.from({length: 72}, (_, i) => ({...q(5000 + i), difficulty: i < 60 ? .15 : .35}));
+  questions.CATEGORIES[key] = {label: 'Nearby', questions: bank};
+  try {
+    bank.slice(0, 60).forEach((item, i) => exposure.record('unrestricted-new', key, item, `old:${i}`, 1000 + i));
+    // Move the old bank questions outside the cooldown, as happens after more play.
+    for (let i = 0; i < 36; i++) exposure.record('unrestricted-new', key, q(6000 + i), `recent:${i}`, 2000 + i);
+    const picked = questions.getQuestions(6, key, () => 0, {participantIds: ['unrestricted-new']});
+    assert.equal(picked.length, 6);
+    assert.ok(picked.every(item => bank.slice(60).some(fresh => fresh.text === item.text)), 'nearby unseen questions must beat ideal-band old questions');
+    assert.ok(picked.every(item => item.difficulty === 'medium'), 'actual difficulty remains valid for scoring');
+  } finally { delete questions.CATEGORIES[key]; }
+});
+
+test('successive matches exhaust a nearby difficulty bank before repeating a question', () => {
+  const key = 'full_bank_exposure_test';
+  const bank = Array.from({length: 60}, (_, i) => ({...q(7000 + i), difficulty: .35}));
+  questions.CATEGORIES[key] = {label: 'Full bank', questions: bank};
+  const seen = new Set();
+  try {
+    for (let match = 0; match < 10; match++) {
+      const picked = questions.getQuestions(6, key, () => .5, {participantIds: ['full-bank-new']});
+      assert.equal(picked.length, 6);
+      for (const item of picked) {
+        assert.ok(!seen.has(item.text), `repeated ${item.text} before the bank was exhausted`);
+        seen.add(item.text);
+        exposure.record('full-bank-new', key, item, `coverage:${match}:${item.id}`, 10000 + match * 6 + item.id);
+      }
+    }
+    assert.equal(seen.size, 60);
+    assert.equal(questions.getQuestions(6, key, () => .5, {participantIds: ['full-bank-new']}).length, 6);
+  } finally { delete questions.CATEGORIES[key]; }
+});
+
+test('novice difficulty is retained when the only unseen questions are far harder', () => {
+  const key = 'distant_exposure_test';
+  const bank = Array.from({length: 72}, (_, i) => ({...q(8000 + i), difficulty: i < 60 ? 'easy' : 'expert'}));
+  questions.CATEGORIES[key] = {label: 'Distant', questions: bank};
+  try {
+    bank.slice(0, 60).forEach((item, i) => exposure.record('distant-new', key, item, `old:${i}`, 1000 + i));
+    for (let i = 0; i < 36; i++) exposure.record('distant-new', key, q(9000 + i), `recent:${i}`, 2000 + i);
+    const picked = questions.getQuestions(6, key, () => 0, {participantIds: ['distant-new']});
+    assert.equal(picked.length, 6);
+    assert.ok(picked.every(item => item.difficulty === 'easy'));
+  } finally { delete questions.CATEGORIES[key]; }
+});
+
+test('novelty expands progressively to nearby questions and stops at the outer band', () => {
+  const key = 'progressive_exposure_test';
+  const old = {...q(10000), difficulty: .15};
+  const closer = {...q(10001), difficulty: .35};
+  const farther = {...q(10002), difficulty: .40};
+  questions.CATEGORIES[key] = {label: 'Progressive', questions: [old, closer, farther]};
+  try {
+    exposure.record('progressive-new', key, old, 'old', 1000);
+    for (let i = 0; i < 36; i++) exposure.record('progressive-new', key, q(11000 + i), `recent:${i}`, 2000 + i);
+    const pick = () => questions.getQuestions(1, key, () => .999, {participantIds: ['progressive-new']})[0];
+    assert.equal(pick().text, closer.text, 'try the nearest expanded band first');
+    exposure.record('progressive-new', key, closer, 'closer', 3000);
+    assert.equal(pick().text, farther.text, 'use the outer nearby band before repeating');
+    questions.CATEGORIES[key].questions = [old, {...q(10003), difficulty: .42}];
+    assert.equal(pick().text, old.text, 'do not expand beyond .30 from the target');
+  } finally { delete questions.CATEGORIES[key]; }
+});
+
+test('nearby novelty respects the combined histories of multiplayer participants', () => {
+  const key = 'multiplayer_nearby_test';
+  const bank = Array.from({length: 72}, (_, i) => ({...q(12000 + i), difficulty: i < 60 ? .15 : .35}));
+  questions.CATEGORIES[key] = {label: 'Multiplayer nearby', questions: bank};
+  try {
+    bank.slice(0, 60).forEach((item, i) => exposure.record('nearby-A', key, item, `A:${i}`, 1000 + i));
+    bank.slice(60, 66).forEach((item, i) => exposure.record('nearby-B', key, item, `B:${i}`, 1000 + i));
+    for (const uid of ['nearby-A', 'nearby-B']) {
+      for (let i = 0; i < 36; i++) exposure.record(uid, key, q(13000 + i), `${uid}:recent:${i}`, 2000 + i);
+    }
+    const picked = questions.getQuestions(6, key, () => 0, {participantIds: ['nearby-A', 'nearby-B']});
+    assert.equal(picked.length, 6);
+    assert.ok(picked.every(item => bank.slice(66).some(fresh => fresh.text === item.text)), 'each selected question must be new to both players');
+  } finally { delete questions.CATEGORIES[key]; }
+});
+
 test('canonical linked accounts retain exposure and account deletion removes it',() => {
   const canonical='guest_abcdefghijklmnopqrstuvwxyz';
   exposure.record(canonical,'sports',q(1),'link:1',100);

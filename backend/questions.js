@@ -1606,6 +1606,20 @@ function selectProgressiveQuestions(items, count, random = Math.random, variety,
       if (editorialExperts.length) candidates = editorialExperts;
     }
 
+    // Keep mastery as the difficulty guide, but do not recycle an old question
+    // while unseen material exists nearby. Widen the normal band in small
+    // steps, capped at .30 so novelty cannot force a novice into expert-only play.
+    if (targetSkill != null && exposure.unseen) {
+      const unseen = exposure.unseen(cooled);
+      for (const margin of [.18, .24, .30]) {
+        const fresh = unseen.filter(q => Math.abs(q._difficultyScore - target) <= margin + 1e-9);
+        if (fresh.length) {
+          candidates = variety ? preferVariety(fresh, selected, variety) : fresh;
+          break;
+        }
+      }
+    }
+
     // Avoid asking two paraphrases whose correct answer is identical whenever
     // the bank offers enough variety. This notably removes repeated fact-pairs
     // from the same six-question match.
