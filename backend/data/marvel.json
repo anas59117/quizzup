@@ -1298,5 +1298,544 @@
     "answers": ["Wanda Maximoff", "Loki", "Doctor Strange", "L'Ancien"],
     "correct": 2,
     "difficulty": "facile"
+  },
+  {
+    "text": "Quelle société a distribué au cinéma Iron Man (2008), premier film produit en toute indépendance par Marvel Studios ?",
+    "answers": [
+      "Universal Pictures",
+      "Sony Pictures",
+      "Paramount Pictures",
+      "20th Century Fox"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle chanson du groupe Redbone accompagne la danse de Peter Quill sur Morag au début des Gardiens de la Galaxie (2014) ?",
+    "answers": [
+      "Come and Get Your Love",
+      "Hooked on a Feeling",
+      "Spirit in the Sky",
+      "Moonage Daydream"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel personnage Angelina Jolie interprète-t-elle dans Les Éternels (2021) ?",
+    "answers": [
+      "Sersi",
+      "Sprite",
+      "Makkari",
+      "Thena"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "En quelle année The Walt Disney Company a-t-elle annoncé le rachat de Marvel Entertainment pour environ 4 milliards de dollars ?",
+    "answers": [
+      "2005",
+      "2009",
+      "2012",
+      "2007"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel dessinateur a cocréé Spider-Man avec Stan Lee dans Amazing Fantasy #15 (1962) ?",
+    "answers": [
+      "Gene Colan",
+      "John Romita Sr.",
+      "John Buscema",
+      "Steve Ditko"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Sous quel nom la maison d'édition de Martin Goodman publiait-elle Marvel Comics #1 en 1939 ?",
+    "answers": [
+      "Atlas Comics",
+      "National Allied Publications",
+      "Timely Publications",
+      "Fawcett Publications"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel auteur a cocréé Captain America avec Jack Kirby en 1941 ?",
+    "answers": [
+      "Joe Simon",
+      "Bob Kane",
+      "Will Eisner",
+      "Martin Goodman"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel réalisateur de Thor: Ragnarok (2017) interprète lui-même le personnage de Korg ?",
+    "answers": [
+      "Taika Waititi",
+      "James Gunn",
+      "Kenneth Branagh",
+      "Jon Watts"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur interprète le Maître de l'Évolution (High Evolutionary) dans Les Gardiens de la Galaxie Vol. 3 (2023) ?",
+    "answers": [
+      "Chukwudi Iwuji",
+      "Idris Elba",
+      "Djimon Hounsou",
+      "Winston Duke"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur incarne Namor dans Black Panther: Wakanda Forever (2022) ?",
+    "answers": [
+      "Diego Luna",
+      "Tenoch Huerta",
+      "Gael García Bernal",
+      "Pedro Pascal"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel réalisateur signe Doctor Strange in the Multiverse of Madness (2022) ?",
+    "answers": [
+      "Scott Derrickson",
+      "Jon Watts",
+      "Peyton Reed",
+      "Sam Raimi"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice interprète Agatha Harkness dans la série WandaVision (2021) ?",
+    "answers": [
+      "Elizabeth Olsen",
+      "Kathryn Hahn",
+      "Teyonah Parris",
+      "Kat Dennings"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur interprète Celui qui demeure (He Who Remains) dans la saison 1 de Loki (2021) ?",
+    "answers": [
+      "Owen Wilson",
+      "Jonathan Majors",
+      "Richard E. Grant",
+      "Gugu Mbatha-Raw"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur reprend le rôle du Docteur Octopus (Otto Octavius) dans Spider-Man: No Way Home (2021) ?",
+    "answers": [
+      "Willem Dafoe",
+      "Rhys Ifans",
+      "Jamie Foxx",
+      "Alfred Molina"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel film a remporté l'Oscar du meilleur film d'animation lors de la 91e cérémonie, en 2019 ?",
+    "answers": [
+      "Les Indestructibles 2",
+      "Ralph 2.0",
+      "Spider-Man : New Generation",
+      "L'Île aux chiens"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien d'Oscars Black Panther (2018) a-t-il remportés lors de la 91e cérémonie ?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel compositeur a écrit la musique de Black Panther (2018), récompensée par un Oscar ?",
+    "answers": [
+      "Alan Silvestri",
+      "Michael Giacchino",
+      "Hans Zimmer",
+      "Ludwig Göransson"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel compositeur a écrit le thème principal d'Avengers (2012) ?",
+    "answers": [
+      "Brian Tyler",
+      "Alan Silvestri",
+      "Ramin Djawadi",
+      "Michael Giacchino"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quel pays Tony Stark est-il capturé dans Tales of Suspense #39, sa première apparition en comics ?",
+    "answers": [
+      "Afghanistan",
+      "Corée",
+      "Irak",
+      "Vietnam"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel dessinateur a conçu l'apparence originale de Wolverine, introduit en 1974 ?",
+    "answers": [
+      "John Byrne",
+      "Jack Kirby",
+      "John Romita Sr.",
+      "Steve Ditko"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel scénariste a écrit la saga de Dark Phoenix (1980) dans Uncanny X-Men avec le dessinateur John Byrne ?",
+    "answers": [
+      "Roy Thomas",
+      "Len Wein",
+      "Jim Shooter",
+      "Chris Claremont"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel scénariste a écrit la mini-série Infinity Gauntlet (1991) ?",
+    "answers": [
+      "Mark Gruenwald",
+      "Jim Starlin",
+      "Chris Claremont",
+      "Jonathan Hickman"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel scénariste a écrit la série Civil War (2006-2007) de Marvel ?",
+    "answers": [
+      "Brian Michael Bendis",
+      "Jeph Loeb",
+      "Mark Millar",
+      "Jonathan Hickman"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel scénariste a cocréé Miles Morales avec la dessinatrice Sara Pichelli en 2011 ?",
+    "answers": [
+      "Mark Millar",
+      "Dan Slott",
+      "Jason Aaron",
+      "Brian Michael Bendis"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle ville du New Jersey vit Kamala Khan, alias Ms. Marvel, dans les comics ?",
+    "answers": [
+      "Newark",
+      "Jersey City",
+      "Hoboken",
+      "Trenton"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel dessinateur a cocréé Deadpool avec le scénariste Fabian Nicieza dans The New Mutants #98 (1991) ?",
+    "answers": [
+      "Todd McFarlane",
+      "Jim Lee",
+      "Rob Liefeld",
+      "Erik Larsen"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui a réalisé le film Deadpool sorti en 2016 ?",
+    "answers": [
+      "David Leitch",
+      "Shawn Levy",
+      "Matthew Vaughn",
+      "Tim Miller"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle actrice interprète Laura, alias X-23, dans Logan (2017) ?",
+    "answers": [
+      "Hailee Steinfeld",
+      "Dafne Keen",
+      "Millie Bobby Brown",
+      "Chloë Grace Moretz"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur devait jouer Wolverine dans X-Men (2000) avant d'être remplacé par Hugh Jackman ?",
+    "answers": [
+      "Viggo Mortensen",
+      "Eric Bana",
+      "Dougray Scott",
+      "Christian Bale"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel Oscar Spider-Man 2 (2004) a-t-il remporté en 2005 ?",
+    "answers": [
+      "Meilleur montage sonore",
+      "Meilleur mixage sonore",
+      "Meilleurs costumes",
+      "Meilleurs effets visuels"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur interprète MODOK dans Ant-Man et la Guêpe : Quantumania (2023) ?",
+    "answers": [
+      "Walton Goggins",
+      "Bill Murray",
+      "Corey Stoll",
+      "Michael Douglas"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle réalisatrice signe Les Éternels (2021) ?",
+    "answers": [
+      "Cate Shortland",
+      "Ryan Coogler",
+      "Chloé Zhao",
+      "Anna Boden"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle réalisatrice signe Black Widow (2021) ?",
+    "answers": [
+      "Patty Jenkins",
+      "Cate Shortland",
+      "Anna Boden",
+      "Nia DaCosta"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel réalisateur signe Thor (2011), le premier film consacré au dieu du Tonnerre ?",
+    "answers": [
+      "Joe Johnston",
+      "Jon Favreau",
+      "Louis Leterrier",
+      "Kenneth Branagh"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui a réalisé Captain America: First Avenger (2011) ?",
+    "answers": [
+      "Joss Whedon",
+      "Joe Johnston",
+      "Kenneth Branagh",
+      "Peyton Reed"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Qui a réalisé Thunderbolts* (2025) ?",
+    "answers": [
+      "Destin Daniel Cretton",
+      "Chloé Zhao",
+      "Taika Waititi",
+      "Jake Schreier"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur interprète Reed Richards dans Les Quatre Fantastiques : Premiers pas (2025) ?",
+    "answers": [
+      "Joseph Quinn",
+      "Pedro Pascal",
+      "Ebon Moss-Bachrach",
+      "Oscar Isaac"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur reprend le rôle de Thaddeus Ross, tenu par William Hurt jusqu'en 2021, dans Captain America: Brave New World (2025) ?",
+    "answers": [
+      "Tommy Lee Jones",
+      "Kevin Costner",
+      "Michael Douglas",
+      "Harrison Ford"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle couleur Stan Lee choisit-il initialement pour la peau de Hulk dans The Incredible Hulk #1 (1962) ?",
+    "answers": [
+      "Gris",
+      "Vert",
+      "Rouge",
+      "Bleu"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quelle série Thor fait-il sa première apparition en 1962 ?",
+    "answers": [
+      "Tales of Suspense",
+      "Journey into Mystery",
+      "Strange Tales",
+      "Tales to Astonish"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quelle série Doctor Strange fait-il sa première apparition en 1963 ?",
+    "answers": [
+      "Journey into Mystery",
+      "Tales of Suspense",
+      "Amazing Adventures",
+      "Strange Tales"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quel comic Thanos fait-il sa première apparition, en 1973 ?",
+    "answers": [
+      "Captain Marvel #1",
+      "Avengers #1",
+      "The Invincible Iron Man #55",
+      "Fantastic Four #48"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Sous quel nom Kang le Conquérant apparaît-il pour la première fois dans Fantastic Four #19 (1963) ?",
+    "answers": [
+      "Immortus",
+      "Iron Lad",
+      "Victor Timely",
+      "Rama-Tut"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "En quelle année Galactus apparaît-il pour la première fois dans Fantastic Four #48 ?",
+    "answers": [
+      "1962",
+      "1966",
+      "1969",
+      "1963"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel personnage fait partie de l'équipe originale des Avengers dans Avengers #1 (1963) ?",
+    "answers": [
+      "Hawkeye",
+      "Captain America",
+      "La Guêpe",
+      "Vision"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur interprète Wilson Fisk dans la série Daredevil (2015) de Netflix ?",
+    "answers": [
+      "Michael Keaton",
+      "Mahershala Ali",
+      "Jon Bernthal",
+      "Vincent D'Onofrio"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur prête sa voix au Watcher (l'Observateur), narrateur de la série What If...? (2021) ?",
+    "answers": [
+      "Samuel L. Jackson",
+      "Jeffrey Wright",
+      "Idris Elba",
+      "Laurence Fishburne"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur interprète Kaecilius, l'antagoniste du film Doctor Strange (2016) ?",
+    "answers": [
+      "Chiwetel Ejiofor",
+      "Benedict Wong",
+      "Mads Mikkelsen",
+      "Michael Stuhlbarg"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur interprète Kilgrave dans la série Jessica Jones (2015) de Netflix ?",
+    "answers": [
+      "Benedict Cumberbatch",
+      "Jon Hamm",
+      "James McAvoy",
+      "David Tennant"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
   }
 ]

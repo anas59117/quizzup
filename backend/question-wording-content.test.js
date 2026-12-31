@@ -62,5 +62,5 @@ test('all other questions keep the exact pre-wording catalog content and metadat
     excludedTopicKeys: Object.keys(untouched).filter(isReleaseExcludedTopic) });
   assert.equal(corpus.sourceDigest, batch.untouchedSourceDigest);
   assert.equal(corpus.stats.questions, batch.untouchedQuestions);
-  assert.equal(corpus.stats.questions, 40862);
+  assert.equal(corpus.stats.questions, 41248);
 });
