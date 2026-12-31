@@ -582,5 +582,85 @@
     "grad": "g8",
     "desc": "Barcelone, la Roja et le parcours du prodige",
     "family": "football"
+  },
+  {
+    "key": "japon",
+    "label": "Japon",
+    "icon": "🗾",
+    "grad": "g10",
+    "desc": "Histoire, lieux et traditions du Japon",
+    "family": "culture"
+  },
+  {
+    "key": "egypte_antique",
+    "label": "Égypte antique",
+    "icon": "🏺",
+    "grad": "g10",
+    "desc": "Pharaons, monuments et vie quotidienne",
+    "family": "culture"
+  },
+  {
+    "key": "grece_antique",
+    "label": "Grèce antique",
+    "icon": "🏛️",
+    "grad": "g10",
+    "desc": "Cités, penseurs et monde hellénique",
+    "family": "culture"
+  },
+  {
+    "key": "rome_antique",
+    "label": "Rome antique",
+    "icon": "🏛️",
+    "grad": "g10",
+    "desc": "République, Empire et civilisation romaine",
+    "family": "culture"
+  },
+  {
+    "key": "echecs",
+    "label": "Échecs",
+    "icon": "♟️",
+    "grad": "g10",
+    "desc": "Règles, stratégie et grands joueurs",
+    "family": "culture"
+  },
+  {
+    "key": "aviation",
+    "label": "Aviation",
+    "icon": "✈️",
+    "grad": "g10",
+    "desc": "Appareils, navigation et histoire du vol",
+    "family": "culture"
+  },
+  {
+    "key": "patisserie",
+    "label": "Pâtisserie",
+    "icon": "🧁",
+    "grad": "g10",
+    "desc": "Desserts, techniques et ingrédients",
+    "family": "culture"
+  },
+  {
+    "key": "meteo",
+    "label": "Météo",
+    "icon": "🌦️",
+    "grad": "g10",
+    "desc": "Atmosphère, nuages et prévisions",
+    "family": "culture"
+  },
+  {
+    "key": "volcans",
+    "label": "Volcans",
+    "icon": "🌋",
+    "grad": "g10",
+    "desc": "Magma, éruptions et reliefs",
+    "family": "culture"
+  },
+  {
+    "key": "insectes",
+    "label": "Insectes",
+    "icon": "🦋",
+    "grad": "g10",
+    "desc": "Espèces, anatomie et écosystèmes",
+    "family": "culture"
   }
 ]

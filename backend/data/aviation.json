@@ -1,0 +1,662 @@
+[
+  {
+    "text": "Quelle force s’oppose principalement au poids d’un avion en vol stabilisé ?",
+    "answers": [
+      "La portance",
+      "La traînée",
+      "La poussée",
+      "La gravité"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle force s’oppose au mouvement d’un avion dans l’air ?",
+    "answers": [
+      "La flottabilité",
+      "La traînée",
+      "La portance",
+      "La poussée"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle force est produite par les moteurs pour faire avancer un avion ?",
+    "answers": [
+      "Le poids",
+      "La traînée",
+      "La poussée",
+      "La portance"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel instrument indique l’altitude ?",
+    "answers": [
+      "L’anémomètre",
+      "Le compas",
+      "Le variomètre",
+      "L’altimètre"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel instrument indique la vitesse verticale ?",
+    "answers": [
+      "Le variomètre",
+      "L’altimètre",
+      "Le compas",
+      "Le chronomètre"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel instrument indique la vitesse de l’avion par rapport à l’air ?",
+    "answers": [
+      "Le variomètre",
+      "L’anémomètre",
+      "L’altimètre",
+      "Le compas"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle surface mobile commande principalement le roulis ?",
+    "answers": [
+      "La gouverne de profondeur",
+      "Les volets",
+      "Les ailerons",
+      "La gouverne de direction"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle surface mobile commande principalement le lacet ?",
+    "answers": [
+      "Les ailerons",
+      "La gouverne de profondeur",
+      "Les volets",
+      "La gouverne de direction"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle surface mobile commande principalement le tangage ?",
+    "answers": [
+      "La gouverne de profondeur",
+      "Les ailerons",
+      "La gouverne de direction",
+      "Les volets"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "À quoi servent principalement les volets lors de l’atterrissage ?",
+    "answers": [
+      "Arrêter les moteurs",
+      "Augmenter la portance à basse vitesse",
+      "Réduire le poids",
+      "Diriger le lacet"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel organe soutient l’avion sur la piste ?",
+    "answers": [
+      "Le gouvernail",
+      "Le saumon d’aile",
+      "Le train d’atterrissage",
+      "Le stabilisateur"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Que signifie OACI en français ?",
+    "answers": [
+      "Office aérien du commerce international",
+      "Organisation aéronautique des compagnies intégrées",
+      "Opérations aériennes civiles intercontinentales",
+      "Organisation de l’aviation civile internationale"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans l’alphabet aéronautique, quel mot représente A ?",
+    "answers": [
+      "Alfa",
+      "Alpha Romeo",
+      "Able",
+      "Atlantic"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Dans l’alphabet aéronautique, quel mot représente B ?",
+    "answers": [
+      "Blue",
+      "Bravo",
+      "Beta",
+      "Baker"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel code transpondeur est couramment réservé à une urgence générale ?",
+    "answers": [
+      "7500",
+      "7600",
+      "7700",
+      "7000"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel code transpondeur indique généralement une panne radio ?",
+    "answers": [
+      "7000",
+      "7500",
+      "7700",
+      "7600"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel code transpondeur indique une intervention illicite ?",
+    "answers": [
+      "7500",
+      "7000",
+      "7600",
+      "7700"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle unité est couramment utilisée pour la vitesse en aviation ?",
+    "answers": [
+      "Le kilomètre par minute",
+      "Le nœud",
+      "Le mile par heure",
+      "Le mètre par seconde"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Une vitesse d’un nœud correspond à combien de milles marins par heure ?",
+    "answers": [
+      "Cinq",
+      "Dix",
+      "Un",
+      "Deux"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle longueur mesure exactement un mille marin international ?",
+    "answers": [
+      "1 000 mètres",
+      "1 609 mètres",
+      "2 000 mètres",
+      "1 852 mètres"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quoi correspond VFR ?",
+    "answers": [
+      "Règles de vol à vue",
+      "Règles de vol rapide",
+      "Vol fédéral régulé",
+      "Vérification finale de roulage"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "À quoi correspond IFR ?",
+    "answers": [
+      "Indice de fréquence radio",
+      "Règles de vol aux instruments",
+      "Règles de vol international",
+      "Inspection finale de roulage"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel type de nuage est particulièrement associé aux orages ?",
+    "answers": [
+      "Stratus",
+      "Altocumulus",
+      "Cumulonimbus",
+      "Cirrus"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Que se produit-il quand une aile dépasse son angle d’attaque critique ?",
+    "answers": [
+      "Un roulis",
+      "Un lacet",
+      "Un remorquage",
+      "Un décrochage"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel instrument fournit une référence de cap magnétique ?",
+    "answers": [
+      "Le compas",
+      "L’altimètre",
+      "Le variomètre",
+      "Le chronomètre"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel cap approximatif indique la piste 09 ?",
+    "answers": [
+      "270 degrés",
+      "90 degrés",
+      "9 degrés",
+      "180 degrés"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle pression standard est utilisée pour les niveaux de vol ?",
+    "answers": [
+      "1 000 hPa",
+      "1 100 hPa",
+      "1 013,25 hPa",
+      "900 hPa"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Comment appelle-t-on la distance entre les extrémités des ailes ?",
+    "answers": [
+      "La longueur du fuselage",
+      "La corde",
+      "Le dièdre",
+      "L’envergure"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel moteur entraîne une hélice au moyen d’une turbine à gaz ?",
+    "answers": [
+      "Un turbopropulseur",
+      "Un turboréacteur pur",
+      "Un moteur-fusée",
+      "Un planeur"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel appareil peut voler sans moteur grâce aux courants ascendants ?",
+    "answers": [
+      "Un hydravion",
+      "Un planeur",
+      "Un hélicoptère",
+      "Un dirigeable"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel axe de l’avion est associé au roulis ?",
+    "answers": [
+      "L’axe transversal",
+      "L’axe de piste",
+      "L’axe longitudinal",
+      "L’axe vertical"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel axe de l’avion est associé au tangage ?",
+    "answers": [
+      "L’axe vertical",
+      "L’axe longitudinal",
+      "L’axe de piste",
+      "L’axe transversal"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel axe de l’avion est associé au lacet ?",
+    "answers": [
+      "L’axe vertical",
+      "L’axe transversal",
+      "L’axe longitudinal",
+      "L’axe de piste"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle partie principale produit la portance d’un avion à voilure fixe ?",
+    "answers": [
+      "Les freins",
+      "Les ailes",
+      "Le train d’atterrissage",
+      "La dérive"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel mouvement incline une aile vers le bas et l’autre vers le haut ?",
+    "answers": [
+      "Le lacet",
+      "La translation",
+      "Le roulis",
+      "Le tangage"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel mouvement relève ou abaisse le nez de l’avion ?",
+    "answers": [
+      "Le roulis",
+      "Le lacet",
+      "Le dérapage",
+      "Le tangage"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel mouvement fait pivoter le nez de l’avion vers la gauche ou la droite ?",
+    "answers": [
+      "Le lacet",
+      "Le tangage",
+      "Le roulis",
+      "La montée"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Que signifie le mot « aérodrome » ?",
+    "answers": [
+      "Un moteur d’avion",
+      "Un lieu destiné aux arrivées et départs d’aéronefs",
+      "Une cabine de pilotage",
+      "Un radar embarqué"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "À quoi sert principalement une piste d’aéroport ?",
+    "answers": [
+      "Le contrôle des bagages",
+      "La maintenance des moteurs",
+      "Le décollage et l’atterrissage",
+      "Le stationnement prolongé"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle partie de l’aéroport relie généralement la piste et l’aire de stationnement ?",
+    "answers": [
+      "Une jetée",
+      "Une tour de contrôle",
+      "Un hangar",
+      "Une voie de circulation"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel phénomène secoue un avion à cause de mouvements irréguliers de l’air ?",
+    "answers": [
+      "La turbulence",
+      "Le roulage",
+      "Le givrage",
+      "La condensation"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle formation peut se produire sur les ailes en air froid humide ?",
+    "answers": [
+      "De la suie",
+      "Du givre",
+      "Du sable",
+      "Du sel marin sec"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Pourquoi le givrage des ailes est-il dangereux ?",
+    "answers": [
+      "Il arrête la gravité",
+      "Il rend les freins plus puissants",
+      "Il peut réduire la portance",
+      "Il augmente toujours le carburant"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle partie du moteur à réaction comprime l’air entrant ?",
+    "answers": [
+      "La tuyère",
+      "L’hélice",
+      "Le train",
+      "Le compresseur"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans un turboréacteur, que brûle-t-on avec l’air comprimé ?",
+    "answers": [
+      "Du carburant",
+      "De l’eau",
+      "Du sable",
+      "De l’hélium"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Qu’est-ce qu’un hydravion ?",
+    "answers": [
+      "Un avion sans commandes",
+      "Un avion capable d’opérer sur l’eau",
+      "Un avion sans ailes",
+      "Un avion spatial"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Qu’est-ce qu’un hélicoptère utilise principalement pour générer sa portance ?",
+    "answers": [
+      "Des volets fixes",
+      "Une voile",
+      "Un rotor principal",
+      "Un parachute"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel terme désigne la partie centrale allongée d’un avion ?",
+    "answers": [
+      "La dérive",
+      "L’aileron",
+      "La nacelle",
+      "Le fuselage"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle partie verticale de l’empennage aide à stabiliser le lacet ?",
+    "answers": [
+      "La dérive",
+      "L’aile",
+      "Le train",
+      "Le volet"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel type d’aéronef est plus léger que l’air et utilise une enveloppe remplie de gaz ?",
+    "answers": [
+      "Un autogire",
+      "Un dirigeable",
+      "Un planeur",
+      "Un avion à réaction"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Comment s’appelle la personne qui contrôle le trafic depuis la tour ?",
+    "answers": [
+      "Un chef de cabine",
+      "Un météorologue",
+      "Un contrôleur aérien",
+      "Un mécanicien"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Que signifie ATC en aviation ?",
+    "answers": [
+      "Calcul automatique de trajectoire",
+      "Altitude totale corrigée",
+      "Autorisation de transport commercial",
+      "Contrôle de la circulation aérienne"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel document donne aux pilotes les informations opérationnelles temporaires sur un aérodrome ?",
+    "answers": [
+      "Un NOTAM",
+      "Un billet",
+      "Un passeport",
+      "Un manifeste de fret"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle couleur de feu signale généralement le côté gauche d’un avion ?",
+    "answers": [
+      "Jaune",
+      "Rouge",
+      "Vert",
+      "Bleu"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle couleur de feu signale généralement le côté droit d’un avion ?",
+    "answers": [
+      "Bleu",
+      "Jaune",
+      "Vert",
+      "Rouge"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel état de l’air réduit souvent la visibilité au sol ?",
+    "answers": [
+      "La brise",
+      "Une haute pression sèche",
+      "Le ciel clair",
+      "Le brouillard"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle phase suit immédiatement le décollage en vol normal ?",
+    "answers": [
+      "La montée",
+      "La finale",
+      "Le roulage",
+      "L’atterrissage"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle phase précède généralement l’atterrissage ?",
+    "answers": [
+      "Le stationnement",
+      "L’approche",
+      "Le roulage",
+      "Le décollage"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel instrument indique l’attitude de l’avion par rapport à l’horizon ?",
+    "answers": [
+      "Le chronomètre",
+      "Le compas",
+      "L’horizon artificiel",
+      "L’altimètre"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle unité mesure couramment l’altitude en aviation internationale ?",
+    "answers": [
+      "Le litre",
+      "Le nœud",
+      "Le degré Celsius",
+      "Le pied"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  }
+]

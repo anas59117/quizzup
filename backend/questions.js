@@ -10,6 +10,13 @@
 
 const trivia = require('./trivia-api');
 const reports = require('./reports');
+const newTopics = Object.fromEntries([
+  ['japon', 'Japon', '🗾'], ['egypte_antique', 'Égypte antique', '🏺'],
+  ['grece_antique', 'Grèce antique', '🏛️'], ['rome_antique', 'Rome antique', '🏛️'],
+  ['echecs', 'Échecs', '♟️'], ['aviation', 'Aviation', '✈️'],
+  ['patisserie', 'Pâtisserie', '🧁'], ['meteo', 'Météo', '🌦️'],
+  ['volcans', 'Volcans', '🌋'], ['insectes', 'Insectes', '🦋'],
+].map(([key, label, icon]) => [key, { label, icon, questions: require(`./data/${key}.json`) }]));
 
 // Provisional release policy; keep complete authored banks for validation.
 const releaseExcludedTopics = new Set(require('./release-excluded-topics.json'));
@@ -1457,6 +1464,7 @@ const CATEGORIES = {
   qui_suis_je_wwe: { label: "Qui suis-je ? WWE", icon: "🕵️", questions: [...require('./data/qui_suis_je_wwe.json')] },
   qui_suis_je_youtubeurs: { label: "Qui suis-je ? Youtubeurs", icon: "🕵️", questions: [...require('./data/qui_suis_je_youtubeurs.json')] },
 };
+Object.assign(CATEGORIES, newTopics);
 
 // Append advanced material without changing the identity or order of any
 // existing question, including questions retained in asynchronous matches.

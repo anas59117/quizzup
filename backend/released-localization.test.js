@@ -20,9 +20,9 @@ test('packaged English catalog matches every released French question and preser
   const report = auditQuizLocalization(corpus, dictionary);
   assert.deepEqual(report.errors, []);
   assert.equal(report.questionsChecked, corpus.stats.questions);
-  assert.equal(report.topics, 492);
+  assert.equal(report.topics, 502);
   const added = Object.values(require('./advanced-question-content')).reduce((n, rows) => n + rows.length, 0);
-  assert.equal(report.questionsChecked, 39768 + added);
+  assert.equal(report.questionsChecked, 39768 + added + 600);
   for (const key of Object.keys(dictionary.topics)) assert.equal(isReleaseExcludedTopic(key), false);
 });
 
