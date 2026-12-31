@@ -1298,5 +1298,555 @@
     "answers": ["Kamino", "Exegol", "Mon Cala", "Scarif"],
     "correct": 1,
     "difficulty": "difficile"
+  },
+  {
+    "text": "Qui a réalisé « Le Retour du Jedi » (Épisode VI, 1983) ?",
+    "answers": [
+      "Irvin Kershner",
+      "Gary Kurtz",
+      "Richard Marquand",
+      "Howard Kazanjian"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année « L'Empire contre-attaque » est-il sorti pour la première fois dans les salles américaines ?",
+    "answers": [
+      "1978",
+      "1979",
+      "1981",
+      "1980"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle autrice de science-fiction a rédigé la première version du scénario de « L'Empire contre-attaque » avant son décès en 1978 ?",
+    "answers": [
+      "Leigh Brackett",
+      "Ursula K. Le Guin",
+      "Anne McCaffrey",
+      "Andre Norton"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Qui a coécrit le scénario de « L'Attaque des clones » (Épisode II) avec George Lucas ?",
+    "answers": [
+      "Lawrence Kasdan",
+      "Tony Gilroy",
+      "Jonathan Hales",
+      "Chris Weitz"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur britannique se trouve principalement sous le costume de Dark Vador dans la trilogie originale (hors scène du visage démasqué) ?",
+    "answers": [
+      "Peter Mayhew",
+      "David Prowse",
+      "Kenny Baker",
+      "Anthony Daniels"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur incarne Chewbacca dans « Un nouvel espoir » (1977) ?",
+    "answers": [
+      "Kenny Baker",
+      "Joonas Suotamo",
+      "Anthony Daniels",
+      "Peter Mayhew"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel marionnettiste manipule Yoda et lui prête sa voix en version originale dans « L'Empire contre-attaque » ?",
+    "answers": [
+      "Jim Henson",
+      "Stuart Freeborn",
+      "Frank Oz",
+      "Ben Burtt"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel sound designer a créé les bips de R2-D2 pour « Un nouvel espoir » ?",
+    "answers": [
+      "Ben Burtt",
+      "Gary Rydstrom",
+      "Walter Murch",
+      "Richard Edlund"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur a été nommé à l'Oscar du meilleur second rôle masculin (cérémonie de 1978) pour « Un nouvel espoir » ?",
+    "answers": [
+      "Harrison Ford",
+      "Peter Cushing",
+      "Mark Hamill",
+      "Alec Guinness"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "En quelle année George Lucas a-t-il fondé Industrial Light & Magic ?",
+    "answers": [
+      "1973",
+      "1975",
+      "1977",
+      "1979"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel montant Disney a-t-il annoncé pour racheter Lucasfilm en octobre 2012 ?",
+    "answers": [
+      "2,05 milliards de dollars",
+      "7,4 milliards de dollars",
+      "4,05 milliards de dollars",
+      "10,1 milliards de dollars"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année le « Star Wars Holiday Special » a-t-il été diffusé à la télévision américaine ?",
+    "answers": [
+      "1977",
+      "1979",
+      "1980",
+      "1978"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel film d'Akira Kurosawa (1958), avec ses deux paysans, a inspiré l'intrigue de Star Wars et le duo C-3PO/R2-D2 ?",
+    "answers": [
+      "Les Sept Samouraïs",
+      "La Forteresse cachée",
+      "Rashōmon",
+      "Yojimbo"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom de famille George Lucas a-t-il envisagé pour Luke dans les premières versions de son scénario, avant de retenir Skywalker ?",
+    "answers": [
+      "Starwalker",
+      "Windrunner",
+      "Sunwalker",
+      "Starkiller"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel titre « Le Retour du Jedi » a-t-il porté sur ses affiches teaser avant que George Lucas ne rétablisse le titre définitif en décembre 1982 ?",
+    "answers": [
+      "La Revanche du Jedi",
+      "Le Retour du Sith",
+      "La Chute de l'Empire",
+      "L'Éveil du Jedi"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « Un nouvel espoir », en combien de parsecs Han Solo affirme-t-il avoir parcouru la course de Kessel ?",
+    "answers": [
+      "Moins de huit",
+      "Moins de douze",
+      "Moins de quinze",
+      "Moins de vingt"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel ami d'enfance de Luke, pilote rebelle, meurt lors de l'attaque de la première Étoile de la Mort ?",
+    "answers": [
+      "Wedge Antilles",
+      "Jek Porkins",
+      "Garven Dreis",
+      "Biggs Darklighter"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle danseuse twi'lek est jetée au rancor dans le palais de Jabba, dans « Le Retour du Jedi » ?",
+    "answers": [
+      "Oola",
+      "Hera Syndulla",
+      "Aayla Secura",
+      "Sy Snootles"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel capitaine commande le Tantive IV quand Dark Vador l'arraisonne au début d'« Un nouvel espoir » ?",
+    "answers": [
+      "Raymus Antilles",
+      "Jan Dodonna",
+      "Carlist Rieekan",
+      "Garven Dreis"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « Le Retour du Jedi », quel âge Yoda cite-t-il à Luke en évoquant sa propre vieillesse ?",
+    "answers": [
+      "Sept cents ans",
+      "Huit cents ans",
+      "Mille ans",
+      "Neuf cents ans"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel taux de midi-chloriens est relevé chez Anakin à partir de l'échantillon de sang prélevé par Qui-Gon Jinn dans « La Menace fantôme » ?",
+    "answers": [
+      "Plus de 10 000",
+      "Plus de 20 000",
+      "Plus de 30 000",
+      "Plus de 15 000"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "À quelle espèce appartient Sebulba, le rival d'Anakin dans la course de pods ?",
+    "answers": [
+      "Toydarien",
+      "Hutt",
+      "Gran",
+      "Dug"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "À quelle espèce appartient Nute Gunray, vice-roi de la Fédération du commerce ?",
+    "answers": [
+      "Néimoidien",
+      "Gungan",
+      "Géonosien",
+      "Skakoan"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année le film d'animation « Star Wars: The Clone Wars » est-il sorti en salles ?",
+    "answers": [
+      "2005",
+      "2006",
+      "2008",
+      "2010"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle espèce appartient Dark Maul ?",
+    "answers": [
+      "Twi'lek",
+      "Togruta",
+      "Mirialan",
+      "Zabrak"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle espèce est celle du Maître Jedi Ki-Adi-Mundi ?",
+    "answers": [
+      "Kel Dor",
+      "Nautolan",
+      "Cerean",
+      "Togruta"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Au-dessus de quelle planète le Jedi Plo Koon est-il abattu dans son chasseur lors de l'Ordre 66 ?",
+    "answers": [
+      "Cato Neimoidia",
+      "Felucia",
+      "Mygeeto",
+      "Saleucami"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le numéro d'identification du clone connu sous le nom de capitaine Rex ?",
+    "answers": [
+      "CT-5555",
+      "CT-7567",
+      "CC-2224",
+      "CT-1409"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Sur quelle planète Han Solo est-il né selon la continuité canonique ?",
+    "answers": [
+      "Alderaan",
+      "Chandrila",
+      "Nal Hutta",
+      "Corellia"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle série de cargos légers corelliens appartient le Faucon Millenium ?",
+    "answers": [
+      "YT-2400",
+      "VCX-100",
+      "YT-1300",
+      "YV-666"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Selon la chronologie canonique, combien d'années séparent la bataille de Yavin de la bataille d'Endor ?",
+    "answers": [
+      "Un an",
+      "Trois ans",
+      "Quatre ans",
+      "Sept ans"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Selon la chronologie canonique, combien d'années séparent l'Ordre 66 de la bataille de Yavin ?",
+    "answers": [
+      "Neuf ans",
+      "Quatorze ans",
+      "Vingt-trois ans",
+      "Dix-neuf ans"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de sièges compte le Haut Conseil Jedi dans la prélogie ?",
+    "answers": [
+      "Neuf",
+      "Douze",
+      "Quinze",
+      "Vingt"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment s'appelle le vaisseau amiral de Snoke détruit par la manœuvre de Holdo dans « Les Derniers Jedi » ?",
+    "answers": [
+      "Le Finalizer",
+      "Le Steadfast",
+      "Le Ravager",
+      "Le Supremacy"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur prête sa voix au Grand Inquisiteur dans la série animée « Star Wars Rebels » ?",
+    "answers": [
+      "Clancy Brown",
+      "Sam Witwer",
+      "Jason Isaacs",
+      "Dee Bradley Baker"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Qui a été superviseur réalisateur de la série animée « Star Wars: The Clone Wars » (2008) ?",
+    "answers": [
+      "Genndy Tartakovsky",
+      "Brad Bird",
+      "Jon Favreau",
+      "Dave Filoni"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle espèce appartient le chasseur de primes Greedo ?",
+    "answers": [
+      "Rodien",
+      "Bothan",
+      "Trandoshan",
+      "Twi'lek"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle actrice incarne Fennec Shand dans « Le Livre de Boba Fett » (2021-2022) ?",
+    "answers": [
+      "Rosario Dawson",
+      "Katee Sackhoff",
+      "Ming-Na Wen",
+      "Gina Carano"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice incarne l'Inquisitrice Reva dans la série « Obi-Wan Kenobi » (2022) ?",
+    "answers": [
+      "Moses Ingram",
+      "Ming-Na Wen",
+      "Natasha Liu Bordizzo",
+      "Rosario Dawson"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice incarne Hera Syndulla dans la série en prises de vues réelles « Ahsoka » (2023) ?",
+    "answers": [
+      "Natasha Liu Bordizzo",
+      "Mary Elizabeth Winstead",
+      "Ivanna Sakhno",
+      "Rosario Dawson"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle showrunneuse a créé la série « The Acolyte » (2024) ?",
+    "answers": [
+      "Deborah Chow",
+      "Dave Filoni",
+      "Tony Gilroy",
+      "Leslye Headland"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur interprète Jod Na Nawood dans « Star Wars: Skeleton Crew » (diffusée à partir de décembre 2024) ?",
+    "answers": [
+      "Jude Law",
+      "Ewan McGregor",
+      "Oscar Isaac",
+      "Pedro Pascal"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui a réalisé le film « The Mandalorian & Grogu », sorti en salles le 22 mai 2026 ?",
+    "answers": [
+      "Dave Filoni",
+      "Jon Favreau",
+      "Taika Waititi",
+      "Deborah Chow"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Sur quelle planète-prison industrielle Cassian Andor est-il détenu dans la saison 1 d'« Andor » (2022) ?",
+    "answers": [
+      "Aldhani",
+      "Ferrix",
+      "Kenari",
+      "Narkina 5"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur interprète Moff Gideon dans la série « The Mandalorian » ?",
+    "answers": [
+      "Giancarlo Esposito",
+      "Mads Mikkelsen",
+      "Ben Mendelsohn",
+      "Forest Whitaker"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur incarne le jeune Han Solo dans le film « Solo » (2018) ?",
+    "answers": [
+      "Dave Bautista",
+      "Oscar Isaac",
+      "Alden Ehrenreich",
+      "Adam Driver"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le prénom de la mère d'Anakin Skywalker ?",
+    "answers": [
+      "Beru",
+      "Jobal",
+      "Breha",
+      "Shmi"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année l'espace Star Wars: Galaxy's Edge a-t-il ouvert à Disneyland (Californie) ?",
+    "answers": [
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel studio a développé le jeu vidéo « Star Wars: Knights of the Old Republic » (2003) ?",
+    "answers": [
+      "Obsidian Entertainment",
+      "Respawn Entertainment",
+      "BioWare",
+      "Visceral Games"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur incarne Saw Gerrera dans « Rogue One » (2016) ?",
+    "answers": [
+      "Mads Mikkelsen",
+      "Ben Mendelsohn",
+      "Riz Ahmed",
+      "Forest Whitaker"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
   }
 ]
