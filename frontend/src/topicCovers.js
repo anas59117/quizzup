@@ -45,6 +45,16 @@ export const FAMILY_TOPIC_COVERS = {
 // Unreviewed categories intentionally keep their graphic tile instead of
 // receiving a misleading generic family photograph.
 export const TOPIC_COVERS = {
+  japon: cover('Mount Fuji from Lake Kawaguchi.jpg', 'center 40%'),
+  egypte_antique: cover('The Great Pyramid of Giza.jpg', 'center 44%'),
+  grece_antique: cover('Parthenon on Acropolis in Athens.jpg', 'center 44%'),
+  rome_antique: cover('Colosseum of Rome.jpg', 'center 44%'),
+  echecs: cover('Image Chess.jpg', 'center 48%'),
+  aviation: cover('Airplane in flight.jpg', 'center 46%'),
+  patisserie: cover('Croissants 1.jpg', 'center 48%'),
+  meteo: cover('Thunderstorm clouds.jpg', 'center 42%'),
+  volcans: cover('Icelandic volcano eruption.jpg', 'center 42%'),
+  insectes: cover('Butterfly on flower.jpg', 'center 43%'),
   movies: cover('Debrie Parvo 35mm Movie Camera.jpg', 'center 48%'),
   music: cover('BBC Proms 31.jpg', 'center 46%'),
   sports: cover('4 sports photo.jpg', 'center 42%'),
