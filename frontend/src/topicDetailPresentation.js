@@ -1,5 +1,15 @@
 // Short, complete pitches keep the entry into a duel concise in both languages.
 const PREVIEW_SUB = {
+  japon: { en: 'Japanese history, places and traditions.' },
+  egypte_antique: { en: 'Pharaohs, monuments and everyday life in ancient Egypt.' },
+  grece_antique: { en: 'Greek city-states, thinkers and Hellenic culture.' },
+  rome_antique: { en: 'The Roman Republic, Empire and civilization.' },
+  echecs: { en: 'Chess rules, strategy and great players.' },
+  aviation: { en: 'Aircraft, navigation and the history of flight.' },
+  patisserie: { en: 'Desserts, pastry techniques and ingredients.' },
+  meteo: { en: 'The atmosphere, clouds and weather forecasting.' },
+  volcans: { en: 'Magma, eruptions and volcanic landscapes.' },
+  insectes: { en: 'Insect species, anatomy and ecosystems.' },
   spider_man: { eyebrow: 'POP CULTURE · MARVEL', desc: 'De Peter Parker à Miles Morales. Le multivers n’aura plus de secrets pour toi.', en: 'From Peter Parker to Miles Morales. Discover every corner of the multiverse.' },
   harry_potter: { eyebrow: 'POP CULTURE · WIZARDING', desc: 'Poudlard, sortilèges et créatures magiques. Mets tes connaissances à l’épreuve.', en: 'Hogwarts, spells and magical creatures. Put your knowledge to the test.' },
   marvel: { eyebrow: 'POP CULTURE · MARVEL', desc: 'Avengers, X-Men et tout l’univers Marvel réuni.', en: 'Avengers, X-Men and the entire Marvel universe.' },
