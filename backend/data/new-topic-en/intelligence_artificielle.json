@@ -1,0 +1,227 @@
+[
+  {
+    "text": "What does AI stand for?",
+    "answers": [
+      "Artificial intelligence",
+      "Automated interface",
+      "Augmented internet",
+      "Analytical index"
+    ]
+  },
+  {
+    "text": "Which field learns patterns from data?",
+    "answers": [
+      "Machine learning",
+      "Computer graphics",
+      "Cryptography",
+      "Cartography"
+    ]
+  },
+  {
+    "text": "Which learning type uses labelled examples?",
+    "answers": [
+      "Supervised",
+      "Unsupervised",
+      "Reinforcement",
+      "Random"
+    ]
+  },
+  {
+    "text": "Which learning type groups unlabelled examples?",
+    "answers": [
+      "Unsupervised",
+      "Supervised",
+      "Imitation",
+      "Fixed-rule"
+    ]
+  },
+  {
+    "text": "Which learning approach uses rewards after actions?",
+    "answers": [
+      "Reinforcement learning",
+      "Supervised learning",
+      "Unsupervised learning",
+      "Compression learning"
+    ]
+  },
+  {
+    "text": "Which model consists of layers of artificial neurons?",
+    "answers": [
+      "Neural network",
+      "Family tree",
+      "Spreadsheet",
+      "Firewall"
+    ]
+  },
+  {
+    "text": "What is the dataset used to fit a model called?",
+    "answers": [
+      "Training set",
+      "Test set",
+      "System log",
+      "Network cache"
+    ]
+  },
+  {
+    "text": "Which dataset measures a model on unseen examples?",
+    "answers": [
+      "Test set",
+      "Training set",
+      "Library",
+      "Search index"
+    ]
+  },
+  {
+    "text": "What happens when a model memorizes its training examples too closely?",
+    "answers": [
+      "Overfitting",
+      "Compression",
+      "Normalization",
+      "Sampling"
+    ]
+  },
+  {
+    "text": "What is a model's ability to work on new examples called?",
+    "answers": [
+      "Generalization",
+      "Duplication",
+      "Tokenization",
+      "Indexing"
+    ]
+  },
+  {
+    "text": "Which process splits text into units called tokens?",
+    "answers": [
+      "Tokenization",
+      "Rendering",
+      "Encryption",
+      "Deployment"
+    ]
+  },
+  {
+    "text": "Which model type often predicts the next token in a sequence?",
+    "answers": [
+      "Language model",
+      "Weather model",
+      "Geological model",
+      "Accounting model"
+    ]
+  },
+  {
+    "text": "Which mechanism lets a transformer weigh other words in a sequence?",
+    "answers": [
+      "Attention",
+      "ZIP compression",
+      "IP routing",
+      "Alphabetical sorting"
+    ]
+  },
+  {
+    "text": "What does an embedding represent in language processing?",
+    "answers": [
+      "A numerical vector",
+      "A bitmap image",
+      "A private key",
+      "An IP address"
+    ]
+  },
+  {
+    "text": "What is a fabricated model answer presented as fact called?",
+    "answers": [
+      "Hallucination",
+      "Compilation",
+      "Segmentation",
+      "Quantization"
+    ]
+  },
+  {
+    "text": "Which metric combines precision and recall by harmonic mean?",
+    "answers": [
+      "F1 score",
+      "Accuracy alone",
+      "Latency",
+      "Model size"
+    ]
+  },
+  {
+    "text": "What is the share of positive predictions that are correct called?",
+    "answers": [
+      "Precision",
+      "Recall",
+      "Latency",
+      "Loss"
+    ]
+  },
+  {
+    "text": "What is the share of actual positive cases found called?",
+    "answers": [
+      "Recall",
+      "Precision",
+      "Specificity",
+      "Perplexity"
+    ]
+  },
+  {
+    "text": "What function assigns a penalty to model outputs during training?",
+    "answers": [
+      "Loss function",
+      "Hash function",
+      "Render function",
+      "Sort function"
+    ]
+  },
+  {
+    "text": "Which method adjusts weights using the loss gradient?",
+    "answers": [
+      "Gradient descent",
+      "Binary search",
+      "Lossless compression",
+      "Quicksort"
+    ]
+  },
+  {
+    "text": "Which procedure computes gradients layer by layer through a network?",
+    "answers": [
+      "Backpropagation",
+      "Pagination",
+      "Hashing",
+      "Serialization"
+    ]
+  },
+  {
+    "text": "What is an instruction given to a generative model called?",
+    "answers": [
+      "Prompt",
+      "Packet",
+      "Pixel",
+      "Node"
+    ]
+  },
+  {
+    "text": "Which technique adds retrieved documents to a model's context?",
+    "answers": [
+      "Retrieval-augmented generation",
+      "Defragmentation",
+      "Oversampling",
+      "Rasterization"
+    ]
+  },
+  {
+    "text": "What risk comes from unrepresentative training data?",
+    "answers": [
+      "Bias",
+      "Bandwidth",
+      "Resolution",
+      "Clock speed"
+    ]
+  },
+  {
+    "text": "Which principle involves limiting the personal data used?",
+    "answers": [
+      "Data minimization",
+      "Full replication",
+      "Open indexing",
+      "Unlimited retention"
+    ]
+  }
+]

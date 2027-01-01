@@ -8,8 +8,11 @@ const { fingerprintQuestion, DEFAULT_DICTIONARY_FILE } = require('../question-lo
 const { buildTranslationCorpus } = require('./quiz-translation-corpus.cjs');
 const { auditQuizLocalization } = require('./audit-quiz-localization.cjs');
 
-const keys = ['japon', 'egypte_antique', 'grece_antique', 'rome_antique',
+const firstBatchKeys = ['japon', 'egypte_antique', 'grece_antique', 'rome_antique',
   'echecs', 'aviation', 'patisserie', 'meteo', 'volcans', 'insectes'];
+const keys = process.argv.includes('--batch2')
+  ? [...firstBatchKeys, ...require('../../scripts/batch2-topic-metadata.cjs').map(([key]) => key)]
+  : firstBatchKeys;
 const dictionary = JSON.parse(fs.readFileSync(DEFAULT_DICTIONARY_FILE, 'utf8'));
 const englishLabels = require('../data/localization/en-topic-labels.json');
 let added = 0;

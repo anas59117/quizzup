@@ -55,7 +55,8 @@ test('translation recompilation preserves the repairs and respects a narrowed co
 
 test('all other questions keep the exact pre-wording catalog content and metadata', () => {
   const edited = new Set(batch.edits.map(e => `${e.topic}/${e.index}`));
-  const newKeys = new Set(['japon', 'egypte_antique', 'grece_antique', 'rome_antique', 'echecs', 'aviation', 'patisserie', 'meteo', 'volcans', 'insectes']);
+  const newKeys = new Set(['japon', 'egypte_antique', 'grece_antique', 'rome_antique', 'echecs', 'aviation', 'patisserie', 'meteo', 'volcans', 'insectes',
+    ...require('../scripts/batch2-topic-metadata.cjs').map(([key]) => key)]);
   const untouched = Object.fromEntries(Object.entries(CATEGORIES).filter(([key]) => !newKeys.has(key)).map(([key, category]) => [key, {
     ...category, questions: category.questions.filter((q, index) => !edited.has(`${key}/${index}`)),
   }]));

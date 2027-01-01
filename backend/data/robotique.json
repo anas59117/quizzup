@@ -1,0 +1,277 @@
+[
+  {
+    "text": "Quel composant mesure l’environnement d’un robot ?",
+    "answers": [
+      "Capteur",
+      "Actionneur",
+      "Batterie",
+      "Châssis"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel composant produit un mouvement physique ?",
+    "answers": [
+      "Actionneur",
+      "Capteur",
+      "Mémoire",
+      "Routeur"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel mécanisme transforme souvent l’électricité en rotation ?",
+    "answers": [
+      "Moteur électrique",
+      "Caméra",
+      "Microphone",
+      "Thermomètre"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel capteur mesure la distance par émission d’un faisceau laser ?",
+    "answers": [
+      "LiDAR",
+      "GPS",
+      "Thermocouple",
+      "Gyroscope"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel capteur mesure la vitesse angulaire ?",
+    "answers": [
+      "Gyroscope",
+      "Baromètre",
+      "Caméra",
+      "Boussole"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel capteur mesure l’accélération linéaire ?",
+    "answers": [
+      "Accéléromètre",
+      "Altimètre",
+      "Hygromètre",
+      "Sonar"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel système donne une position par satellites à l’extérieur ?",
+    "answers": [
+      "GNSS",
+      "USB",
+      "Bluetooth",
+      "Ethernet"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel terme désigne la pièce terminale qui saisit un objet ?",
+    "answers": [
+      "Pince",
+      "Roulement",
+      "Boîtier",
+      "Fusible"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Que signifie DOF en cinématique robotique ?",
+    "answers": [
+      "Degrés de liberté",
+      "Direction de force",
+      "Débit optique final",
+      "Distance de freinage"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel type d’articulation permet une rotation autour d’un axe ?",
+    "answers": [
+      "Articulation pivot",
+      "Articulation prismatique",
+      "Liaison fixe",
+      "Ressort"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel type d’articulation permet une translation le long d’un axe ?",
+    "answers": [
+      "Articulation prismatique",
+      "Articulation pivot",
+      "Liaison fixe",
+      "Charnière"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle méthode calcule la position de l’outil à partir des angles articulaires ?",
+    "answers": [
+      "Cinématique directe",
+      "Cinématique inverse",
+      "Reconnaissance vocale",
+      "Compression"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle méthode recherche les angles pour atteindre une position souhaitée ?",
+    "answers": [
+      "Cinématique inverse",
+      "Cinématique directe",
+      "Détection de contours",
+      "Tri de données"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel terme désigne la représentation des obstacles autour du robot ?",
+    "answers": [
+      "Carte",
+      "Firmware",
+      "Bus de données",
+      "Batterie"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel acronyme désigne la localisation et cartographie simultanées ?",
+    "answers": [
+      "SLAM",
+      "HTML",
+      "HTTP",
+      "JPEG"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel terme désigne un robot mobile sans conducteur humain à bord ?",
+    "answers": [
+      "Robot autonome",
+      "Manipulateur fixe",
+      "Terminal passif",
+      "Capteur isolé"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel dispositif coupe un robot en cas de danger immédiat ?",
+    "answers": [
+      "Arrêt d’urgence",
+      "Contrôle du volume",
+      "Port USB",
+      "Ventilateur"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel type de boucle compare la consigne à la mesure pour corriger l’action ?",
+    "answers": [
+      "Boucle de rétroaction",
+      "Boucle ouverte",
+      "Boucle de rendu",
+      "Boucle réseau"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel algorithme de contrôle est abrégé PID ?",
+    "answers": [
+      "Proportionnel-intégral-dérivé",
+      "Position-interruption-distance",
+      "Pression-inertie-débit",
+      "Pixel-image-donnée"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel dispositif stocke l’énergie électrique d’un robot mobile ?",
+    "answers": [
+      "Batterie",
+      "Servomoteur",
+      "Capteur optique",
+      "Réducteur"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel système transmet la rotation du moteur en réduisant sa vitesse ?",
+    "answers": [
+      "Réducteur",
+      "Caméra",
+      "GPS",
+      "Antenne"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle propriété limite le glissement d’une roue sur le sol ?",
+    "answers": [
+      "Adhérence",
+      "Luminosité",
+      "Humidité",
+      "Résolution"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel terme désigne la trajectoire prévue pour éviter des obstacles ?",
+    "answers": [
+      "Trajectoire",
+      "Empreinte mémoire",
+      "Trame vidéo",
+      "Paquet réseau"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel type de robot industriel possède souvent plusieurs articulations en série ?",
+    "answers": [
+      "Bras articulé",
+      "Robot cartésien seul",
+      "Plateforme sous-marine",
+      "Convoyeur"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom donne-t-on à un robot conçu pour travailler près des humains ?",
+    "answers": [
+      "Cobot",
+      "Mainframe",
+      "Satellite",
+      "Automate cellulaire"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  }
+]

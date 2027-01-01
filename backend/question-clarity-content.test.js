@@ -54,7 +54,8 @@ test('unrelated questions and advanced additions keep the pre-repair catalog dig
   // The separately tested wording batch intentionally edits forty other rows.
   // Restore their exact snapshots here so this older baseline stays meaningful.
   const wording = require('./data/wording-patches/20261228.json').edits;
-  const newKeys = new Set(['japon', 'egypte_antique', 'grece_antique', 'rome_antique', 'echecs', 'aviation', 'patisserie', 'meteo', 'volcans', 'insectes']);
+  const newKeys = new Set(['japon', 'egypte_antique', 'grece_antique', 'rome_antique', 'echecs', 'aviation', 'patisserie', 'meteo', 'volcans', 'insectes',
+    ...require('../scripts/batch2-topic-metadata.cjs').map(([key]) => key)]);
   const untouched = Object.fromEntries(Object.entries(CATEGORIES).filter(([key]) => !newKeys.has(key)).map(([key, category]) => {
     const changed = new Set((patches[key] || []).map(edit => edit.index));
     const originals = new Map(wording.filter(edit => edit.topic === key).map(edit => [edit.index, edit.original]));

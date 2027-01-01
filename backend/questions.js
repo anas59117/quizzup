@@ -1465,6 +1465,9 @@ const CATEGORIES = {
   qui_suis_je_youtubeurs: { label: "Qui suis-je ? Youtubeurs", icon: "🕵️", questions: [...require('./data/qui_suis_je_youtubeurs.json')] },
 };
 Object.assign(CATEGORIES, newTopics);
+const secondBatchTopics = Object.fromEntries([["intelligence_artificielle","Intelligence artificielle","🤖"],["robotique","Robotique","🦾"],["prehistoire","Préhistoire","🪨"],["climat","Climat","🌍"],["trains","Trains","🚆"],["entreprise","Entreprise","🏢"],["cerveau","Cerveau","🧠"],["reptiles","Reptiles","🦎"],["oiseaux","Oiseaux","🐦"],["guitare","Guitare","🎸"],["piano","Piano","🎹"],["photographie","Photographie","📷"],["chocolat","Chocolat","🍫"],["cafe","Café","☕"],["coraux","Coraux","🪸"],["archeologie","Archéologie","🏺"],["astronautique","Astronautique","🚀"],["botanique","Botanique","🌿"],["cinema_animation","Cinéma d’animation","🎬"],["langue_francaise","Langue française","📚"]]
+  .map(([key, label, icon]) => [key, { label, icon, questions: require(`./data/${key}.json`) }]));
+Object.assign(CATEGORIES, secondBatchTopics);
 
 // Append advanced material without changing the identity or order of any
 // existing question, including questions retained in asynchronous matches.
