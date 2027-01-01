@@ -582,5 +582,245 @@
     "grad": "g8",
     "desc": "Barcelone, la Roja et le parcours du prodige",
     "family": "football"
+  },
+  {
+    "key": "japon",
+    "label": "Japon",
+    "icon": "🗾",
+    "grad": "g10",
+    "desc": "Histoire, lieux et traditions du Japon",
+    "family": "culture"
+  },
+  {
+    "key": "egypte_antique",
+    "label": "Égypte antique",
+    "icon": "🏺",
+    "grad": "g10",
+    "desc": "Pharaons, monuments et vie quotidienne",
+    "family": "culture"
+  },
+  {
+    "key": "grece_antique",
+    "label": "Grèce antique",
+    "icon": "🏛️",
+    "grad": "g10",
+    "desc": "Cités, penseurs et monde hellénique",
+    "family": "culture"
+  },
+  {
+    "key": "rome_antique",
+    "label": "Rome antique",
+    "icon": "🏛️",
+    "grad": "g10",
+    "desc": "République, Empire et civilisation romaine",
+    "family": "culture"
+  },
+  {
+    "key": "echecs",
+    "label": "Échecs",
+    "icon": "♟️",
+    "grad": "g10",
+    "desc": "Règles, stratégie et grands joueurs",
+    "family": "culture"
+  },
+  {
+    "key": "aviation",
+    "label": "Aviation",
+    "icon": "✈️",
+    "grad": "g10",
+    "desc": "Appareils, navigation et histoire du vol",
+    "family": "culture"
+  },
+  {
+    "key": "patisserie",
+    "label": "Pâtisserie",
+    "icon": "🧁",
+    "grad": "g10",
+    "desc": "Desserts, techniques et ingrédients",
+    "family": "culture"
+  },
+  {
+    "key": "meteo",
+    "label": "Météo",
+    "icon": "🌦️",
+    "grad": "g10",
+    "desc": "Atmosphère, nuages et prévisions",
+    "family": "culture"
+  },
+  {
+    "key": "volcans",
+    "label": "Volcans",
+    "icon": "🌋",
+    "grad": "g10",
+    "desc": "Magma, éruptions et reliefs",
+    "family": "culture"
+  },
+  {
+    "key": "insectes",
+    "label": "Insectes",
+    "icon": "🦋",
+    "grad": "g10",
+    "desc": "Espèces, anatomie et écosystèmes",
+    "family": "culture"
+  },
+  {
+    "key": "intelligence_artificielle",
+    "label": "Intelligence artificielle",
+    "icon": "🤖",
+    "grad": "g10",
+    "desc": "Modèles, apprentissage et usages",
+    "family": "culture"
+  },
+  {
+    "key": "robotique",
+    "label": "Robotique",
+    "icon": "🦾",
+    "grad": "g10",
+    "desc": "Robots, capteurs et automatisation",
+    "family": "culture"
+  },
+  {
+    "key": "prehistoire",
+    "label": "Préhistoire",
+    "icon": "🪨",
+    "grad": "g10",
+    "desc": "Humanité, outils et art rupestre",
+    "family": "culture"
+  },
+  {
+    "key": "climat",
+    "label": "Climat",
+    "icon": "🌍",
+    "grad": "g10",
+    "desc": "Saisons, atmosphère et changement climatique",
+    "family": "culture"
+  },
+  {
+    "key": "trains",
+    "label": "Trains",
+    "icon": "🚆",
+    "grad": "g10",
+    "desc": "Rails, locomotives et voyages",
+    "family": "culture"
+  },
+  {
+    "key": "entreprise",
+    "label": "Entreprise",
+    "icon": "🏢",
+    "grad": "g10",
+    "desc": "Économie, gestion et entrepreneuriat",
+    "family": "culture"
+  },
+  {
+    "key": "cerveau",
+    "label": "Cerveau",
+    "icon": "🧠",
+    "grad": "g10",
+    "desc": "Neurones, sens et mémoire",
+    "family": "culture"
+  },
+  {
+    "key": "reptiles",
+    "label": "Reptiles",
+    "icon": "🦎",
+    "grad": "g10",
+    "desc": "Lézards, serpents et tortues",
+    "family": "culture"
+  },
+  {
+    "key": "oiseaux",
+    "label": "Oiseaux",
+    "icon": "🐦",
+    "grad": "g10",
+    "desc": "Espèces, vol et migration",
+    "family": "culture"
+  },
+  {
+    "key": "guitare",
+    "label": "Guitare",
+    "icon": "🎸",
+    "grad": "g10",
+    "desc": "Cordes, accords et instruments",
+    "family": "music"
+  },
+  {
+    "key": "piano",
+    "label": "Piano",
+    "icon": "🎹",
+    "grad": "g10",
+    "desc": "Clavier, mécanique et musique",
+    "family": "music"
+  },
+  {
+    "key": "photographie",
+    "label": "Photographie",
+    "icon": "📷",
+    "grad": "g10",
+    "desc": "Appareils, lumière et composition",
+    "family": "culture"
+  },
+  {
+    "key": "chocolat",
+    "label": "Chocolat",
+    "icon": "🍫",
+    "grad": "g10",
+    "desc": "Cacao, fabrication et saveurs",
+    "family": "culture"
+  },
+  {
+    "key": "cafe",
+    "label": "Café",
+    "icon": "☕",
+    "grad": "g10",
+    "desc": "Grains, torréfaction et préparation",
+    "family": "culture"
+  },
+  {
+    "key": "coraux",
+    "label": "Coraux",
+    "icon": "🪸",
+    "grad": "g10",
+    "desc": "Récifs, polypes et océans",
+    "family": "culture"
+  },
+  {
+    "key": "archeologie",
+    "label": "Archéologie",
+    "icon": "🏺",
+    "grad": "g10",
+    "desc": "Fouilles, objets et civilisations",
+    "family": "culture"
+  },
+  {
+    "key": "astronautique",
+    "label": "Astronautique",
+    "icon": "🚀",
+    "grad": "g10",
+    "desc": "Fusées, orbites et exploration spatiale",
+    "family": "culture"
+  },
+  {
+    "key": "botanique",
+    "label": "Botanique",
+    "icon": "🌿",
+    "grad": "g10",
+    "desc": "Plantes, fleurs et croissance",
+    "family": "culture"
+  },
+  {
+    "key": "cinema_animation",
+    "label": "Cinéma d’animation",
+    "icon": "🎬",
+    "grad": "g10",
+    "desc": "Techniques, dessins et films animés",
+    "family": "cinema"
+  },
+  {
+    "key": "langue_francaise",
+    "label": "Langue française",
+    "icon": "📚",
+    "grad": "g10",
+    "desc": "Mots, grammaire et expressions",
+    "family": "culture"
   }
 ]

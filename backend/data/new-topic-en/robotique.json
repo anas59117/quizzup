@@ -1,0 +1,227 @@
+[
+  {
+    "text": "Which component measures a robot's surroundings?",
+    "answers": [
+      "Sensor",
+      "Actuator",
+      "Battery",
+      "Chassis"
+    ]
+  },
+  {
+    "text": "Which component produces physical motion?",
+    "answers": [
+      "Actuator",
+      "Sensor",
+      "Memory",
+      "Router"
+    ]
+  },
+  {
+    "text": "Which device commonly converts electricity into rotation?",
+    "answers": [
+      "Electric motor",
+      "Camera",
+      "Microphone",
+      "Thermometer"
+    ]
+  },
+  {
+    "text": "Which sensor measures distance using emitted laser light?",
+    "answers": [
+      "LiDAR",
+      "GPS",
+      "Thermocouple",
+      "Gyroscope"
+    ]
+  },
+  {
+    "text": "Which sensor measures angular velocity?",
+    "answers": [
+      "Gyroscope",
+      "Barometer",
+      "Camera",
+      "Compass"
+    ]
+  },
+  {
+    "text": "Which sensor measures linear acceleration?",
+    "answers": [
+      "Accelerometer",
+      "Altimeter",
+      "Hygrometer",
+      "Sonar"
+    ]
+  },
+  {
+    "text": "Which system provides outdoor positioning via satellites?",
+    "answers": [
+      "GNSS",
+      "USB",
+      "Bluetooth",
+      "Ethernet"
+    ]
+  },
+  {
+    "text": "What is the terminal tool that grasps an object called?",
+    "answers": [
+      "Gripper",
+      "Bearing",
+      "Housing",
+      "Fuse"
+    ]
+  },
+  {
+    "text": "What does DOF mean in robot kinematics?",
+    "answers": [
+      "Degrees of freedom",
+      "Direction of force",
+      "Final optical flow",
+      "Braking distance"
+    ]
+  },
+  {
+    "text": "Which joint permits rotation around one axis?",
+    "answers": [
+      "Revolute joint",
+      "Prismatic joint",
+      "Fixed joint",
+      "Spring"
+    ]
+  },
+  {
+    "text": "Which joint permits translation along an axis?",
+    "answers": [
+      "Prismatic joint",
+      "Revolute joint",
+      "Fixed joint",
+      "Hinge"
+    ]
+  },
+  {
+    "text": "Which method computes tool position from joint angles?",
+    "answers": [
+      "Forward kinematics",
+      "Inverse kinematics",
+      "Speech recognition",
+      "Compression"
+    ]
+  },
+  {
+    "text": "Which method finds joint angles for a desired tool position?",
+    "answers": [
+      "Inverse kinematics",
+      "Forward kinematics",
+      "Edge detection",
+      "Data sorting"
+    ]
+  },
+  {
+    "text": "What is a representation of obstacles around a robot called?",
+    "answers": [
+      "Map",
+      "Firmware",
+      "Data bus",
+      "Battery"
+    ]
+  },
+  {
+    "text": "Which acronym means simultaneous localization and mapping?",
+    "answers": [
+      "SLAM",
+      "HTML",
+      "HTTP",
+      "JPEG"
+    ]
+  },
+  {
+    "text": "What is a mobile robot without a human driver aboard called?",
+    "answers": [
+      "Autonomous robot",
+      "Fixed manipulator",
+      "Passive terminal",
+      "Standalone sensor"
+    ]
+  },
+  {
+    "text": "Which device stops a robot in an immediate hazard?",
+    "answers": [
+      "Emergency stop",
+      "Volume control",
+      "USB port",
+      "Fan"
+    ]
+  },
+  {
+    "text": "Which loop compares target and measured values to correct the action?",
+    "answers": [
+      "Feedback loop",
+      "Open loop",
+      "Render loop",
+      "Network loop"
+    ]
+  },
+  {
+    "text": "Which control algorithm is abbreviated PID?",
+    "answers": [
+      "Proportional-integral-derivative",
+      "Position-interruption-distance",
+      "Pressure-inertia-flow",
+      "Pixel-image-data"
+    ]
+  },
+  {
+    "text": "Which device stores electrical energy in a mobile robot?",
+    "answers": [
+      "Battery",
+      "Servo motor",
+      "Optical sensor",
+      "Gearbox"
+    ]
+  },
+  {
+    "text": "Which system transmits motor rotation while reducing its speed?",
+    "answers": [
+      "Gearbox",
+      "Camera",
+      "GPS",
+      "Antenna"
+    ]
+  },
+  {
+    "text": "Which property limits a wheel's slipping on the ground?",
+    "answers": [
+      "Traction",
+      "Brightness",
+      "Humidity",
+      "Resolution"
+    ]
+  },
+  {
+    "text": "What is a planned route around obstacles called?",
+    "answers": [
+      "Path",
+      "Memory footprint",
+      "Video frame",
+      "Network packet"
+    ]
+  },
+  {
+    "text": "Which industrial robot often has several joints connected in series?",
+    "answers": [
+      "Articulated arm",
+      "Cartesian-only robot",
+      "Underwater platform",
+      "Conveyor"
+    ]
+  },
+  {
+    "text": "What is a robot designed to work near humans called?",
+    "answers": [
+      "Cobot",
+      "Mainframe",
+      "Satellite",
+      "Cellular automaton"
+    ]
+  }
+]

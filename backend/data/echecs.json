@@ -1,0 +1,662 @@
+[
+  {
+    "text": "Quelle pièce peut sauter par-dessus les autres pièces ?",
+    "answers": [
+      "Le cavalier",
+      "Le fou",
+      "La tour",
+      "La dame"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Sur quelle case se place la dame blanche au début ?",
+    "answers": [
+      "d2",
+      "d1",
+      "e1",
+      "c1"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Sur quelle case se place le roi noir au début ?",
+    "answers": [
+      "e7",
+      "f8",
+      "e8",
+      "d8"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Combien de cases comporte un échiquier classique ?",
+    "answers": [
+      "48",
+      "72",
+      "81",
+      "64"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Combien de pièces chaque camp possède-t-il au départ ?",
+    "answers": [
+      "16",
+      "12",
+      "14",
+      "20"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Combien de pions chaque camp possède-t-il au départ ?",
+    "answers": [
+      "12",
+      "8",
+      "6",
+      "10"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle pièce se déplace uniquement en diagonale ?",
+    "answers": [
+      "Le cavalier",
+      "Le roi",
+      "Le fou",
+      "La tour"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle pièce se déplace en ligne droite sur une rangée ou une colonne ?",
+    "answers": [
+      "Le fou",
+      "Le cavalier",
+      "Le pion",
+      "La tour"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle pièce combine les déplacements de la tour et du fou ?",
+    "answers": [
+      "La dame",
+      "Le roi",
+      "Le cavalier",
+      "Le pion"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Comment appelle-t-on une attaque directe contre le roi ?",
+    "answers": [
+      "Une promotion",
+      "Un échec",
+      "Un pat",
+      "Un roque"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Comment se nomme la partie nulle où le joueur au trait n’a aucun coup légal et n’est pas en échec ?",
+    "answers": [
+      "Le roque",
+      "Le zugzwang",
+      "Le pat",
+      "Le mat"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Sur quelle rangée un pion blanc doit-il arriver pour être promu ?",
+    "answers": [
+      "La quatrième",
+      "La cinquième",
+      "La septième",
+      "La huitième"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "En quelle pièce un pion peut-il être promu ?",
+    "answers": [
+      "Un cavalier",
+      "Un roi",
+      "Un autre pion",
+      "Un pion adverse"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle pièce se déplace lors du roque avec le roi ?",
+    "answers": [
+      "La dame",
+      "Une tour",
+      "Un fou",
+      "Un cavalier"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Le roi peut-il roquer s’il est déjà en échec ?",
+    "answers": [
+      "Seulement du côté dame",
+      "Seulement au premier coup",
+      "Non",
+      "Oui"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "De combien de cases le roi se déplace-t-il pendant un roque ?",
+    "answers": [
+      "Une",
+      "Trois",
+      "Quatre",
+      "Deux"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle prise spéciale permet à un pion de capturer un pion qui vient d’avancer de deux cases ?",
+    "answers": [
+      "La prise en passant",
+      "Le roque",
+      "La promotion",
+      "La fourchette"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quand une prise en passant doit-elle être jouée ?",
+    "answers": [
+      "Seulement en finale",
+      "Immédiatement au coup suivant",
+      "À tout moment",
+      "Après un roque"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle couleur joue le premier coup ?",
+    "answers": [
+      "La couleur tirée au sort",
+      "La couleur avec la dame en d8",
+      "Les blancs",
+      "Les noirs"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Qu’appelle-t-on une fourchette ?",
+    "answers": [
+      "Un échange de dames",
+      "Un roque long",
+      "Une partie nulle",
+      "Une pièce attaque au moins deux cibles"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Que protège un clouage absolu ?",
+    "answers": [
+      "Son roi",
+      "Un pion",
+      "Une tour",
+      "Un cavalier"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle pièce a la valeur matérielle conventionnelle la plus élevée parmi ces choix ?",
+    "answers": [
+      "Le cavalier",
+      "La dame",
+      "La tour",
+      "Le fou"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Combien de points vaut conventionnellement une tour ?",
+    "answers": [
+      "3",
+      "9",
+      "5",
+      "1"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Combien de points vaut conventionnellement un pion ?",
+    "answers": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quand un pion peut-il avancer de deux cases ?",
+    "answers": [
+      "Lors de son premier déplacement",
+      "Après une capture",
+      "Après une promotion",
+      "À chaque coup"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Comment se nomment les lignes horizontales de l’échiquier ?",
+    "answers": [
+      "Les ailes",
+      "Les rangées",
+      "Les colonnes",
+      "Les diagonales"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Comment se nomment les lignes verticales de l’échiquier ?",
+    "answers": [
+      "Les diagonales",
+      "Les ailes",
+      "Les colonnes",
+      "Les rangées"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle case occupe le roi blanc au départ ?",
+    "answers": [
+      "d1",
+      "e2",
+      "f1",
+      "e1"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Combien de rois se trouvent sur l’échiquier au début d’une partie ?",
+    "answers": [
+      "Deux",
+      "Un",
+      "Trois",
+      "Quatre"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quand un roi ne peut plus éviter une attaque adverse, quelle est la position ?",
+    "answers": [
+      "Promotion",
+      "Échec et mat",
+      "Pat",
+      "Roque"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel coup capture une pièce adverse tout en dévoilant une attaque d’une autre pièce ?",
+    "answers": [
+      "Un pat",
+      "Une promotion",
+      "Une prise à la découverte",
+      "Un roque"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle pièce ne peut jamais être capturée selon les règles des échecs ?",
+    "answers": [
+      "La dame",
+      "Le pion",
+      "La tour",
+      "Le roi"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel résultat obtient-on si aucun joueur ne peut mater par une suite légale de coups ?",
+    "answers": [
+      "Une partie nulle",
+      "Une victoire blanche",
+      "Une victoire noire",
+      "Une revanche obligatoire"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de pièces une tour peut-elle traverser sur son trajet ?",
+    "answers": [
+      "Autant que souhaité",
+      "Aucune",
+      "Une",
+      "Deux"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Sur une case blanche, de quelle couleur est le fou blanc qui démarre en f1 ?",
+    "answers": [
+      "Alternativement blanche et noire",
+      "Variable après roque",
+      "Blanche",
+      "Noire"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Un cavalier placé au centre peut attaquer au maximum combien de cases ?",
+    "answers": [
+      "Quatre",
+      "Six",
+      "Dix",
+      "Huit"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Un roi placé au centre peut atteindre au maximum combien de cases en un coup ?",
+    "answers": [
+      "Huit",
+      "Quatre",
+      "Six",
+      "Dix"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle aile est celle du roi blanc en position initiale ?",
+    "answers": [
+      "La colonne a",
+      "L’aile des colonnes e à h",
+      "L’aile des colonnes a à d",
+      "La huitième rangée"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel symbole est généralement utilisé pour annoter un bon coup ?",
+    "answers": [
+      "Un signe égal",
+      "Un dièse",
+      "Un point d’exclamation",
+      "Un point d’interrogation"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel symbole est généralement utilisé pour annoter une erreur ?",
+    "answers": [
+      "Un point d’exclamation",
+      "Un signe égal",
+      "Un dièse",
+      "Un point d’interrogation"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Comment appelle-t-on l’ensemble des premiers coups d’une partie ?",
+    "answers": [
+      "L’ouverture",
+      "La finale",
+      "Le zeitnot",
+      "La promotion"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Comment appelle-t-on la phase de jeu où il reste peu de pièces ?",
+    "answers": [
+      "Le roque",
+      "La finale",
+      "L’ouverture",
+      "Le gambit"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Qu’est-ce qu’un gambit ?",
+    "answers": [
+      "Une prise en passant",
+      "Une partie nulle",
+      "Une offre de matériel pour obtenir une compensation",
+      "Un mat forcé en un coup"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Que signifie le terme « zugzwang » ?",
+    "answers": [
+      "Un échec double",
+      "Un sacrifice de dame",
+      "Un roque interdit",
+      "Le joueur au trait est désavantagé par l’obligation de jouer"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Une pièce qui attaque le roi et une autre pièce en même temps crée quel type de tactique ?",
+    "answers": [
+      "Une fourchette",
+      "Un pat",
+      "Un roque",
+      "Une promotion"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "À quelle condition un roi peut-il capturer une pièce adverse ?",
+    "answers": [
+      "La capture termine la partie",
+      "La case d’arrivée n’est pas défendue",
+      "La case est défendue par un pion",
+      "Le roi a déjà roqué"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle pièce se place entre le cavalier et le roi blanc en g1 ?",
+    "answers": [
+      "Une tour",
+      "Un pion",
+      "Le fou",
+      "La dame"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "À l’ouverture, que signifie généralement développer une pièce ?",
+    "answers": [
+      "La promouvoir",
+      "La capturer",
+      "La retirer de l’échiquier",
+      "La faire sortir de sa case initiale vers une case active"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel pion blanc commence en face du roi blanc ?",
+    "answers": [
+      "Le pion e2",
+      "Le pion d2",
+      "Le pion f2",
+      "Le pion e7"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle case noire occupe la dame noire au début ?",
+    "answers": [
+      "c8",
+      "d8",
+      "e8",
+      "d1"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Un fou sur case noire peut-il atteindre une case blanche sans promotion ?",
+    "answers": [
+      "Oui après roque",
+      "Oui seulement en finale",
+      "Non",
+      "Oui en un coup"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle pièce possède la plus grande portée le long d’une diagonale libre ?",
+    "answers": [
+      "Le cavalier",
+      "Le roi",
+      "Le pion",
+      "Le fou"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel coup spécial implique le roi et une tour sans capture ?",
+    "answers": [
+      "Le roque",
+      "La prise en passant",
+      "La promotion",
+      "La fourchette"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Dans une partie classique, une case a1 est de quelle couleur ?",
+    "answers": [
+      "Elle dépend du joueur",
+      "Noire",
+      "Blanche",
+      "Dorée"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Dans une partie classique, une case h1 est de quelle couleur ?",
+    "answers": [
+      "Dorée",
+      "Elle dépend du joueur",
+      "Blanche",
+      "Noire"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle pièce blanche commence en a1 ?",
+    "answers": [
+      "Un fou",
+      "Un cavalier",
+      "La dame",
+      "Une tour"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle pièce noire commence en b8 ?",
+    "answers": [
+      "Un cavalier",
+      "Un fou",
+      "Une tour",
+      "Un pion"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle pièce blanche commence en c1 ?",
+    "answers": [
+      "Le roi",
+      "Un fou",
+      "Un cavalier",
+      "Une tour"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel coup peut transformer immédiatement un pion en dame ?",
+    "answers": [
+      "La prise en passant",
+      "Le pat",
+      "La promotion",
+      "Le roque"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Combien de cases un fou peut-il traverser sur une diagonale entièrement libre ?",
+    "answers": [
+      "Une seule",
+      "Deux exactement",
+      "Aucune",
+      "Autant que possible jusqu’au bord"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  }
+]

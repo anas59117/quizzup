@@ -1,0 +1,9 @@
+# New-topic editorial references
+
+The history packs use broad reference leads: [Japan National Tourism Organization](https://www.japan.travel/en/), [The Metropolitan Museum of Art's Egyptian collection](https://www.metmuseum.org/toah/hd/egyp/hd_egyp.htm), [The Metropolitan Museum of Art's Greek collection](https://www.metmuseum.org/toah/hd/grarc/hd_grarc.htm), and [The Metropolitan Museum of Art's Roman collection](https://www.metmuseum.org/toah/hd/romr/hd_romr.htm). These links do not certify every individual history question; review disputed dates and attributions before release.
+
+These are batch references for the three independently authored banks. They support the stated rules and terminology; individual rows have not all received an independent source-by-source fact check. Do not describe the whole bank as fully fact-certified.
+
+- `echecs`: [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023) (moves, starting position, castling, en passant, stalemate, promotion). The conventional material values and strategy terms are teaching conventions rather than FIDE rules.
+- `aviation`: [FAA Pilot's Handbook of Aeronautical Knowledge](https://www.faa.gov/sites/faa.gov/files/pilots/pilot_handbook.pdf) (flight forces, controls, instruments, aircraft types); [FAA AC 90-114C](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-114C.pdf) (transponder emergency codes). Not all operational terms have been checked against local civil-aviation regulations.
+- `patisserie`: [Le Cordon Bleu, essential French pastry styles](https://www.cordonbleu.edu/news/5-essential-french-pastry-styles/en) (choux, éclairs, profiteroles); [Le Cordon Bleu, pastry terminology](https://www.cordonbleu.edu/malaysia/the-secret-language-of-pastry-chefs-understanding-baking-terminology/en) (ganache, tempering, caramelization). Other dessert identities use standard culinary descriptions but need targeted editorial confirmation before release.

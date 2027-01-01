@@ -1,0 +1,782 @@
+[
+  {
+    "text": "Quel instrument fournit les valeurs utilisées pour tracer les isobares ?",
+    "answers": [
+      "Baromètre",
+      "Girouette",
+      "Cumulonimbus",
+      "Point de rosée"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-meteo-0",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel instrument utilise souvent des coupelles tournantes pour mesurer le vent ?",
+    "answers": [
+      "Anémomètre",
+      "Cumulonimbus",
+      "Point de rosée",
+      "Isobare"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-meteo-1",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel instrument mesure la quantité de pluie ?",
+    "answers": [
+      "Pluviomètre",
+      "Point de rosée",
+      "Isobare",
+      "Front froid"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-meteo-2",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel instrument indique la direction du vent ?",
+    "answers": [
+      "Girouette",
+      "Isobare",
+      "Front froid",
+      "Saffir-Simpson"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-meteo-3",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel nuage produit les orages les plus intenses ?",
+    "answers": [
+      "Cumulonimbus",
+      "Front froid",
+      "Saffir-Simpson",
+      "Hectopascal"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-meteo-4",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "À quelle température l’air devient-il saturé en vapeur d’eau ?",
+    "answers": [
+      "Point de rosée",
+      "Saffir-Simpson",
+      "Hectopascal",
+      "De la mer vers la terre"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-meteo-5",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle ligne relie les points de pression atmosphérique égale ?",
+    "answers": [
+      "Isobare",
+      "Hectopascal",
+      "De la mer vers la terre",
+      "Condensation"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-meteo-6",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel front se forme quand l’air froid avance et soulève l’air chaud ?",
+    "answers": [
+      "Front froid",
+      "De la mer vers la terre",
+      "Condensation",
+      "Front météorologique"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-meteo-7",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle échelle classe les ouragans atlantiques de catégorie 1 à 5 ?",
+    "answers": [
+      "Saffir-Simpson",
+      "Condensation",
+      "Front météorologique",
+      "Effet de foehn"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-meteo-8",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle unité sert couramment à exprimer la pression atmosphérique ?",
+    "answers": [
+      "Hectopascal",
+      "Front météorologique",
+      "Effet de foehn",
+      "Radar météorologique"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-meteo-9",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Dans quel sens souffle une brise de mer le jour ?",
+    "answers": [
+      "De la mer vers la terre",
+      "Effet de foehn",
+      "Radar météorologique",
+      "Elle augmente"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-meteo-10",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel processus forme le brouillard quand l’air humide refroidit près du sol ?",
+    "answers": [
+      "Condensation",
+      "Radar météorologique",
+      "Elle augmente",
+      "Sens antihoraire"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-meteo-11",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle limite sépare deux masses d’air de propriétés différentes ?",
+    "answers": [
+      "Front météorologique",
+      "Elle augmente",
+      "Sens antihoraire",
+      "Tropopause"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-meteo-12",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel effet réchauffe l’air descendant après une chaîne de montagnes ?",
+    "answers": [
+      "Effet de foehn",
+      "Sens antihoraire",
+      "Tropopause",
+      "Tornade"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-meteo-13",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel instrument utilise l’effet Doppler pour estimer le mouvement des précipitations ?",
+    "answers": [
+      "Radar météorologique",
+      "Tropopause",
+      "Tornade",
+      "Humidité relative"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-14",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Que devient la température quand on monte dans une couche d’inversion thermique ?",
+    "answers": [
+      "Elle augmente",
+      "Tornade",
+      "Humidité relative",
+      "Sécheresse"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-15",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Dans l’hémisphère Nord, comment tourne l’air autour d’une dépression ?",
+    "answers": [
+      "Sens antihoraire",
+      "Humidité relative",
+      "Sécheresse",
+      "Grêle"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-16",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Près de quelle limite atmosphérique circule le courant-jet polaire ?",
+    "answers": [
+      "Tropopause",
+      "Sécheresse",
+      "Grêle",
+      "Température"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-17",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Comment s’appelle une colonne d’air tournante touchant le sol sous un orage ?",
+    "answers": [
+      "Tornade",
+      "Grêle",
+      "Température",
+      "Mousson"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-18",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle mesure compare la vapeur d’eau présente dans l’air à sa saturation ?",
+    "answers": [
+      "Humidité relative",
+      "Température",
+      "Mousson",
+      "Troposphère"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-19",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel nom donne-t-on à une période prolongée de précipitations bien inférieures à la normale ?",
+    "answers": [
+      "Sécheresse",
+      "Mousson",
+      "Troposphère",
+      "Cirrus"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-20",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel type de précipitation consiste en billes de glace formées dans un orage ?",
+    "answers": [
+      "Grêle",
+      "Troposphère",
+      "Cirrus",
+      "Anticyclone"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-21",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle grandeur exprime l’énergie thermique moyenne des molécules de l’air ?",
+    "answers": [
+      "Température",
+      "Cirrus",
+      "Anticyclone",
+      "Dépression"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-22",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Comment s’appelle le vent régional durable dû aux contrastes saisonniers terre-mer ?",
+    "answers": [
+      "Mousson",
+      "Anticyclone",
+      "Dépression",
+      "Front chaud"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-23",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle couche de l’atmosphère contient la majorité des phénomènes météorologiques ?",
+    "answers": [
+      "Troposphère",
+      "Dépression",
+      "Front chaud",
+      "Indice UV"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-24",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel type de nuage est fin et fibreux à haute altitude ?",
+    "answers": [
+      "Cirrus",
+      "Front chaud",
+      "Indice UV",
+      "Isotherme"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-25",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel terme désigne une zone de haute pression atmosphérique ?",
+    "answers": [
+      "Anticyclone",
+      "Indice UV",
+      "Isotherme",
+      "Isohyète"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-26",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel terme désigne une zone de basse pression atmosphérique ?",
+    "answers": [
+      "Dépression",
+      "Isotherme",
+      "Isohyète",
+      "Neige"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-27",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel front apparaît lorsque l’air chaud avance au-dessus d’une masse d’air froid ?",
+    "answers": [
+      "Front chaud",
+      "Isohyète",
+      "Neige",
+      "Brise de terre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-28",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle mesure exprime l’intensité du rayonnement ultraviolet solaire au sol ?",
+    "answers": [
+      "Indice UV",
+      "Neige",
+      "Brise de terre",
+      "Déposition"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-29",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle ligne relie les lieux ayant la même température sur une carte ?",
+    "answers": [
+      "Isotherme",
+      "Brise de terre",
+      "Déposition",
+      "Sublimation"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-30",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle ligne relie les lieux ayant reçu la même quantité de pluie ?",
+    "answers": [
+      "Isohyète",
+      "Déposition",
+      "Sublimation",
+      "Force de Coriolis"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-31",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel type de précipitation tombe sous forme de cristaux de glace ?",
+    "answers": [
+      "Neige",
+      "Sublimation",
+      "Force de Coriolis",
+      "Vers la gauche"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-32",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel vent local souffle de la terre vers la mer durant la nuit ?",
+    "answers": [
+      "Brise de terre",
+      "Force de Coriolis",
+      "Vers la gauche",
+      "El Niño"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-33",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel changement d’état transforme la vapeur d’eau directement en glace ?",
+    "answers": [
+      "Déposition",
+      "Vers la gauche",
+      "El Niño",
+      "La Niña"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-34",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel changement d’état transforme la glace directement en vapeur ?",
+    "answers": [
+      "Sublimation",
+      "El Niño",
+      "La Niña",
+      "Humidité absolue"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-35",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle force apparente dévie les vents à cause de la rotation terrestre ?",
+    "answers": [
+      "Force de Coriolis",
+      "La Niña",
+      "Humidité absolue",
+      "Brouillard"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-36",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Dans l’hémisphère Sud, de quel côté la force de Coriolis dévie-t-elle l’air en mouvement ?",
+    "answers": [
+      "Vers la gauche",
+      "Humidité absolue",
+      "Brouillard",
+      "Refroidissement éolien"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-37",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel phénomène océanique du Pacifique tropical réchauffe périodiquement les eaux de surface ?",
+    "answers": [
+      "El Niño",
+      "Brouillard",
+      "Refroidissement éolien",
+      "Satellite météorologique"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-38",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel phénomène océanique du Pacifique tropical refroidit périodiquement les eaux de surface ?",
+    "answers": [
+      "La Niña",
+      "Refroidissement éolien",
+      "Satellite météorologique",
+      "Convection"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-39",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle variable décrit la quantité de vapeur d’eau réellement contenue dans un volume d’air ?",
+    "answers": [
+      "Humidité absolue",
+      "Satellite météorologique",
+      "Convection",
+      "Stabilité atmosphérique"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-40",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Comment nomme-t-on les gouttes d’eau en suspension qui réduisent la visibilité près du sol ?",
+    "answers": [
+      "Brouillard",
+      "Convection",
+      "Stabilité atmosphérique",
+      "Front occlus"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-41",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel nom donne-t-on à une baisse de température ressentie due au vent ?",
+    "answers": [
+      "Refroidissement éolien",
+      "Stabilité atmosphérique",
+      "Front occlus",
+      "Stratus"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-42",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel appareil fournit des images de grandes formations nuageuses depuis l’espace ?",
+    "answers": [
+      "Satellite météorologique",
+      "Front occlus",
+      "Stratus",
+      "Vague de chaleur"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-43",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel terme désigne le mouvement vertical ascendant d’air chaud ?",
+    "answers": [
+      "Convection",
+      "Stratus",
+      "Vague de chaleur",
+      "Indice de chaleur"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-44",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel terme désigne la résistance de l’atmosphère au mouvement vertical de l’air ?",
+    "answers": [
+      "Stabilité atmosphérique",
+      "Vague de chaleur",
+      "Indice de chaleur",
+      "Givre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-45",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel front se forme quand un front froid rattrape un front chaud ?",
+    "answers": [
+      "Front occlus",
+      "Indice de chaleur",
+      "Givre",
+      "Pluie verglaçante"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-46",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel type de nuage forme souvent une couche basse uniforme ?",
+    "answers": [
+      "Stratus",
+      "Givre",
+      "Pluie verglaçante",
+      "Arc-en-ciel"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-47",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel terme désigne une période de chaleur anormalement élevée durant plusieurs jours ?",
+    "answers": [
+      "Vague de chaleur",
+      "Pluie verglaçante",
+      "Arc-en-ciel",
+      "Visibilité"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-48",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel indice est calculé à partir de la température et de l’humidité pour estimer la chaleur ressentie ?",
+    "answers": [
+      "Indice de chaleur",
+      "Arc-en-ciel",
+      "Visibilité",
+      "Gradient vertical de pression"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-49",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel nom donne-t-on au gel formé directement sur une surface froide depuis la vapeur d’eau ?",
+    "answers": [
+      "Givre",
+      "Visibilité",
+      "Gradient vertical de pression",
+      "Beaufort"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-50",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel type de précipitation associe pluie et congélation au contact du sol ?",
+    "answers": [
+      "Pluie verglaçante",
+      "Gradient vertical de pression",
+      "Beaufort",
+      "Altocumulus"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-51",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel phénomène optique est causé par la réfraction et la réflexion de la lumière dans les gouttes de pluie ?",
+    "answers": [
+      "Arc-en-ciel",
+      "Beaufort",
+      "Altocumulus",
+      "Condensation"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-52",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel paramètre indique la distance à laquelle on distingue les objets dans l’atmosphère ?",
+    "answers": [
+      "Visibilité",
+      "Altocumulus",
+      "Condensation",
+      "Ozone"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-53",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel terme décrit la pression qui diminue quand on s’élève dans l’atmosphère ?",
+    "answers": [
+      "Gradient vertical de pression",
+      "Condensation",
+      "Ozone",
+      "Hygromètre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-54",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quelle échelle classe la force du vent de 0 à 12 ?",
+    "answers": [
+      "Beaufort",
+      "Ozone",
+      "Hygromètre",
+      "Baromètre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-55",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel nuage moyen se présente souvent sous forme de petits bancs ou rouleaux ?",
+    "answers": [
+      "Altocumulus",
+      "Hygromètre",
+      "Baromètre",
+      "Anémomètre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-56",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel terme décrit le passage de vapeur d’eau en liquide ?",
+    "answers": [
+      "Condensation",
+      "Baromètre",
+      "Anémomètre",
+      "Pluviomètre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-57",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel gaz atmosphérique absorbe une grande part des ultraviolets solaires dans la stratosphère ?",
+    "answers": [
+      "Ozone",
+      "Anémomètre",
+      "Pluviomètre",
+      "Girouette"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-58",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  },
+  {
+    "text": "Quel instrument mesure l’humidité de l’air ?",
+    "answers": [
+      "Hygromètre",
+      "Pluviomètre",
+      "Girouette",
+      "Cumulonimbus"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-meteo-59",
+    "editorialSource": "https://www.weather.gov/jetstream/"
+  }
+]

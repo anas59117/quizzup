@@ -1,0 +1,662 @@
+[
+  {
+    "text": "Which piece can jump over other pieces?",
+    "answers": [
+      "The knight",
+      "The bishop",
+      "The rook",
+      "The queen"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "On which square does the white queen start?",
+    "answers": [
+      "d2",
+      "d1",
+      "e1",
+      "c1"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "On which square does the black king start?",
+    "answers": [
+      "e7",
+      "f8",
+      "e8",
+      "d8"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "How many squares does a standard chessboard have?",
+    "answers": [
+      "48",
+      "72",
+      "81",
+      "64"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "How many pieces does each side have at the start?",
+    "answers": [
+      "16",
+      "12",
+      "14",
+      "20"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "How many pawns does each side have at the start?",
+    "answers": [
+      "12",
+      "8",
+      "6",
+      "10"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Which piece moves only diagonally?",
+    "answers": [
+      "The knight",
+      "The king",
+      "The bishop",
+      "The rook"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Which piece moves along a rank or file?",
+    "answers": [
+      "The bishop",
+      "The knight",
+      "The pawn",
+      "The rook"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Which piece combines the moves of a rook and a bishop?",
+    "answers": [
+      "The queen",
+      "The king",
+      "The knight",
+      "The pawn"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "What is a direct attack on the king called?",
+    "answers": [
+      "Promotion",
+      "Check",
+      "Stalemate",
+      "Castling"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "What is a draw called when the player to move has no legal move but is not in check?",
+    "answers": [
+      "Castling",
+      "Zugzwang",
+      "Stalemate",
+      "Checkmate"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which rank must a white pawn reach to promote?",
+    "answers": [
+      "The fourth",
+      "The fifth",
+      "The seventh",
+      "The eighth"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which piece can a pawn promote to?",
+    "answers": [
+      "A knight",
+      "A king",
+      "Another pawn",
+      "An enemy pawn"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which piece moves with the king during castling?",
+    "answers": [
+      "The queen",
+      "A rook",
+      "A bishop",
+      "A knight"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Can the king castle while in check?",
+    "answers": [
+      "Only queenside",
+      "Only on its first move",
+      "No",
+      "Yes"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "How many squares does the king move when castling?",
+    "answers": [
+      "One",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which special capture takes a pawn that has just advanced two squares?",
+    "answers": [
+      "En passant",
+      "Castling",
+      "Promotion",
+      "A fork"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "When must an en passant capture be made?",
+    "answers": [
+      "Only in an endgame",
+      "Immediately on the next move",
+      "At any later time",
+      "After castling"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Which colour makes the first move?",
+    "answers": [
+      "A randomly chosen colour",
+      "The side with a queen on d8",
+      "White",
+      "Black"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "What is a fork in chess?",
+    "answers": [
+      "A queen trade",
+      "Queenside castling",
+      "A draw",
+      "One piece attacks two or more targets"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "What stands behind an absolutely pinned piece?",
+    "answers": [
+      "Its king",
+      "A pawn",
+      "A rook",
+      "A knight"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Which of these pieces has the highest conventional material value?",
+    "answers": [
+      "The knight",
+      "The queen",
+      "The rook",
+      "The bishop"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "How many points is a rook conventionally worth?",
+    "answers": [
+      "3",
+      "9",
+      "5",
+      "1"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "How many points is a pawn conventionally worth?",
+    "answers": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "When may a pawn advance two squares?",
+    "answers": [
+      "On its first move",
+      "After a capture",
+      "After promotion",
+      "On every move"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "What are the horizontal rows of a chessboard called?",
+    "answers": [
+      "Wings",
+      "Ranks",
+      "Files",
+      "Diagonals"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "What are the vertical columns of a chessboard called?",
+    "answers": [
+      "Diagonals",
+      "Wings",
+      "Files",
+      "Ranks"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which square does the white king occupy at the start?",
+    "answers": [
+      "d1",
+      "e2",
+      "f1",
+      "e1"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "How many kings are on the board at the start of a game?",
+    "answers": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "When a king cannot escape an attack, what is the position called?",
+    "answers": [
+      "Promotion",
+      "Checkmate",
+      "Stalemate",
+      "Castling"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Which move captures an enemy piece while uncovering an attack by another piece?",
+    "answers": [
+      "Stalemate",
+      "Promotion",
+      "A discovered capture",
+      "Castling"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Which piece is never actually captured under the rules of chess?",
+    "answers": [
+      "The queen",
+      "The pawn",
+      "The rook",
+      "The king"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "What is the result if neither player can checkmate by any legal sequence of moves?",
+    "answers": [
+      "A draw",
+      "A white win",
+      "A black win",
+      "A mandatory rematch"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "How many pieces may a rook pass through on its move?",
+    "answers": [
+      "Any number",
+      "None",
+      "One",
+      "Two"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "On which colour of square does the white bishop starting on f1 remain?",
+    "answers": [
+      "Alternating light and dark",
+      "It changes after castling",
+      "Light",
+      "Dark"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "What is the maximum number of squares a knight in the centre can attack?",
+    "answers": [
+      "Four",
+      "Six",
+      "Ten",
+      "Eight"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "What is the maximum number of squares a king in the centre can move to in one move?",
+    "answers": [
+      "Eight",
+      "Four",
+      "Six",
+      "Ten"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which side of the starting position is the white kingside?",
+    "answers": [
+      "The a-file",
+      "The e-to-h-file side",
+      "The a-to-d-file side",
+      "The eighth rank"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Which symbol is commonly used to annotate a good move?",
+    "answers": [
+      "An equals sign",
+      "A hash sign",
+      "An exclamation mark",
+      "A question mark"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which symbol is commonly used to annotate a mistake?",
+    "answers": [
+      "An exclamation mark",
+      "An equals sign",
+      "A hash sign",
+      "A question mark"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "What are the first moves of a chess game called?",
+    "answers": [
+      "The opening",
+      "The endgame",
+      "Time trouble",
+      "Promotion"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "What is the phase with relatively few pieces left called?",
+    "answers": [
+      "Castling",
+      "The endgame",
+      "The opening",
+      "A gambit"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "What is a gambit?",
+    "answers": [
+      "En passant",
+      "A draw",
+      "A material offer for compensation",
+      "A forced mate in one"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "What does zugzwang mean?",
+    "answers": [
+      "A double check",
+      "A queen sacrifice",
+      "Forbidden castling",
+      "The player to move is disadvantaged by having to move"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "A piece attacking the king and another piece at once creates which tactic?",
+    "answers": [
+      "A fork",
+      "Stalemate",
+      "Castling",
+      "Promotion"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Under what condition may a king capture an enemy piece?",
+    "answers": [
+      "The capture ends the game",
+      "The destination square is not defended",
+      "The square is defended by a pawn",
+      "The king has castled"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which piece starts between the white knight on g1 and the king on e1?",
+    "answers": [
+      "A rook",
+      "A pawn",
+      "The bishop",
+      "The queen"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "In the opening, what does developing a piece generally mean?",
+    "answers": [
+      "Promoting it",
+      "Capturing it",
+      "Removing it from the board",
+      "Moving it from its starting square to an active square"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which white pawn starts in front of the white king?",
+    "answers": [
+      "The pawn on e2",
+      "The pawn on d2",
+      "The pawn on f2",
+      "The pawn on e7"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Which square does the black queen occupy at the start?",
+    "answers": [
+      "c8",
+      "d8",
+      "e8",
+      "d1"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Can a bishop on a dark square reach a light square without promotion?",
+    "answers": [
+      "Yes after castling",
+      "Yes only in an endgame",
+      "No",
+      "Yes in one move"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which piece has the longest reach along an open diagonal?",
+    "answers": [
+      "The knight",
+      "The king",
+      "The pawn",
+      "The bishop"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Which special move involves the king and a rook without a capture?",
+    "answers": [
+      "Castling",
+      "En passant",
+      "Promotion",
+      "A fork"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "In standard chess, what colour is square a1?",
+    "answers": [
+      "It depends on the player",
+      "Dark",
+      "Light",
+      "Gold"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "In standard chess, what colour is square h1?",
+    "answers": [
+      "Gold",
+      "It depends on the player",
+      "Light",
+      "Dark"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which white piece starts on a1?",
+    "answers": [
+      "A bishop",
+      "A knight",
+      "The queen",
+      "A rook"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Which black piece starts on b8?",
+    "answers": [
+      "A knight",
+      "A bishop",
+      "A rook",
+      "A pawn"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which white piece starts on c1?",
+    "answers": [
+      "The king",
+      "A bishop",
+      "A knight",
+      "A rook"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Which move can immediately turn a pawn into a queen?",
+    "answers": [
+      "En passant",
+      "Stalemate",
+      "Promotion",
+      "Castling"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "How many squares may a bishop cross on a completely open diagonal?",
+    "answers": [
+      "One only",
+      "Exactly two",
+      "None",
+      "As many as possible up to the edge"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  }
+]

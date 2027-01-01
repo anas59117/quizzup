@@ -1,0 +1,277 @@
+[
+  {
+    "text": "Que signifie le sigle IA ?",
+    "answers": [
+      "Intelligence artificielle",
+      "Interface automatisée",
+      "Internet augmenté",
+      "Index analytique"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel domaine apprend des régularités à partir de données ?",
+    "answers": [
+      "Apprentissage automatique",
+      "Infographie",
+      "Cryptographie",
+      "Cartographie"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel type d’apprentissage utilise des exemples étiquetés ?",
+    "answers": [
+      "Supervisé",
+      "Non supervisé",
+      "Par renforcement",
+      "Aléatoire"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel type d’apprentissage regroupe des exemples sans étiquettes ?",
+    "answers": [
+      "Non supervisé",
+      "Supervisé",
+      "Par imitation",
+      "Par règles fixes"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel apprentissage utilise une récompense après des actions ?",
+    "answers": [
+      "Par renforcement",
+      "Supervisé",
+      "Non supervisé",
+      "Par compression"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel modèle est constitué de couches de neurones artificiels ?",
+    "answers": [
+      "Réseau de neurones",
+      "Arbre généalogique",
+      "Tableur",
+      "Pare-feu"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Comment appelle-t-on l’ensemble utilisé pour ajuster un modèle ?",
+    "answers": [
+      "Ensemble d’entraînement",
+      "Ensemble de test",
+      "Journal système",
+      "Cache réseau"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel ensemble sert à mesurer un modèle sur des exemples non vus ?",
+    "answers": [
+      "Ensemble de test",
+      "Ensemble d’entraînement",
+      "Bibliothèque",
+      "Index de recherche"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel problème survient quand un modèle mémorise trop ses exemples d’entraînement ?",
+    "answers": [
+      "Surapprentissage",
+      "Compression",
+      "Normalisation",
+      "Échantillonnage"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel terme désigne la capacité d’un modèle à fonctionner sur de nouveaux exemples ?",
+    "answers": [
+      "Généralisation",
+      "Duplication",
+      "Tokenisation",
+      "Indexation"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel traitement découpe du texte en unités appelées tokens ?",
+    "answers": [
+      "Tokenisation",
+      "Rendu",
+      "Chiffrement",
+      "Déploiement"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel type de modèle prédit souvent le prochain token d’une séquence ?",
+    "answers": [
+      "Modèle de langage",
+      "Modèle météo",
+      "Modèle géologique",
+      "Modèle comptable"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel mécanisme permet à un transformeur de pondérer les autres mots d’une séquence ?",
+    "answers": [
+      "Attention",
+      "Compression ZIP",
+      "Routage IP",
+      "Tri alphabétique"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Que représente un embedding en traitement du langage ?",
+    "answers": [
+      "Un vecteur numérique",
+      "Une image matricielle",
+      "Une clé privée",
+      "Une adresse IP"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel nom donne-t-on à une réponse inventée par un modèle mais présentée comme vraie ?",
+    "answers": [
+      "Hallucination",
+      "Compilation",
+      "Segmentation",
+      "Quantification"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle métrique combine précision et rappel par moyenne harmonique ?",
+    "answers": [
+      "Score F1",
+      "Exactitude seule",
+      "Latence",
+      "Taille du modèle"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel terme désigne la proportion des prédictions positives qui sont correctes ?",
+    "answers": [
+      "Précision",
+      "Rappel",
+      "Latence",
+      "Perte"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel terme désigne la proportion des vrais cas positifs retrouvés ?",
+    "answers": [
+      "Rappel",
+      "Précision",
+      "Spécificité",
+      "Perplexité"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel objet relie la sortie d’un modèle à une pénalité pendant l’entraînement ?",
+    "answers": [
+      "Fonction de perte",
+      "Fonction de hachage",
+      "Fonction de rendu",
+      "Fonction de tri"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle méthode ajuste les poids selon le gradient de la perte ?",
+    "answers": [
+      "Descente de gradient",
+      "Recherche binaire",
+      "Compression sans perte",
+      "Tri rapide"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle procédure calcule les gradients couche par couche dans un réseau ?",
+    "answers": [
+      "Rétropropagation",
+      "Pagination",
+      "Hachage",
+      "Sérialisation"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel terme désigne une consigne donnée à un modèle génératif ?",
+    "answers": [
+      "Prompt",
+      "Paquet",
+      "Pixel",
+      "Nœud"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle technique ajoute des documents recherchés au contexte d’un modèle ?",
+    "answers": [
+      "Génération augmentée par récupération",
+      "Défragmentation",
+      "Suréchantillonnage",
+      "Rasterisation"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel risque provient de données d’entraînement non représentatives ?",
+    "answers": [
+      "Biais",
+      "Bande passante",
+      "Résolution",
+      "Fréquence d’horloge"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel principe consiste à limiter les données personnelles utilisées ?",
+    "answers": [
+      "Minimisation des données",
+      "Réplication intégrale",
+      "Indexation ouverte",
+      "Conservation illimitée"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  }
+]

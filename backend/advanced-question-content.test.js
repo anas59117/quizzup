@@ -125,7 +125,9 @@ test('editorial source URLs never reveal answers in async challenge payloads', a
 
 test('legacy catalog matches the reviewed clarity corrections without changing the advanced additions', () => {
   const wording = require('./data/wording-patches/20261228.json').edits;
-  const legacy = Object.fromEntries(Object.entries(CATEGORIES).map(([key, category]) => [key, {
+  const newKeys = new Set(['japon', 'egypte_antique', 'grece_antique', 'rome_antique', 'echecs', 'aviation', 'patisserie', 'meteo', 'volcans', 'insectes',
+    ...require('../scripts/batch2-topic-metadata.cjs').map(([key]) => key)]);
+  const legacy = Object.fromEntries(Object.entries(CATEGORIES).filter(([key]) => !newKeys.has(key)).map(([key, category]) => [key, {
     ...category, questions: (packs[key] ? category.questions.slice(0, -packs[key].length) : category.questions)
       .map((q, index) => wording.find(edit => edit.topic === key && edit.index === index)?.original || q),
   }]));

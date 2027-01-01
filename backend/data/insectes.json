@@ -1,0 +1,782 @@
+[
+  {
+    "text": "À quel embranchement animal appartiennent les insectes ?",
+    "answers": [
+      "Arthropodes",
+      "Exosquelette",
+      "Chitine",
+      "Mue"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-insectes-0",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Combien de grandes régions compose le corps d’un insecte adulte ?",
+    "answers": [
+      "Trois",
+      "Chitine",
+      "Mue",
+      "Pupe"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-insectes-1",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Sur quelle région du corps les pattes d’un insecte sont-elles attachées ?",
+    "answers": [
+      "Thorax",
+      "Mue",
+      "Pupe",
+      "Lépidoptères"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-insectes-2",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel revêtement externe rigide protège le corps des insectes ?",
+    "answers": [
+      "Exosquelette",
+      "Pupe",
+      "Lépidoptères",
+      "Diptères"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-insectes-3",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quelle substance constitue une partie importante de l’exosquelette des insectes ?",
+    "answers": [
+      "Chitine",
+      "Lépidoptères",
+      "Diptères",
+      "Hyménoptères"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-insectes-4",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Comment s’appelle le remplacement de l’exosquelette pendant la croissance ?",
+    "answers": [
+      "Mue",
+      "Diptères",
+      "Hyménoptères",
+      "Coléoptères"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-insectes-5",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel stade suit la larve dans une métamorphose complète ?",
+    "answers": [
+      "Pupe",
+      "Hyménoptères",
+      "Coléoptères",
+      "Élytres"
+    ],
+    "correct": 0,
+    "difficulty": "facile",
+    "fact": "new-insectes-6",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel ordre d’insectes comprend papillons et mites ?",
+    "answers": [
+      "Lépidoptères",
+      "Coléoptères",
+      "Élytres",
+      "Antennes"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-insectes-7",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel ordre d’insectes comprend mouches et moustiques ?",
+    "answers": [
+      "Diptères",
+      "Élytres",
+      "Antennes",
+      "Stigmates"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-insectes-8",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel ordre d’insectes comprend abeilles et fourmis ?",
+    "answers": [
+      "Hyménoptères",
+      "Antennes",
+      "Stigmates",
+      "Pollinisation"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-insectes-9",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel ordre d’insectes comprend scarabées et coccinelles ?",
+    "answers": [
+      "Coléoptères",
+      "Stigmates",
+      "Pollinisation",
+      "Papillon"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-insectes-10",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Comment s’appellent les ailes antérieures durcies des coléoptères ?",
+    "answers": [
+      "Élytres",
+      "Pollinisation",
+      "Papillon",
+      "Sauterelle"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-insectes-11",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel organe les insectes utilisent-ils surtout pour sentir les odeurs ?",
+    "answers": [
+      "Antennes",
+      "Papillon",
+      "Sauterelle",
+      "Odonates"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-insectes-12",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Par quelles ouvertures l’air entre-t-il dans le système respiratoire de nombreux insectes ?",
+    "answers": [
+      "Stigmates",
+      "Sauterelle",
+      "Odonates",
+      "Une"
+    ],
+    "correct": 0,
+    "difficulty": "moyen",
+    "fact": "new-insectes-13",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel rôle jouent les abeilles lorsqu’elles transportent du pollen entre fleurs ?",
+    "answers": [
+      "Pollinisation",
+      "Odonates",
+      "Une",
+      "Trompe"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-14",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte passe par les stades œuf, larve, pupe et adulte ?",
+    "answers": [
+      "Papillon",
+      "Une",
+      "Trompe",
+      "Ver à soie"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-15",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte connaît une métamorphose incomplète sans stade de pupe ?",
+    "answers": [
+      "Sauterelle",
+      "Trompe",
+      "Ver à soie",
+      "Abeille mellifère"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-16",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel groupe comprend libellules et demoiselles ?",
+    "answers": [
+      "Odonates",
+      "Ver à soie",
+      "Abeille mellifère",
+      "Libellule"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-17",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Combien de paires d’antennes possède un insecte adulte ?",
+    "answers": [
+      "Une",
+      "Abeille mellifère",
+      "Libellule",
+      "Colonie"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-18",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quelle structure permet à l’abeille de prélever le nectar ?",
+    "answers": [
+      "Trompe",
+      "Libellule",
+      "Colonie",
+      "Nymphe"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-19",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte domestique produit de la soie au stade larvaire ?",
+    "answers": [
+      "Ver à soie",
+      "Colonie",
+      "Nymphe",
+      "Hémolymphe"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-20",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte construit des alvéoles en cire dans une ruche ?",
+    "answers": [
+      "Abeille mellifère",
+      "Nymphe",
+      "Hémolymphe",
+      "Œil composé"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-21",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte est un prédateur volant connu pour capturer d’autres insectes ?",
+    "answers": [
+      "Libellule",
+      "Hémolymphe",
+      "Œil composé",
+      "Moustique Anopheles"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-22",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel nom donne-t-on à une société d’insectes comportant une reine et des ouvrières ?",
+    "answers": [
+      "Colonie",
+      "Œil composé",
+      "Moustique Anopheles",
+      "Ovipositeur"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-23",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel stade immature ressemble à un petit adulte chez les insectes à métamorphose incomplète ?",
+    "answers": [
+      "Nymphe",
+      "Moustique Anopheles",
+      "Ovipositeur",
+      "Orthoptères"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-24",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel liquide circule dans le système circulatoire ouvert des insectes ?",
+    "answers": [
+      "Hémolymphe",
+      "Ovipositeur",
+      "Orthoptères",
+      "Chenille"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-25",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel type d’œil, formé de nombreuses unités, est fréquent chez les insectes ?",
+    "answers": [
+      "Œil composé",
+      "Orthoptères",
+      "Chenille",
+      "Larve"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-26",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte est vecteur du paludisme chez l’humain ?",
+    "answers": [
+      "Moustique Anopheles",
+      "Chenille",
+      "Larve",
+      "Ailes antérieures"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-27",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel organe se trouve généralement à l’extrémité de l’abdomen d’une femelle pour pondre ?",
+    "answers": [
+      "Ovipositeur",
+      "Larve",
+      "Ailes antérieures",
+      "Stridulation"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-28",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel groupe d’insectes comprend grillons et criquets ?",
+    "answers": [
+      "Orthoptères",
+      "Ailes antérieures",
+      "Stridulation",
+      "Fourmis"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-29",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel stade du papillon se nourrit souvent de feuilles ?",
+    "answers": [
+      "Chenille",
+      "Stridulation",
+      "Fourmis",
+      "Miellat"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-30",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel stade du moustique vit généralement dans l’eau ?",
+    "answers": [
+      "Larve",
+      "Fourmis",
+      "Miellat",
+      "Fourmi"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-31",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel organe sonore les grillons mâles utilisent-ils par frottement ?",
+    "answers": [
+      "Ailes antérieures",
+      "Miellat",
+      "Fourmi",
+      "Blattodea"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-32",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel nom donne-t-on à la production de sons par frottement chez les insectes ?",
+    "answers": [
+      "Stridulation",
+      "Fourmi",
+      "Blattodea",
+      "Hémiptères"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-33",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel groupe d’insectes possède souvent une taille très étranglée entre thorax et abdomen ?",
+    "answers": [
+      "Fourmis",
+      "Blattodea",
+      "Hémiptères",
+      "Proboscis"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-34",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel produit sucré les pucerons rejettent-ils après s’être nourris de sève ?",
+    "answers": [
+      "Miellat",
+      "Hémiptères",
+      "Proboscis",
+      "Métamorphose complète"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-35",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte élève parfois des pucerons pour récolter leur miellat ?",
+    "answers": [
+      "Fourmi",
+      "Proboscis",
+      "Métamorphose complète",
+      "Métamorphose incomplète"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-36",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel groupe d’insectes comprend les termites ?",
+    "answers": [
+      "Blattodea",
+      "Métamorphose complète",
+      "Métamorphose incomplète",
+      "Abeille"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-37",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel groupe comprend les punaises et les cigales ?",
+    "answers": [
+      "Hémiptères",
+      "Métamorphose incomplète",
+      "Abeille",
+      "Abeille ouvrière"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-38",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel organe perceur permet aux moustiques femelles de prélever du sang ?",
+    "answers": [
+      "Proboscis",
+      "Abeille",
+      "Abeille ouvrière",
+      "Imago"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-39",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel type de développement distingue larve et adulte par une pupe ?",
+    "answers": [
+      "Métamorphose complète",
+      "Abeille ouvrière",
+      "Imago",
+      "Diapause"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-40",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel type de développement passe par une nymphe sans pupe ?",
+    "answers": [
+      "Métamorphose incomplète",
+      "Imago",
+      "Diapause",
+      "Tête"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-41",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte peut localiser les fleurs grâce à la lumière ultraviolette ?",
+    "answers": [
+      "Abeille",
+      "Diapause",
+      "Tête",
+      "Abdomen"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-42",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte fabrique la cire utilisée pour construire les rayons de la ruche ?",
+    "answers": [
+      "Abeille ouvrière",
+      "Tête",
+      "Abdomen",
+      "Trois paires"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-43",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte adulte est parfois appelé imago ?",
+    "answers": [
+      "Imago",
+      "Abdomen",
+      "Trois paires",
+      "Abeille mellifère"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-44",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel nom donne-t-on au repos saisonnier du développement de certains insectes ?",
+    "answers": [
+      "Diapause",
+      "Trois paires",
+      "Abeille mellifère",
+      "Bombyx du mûrier"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-45",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quelle partie du corps porte les yeux composés d’un insecte ?",
+    "answers": [
+      "Tête",
+      "Abeille mellifère",
+      "Bombyx du mûrier",
+      "Coccinellidae"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-46",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quelle partie du corps abrite la plupart des organes digestifs d’un insecte ?",
+    "answers": [
+      "Abdomen",
+      "Bombyx du mûrier",
+      "Coccinellidae",
+      "Libellule"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-47",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Combien de paires de pattes sont attachées au thorax d’un insecte ?",
+    "answers": [
+      "Trois paires",
+      "Coccinellidae",
+      "Libellule",
+      "Éphéméroptères"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-48",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte est élevé pour produire du miel ?",
+    "answers": [
+      "Abeille mellifère",
+      "Libellule",
+      "Éphéméroptères",
+      "Mandibules"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-49",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte est élevé pour produire de la soie ?",
+    "answers": [
+      "Bombyx du mûrier",
+      "Éphéméroptères",
+      "Mandibules",
+      "Rhodopsine"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-50",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quelle famille d’insectes comprend les coccinelles ?",
+    "answers": [
+      "Coccinellidae",
+      "Mandibules",
+      "Rhodopsine",
+      "Ommatidie"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-51",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte aquatique immature vit sous forme de naïade ?",
+    "answers": [
+      "Libellule",
+      "Rhodopsine",
+      "Ommatidie",
+      "Danse frétillante"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-52",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel groupe d’insectes comprend les éphémères ?",
+    "answers": [
+      "Éphéméroptères",
+      "Ommatidie",
+      "Danse frétillante",
+      "Monarque"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-53",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel type de bouche possède généralement une chenille pour mâcher les feuilles ?",
+    "answers": [
+      "Mandibules",
+      "Danse frétillante",
+      "Monarque",
+      "Papillon"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-54",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel pigment des yeux composés est sensible à la lumière ?",
+    "answers": [
+      "Rhodopsine",
+      "Monarque",
+      "Papillon",
+      "Arthropodes"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-55",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel nom donne-t-on à une seule unité visuelle d’un œil composé ?",
+    "answers": [
+      "Ommatidie",
+      "Papillon",
+      "Arthropodes",
+      "Trois"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-56",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel comportement permet aux abeilles de signaler la direction d’une ressource ?",
+    "answers": [
+      "Danse frétillante",
+      "Arthropodes",
+      "Trois",
+      "Thorax"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-57",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte est connu pour sa migration annuelle entre le Canada et le Mexique ?",
+    "answers": [
+      "Monarque",
+      "Trois",
+      "Thorax",
+      "Exosquelette"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-58",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  },
+  {
+    "text": "Quel insecte adulte possède généralement deux paires d’ailes couvertes d’écailles ?",
+    "answers": [
+      "Papillon",
+      "Thorax",
+      "Exosquelette",
+      "Chitine"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "fact": "new-insectes-59",
+    "editorialSource": "https://naturalhistory.si.edu/sites/default/files/media/file/insect-zoo-audio-description-tour-full-script.pdf"
+  }
+]
