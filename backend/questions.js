@@ -1468,6 +1468,9 @@ Object.assign(CATEGORIES, newTopics);
 const secondBatchTopics = Object.fromEntries([["intelligence_artificielle","Intelligence artificielle","🤖"],["robotique","Robotique","🦾"],["prehistoire","Préhistoire","🪨"],["climat","Climat","🌍"],["trains","Trains","🚆"],["entreprise","Entreprise","🏢"],["cerveau","Cerveau","🧠"],["reptiles","Reptiles","🦎"],["oiseaux","Oiseaux","🐦"],["guitare","Guitare","🎸"],["piano","Piano","🎹"],["photographie","Photographie","📷"],["chocolat","Chocolat","🍫"],["cafe","Café","☕"],["coraux","Coraux","🪸"],["archeologie","Archéologie","🏺"],["astronautique","Astronautique","🚀"],["botanique","Botanique","🌿"],["cinema_animation","Cinéma d’animation","🎬"],["langue_francaise","Langue française","📚"]]
   .map(([key, label, icon]) => [key, { label, icon, questions: require(`./data/${key}.json`) }]));
 Object.assign(CATEGORIES, secondBatchTopics);
+const thirdBatchTopics = Object.fromEntries([["champignons","Champignons","🍄"],["genetique","Génétique","🧬"],["medecine","Médecine","🩺"],["architecture","Architecture","🏛️"],["theatre","Théâtre","🎭"],["danse","Danse","💃"],["cuisine_italienne","Cuisine italienne","🍝"],["cuisine_japonaise","Cuisine japonaise","🍣"],["fromages","Fromages","🧀"],["boulangerie","Boulangerie","🥖"],["navires","Navires","🚢"],["cartographie","Cartographie","🗺️"],["antiquite","Antiquité","🏺"],["renaissance","Renaissance","🎨"],["peinture","Peinture","🖌️"],["sculpture","Sculpture","🗿"],["jeux_de_societe","Jeux de société","🎲"],["animaux_marins","Animaux marins","🐬"],["inventions","Inventions","💡"],["geologie","Géologie","🪨"]]
+  .map(([key, label, icon]) => [key, { label, icon, questions: require(`./data/${key}.json`) }]));
+Object.assign(CATEGORIES, thirdBatchTopics);
 
 // Append advanced material without changing the identity or order of any
 // existing question, including questions retained in asynchronous matches.

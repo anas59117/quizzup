@@ -21,10 +21,13 @@ test('packaged English catalog matches every released French question and preser
   assert.deepEqual(report.errors, []);
   assert.equal(report.questionsChecked, corpus.stats.questions);
   const secondBatch = require('../scripts/batch2-topic-metadata.cjs').map(([key]) => key);
-  assert.equal(report.topics, 502 + secondBatch.filter(key => CATEGORIES[key]).length);
+  const thirdBatch = require('../scripts/batch3-topic-metadata.cjs').map(([key]) => key);
+  assert.equal(report.topics, 502 + secondBatch.filter(key => CATEGORIES[key]).length +
+    thirdBatch.filter(key => CATEGORIES[key]).length);
   const added = Object.values(require('./advanced-question-content')).reduce((n, rows) => n + rows.length, 0);
   assert.equal(report.questionsChecked, 40475 + added + 600 +
-    secondBatch.reduce((count, key) => count + (CATEGORIES[key]?.questions.length || 0), 0));
+    secondBatch.reduce((count, key) => count + (CATEGORIES[key]?.questions.length || 0), 0) +
+    thirdBatch.reduce((count, key) => count + (CATEGORIES[key]?.questions.length || 0), 0));
   for (const key of Object.keys(dictionary.topics)) assert.equal(isReleaseExcludedTopic(key), false);
 });
 
