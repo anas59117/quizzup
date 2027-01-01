@@ -22,6 +22,11 @@ const FEATURED_TOPIC_KEYS = [
   'spider_man', 'harry_potter', 'minecraft', 'rap_fr',
   'ligue_champions', 'marvel', 'one_piece', 'pokemon',
 ];
+// First games shown to a new player, from production starts on 1 Jan 2027.
+const MOST_PLAYED_STARTER_KEYS = ['drapeaux', 'harry_potter', 'culture_fr', 'capitales_du_monde'];
+const MOST_PLAYED_STARTERS = MOST_PLAYED_STARTER_KEYS
+  .map(key => CATEGORIES.find(category => category.key === key))
+  .filter(Boolean);
 const FEATURED_TOPIC_LABELS = { nba: 'NBA', drapeaux: 'Drapeaux du monde' };
 const FEATURED_TOPICS = FEATURED_TOPIC_KEYS
   .map((key) => {
@@ -41,7 +46,9 @@ export function HomeContent({ startWithCategory, onSeeAll, pending, stats, contr
   const { t, lang } = useI18n();
   const personalKeys = [...new Set([...(stats?.followedThemes || []), ...(stats?.recentThemes || []).map(topic => topic.key), ...[...(stats?.topics || [])].sort((a,b) => (b.updatedAt || 0) - (a.updatedAt || 0)).map(topic => topic.key)])];
   const personalThemes = personalKeys.map(key => CATEGORIES.find(c => c.key === key)).filter(Boolean);
-  const myThemes = [...personalThemes, ...FEATURED_TOPICS.filter(c => !personalThemes.some(mine => mine.key === c.key))].slice(0, 4);
+  const myThemes = personalThemes.length
+    ? [...personalThemes, ...FEATURED_TOPICS.filter(c => !personalThemes.some(mine => mine.key === c.key))].slice(0, 4)
+    : MOST_PLAYED_STARTERS;
   const discovery = [...FEATURED_TOPICS, ...CATEGORIES].filter(c => !myThemes.some(mine => mine.key === c.key)).slice(0, 2);
   return <main id="main-content" tabIndex={-1} aria-labelledby="home-title" className="container wide home-v4 home-refined">
     <header className="home-head home-head--v4">
@@ -51,8 +58,7 @@ export function HomeContent({ startWithCategory, onSeeAll, pending, stats, contr
     <h1 id="home-title" tabIndex={-1} className="screen-reader-only">{t('homeTitle')}</h1>
     <button type="button" className="home-party-entry" onClick={() => createRoom?.()} disabled={pending}><Icon name="users" /><span><strong>{t('partyPlayFriends')}</strong><small>{t('partyHomeHint')}</small></span><Icon name="arrow" /></button>
     <section aria-labelledby="home-my-themes" className="home-personal-section">
-      <div className="section-head-v4"><h2 id="home-my-themes" className="section-title-v4">{t('myThemesSection')}</h2><button className="section-edit" onClick={() => onSeeAll?.()}>{t('seeAll')} <Icon name="arrow" size={16} /></button></div>
-      {!personalThemes.length && <p className="home-starter-label">{t('suggestionsToStart')}</p>}
+      <div className="section-head-v4"><h2 id="home-my-themes" className="section-title-v4">{t(personalThemes.length ? 'myThemesSection' : 'mostPlayedSection')}</h2><button className="section-edit" onClick={() => onSeeAll?.()}>{t('seeAll')} <Icon name="arrow" size={16} /></button></div>
       <div className="topics-grid-v4">{myThemes.map((c, index) => {
         const level = [...(stats?.topics || []), ...(stats?.recentThemes || [])].find(topic => topic.key === c.key)?.level;
         return <div key={c.key} className="topic-tile-wrap" data-topic={c.key}><CategoryTileV4 c={c} captionBelow levelLabel={Number.isFinite(level) ? `${t('level')} ${level}` : undefined} priority={index < 2 ? 'high' : 'eager'} onClick={() => startWithCategory(c.key)} disabled={pending} />{personalThemes.length > 0 && !personalThemes.some(mine => mine.key === c.key) && <span className="home-theme-suggestion">{t('suggestedLabel')}</span>}</div>;

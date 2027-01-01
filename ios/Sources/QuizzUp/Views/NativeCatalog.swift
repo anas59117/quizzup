@@ -29,6 +29,8 @@ struct NativeTopicFamily: Identifiable {
 
 enum NativeCatalog {
     static let featuredKeys = ["spider_man", "harry_potter", "minecraft", "rap_fr", "ligue_champions", "marvel", "one_piece", "pokemon"]
+    // Production starts on 1 Jan 2027. Used only before a player has personal topics.
+    static let mostPlayedStarterKeys = ["drapeaux", "harry_potter", "culture_fr", "capitales_du_monde"]
     static let entries: [String: NativeCatalogEntry] = {
         guard let url = Bundle.main.url(forResource: "topic-catalog", withExtension: "json"),
               let data = try? Data(contentsOf: url),

@@ -18,6 +18,27 @@ test('first home covers load eagerly, with high priority limited to the first ro
   expect(images.map(img => img.getAttribute('fetchpriority'))).toEqual(['high', 'high', null, null]);
 });
 
+test('new players see the four most played quizzes first and can start one', () => {
+  const start = jest.fn();
+  render(<HomeContent stats={{}} startWithCategory={start} />);
+  expect(container.querySelector('#home-my-themes').textContent).toBe('Les plus joués');
+  expect([...container.querySelectorAll('.topics-grid-v4 .tile-v4')].map(card => card.dataset.topic))
+    .toEqual(['drapeaux', 'harry_potter', 'culture_fr', 'capitales_du_monde']);
+  act(() => container.querySelector('.topics-grid-v4 .tile-v4').click());
+  expect(start).toHaveBeenCalledWith('drapeaux');
+});
+
+test('the starter selection and titles are available in English', () => {
+  localStorage.setItem('quizzup-lang', 'en');
+  render(<HomeContent stats={{}} />);
+  expect(container.querySelector('#home-my-themes').textContent).toBe('Most played');
+  const cards = [...container.querySelectorAll('.topics-grid-v4 .tile-v4')];
+  expect(cards).toHaveLength(4);
+  expect(cards[0].textContent).toContain('Flags of the World');
+  expect(cards[2].textContent).toContain('French General Knowledge');
+  expect(cards[3].textContent).toContain('World Capitals');
+});
+
 test('theme grids defer covers beyond their first four cards', () => {
   render(<CategoriesContent family="football" />);
   const cards = [...container.querySelectorAll('.tile-v4')];

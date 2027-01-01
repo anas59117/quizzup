@@ -314,7 +314,13 @@ private struct NativeHomeContent: View {
         return (keys.compactMap { byKey[$0] } + game.categories).filter { seen.insert($0.key).inserted }
     }
     private var personal: [Category] { Array(ordered.filter { personalKeys.contains($0.key) }.prefix(4)) }
-    private var primary: [Category] { personal.isEmpty ? Array(ordered.prefix(4)) : personal }
+    private var primary: [Category] {
+        guard personal.isEmpty else { return personal }
+        let byKey = Dictionary(game.categories.map { ($0.key, $0) }, uniquingKeysWith: { first, _ in first })
+        let starters = NativeCatalog.mostPlayedStarterKeys.compactMap { byKey[$0] }
+        let displayed = Set(starters.map(\.key))
+        return Array((starters + ordered.filter { !displayed.contains($0.key) }).prefix(4))
+    }
     private var discoveries: [Category] {
         let displayed = Set(primary.map(\.key))
         return Array(ordered.filter { !personalKeys.contains($0.key) && !displayed.contains($0.key) }.prefix(2))
@@ -330,7 +336,7 @@ private struct NativeHomeContent: View {
                 }
                 VStack(alignment: .leading, spacing: 9) {
                     HStack {
-                        NativeSectionTitle(title: personal.isEmpty ? (fr ? "Pour commencer" : "Get started") : (fr ? "Mes thèmes" : "My themes"))
+                        NativeSectionTitle(title: personal.isEmpty ? (fr ? "Les plus joués" : "Most played") : (fr ? "Mes thèmes" : "My themes"))
                         Spacer(minLength: 6)
                         Button(action: onSeeAll) {
                             HStack(spacing: 5) {
@@ -340,10 +346,6 @@ private struct NativeHomeContent: View {
                             .frame(minHeight: 44)
                         }
                         .buttonStyle(.plain).foregroundColor(.white)
-                    }
-                    if personal.isEmpty {
-                        Text(fr ? "Quelques idées pour commencer" : "Suggestions to get started")
-                            .font(.system(size: 12)).foregroundColor(Color(hex: 0xFFF1EC))
                     }
                     if ordered.isEmpty {
                         NativeCatalogEmptyView()
