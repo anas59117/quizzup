@@ -870,7 +870,7 @@
     "correct": 0
   },
   {
-    "text": "Quelle arme symbolique est liée au pouvoir sur Mandalore ?",
+    "text": "Quelle arme ancestrale, forgée par Tarre Vizsla, symbolise le droit de gouverner Mandalore ?",
     "answers": [
       "La lance de Gideon",
       "Le sabre noir",
@@ -1000,8 +1000,13 @@
     "correct": 1
   },
   {
-    "text": "Quel est le vrai prénom d'Anakin Skywalker une fois devenu Sith ?",
-    "answers": ["Dark Maul", "Dark Sidious", "Dark Vador", "Dark Tyranus"],
+    "text": "Quel nom Sith Anakin Skywalker reçoit-il de Palpatine lorsqu'il bascule du côté obscur ?",
+    "answers": [
+      "Dark Maul",
+      "Dark Sidious",
+      "Dark Vador",
+      "Dark Tyranus"
+    ],
     "correct": 2,
     "difficulty": "facile"
   },
@@ -1162,9 +1167,14 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel nom de code porte le soldat rebelle Andor dans la série éponyme ?",
-    "answers": ["Spectre 1", "Fulcrum", "Gold Leader", "Cassian"],
-    "correct": 3,
+    "text": "Quel est le prénom de naissance de Cassian Andor sur Kenari, avant qu'il n'adopte son nom actuel ?",
+    "answers": [
+      "Kassa",
+      "Keef",
+      "Luthen",
+      "Nemik"
+    ],
+    "correct": 0,
     "difficulty": "moyen"
   },
   {
@@ -1294,8 +1304,13 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quelle planète océanique sans terre ferme sert de base à la flotte Sith dans « L'Ascension de Skywalker » ?",
-    "answers": ["Kamino", "Exegol", "Mon Cala", "Scarif"],
+    "text": "Quelle planète cachée des Régions inconnues sert de base à la flotte Sith dans « L'Ascension de Skywalker » ?",
+    "answers": [
+      "Kamino",
+      "Exegol",
+      "Mon Cala",
+      "Scarif"
+    ],
     "correct": 1,
     "difficulty": "difficile"
   },

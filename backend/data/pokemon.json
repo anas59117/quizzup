@@ -1066,10 +1066,10 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quelle capacité signature de Pikachu est de type Électrik ?",
+    "text": "Quelle capacité de type Électrik, signature de la lignée de Pikachu et transmise par un Pichu, inflige des dégâts de recul à son utilisateur ?",
     "answers": [
+      "Électacle",
       "Tonnerre",
-      "Fatal-Foudre",
       "Éclair",
       "Cage-Éclair"
     ],
@@ -1209,7 +1209,7 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel Pokémon de la 3e génération peut Méga-Évoluer en deux formes différentes ?",
+    "text": "Quel Pokémon de la 3e génération peut Méga-Évoluer sans Méga-Gemme, en connaissant l'attaque Draco-Ascension ?",
     "answers": [
       "Rayquaza",
       "Groudon",
@@ -1220,7 +1220,7 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quelle attaque de type Normal a la plus haute puissance de base (150) ?",
+    "text": "Quelle attaque de type Normal a la plus haute puissance de base (250) ?",
     "answers": [
       "Giga Impact",
       "Ultralaser",
@@ -1319,23 +1319,23 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel Pokémon de Galar peut devenir Gigamax ?",
+    "text": "Parmi les trois starters finaux de Kanto, lesquels ont une forme Gigamax dans Pokémon Épée et Bouclier ?",
     "answers": [
-      "Dracaufeu",
-      "Tortank",
-      "Florizarre",
-      "Les trois"
+      "Dracaufeu seulement",
+      "Tortank seulement",
+      "Florizarre seulement",
+      "Dracaufeu, Tortank et Florizarre"
     ],
     "correct": 3,
     "difficulty": "difficile"
   },
   {
-    "text": "Comment s'appelle le système de combat en temps réel dans Pokémon Légendes : Arceus ?",
+    "text": "Quels styles de capacité, propres à Pokémon Légendes : Arceus, permettent d'agir plus vite ou plus fort au tour par tour ?",
     "answers": [
-      "Système d'action",
-      "Combat en direct",
-      "Mode Arceus",
-      "Combat dynamique"
+      "Style Agile et Style Puissant",
+      "Dynamax et Gigamax",
+      "Méga-évolution et Primo-Résurgence",
+      "Téracristallisation et Capacités Z"
     ],
     "correct": 0,
     "difficulty": "difficile"
@@ -1374,7 +1374,7 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel Pokémon de type Spectre/Poison est célèbre pour tirer la langue ?",
+    "text": "Quel Pokémon de type Spectre/Poison, dernière évolution de Fantominus, peut Méga-évoluer ?",
     "answers": [
       "Ectoplasma",
       "Spectrum",
