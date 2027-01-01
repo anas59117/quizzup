@@ -162,5 +162,390 @@
   { "text": "Quel maréchal soviétique a dirigé la prise de Berlin en avril-mai 1945 ?", "answers": ["Koniev", "Rokossovski", "Joukov", "Timochenko"], "correct": 2, "difficulty": "difficile" },
   { "text": "Quel pays d'Amérique du Sud a déclaré la guerre à l'Allemagne en 1942 après des attaques de sous-marins ?", "answers": ["L'Argentine", "Le Chili", "Le Brésil", "Le Venezuela"], "correct": 2, "difficulty": "moyen" },
   { "text": "Comment s'appelait le plan de fortification côtière allemand sur les côtes atlantiques ?", "answers": ["La ligne Siegfried", "Le mur de l'Atlantique", "La ligne Gustav", "La ligne Mareth"], "correct": 1, "difficulty": "facile" },
-  { "text": "Quel traité signé en septembre 1940 liait l'Allemagne, l'Italie et le Japon ?", "answers": ["Le pacte d'acier", "Le pacte tripartite", "Le pacte anti-Komintern", "Le pacte de non-agression"], "correct": 1, "difficulty": "facile" }
+  { "text": "Quel traité signé en septembre 1940 liait l'Allemagne, l'Italie et le Japon ?", "answers": ["Le pacte d'acier", "Le pacte tripartite", "Le pacte anti-Komintern", "Le pacte de non-agression"], "correct": 1, "difficulty": "facile" },
+  {
+    "text": "À quelle date s'est tenue la conférence de Wannsee, où Reinhard Heydrich exposa l'organisation de la « solution finale » ?",
+    "answers": [
+      "Le 20 janvier 1942",
+      "Le 20 janvier 1943",
+      "Le 15 octobre 1941",
+      "Le 7 mai 1942"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom de code portait l'opération de commandos tchécoslovaques parachutés depuis Londres qui visa Reinhard Heydrich à Prague en 1942 ?",
+    "answers": [
+      "Opération Valkyrie",
+      "Opération Anthropoid",
+      "Opération Jéricho",
+      "Opération Gunnerside"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle usine norvégienne de production d'eau lourde fut sabotée en février 1943 par des commandos norvégiens lors de l'opération Gunnerside ?",
+    "answers": [
+      "La raffinerie de Mongstad",
+      "L'usine d'armement de Kongsberg",
+      "La centrale hydroélectrique de Vemork",
+      "Le chantier naval de Narvik"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Au large de quelle ville espagnole le corps du faux « major William Martin » fut-il retrouvé fin avril 1943, dans le cadre de l'opération Mincemeat ?",
+    "answers": [
+      "Cadix",
+      "Malaga",
+      "Valence",
+      "Huelva"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel escadron de la RAF, commandé par Guy Gibson, détruisit les barrages de la Möhne et de l'Eder lors du raid de mai 1943 ?",
+    "answers": [
+      "Le 617e escadron",
+      "Le 303e escadron",
+      "Le 609e escadron",
+      "Le 101e escadron"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom de code portait l'opération aéroportée allemande de mai 1941 menée contre la Crète ?",
+    "answers": [
+      "Opération Marita",
+      "Opération Félix",
+      "Opération Mercure",
+      "Opération Sonnenblume"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel aérodrome de Guadalcanal, au cœur des combats entre août et novembre 1942, fut pris par les Marines américains peu après leur débarquement ?",
+    "answers": [
+      "Clark Field",
+      "Henderson Field",
+      "Wheeler Field",
+      "Hickam Field"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En février 1943, les troupes américaines subissent un revers face à l'Afrikakorps au défilé de Kasserine. Dans quel pays se situe ce défilé ?",
+    "answers": [
+      "En Libye",
+      "En Algérie",
+      "Au Maroc",
+      "En Tunisie"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En août 1941, Roosevelt et Churchill rédigent la Charte de l'Atlantique lors d'une rencontre en mer, au large de quelle île ?",
+    "answers": [
+      "Terre-Neuve",
+      "L'Islande",
+      "Le Groenland",
+      "Le Cap-Breton"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle date fut signé à Moscou le pacte germano-soviétique de non-agression ?",
+    "answers": [
+      "Le 3 septembre 1939",
+      "Le 23 août 1939",
+      "Le 17 septembre 1939",
+      "Le 12 août 1939"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année le gouvernement soviétique a-t-il reconnu officiellement la responsabilité du NKVD dans le massacre de Katyn ?",
+    "answers": [
+      "1956",
+      "1974",
+      "1985",
+      "1990"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle région pétrolière roumaine fut visée par le raid américain à basse altitude de l'opération Tidal Wave, le 1er août 1943 ?",
+    "answers": [
+      "Ploiești",
+      "Constanța",
+      "Brașov",
+      "Cluj"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel nom de code portait le bombardement allié de Hambourg en juillet 1943, qui provoqua une tempête de feu ?",
+    "answers": [
+      "Opération Millennium",
+      "Opération Gomorrhe",
+      "Opération Sodome",
+      "Opération Chastise"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment la Finlande nomme-t-elle le conflit qui l'opposa à l'URSS de juin 1941 à septembre 1944 ?",
+    "answers": [
+      "La guerre de Laponie",
+      "La guerre de Carélie",
+      "La guerre de Revanche",
+      "La guerre de Continuation"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel chef du parti des Croix fléchées prit la tête de la Hongrie en octobre 1944, après l'éviction de l'amiral Horthy ?",
+    "answers": [
+      "Ferenc Szálasi",
+      "Ion Antonescu",
+      "Jozef Tiso",
+      "Ante Pavelić"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel titre portait Ante Pavelić à la tête de l'État indépendant de Croatie, créé en 1941 ?",
+    "answers": [
+      "Conducător",
+      "Poglavnik",
+      "Caudillo",
+      "Reichsführer"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel camp d'extermination de l'opération Reinhard fut le théâtre d'une évasion massive de détenus le 14 octobre 1943, avant sa fermeture ?",
+    "answers": [
+      "Treblinka",
+      "Belzec",
+      "Chelmno",
+      "Sobibor"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Où la Royal Navy ouvre-t-elle le feu, le 3 juillet 1940, sur l'escadre française de l'amiral Gensoul ?",
+    "answers": [
+      "À Dakar",
+      "À Bizerte",
+      "À Mers el-Kébir",
+      "À Casablanca"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quel détroit le croiseur de bataille britannique HMS Hood fut-il coulé par le Bismarck le 24 mai 1941 ?",
+    "answers": [
+      "Le détroit du Danemark",
+      "Le Skagerrak",
+      "Le Pentland Firth",
+      "Le canal du Nord"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel amiral japonais commandait la force d'attaque de porte-avions (Kido Butai) lors de l'attaque de Pearl Harbor ?",
+    "answers": [
+      "Jisaburō Ozawa",
+      "Chūichi Nagumo",
+      "Tamon Yamaguchi",
+      "Nobutake Kondō"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Après la reddition de quelle péninsule philippine, en avril 1942, des dizaines de milliers de prisonniers américains et philippins furent-ils contraints à une marche de la mort ?",
+    "answers": [
+      "Corregidor",
+      "Cavite",
+      "Zamboanga",
+      "Bataan"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle oasis libyenne, prise aux Italiens en mars 1941 par les Forces françaises libres, a donné son nom au serment de Leclerc ?",
+    "answers": [
+      "Koufra",
+      "Tobrouk",
+      "Mourzouk",
+      "Bir Hakeim"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel convoi arctique allié vers l'URSS perdit la majorité de ses cargos en juillet 1942 après l'ordre de dispersion donné par l'Amirauté britannique ?",
+    "answers": [
+      "PQ 18",
+      "PQ 17",
+      "SC 122",
+      "HX 229"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Le quartier général d'Hitler « Wolfsschanze », près de Rastenburg en Prusse-Orientale, se trouve sur le territoire de quel pays depuis 1945 ?",
+    "answers": [
+      "L'Allemagne",
+      "La Russie",
+      "La Lituanie",
+      "La Pologne"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mot d'ordre résume l'ordre n° 227 signé par Staline le 28 juillet 1942, qui interdisait tout repli sans ordre ?",
+    "answers": [
+      "« Tenir jusqu'au dernier »",
+      "« Pas un pas en arrière »",
+      "« La patrie est en danger »",
+      "« Vaincre ou mourir »"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel nom de code portait l'essai de la première bombe atomique, le 16 juillet 1945 au Nouveau-Mexique ?",
+    "answers": [
+      "Trinity",
+      "Crossroads",
+      "Greenhouse",
+      "Ranger"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Depuis quel porte-avions américain les bombardiers B-25 du raid Doolittle décollèrent-ils le 18 avril 1942 pour attaquer le Japon ?",
+    "answers": [
+      "L'USS Enterprise",
+      "L'USS Yorktown",
+      "L'USS Lexington",
+      "L'USS Hornet"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom de code portait la contre-offensive soviétique lancée le 19 novembre 1942, qui encercla la 6e armée allemande à Stalingrad ?",
+    "answers": [
+      "Opération Saturne",
+      "Opération Tempête d'hiver",
+      "Opération Koutouzov",
+      "Opération Uranus"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel accusé du procès de Nuremberg se suicida dans sa cellule en octobre 1946, peu avant l'heure prévue de sa pendaison ?",
+    "answers": [
+      "Joachim von Ribbentrop",
+      "Rudolf Hess",
+      "Hermann Göring",
+      "Albert Speer"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle peine le tribunal de Nuremberg condamna-t-il Albert Speer en octobre 1946 ?",
+    "answers": [
+      "À la peine de mort",
+      "À la prison à perpétuité",
+      "À dix ans de prison",
+      "À vingt ans de prison"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui Hitler désigna-t-il comme président du Reich dans son testament politique du 29 avril 1945 ?",
+    "answers": [
+      "Karl Dönitz",
+      "Heinrich Himmler",
+      "Joseph Goebbels",
+      "Hermann Göring"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel cuirassé japonais fut coulé par l'aviation américaine le 7 avril 1945, lors de l'opération Ten-Gō vers Okinawa ?",
+    "answers": [
+      "Le Musashi",
+      "Le Yamato",
+      "Le Nagato",
+      "Le Mutsu"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Le « chemin de fer de la mort » construit par les Japonais et leurs prisonniers reliait la Thaïlande à quel pays ?",
+    "answers": [
+      "La Malaisie",
+      "Le Laos",
+      "Le Vietnam",
+      "La Birmanie"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel dispositif instauré par la loi du 16 février 1943 envoya des centaines de milliers de Français travailler en Allemagne ?",
+    "answers": [
+      "Le Service du travail obligatoire",
+      "La Relève",
+      "Les Chantiers de la jeunesse",
+      "Le Commissariat à la main-d'œuvre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle commune le maréchal Pétain serra-t-il la main d'Hitler le 24 octobre 1940 ?",
+    "answers": [
+      "Hendaye",
+      "Montoire-sur-le-Loir",
+      "Compiègne",
+      "Bordeaux"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  }
 ]

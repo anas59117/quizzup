@@ -98,5 +98,643 @@
   {"text":"Dans Black Ops 6, quel mouvement permet notamment de plonger ou glisser dans plusieurs directions ?","answers":["Exomouvement","Omnimouvement","Jetpack tactique","Course murale"],"correct":1},
   {"text":"Dans Black Ops 6, quel mode multijoueur impose d'éliminer le joueur adverse désigné comme cible prioritaire ?","answers":["Domination","Contrôle","Kill Order","Mêlée générale"],"correct":2},
   {"text":"Quel mode multijoueur classique fait progresser le joueur à travers une série d'armes après chaque élimination ?","answers":["Recherche et destruction","Match à mort","Point stratégique","Jeu d'armes"],"correct":3},
-  {"text":"Dans Black Ops 6, quelle fonction permet de revoir ses parties multijoueur récentes ?","answers":["Le mode Théâtre","Le Goulag","Le prestige","L'Armurerie"],"correct":0}
+  {"text":"Dans Black Ops 6, quelle fonction permet de revoir ses parties multijoueur récentes ?","answers":["Le mode Théâtre","Le Goulag","Le prestige","L'Armurerie"],"correct":0},
+  {
+    "text": "Parmi les épisodes principaux de la série sortis de 2003 à 2026, lequel n'a jamais été commercialisé sur PC ?",
+    "answers": [
+      "Call of Duty 2",
+      "Call of Duty 4: Modern Warfare",
+      "Call of Duty: World at War",
+      "Call of Duty 3"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel jeu de la série a introduit la santé qui se régénère et l'indicateur de grenade ?",
+    "answers": [
+      "Call of Duty 3",
+      "Call of Duty 2",
+      "Call of Duty 4: Modern Warfare",
+      "Call of Duty: United Offensive"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Call of Duty 2, quel soldat soviétique le joueur incarne-t-il à Moscou et à Stalingrad ?",
+    "answers": [
+      "Vasili Koslov",
+      "Aleksandr Sokolov",
+      "Dimitri Petrenko",
+      "Yuri Petrenko"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Call of Duty 2, quel site normand le caporal Bill Taylor, des Rangers américains, prend-il d'assaut le jour J ?",
+    "answers": [
+      "Pegasus Bridge",
+      "Carentan",
+      "Pointe du Hoc",
+      "Sainte-Mère-Église"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel moteur de jeu modifié a servi de base au premier Call of Duty (2003) ?",
+    "answers": [
+      "Source (Half-Life 2)",
+      "id Tech 3 (Quake III Arena)",
+      "LithTech (No One Lives Forever 2)",
+      "Unreal Engine 2 (Unreal Tournament 2003)"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel compositeur, plus tard connu pour Lost et Là-haut, a écrit la musique du premier Call of Duty (2003) ?",
+    "answers": [
+      "Harry Gregson-Williams",
+      "Hans Zimmer",
+      "Michael Giacchino",
+      "Jack Wall"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel studio a développé Call of Duty: Finest Hour, sorti en 2004 sur GameCube, PlayStation 2 et Xbox ?",
+    "answers": [
+      "Raven Software",
+      "Gray Matter Studios",
+      "Treyarch",
+      "Spark Unlimited"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans la mission « The Coup » de Call of Duty 4: Modern Warfare, qui exécute le président d'un pays du Moyen-Orient ?",
+    "answers": [
+      "Khaled Al-Asad",
+      "Imran Zakhaev",
+      "Victor Zakhaev",
+      "Vladimir Makarov"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Call of Duty 4: Modern Warfare, quelle mission se déroule à Pripyat, en Ukraine ?",
+    "answers": [
+      "Crew Expendable",
+      "All Ghillied Up",
+      "The Bog",
+      "Shock and Awe"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans le multijoueur de Call of Duty 4: Modern Warfare (2007), quelle récompense de série d'éliminations obtient-on par défaut après 7 éliminations consécutives ?",
+    "answers": [
+      "Un hélicoptère d'attaque",
+      "Un missile Predator",
+      "Un drone de reconnaissance (UAV)",
+      "Une frappe aérienne"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur, héros de la série 24 heures chrono, prête sa voix au sergent Roebuck dans Call of Duty: World at War ?",
+    "answers": [
+      "Ed Harris",
+      "Sam Worthington",
+      "Gary Oldman",
+      "Kiefer Sutherland"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Call of Duty: World at War, quel soldat soviétique le joueur incarne-t-il aux côtés du sergent Viktor Reznov ?",
+    "answers": [
+      "Lev Kravchenko",
+      "Aleksandr Sokolov",
+      "Dimitri Petrenko",
+      "Vasili Koslov"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Selon Activision, combien d'exemplaires de Modern Warfare 2 (2009) ont été vendus en 24 heures aux États-Unis et au Royaume-Uni réunis ?",
+    "answers": [
+      "6,5 millions",
+      "5,6 millions",
+      "3,2 millions",
+      "4,7 millions"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Modern Warfare 2 (2009), quel général trahit la Task Force 141 et exécute Roach et Ghost ?",
+    "answers": [
+      "Le général Zakhaev",
+      "Le général Amsel",
+      "Le général Shepherd",
+      "Le général Barkov"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur prête sa voix à Simon « Ghost » Riley dans Modern Warfare 2 (2009) ?",
+    "answers": [
+      "Craig Fairbrass",
+      "Billy Murray",
+      "Kevin McKidd",
+      "Barry Pepper"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans la mission « No Russian » de Modern Warfare 2 (2009), quel agent infiltré incarné par le joueur est ensuite tué par Makarov ?",
+    "answers": [
+      "James Ramirez",
+      "Joseph Allen",
+      "Gary Sanderson",
+      "Simon Riley"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de niveaux compte le mode Spec Ops de Modern Warfare 2 (2009) ?",
+    "answers": [
+      "15",
+      "45",
+      "23",
+      "30"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur prête sa voix à l'agent de la CIA Jason Hudson dans Call of Duty: Black Ops (2010) ?",
+    "answers": [
+      "Ed Harris",
+      "Sam Worthington",
+      "Ice Cube",
+      "Robert Picardo"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Call of Duty: Black Ops (2010), quel agent chimique le réseau d'agents dormants soviétiques doit-il diffuser aux États-Unis ?",
+    "answers": [
+      "Le sarin",
+      "Le Nova 6",
+      "Le VX",
+      "Le Novitchok"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Call of Duty: Black Ops (2010), quel scientifique nazi est le créateur du Nova 6 ?",
+    "answers": [
+      "Lev Kravchenko",
+      "Heinrich Amsel",
+      "Nikita Dragovich",
+      "Friedrich Steiner"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Call of Duty: Black Ops (2010), quel mode de « Wager Match » donne à chaque joueur une arbalète, un couteau balistique et un tomahawk ?",
+    "answers": [
+      "One in the Chamber",
+      "Sharpshooter",
+      "Sticks and Stones",
+      "Gun Game"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Call of Duty: Black Ops (2010), quel lieu sert de décor à la carte Zombies « Five » ?",
+    "answers": [
+      "Le Capitole",
+      "La Maison-Blanche",
+      "La Zone 51",
+      "Le Pentagone"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel chiffre d'affaires Activision a-t-il annoncé pour les 24 premières heures de Modern Warfare 3 (2011) aux États-Unis et au Royaume-Uni réunis ?",
+    "answers": [
+      "400 millions de dollars",
+      "775 millions de dollars",
+      "500 millions de dollars",
+      "310 millions de dollars"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur prête sa voix à Truck dans Modern Warfare 3 (2011) ?",
+    "answers": [
+      "Timothy Olyphant",
+      "Idris Elba",
+      "William Fichtner",
+      "Tony Curran"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Modern Warfare 3 (2011), dans quelle ville John « Soap » MacTavish meurt-il ?",
+    "answers": [
+      "Hambourg",
+      "Prague",
+      "Berlin",
+      "Paris"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En combien de jours Call of Duty: Black Ops II (2012) a-t-il franchi le milliard de dollars de ventes ?",
+    "answers": [
+      "5 jours",
+      "30 jours",
+      "45 jours",
+      "15 jours"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Call of Duty: Ghosts (2013), de quelle race est Riley, le chien jouable ?",
+    "answers": [
+      "Rottweiler",
+      "Husky sibérien",
+      "Berger allemand",
+      "Berger malinois"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel studio a développé le mode Extinction de Call of Duty: Ghosts ?",
+    "answers": [
+      "Neversoft",
+      "High Moon Studios",
+      "Raven Software",
+      "Sledgehammer Games"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Call of Duty: Ghosts, comment s'appelle le réseau de satellites armés américain que la Fédération détourne pour frapper le sud-ouest des États-Unis ?",
+    "answers": [
+      "AEGIS",
+      "ATLAS",
+      "HELIOS",
+      "ODIN"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quel Call of Duty l'invite « Press F to pay respects », devenue un mème, apparaît-elle lors d'un enterrement ?",
+    "answers": [
+      "Call of Duty: Advanced Warfare",
+      "Call of Duty: Infinite Warfare",
+      "Call of Duty: Ghosts",
+      "Call of Duty: Black Ops III"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur prête sa voix au protagoniste Jack Mitchell dans Call of Duty: Advanced Warfare ?",
+    "answers": [
+      "Josh Duhamel",
+      "Brandon Routh",
+      "Troy Baker",
+      "Kevin Spacey"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année se déroule la campagne de Call of Duty: Black Ops III ?",
+    "answers": [
+      "2045",
+      "2065",
+      "2054",
+      "2035"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur de Jurassic Park fait partie de la distribution vocale de la carte Zombies « Shadows of Evil » de Black Ops III ?",
+    "answers": [
+      "Neal McDonough",
+      "Jeff Goldblum",
+      "Sam Neill",
+      "Ron Perlman"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mode de la campagne de Black Ops III rejoue l'histoire en remplaçant la plupart des ennemis par des zombies ?",
+    "answers": [
+      "Chaos",
+      "Frontline",
+      "Nightmares",
+      "Dead Ops Arcade"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Black Ops III, comment s'appelle l'intelligence artificielle née d'expériences d'interface neuronale directe (DNI) qui infecte l'équipe de Taylor ?",
+    "answers": [
+      "Corvus",
+      "Hendricks",
+      "Coalescence",
+      "Cerberus"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur de Game of Thrones incarne l'amiral Salen Kotch dans Call of Duty: Infinite Warfare ?",
+    "answers": [
+      "Peter Dinklage",
+      "Sean Bean",
+      "Nikolaj Coster-Waldau",
+      "Kit Harington"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Comment s'appelle le vaisseau amiral de Kotch dans Call of Duty: Infinite Warfare ?",
+    "answers": [
+      "Tharsis",
+      "Olympus Mons",
+      "Phobos Prime",
+      "Valles Marineris"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel jeu remasterisé était inclus dans les éditions Legacy de Call of Duty: Infinite Warfare ?",
+    "answers": [
+      "Call of Duty: World at War Remastered",
+      "Call of Duty 2 HD",
+      "Call of Duty: Black Ops Remastered",
+      "Call of Duty: Modern Warfare Remastered"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur de la saga Transformers incarne le sergent Pierson dans Call of Duty: WWII ?",
+    "answers": [
+      "Jonathan Tucker",
+      "Jeffrey Pierce",
+      "Josh Duhamel",
+      "Troy Baker"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle carte Zombies de Call of Duty: Black Ops 4 se déroule à bord du Titanic ?",
+    "answers": [
+      "Voyage of Despair",
+      "IX",
+      "Classified",
+      "Blood of the Dead"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom de code porte l'espion soviétique traqué par Russell Adler dans Call of Duty: Black Ops Cold War ?",
+    "answers": [
+      "Prometheus",
+      "Phoenix",
+      "Pantheon",
+      "Perseus"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nouveau moteur graphique, compatible avec le ray tracing, fait tourner Call of Duty: Modern Warfare (2019) ?",
+    "answers": [
+      "IW 8.0",
+      "IW 6.0",
+      "IW 7.0",
+      "IW 5.0"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Sur quelle plateforme de distribution PC Call of Duty: Black Ops Cold War est-il d'abord sorti en exclusivité ?",
+    "answers": [
+      "Origin",
+      "Battle.net",
+      "GOG",
+      "Epic Games Store"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel surnom porte la tireuse d'élite soviétique Polina Petrova dans Call of Duty: Vanguard ?",
+    "answers": [
+      "White Witch",
+      "Lady Death",
+      "Lady Nightingale",
+      "Night Witch"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Lors de l'opération Tonga en juin 1944 dans Call of Duty: Vanguard, quelle batterie d'artillerie Kingsley et les parachutistes détruisent-ils ?",
+    "answers": [
+      "La batterie d'Azeville",
+      "La batterie de Longues-sur-Mer",
+      "La batterie de la Pointe du Hoc",
+      "La batterie de Merville"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle est la carte Zombies de lancement de Call of Duty: Vanguard ?",
+    "answers": [
+      "Die Maschine",
+      "Der Anfang",
+      "Der Riese",
+      "Shi No Numa"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mode multijoueur de Call of Duty: Vanguard, tournoi entre escouades, succède à Gunfight ?",
+    "answers": [
+      "Patrol",
+      "Kill Order",
+      "Champion Hill",
+      "Hardpoint"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de cartes multijoueur de lancement de Modern Warfare 2 (2009) sont reprises dans Modern Warfare III (2023) ?",
+    "answers": [
+      "8",
+      "20",
+      "12",
+      "16"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "À quel niveau un joueur peut-il passer en prestige dans le multijoueur de Call of Duty: Black Ops 6 ?",
+    "answers": [
+      "Au niveau 55",
+      "Au niveau 100",
+      "Au niveau 155",
+      "Au niveau 30"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel jeu a été le plus vendu aux États-Unis en 2024 en chiffre d'affaires, selon Circana ?",
+    "answers": [
+      "EA Sports College Football 25",
+      "Call of Duty: Black Ops 6",
+      "Madden NFL 25",
+      "Helldivers II"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur, connu pour This Is Us, prête sa voix à David « Section » Mason dans Call of Duty: Black Ops 7 ?",
+    "answers": [
+      "Michael Rooker",
+      "Milo Ventimiglia",
+      "Roger Craig Smith",
+      "Y'lan Noel"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Call of Duty: Black Ops 7, quelle entreprise technologique est dirigée par Emma Kagan ?",
+    "answers": [
+      "Shadow Company",
+      "Atlas",
+      "Pantheon",
+      "The Guild"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur, connu pour Doctor Strange, incarne l'antagoniste principal révélé dans la bande-annonce de campagne de Call of Duty: Modern Warfare 4 (2026) ?",
+    "answers": [
+      "Mads Mikkelsen",
+      "Oscar Isaac",
+      "Walton Goggins",
+      "Pedro Pascal"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de joueurs au maximum une partie de battle royale du Warzone original pouvait-elle accueillir à son lancement en mars 2020 ?",
+    "answers": [
+      "120",
+      "200",
+      "150",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle carte à thème Seconde Guerre mondiale a remplacé Verdansk comme carte principale de Warzone en décembre 2021 ?",
+    "answers": [
+      "Fortune's Keep",
+      "Caldera",
+      "Al Mazrah",
+      "Rebirth Island"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel jour Microsoft a-t-il finalisé le rachat d'Activision Blizzard, propriétaire de Call of Duty ?",
+    "answers": [
+      "Le 29 décembre 2023",
+      "Le 18 janvier 2022",
+      "Le 16 novembre 2022",
+      "Le 13 octobre 2023"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel seuil de téléchargements Call of Duty: Mobile, sorti en 2019, a-t-il annoncé avoir franchi en novembre 2024 ?",
+    "answers": [
+      "2 milliards",
+      "750 millions",
+      "1 milliard",
+      "500 millions"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a remporté le titre 2023 de la Call of Duty League ?",
+    "answers": [
+      "New York Subliners",
+      "Los Angeles Thieves",
+      "OpTic Texas",
+      "Atlanta FaZe"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  }
 ]

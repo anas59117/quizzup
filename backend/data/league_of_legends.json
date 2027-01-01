@@ -98,5 +98,654 @@
   {"text":"Quel révolutionnaire demacien retourne la magie d'autrui contre ses ennemis ?","answers":["Sylas","Garen","Jarvan IV","Xin Zhao"],"correct":0},
   {"text":"Quelle Manifestation céleste porte le titre de Bouclier de Valoran ?","answers":["Pantheon","Taric","Leona","Diana"],"correct":1},
   {"text":"Quel prédateur de Zaun traque ses proies grâce à l'odeur du sang ?","answers":["Twitch","Singed","Warwick","Dr. Mundo"],"correct":2},
-  {"text":"Quel mage d'Icathia cherche à empêcher la destruction passée de sa terre natale ?","answers":["Ryze","Malzahar","Kassadin","Zilean"],"correct":3}
+  {"text":"Quel mage d'Icathia cherche à empêcher la destruction passée de sa terre natale ?","answers":["Ryze","Malzahar","Kassadin","Zilean"],"correct":3},
+  {
+    "text": "Quelle équipe Fnatic a-t-elle battue 2-1 en finale du tout premier Worlds, en 2011 à Jönköping ?",
+    "answers": [
+      "Team SoloMid",
+      "Counter Logic Gaming",
+      "Against All Authority",
+      "Azubu Frost"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a battu Azubu Frost 3-1 en finale du Worlds 2012 à Los Angeles ?",
+    "answers": [
+      "Moscow Five",
+      "SK Telecom T1",
+      "Fnatic",
+      "Taipei Assassins"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe chinoise a perdu à la fois la finale du Worlds 2013 et celle du Worlds 2014 ?",
+    "answers": [
+      "OMG",
+      "Royal Club",
+      "LGD Gaming",
+      "Invictus Gaming"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quel stade s'est jouée la finale du Worlds 2014, remportée par Samsung White ?",
+    "answers": [
+      "Seoul World Cup Stadium",
+      "Gocheok Sky Dome",
+      "Incheon Munhak Stadium",
+      "Jamsil Olympic Stadium"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel top laner de SK Telecom T1 a été élu MVP de la finale du Worlds 2015 à Berlin ?",
+    "answers": [
+      "Duke",
+      "Impact",
+      "Ssumday",
+      "MaRin"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Contre quelle équipe SK Telecom T1 a-t-il gagné 3-2 la finale du Worlds 2016 ?",
+    "answers": [
+      "Samsung Galaxy",
+      "ROX Tigers",
+      "Royal Never Give Up",
+      "H2k-Gaming"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle enceinte s'est jouée la finale du Worlds 2017, remportée par Samsung Galaxy ?",
+    "answers": [
+      "Mercedes-Benz Arena",
+      "Pudong Football Stadium",
+      "Incheon Munhak Stadium",
+      "Beijing National Stadium"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui a été élu MVP de la finale du Worlds 2017 remportée par Samsung Galaxy ?",
+    "answers": [
+      "Crown",
+      "CuVee",
+      "Ruler",
+      "Ambition"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a perdu 0-3 la finale du Worlds 2018 face à Invictus Gaming à Incheon ?",
+    "answers": [
+      "G2 Esports",
+      "Fnatic",
+      "Cloud9",
+      "KT Rolster"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel jungler de FunPlus Phoenix a été élu MVP de la finale du Worlds 2019 ?",
+    "answers": [
+      "Tian",
+      "Kanavi",
+      "Peanut",
+      "Clid"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quelle salle parisienne s'est jouée la finale du Worlds 2019 ?",
+    "answers": [
+      "Le Zénith de Paris",
+      "L'AccorHotels Arena (Bercy)",
+      "Le Stade de France",
+      "L'Olympia"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe chinoise Damwon Gaming a-t-il battue 3-1 en finale du Worlds 2020 à Shanghai ?",
+    "answers": [
+      "Top Esports",
+      "JD Gaming",
+      "LGD Gaming",
+      "Suning"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe Edward Gaming a-t-il battue 3-2 en finale du Worlds 2021 à Reykjavik ?",
+    "answers": [
+      "T1",
+      "Cloud9",
+      "DWG KIA",
+      "Gen.G"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle phase du Worlds 2022 DRX a-t-elle commencé son parcours avant de remporter le titre ?",
+    "answers": [
+      "Au Play-in",
+      "En phase de groupes",
+      "En quarts de finale",
+      "En demi-finale"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quelle salle s'est jouée la finale du Worlds 2022, remportée par DRX ?",
+    "answers": [
+      "Staples Center",
+      "Barclays Center",
+      "Chase Center",
+      "Madison Square Garden"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel top laner de DRX a été élu MVP de la finale du Worlds 2022 ?",
+    "answers": [
+      "Canna",
+      "Kingen",
+      "Rich",
+      "Doran"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel top laner de T1 a été élu MVP de la finale du Worlds 2023 ?",
+    "answers": [
+      "Kiin",
+      "Bin",
+      "Doran",
+      "Zeus"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe T1 a-t-il battue 3-0 en finale du Worlds 2023 à Séoul ?",
+    "answers": [
+      "Bilibili Gaming",
+      "Weibo Gaming",
+      "JD Gaming",
+      "Gen.G"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe T1 a-t-il battue 3-2 en finale du Worlds 2024 à Londres ?",
+    "answers": [
+      "Weibo Gaming",
+      "Top Esports",
+      "Gen.G",
+      "Bilibili Gaming"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe T1 a-t-il battue 3-2 en finale du Worlds 2025 à Chengdu ?",
+    "answers": [
+      "Gen.G",
+      "Hanwha Life Esports",
+      "KT Rolster",
+      "Anyone's Legend"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de titres de champion du monde T1 (ex-SK Telecom T1) totalisait-elle après le Worlds 2025 ?",
+    "answers": [
+      "Quatre",
+      "Cinq",
+      "Six",
+      "Sept"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui a été élu MVP de la finale du Worlds 2025 remportée par T1 ?",
+    "answers": [
+      "Faker",
+      "Keria",
+      "Oner",
+      "Gumayusi"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle est la date de naissance de Faker ?",
+    "answers": [
+      "7 mai 1996",
+      "7 mai 1995",
+      "21 juin 1996",
+      "12 mars 1997"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur a été le premier intronisé au Hall of Legends de Riot Games, en 2024 ?",
+    "answers": [
+      "Uzi",
+      "Faker",
+      "Doublelift",
+      "Bjergsen"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a remporté le tout premier Mid-Season Invitational, en 2015 à Tallahassee ?",
+    "answers": [
+      "Edward Gaming",
+      "SK Telecom T1",
+      "Fnatic",
+      "Team SoloMid"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle ville s'est tenu le MSI 2017, remporté par SK Telecom T1 ?",
+    "answers": [
+      "São Paulo",
+      "Buenos Aires",
+      "Mexico",
+      "Rio de Janeiro"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur de Royal Never Give Up a été élu MVP du MSI 2018 à Paris ?",
+    "answers": [
+      "Uzi",
+      "Xiaohu",
+      "Mlxg",
+      "Letme"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Jusqu'au MSI 2026 inclus, quelle est la seule équipe non asiatique à avoir remporté le Mid-Season Invitational ?",
+    "answers": [
+      "Fnatic",
+      "Cloud9",
+      "G2 Esports",
+      "Team Liquid"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle ville canadienne a accueilli le MSI 2025 ?",
+    "answers": [
+      "Toronto",
+      "Vancouver",
+      "Montréal",
+      "Calgary"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Jusqu'au MSI 2026 inclus, quelle équipe détient le record de titres au Mid-Season Invitational, avec trois victoires ?",
+    "answers": [
+      "JD Gaming",
+      "Gen.G",
+      "Royal Never Give Up",
+      "Edward Gaming"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a battu T1 3-2 en finale du MSI 2025 à Vancouver ?",
+    "answers": [
+      "Bilibili Gaming",
+      "G2 Esports",
+      "Anyone's Legend",
+      "Gen.G"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a remporté le MSI 2023 à Londres en battant Bilibili Gaming 3-1 en finale ?",
+    "answers": [
+      "JD Gaming",
+      "Gen.G",
+      "T1",
+      "Weibo Gaming"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a remporté les deux splits (Spring et Summer) du LEC en 2021 ?",
+    "answers": [
+      "G2 Esports",
+      "Fnatic",
+      "MAD Lions",
+      "Rogue"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a remporté le LEC Winter 2025 en battant G2 Esports 3-0 en finale ?",
+    "answers": [
+      "Fnatic",
+      "Karmine Corp",
+      "Movistar KOI",
+      "Team Vitality"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Avec quel patch les dragons Hextech et Chemtech ont-ils été introduits sur la Faille de l'invocateur (pré-saison 2022) ?",
+    "answers": [
+      "Patch 11.23",
+      "Patch 10.23",
+      "Patch 9.23",
+      "Patch 8.23"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "En quelle année Riot Games a-t-elle été fondée ?",
+    "answers": [
+      "2004",
+      "2006",
+      "2008",
+      "2009"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année Tencent a-t-elle pris une participation de 93 % dans Riot Games pour 400 millions de dollars ?",
+    "answers": [
+      "2009",
+      "2013",
+      "2015",
+      "2011"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel pseudonyme désigne Steve Feak, développeur de DotA Allstars et première personne recrutée par Riot Games ?",
+    "answers": [
+      "IceFrog",
+      "Eul",
+      "Guinsoo",
+      "Pendragon"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Le nom du Baron Nashor est l'anagramme du nom de quel monstre de DotA ?",
+    "answers": [
+      "Roshan",
+      "Tormentor",
+      "Lycan",
+      "Hydra"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année la carte Twisted Treeline (3 contre 3) a-t-elle été retirée du jeu ?",
+    "answers": [
+      "2019",
+      "2016",
+      "2017",
+      "2021"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment s'appelle le monstre épique de la carte Twisted Treeline ?",
+    "answers": [
+      "Le Héraut de la Faille",
+      "Le Dragon ancestral",
+      "Le Baron Nashor",
+      "Vilemaw"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel mode de jeu est né d'un poisson d'avril de Riot Games en 2014 ?",
+    "answers": [
+      "One for All",
+      "Nexus Blitz",
+      "Ultra Rapid Fire (URF)",
+      "Doom Bots"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel studio d'animation français a produit Arcane, sous la supervision de Riot Games ?",
+    "answers": [
+      "Ankama",
+      "Fortiche",
+      "Xilam",
+      "Illumination Mac Guff"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel groupe a interprété « Enemy », générique d'Arcane, avec le rappeur JID ?",
+    "answers": [
+      "PVRIS",
+      "Twenty One Pilots",
+      "Linkin Park",
+      "Imagine Dragons"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "En quelle année Arcane a-t-il remporté pour la première fois l'Emmy du meilleur programme d'animation (Outstanding Animated Program) ?",
+    "answers": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel duo est crédité comme co-créateur de la série Arcane ?",
+    "answers": [
+      "Brandon Beck et Marc Merrill",
+      "Greg Street et Tom Abernathy",
+      "Christian Linke et Alex Yee",
+      "Steve Feak et Steve Mescon"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quels sont les quatre champions qui composent K/DA lors de ses débuts en 2018 ?",
+    "answers": [
+      "Ahri, Akali, Lux et Kai'Sa",
+      "Ahri, Evelynn, Kai'Sa et Syndra",
+      "Ahri, Akali, Sona et Kai'Sa",
+      "Ahri, Akali, Evelynn et Kai'Sa"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mod de Dota 2 a inspiré Teamfight Tactics, lancé en 2019 dans le client de League of Legends ?",
+    "answers": [
+      "Castle Fight",
+      "Legion TD",
+      "Dota Auto Chess",
+      "Element TD"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel label de Riot Games, créé en 2019 pour publier des spin-offs de League of Legends développés par des studios tiers, a fermé en janvier 2024 ?",
+    "answers": [
+      "Riot Forge",
+      "Riot Originals",
+      "Riot Arcade",
+      "Riot Labs"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle maison de joaillerie a été nommée concepteur officiel de la Summoner's Cup pour le Worlds 2022 ?",
+    "answers": [
+      "Cartier",
+      "Tiffany & Co.",
+      "Bulgari",
+      "Swarovski"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel artiste a interprété « STAR WALKIN' », l'hymne du Worlds 2022 ?",
+    "answers": [
+      "Lil Nas X",
+      "Travis Scott",
+      "Post Malone",
+      "Doja Cat"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Comment s'appelle la sœur d'Aphelios, Lunari comme lui ?",
+    "answers": [
+      "Diana",
+      "Zoe",
+      "Leona",
+      "Alune"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment s'appelle la reine que Viego a tenté de ressusciter, déclenchant la Ruination ?",
+    "answers": [
+      "Isolde",
+      "Igraine",
+      "Elaine",
+      "Morgause"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom de famille Lux partage-t-elle avec son frère Garen ?",
+    "answers": [
+      "Lightshield",
+      "Laurent",
+      "Buvelle",
+      "Crownguard"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle tribu du Freljord Ashe dirige-t-elle ?",
+    "answers": [
+      "Lokfar",
+      "Winter's Claw",
+      "Avarosan",
+      "Frostguard"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel ordre secret d'Ionia Shen dirige-t-il en tant qu'Œil du crépuscule ?",
+    "answers": [
+      "L'ordre Shojin",
+      "L'ordre Kinkou",
+      "L'ordre de l'ombre",
+      "L'ordre Wuju"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de tourelles compte la Faille de l'invocateur au total, les deux équipes confondues ?",
+    "answers": [
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est la durée du bonus Main du Baron, ramenée à ce niveau par le patch 9.23 ?",
+    "answers": [
+      "2 minutes",
+      "3 minutes",
+      "3 minutes 30",
+      "4 minutes"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Lequel de ces champions est sorti en 2024 ?",
+    "answers": [
+      "Hwei",
+      "Briar",
+      "Naafiri",
+      "Smolder"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  }
 ]

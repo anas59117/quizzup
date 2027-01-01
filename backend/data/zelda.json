@@ -98,5 +98,632 @@
   {"text":"Dans Tears of the Kingdom, quel appareil sert à consulter la carte et l'encyclopédie d'Hyrule ?","answers":["La tablette Sheikah","Le sablier fantôme","La tablette Pru'ha","Le sceptre de Tri"],"correct":2},
   {"text":"Dans Tears of the Kingdom, quelle substance sombre recouvre certaines zones des Profondeurs ?","answers":["La brume du Crépuscule","Le sable maudit","La cendre noire","Le miasme"],"correct":3},
   {"text":"Dans Breath of the Wild, quelle arme s'abîme puis se recharge au lieu de se briser définitivement ?","answers":["L'Épée de légende","L'Épée du voyageur","L'Épée de soldat","L'Épée de chevalier"],"correct":0},
-  {"text":"Dans The Wind Waker, quel personnage dirige la tribu des Korogus sur l'île aux Forêts ?","answers":["Valoo","L'Arbre Mojo","Jabu-Jabu","Le Roi Marin"],"correct":1}
+  {"text":"Dans The Wind Waker, quel personnage dirige la tribu des Korogus sur l'île aux Forêts ?","answers":["Valoo","L'Arbre Mojo","Jabu-Jabu","Le Roi Marin"],"correct":1},
+  {
+    "text": "Sur quel support le tout premier The Legend of Zelda est-il sorti au Japon, le 21 février 1986 ?",
+    "answers": [
+      "La Super Famicom",
+      "Le Famicom Disk System",
+      "La PC Engine",
+      "La Game Boy"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel sous-titre figurait au-dessus du logo japonais du premier Zelda en 1986 ?",
+    "answers": [
+      "The Triforce Legend",
+      "The Sacred Realm",
+      "The Golden Kingdom",
+      "The Hyrule Fantasy"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "D'après quelle personne réelle Shigeru Miyamoto a-t-il nommé la princesse Zelda ?",
+    "answers": [
+      "Zelda Fitzgerald, épouse du romancier F. Scott Fitzgerald",
+      "Zelda Rubinstein, actrice de cinéma américaine",
+      "Zelda Popkin, romancière de polars américaine",
+      "Zelda Sears, dramaturge et actrice américaine"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel personnage de fiction a inspiré l'apparence de Link dans le premier Zelda, selon Shigeru Miyamoto ?",
+    "answers": [
+      "Tom Sawyer",
+      "Mowgli",
+      "Peter Pan",
+      "Pinocchio"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle localité de la préfecture de Kyoto Shigeru Miyamoto a-t-il grandi, explorant champs, bois et grottes qui ont inspiré Zelda ?",
+    "answers": [
+      "Fushimi",
+      "Sonobe",
+      "Maizuru",
+      "Uji"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Zelda II: The Adventure of Link (1987), combien de palais Link doit-il libérer avant d'accéder au Grand Palais ?",
+    "answers": [
+      "Quatre",
+      "Cinq",
+      "Huit",
+      "Six"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de sorts magiques Link peut-il apprendre dans Zelda II: The Adventure of Link, chacun enseigné par un sage dans une ville ?",
+    "answers": [
+      "Huit",
+      "Six",
+      "Sept",
+      "Dix"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Zelda II: The Adventure of Link, quel dernier adversaire Link affronte-t-il dans le Grand Palais, après avoir vaincu Thunderbird ?",
+    "answers": [
+      "Le sorcier Agahnim",
+      "Ganon",
+      "Sa propre ombre, Dark Link",
+      "Le dragon Gleeok"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui est crédité comme réalisateur de A Link to the Past, sorti au Japon en 1991 ?",
+    "answers": [
+      "Eiji Aonuma",
+      "Takashi Tezuka",
+      "Yoshiaki Koizumi",
+      "Hidemaro Fujibayashi"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel jeu multijoueur accompagnait A Link to the Past dans la compilation Game Boy Advance sortie en 2002 en Amérique du Nord ?",
+    "answers": [
+      "Four Swords Adventures",
+      "Tri Force Heroes",
+      "Oracle of Ages",
+      "Four Swords"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel compositeur a participé à la musique de Link's Awakening (1993) aux côtés de Minako Hamano et Kozue Ishikawa ?",
+    "answers": [
+      "Kazumi Totaka",
+      "Koji Kondo",
+      "Hajime Wakai",
+      "Toru Minegishi"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le titre de la version colorisée de Link's Awakening parue sur Game Boy Color en 1998 ?",
+    "answers": [
+      "Link's Awakening Color",
+      "Link's Awakening Gold",
+      "Link's Awakening DX",
+      "Link's Awakening Plus"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle note la version Nintendo 64 d'Ocarina of Time obtient-elle sur Metacritic ?",
+    "answers": [
+      "97",
+      "99",
+      "100",
+      "98"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Ocarina of Time, quelle Sage est éveillée après la victoire de Link sur Morpha dans le Temple de l'Eau ?",
+    "answers": [
+      "Nabooru",
+      "Saria",
+      "Darunia",
+      "Ruto"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel boss Link adulte affronte-t-il au bout du Temple de l'Ombre dans Ocarina of Time ?",
+    "answers": [
+      "Bongo Bongo",
+      "Morpha",
+      "Volvagia",
+      "Twinrova"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "De quelle couleur était la cartouche de l'édition collector nord-américaine d'Ocarina of Time en 1998 ?",
+    "answers": [
+      "Argentée",
+      "Rouge",
+      "Dorée",
+      "Verte"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle capacité, en mégaoctets, avait la cartouche finale d'Ocarina of Time, alors que l'objectif initial était de 16 ?",
+    "answers": [
+      "8 Mo",
+      "32 Mo",
+      "64 Mo",
+      "12 Mo"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel studio a co-développé les remakes Ocarina of Time 3D (2011) et Link's Awakening sur Switch (2019) ?",
+    "answers": [
+      "Monolith Soft",
+      "Retro Studios",
+      "Tantalus Media",
+      "Grezzo"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel accessoire de la Nintendo 64 était obligatoire pour jouer à Majora's Mask en 2000 ?",
+    "answers": [
+      "L'Expansion Pak",
+      "Le Rumble Pak",
+      "Le Transfer Pak",
+      "Le Controller Pak"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de masques collectables compte Majora's Mask ?",
+    "answers": [
+      "18",
+      "20",
+      "24",
+      "30"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Un cycle complet de trois jours (72 heures de jeu) dans Majora's Mask dure environ combien de temps réel ?",
+    "answers": [
+      "36 minutes",
+      "45 minutes",
+      "60 minutes",
+      "54 minutes"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de sections comporte la carte de la Grande Mer dans The Wind Waker, chacune contenant une île ou un groupe d'îles ?",
+    "answers": [
+      "49",
+      "36",
+      "64",
+      "81"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le nom complet du dernier roi d'Hyrule, qui prend l'apparence du Lion Rouge dans The Wind Waker ?",
+    "answers": [
+      "Rhoam Bosphoramus Hyrule",
+      "Daltus Nohansen Hyrule",
+      "Daphnes Nohansen Hyrule",
+      "Gustaf Nohansen Hyrule"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans la version GameCube de The Wind Waker, quel objet permet à un second joueur de contrôler Tingle via une Game Boy Advance reliée par câble ?",
+    "answers": [
+      "Le Tingle Bottle",
+      "Le Tingle Tuner",
+      "Le Tingle Tracker",
+      "Le Tingle Pager"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel surnom moqueur, jeu de mots sur le cel-shading, a été donné à The Wind Waker par les fans après sa révélation en 2001 ?",
+    "answers": [
+      "Cartoon Link",
+      "Zelda Junior",
+      "Zelda Pastel",
+      "Celda"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans The Wind Waker, en combien de fragments la Triforce du Courage est-elle brisée ?",
+    "answers": [
+      "Huit",
+      "Six",
+      "Cinq",
+      "Sept"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel jeu Zelda est sorti en même temps que la Wii en Amérique du Nord, le 19 novembre 2006 ?",
+    "answers": [
+      "Skyward Sword",
+      "Majora's Mask",
+      "Twilight Princess",
+      "The Wind Waker"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle particularité distingue la version Wii de Twilight Princess (2006) de la version GameCube ?",
+    "answers": [
+      "La carte du monde est affichée en noir et blanc",
+      "Le jeu entier est inversé en miroir et Link devient droitier",
+      "Le héros est remplacé par sa version enfant, Toon Link",
+      "Les donjons sont à parcourir dans l'ordre inverse"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Avec Toru Minegishi, qui a composé la musique de Twilight Princess (Koji Kondo en étant le superviseur sonore) ?",
+    "answers": [
+      "Kenta Nagata",
+      "Mahito Yokota",
+      "Hajime Wakai",
+      "Asuka Ohta"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel accessoire, augmentant la précision de la Wiimote, était obligatoire pour jouer à Skyward Sword en 2011 ?",
+    "answers": [
+      "Le Wii MotionPlus",
+      "Le Wii Zapper",
+      "La Wii Balance Board",
+      "Le Classic Controller"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel studio a développé Skyward Sword HD, sorti sur Nintendo Switch le 16 juillet 2021 ?",
+    "answers": [
+      "Grezzo",
+      "Monolith Soft",
+      "Tantalus Media",
+      "Next Level Games"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel réalisateur a dirigé à la fois The Minish Cap (2004) et Breath of the Wild (2017) ?",
+    "answers": [
+      "Eiji Aonuma",
+      "Hidemaro Fujibayashi",
+      "Daiki Iwamoto",
+      "Hiromasa Shikata"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel jeu occupe la toute première place dans la chronologie officielle de la série dévoilée dans Hyrule Historia ?",
+    "answers": [
+      "Ocarina of Time",
+      "The Minish Cap",
+      "A Link to the Past",
+      "Skyward Sword"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel producteur de chez Capcom, connu pour Mega Man, a produit The Minish Cap ?",
+    "answers": [
+      "Keiji Inafune",
+      "Shinji Mikami",
+      "Hideki Kamiya",
+      "Yoshiki Okamoto"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel studio lié à Capcom a développé, avec Nintendo, Oracle of Seasons et Oracle of Ages sur Game Boy Color en 2001 ?",
+    "answers": [
+      "Grezzo",
+      "Intelligent Systems",
+      "Flagship",
+      "Game Freak"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel réalisateur a dirigé à la fois Phantom Hourglass (2007) et Spirit Tracks (2009) ?",
+    "answers": [
+      "Hiromasa Shikata",
+      "Daiki Iwamoto",
+      "Yoshiaki Koizumi",
+      "Hidemaro Fujibayashi"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Phantom Hourglass, comment s'appelle le navire du chasseur de trésors Linebeck ?",
+    "answers": [
+      "Le Lion Rouge",
+      "Le Vaisseau fantôme",
+      "Le Roi de la Mer",
+      "Le S.S. Linebeck"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Spirit Tracks, quel roi démon, enfermé sous la Tour des Esprits, cherche à posséder le corps de Zelda ?",
+    "answers": [
+      "Malladus",
+      "Bellum",
+      "Vaati",
+      "Yuga"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans A Link Between Worlds, comment s'appelle la princesse de Lorule, pendant de Zelda ?",
+    "answers": [
+      "Ilia",
+      "Midna",
+      "Hilda",
+      "Tetra"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans A Link Between Worlds, quel marchand loue ou vend à Link arc, bombes et bâton de feu contre des rubis ?",
+    "answers": [
+      "Sahasrahla",
+      "Ravio",
+      "Yuga",
+      "Irene"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Pourquoi la Triforce de Lorule a-t-elle été détruite par les ancêtres des habitants de Lorule ?",
+    "answers": [
+      "Pour empêcher Yuga de s'en emparer",
+      "Pour punir un roi tyrannique",
+      "Par accident lors d'un rituel raté",
+      "Pour que son peuple cesse de se battre pour son pouvoir"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Tri Force Heroes (2015) se déroule plusieurs années après les événements de quel jeu Zelda, avec la même incarnation de Link ?",
+    "answers": [
+      "A Link Between Worlds",
+      "Phantom Hourglass",
+      "Link's Awakening",
+      "Four Swords Adventures"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Hyrule Warriors (2014), quelle sorcière ouvre la Porte des Âmes pour lever une armée ?",
+    "answers": [
+      "Lana",
+      "Impa",
+      "Cia",
+      "Midna"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Hyrule Warriors (2014) a été développé par Omega Force et quelle autre société ?",
+    "answers": [
+      "Platinum Games",
+      "Team Ninja",
+      "Intelligent Systems",
+      "Next Level Games"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Breath of the Wild, combien de cœurs au minimum Link doit-il posséder pour retirer l'Épée Master de son socle ?",
+    "answers": [
+      "10",
+      "15",
+      "20",
+      "13"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de sanctuaires compte le jeu de base de Breath of the Wild, hors contenus téléchargeables ?",
+    "answers": [
+      "120",
+      "100",
+      "150",
+      "90"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de graines Korogu sont cachées dans Hyrule dans Breath of the Wild ?",
+    "answers": [
+      "600",
+      "750",
+      "900",
+      "1 000"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel contenu additionnel de Breath of the Wild, sorti en décembre 2017, ajoute la Master Cycle Zero ?",
+    "answers": [
+      "The Master Trials",
+      "The Hero's Path",
+      "The Captured Memories",
+      "The Champions' Ballad"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien d'exemplaires de Tears of the Kingdom Nintendo a-t-il annoncé avoir vendus en seulement trois jours, en mai 2023 ?",
+    "answers": [
+      "Plus de 2 millions",
+      "Plus de 5 millions",
+      "Plus de 10 millions",
+      "Plus de 20 millions"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel studio filiale de Nintendo a contribué au développement de Tears of the Kingdom aux côtés de Nintendo EPD ?",
+    "answers": [
+      "Grezzo",
+      "Monolith Soft",
+      "Retro Studios",
+      "Next Level Games"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans Tears of the Kingdom, quel lien de parenté unit la sage Mineru au roi Rauru ?",
+    "answers": [
+      "Sa fille",
+      "Sa mère",
+      "Sa cousine",
+      "Sa sœur aînée"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans Echoes of Wisdom (2024), comment s'appelle le mal primordial qui imite Ganon et Zelda ?",
+    "answers": [
+      "Null",
+      "Malladus",
+      "Bellum",
+      "Yuga"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel livre publié par Shogakukan en décembre 2011, pour les 25 ans de la série, a dévoilé la chronologie officielle de Zelda ?",
+    "answers": [
+      "Hyrule Encyclopedia",
+      "Creating a Champion",
+      "Hyrule Historia",
+      "Art & Artifacts"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Selon la chronologie officielle de Hyrule Historia, quel jeu appartient à la branche où Link est vaincu par Ganon à la fin d'Ocarina of Time ?",
+    "answers": [
+      "Majora's Mask",
+      "A Link to the Past",
+      "The Wind Waker",
+      "Twilight Princess"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quelle émission américaine de 1989 la série animée The Legend of Zelda a-t-elle été diffusée à l'origine ?",
+    "answers": [
+      "Captain N: The Game Master",
+      "Saturday Supercade",
+      "Pac-Man (Hanna-Barbera)",
+      "The Super Mario Bros. Super Show!"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Sur quelle machine de Philips sont sortis en 1993 Link: The Faces of Evil et Zelda: The Wand of Gamelon ?",
+    "answers": [
+      "Le Philips CD-i",
+      "Le Sega Mega-CD",
+      "L'Atari Jaguar",
+      "La 3DO"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle distinction principale Breath of the Wild a-t-il remportée aux Game Awards 2017 ?",
+    "answers": [
+      "Meilleure bande-son",
+      "Meilleur jeu indépendant",
+      "Jeu de l'année",
+      "Meilleur jeu multijoueur"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  }
 ]

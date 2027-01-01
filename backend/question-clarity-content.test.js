@@ -63,7 +63,7 @@ test('unrelated questions and advanced additions keep the pre-repair catalog dig
   const corpus = buildTranslationCorpus(untouched, { fingerprintQuestion,
     excludedTopicKeys: Object.keys(untouched).filter(isReleaseExcludedTopic) });
   assert.equal(corpus.sourceDigest, manifest.untouchedSourceDigest);
-  assert.equal(corpus.stats.questions, 40983);
+  assert.equal(corpus.stats.questions, 41542);
   assert.equal(corpus.stats.topics, 492);
   for (const [key, category] of Object.entries(CATEGORIES)) {
     if (isReleaseExcludedTopic(key)) continue;

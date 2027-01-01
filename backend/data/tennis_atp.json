@@ -98,5 +98,643 @@
   {"text": "Quel joueur a battu Novak Djokovic en finale de Wimbledon 2023 ?", "answers": ["Jannik Sinner", "Carlos Alcaraz", "Daniil Medvedev", "Holger Rune"], "correct": 1},
   {"text": "Quel joueur polonais a atteint le top 10 mondial en 2024 ?", "answers": ["Kamil Majchrzak", "Hubert Hurkacz", "Łukasz Kubot", "Jerzy Janowicz"], "correct": 1},
   {"text": "Dans quel pays se déroule le Masters 1000 de Shanghai ?", "answers": ["Japon", "Corée du Sud", "Chine", "Singapour"], "correct": 2},
-  {"text": "Quel joueur a remporté le tournoi de Barcelone le plus de fois ?", "answers": ["Novak Djokovic", "Rafael Nadal", "Manuel Orantes", "Thomas Muster"], "correct": 1}
+  {"text": "Quel joueur a remporté le tournoi de Barcelone le plus de fois ?", "answers": ["Novak Djokovic", "Rafael Nadal", "Manuel Orantes", "Thomas Muster"], "correct": 1},
+  {
+    "text": "Quel joueur autrichien a remporté Roland-Garros en 1995, son seul titre du Grand Chelem ?",
+    "answers": [
+      "Horst Skoff",
+      "Thomas Muster",
+      "Alex Antonitsch",
+      "Jürgen Melzer"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur a remporté la finale de Roland-Garros 2004 face à son compatriote Guillermo Coria, après avoir été mené deux sets à zéro ?",
+    "answers": [
+      "Juan Ignacio Chela",
+      "David Nalbandian",
+      "Mariano Zabaleta",
+      "Gastón Gaudio"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de semaines au total Pete Sampras a-t-il passées à la place de n°1 mondial ATP au cours de sa carrière ?",
+    "answers": [
+      "286 semaines",
+      "255 semaines",
+      "310 semaines",
+      "270 semaines"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur Pete Sampras a-t-il battu en finale de l'US Open 2002, son dernier match sur le circuit ?",
+    "answers": [
+      "Lleyton Hewitt",
+      "Marat Safin",
+      "Andre Agassi",
+      "Andy Roddick"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur suisse a battu Pete Sampras au deuxième tour de Wimbledon 2002 ?",
+    "answers": [
+      "Marc Rosset",
+      "Ivo Heuberger",
+      "Michel Kratochvil",
+      "George Bastl"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a remporté l'Open d'Australie 1972 à 37 ans, record d'âge pour un vainqueur en simple messieurs dans l'ère Open ?",
+    "answers": [
+      "Rod Laver",
+      "Ken Rosewall",
+      "John Newcombe",
+      "Roy Emerson"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel bilan victoires-défaites en simple John McEnroe a-t-il affiché sur l'ensemble de la saison 1984 ?",
+    "answers": [
+      "78-6",
+      "85-5",
+      "82-3",
+      "80-8"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a battu Pete Sampras en finale de l'US Open 2001 ?",
+    "answers": [
+      "Lleyton Hewitt",
+      "Marat Safin",
+      "Gustavo Kuerten",
+      "Yevgeny Kafelnikov"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quel tour de Wimbledon 2001 Roger Federer a-t-il battu Pete Sampras en cinq sets ?",
+    "answers": [
+      "Au deuxième tour",
+      "Au troisième tour",
+      "En huitièmes de finale",
+      "En quarts de finale"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a battu Roger Federer en finale du Masters (Masters Cup) 2005 disputé à Shanghai, après avoir été mené deux sets à zéro ?",
+    "answers": [
+      "David Nalbandian",
+      "Guillermo Coria",
+      "Lleyton Hewitt",
+      "Andy Roddick"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel fut le score du cinquième set de la finale de Wimbledon 2009 entre Roger Federer et Andy Roddick ?",
+    "answers": [
+      "15-13",
+      "17-15",
+      "14-12",
+      "16-14"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur Stan Wawrinka a-t-il battu en finale de l'Open d'Australie 2014 pour remporter son premier titre du Grand Chelem ?",
+    "answers": [
+      "Roger Federer",
+      "Rafael Nadal",
+      "Tomáš Berdych",
+      "Novak Djokovic"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel Britannique était, avant Andy Murray en 2013, le dernier vainqueur de Wimbledon en simple messieurs, en 1936 ?",
+    "answers": [
+      "Fred Perry",
+      "Bunny Austin",
+      "Tim Henman",
+      "Roger Taylor"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur Andy Murray a-t-il battu en finale du Masters de Londres 2016 pour terminer l'année n°1 mondial ?",
+    "answers": [
+      "Milos Raonic",
+      "Kei Nishikori",
+      "Novak Djokovic",
+      "Stan Wawrinka"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel bilan victoires-défaites en simple Novak Djokovic a-t-il affiché sur la saison 2011 ?",
+    "answers": [
+      "68-7",
+      "70-6",
+      "73-5",
+      "65-9"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel tournoi Novak Djokovic a-t-il remporté en 2018, devenant le premier joueur à avoir gagné les neuf Masters 1000 ?",
+    "answers": [
+      "Shanghai",
+      "Toronto",
+      "Madrid",
+      "Cincinnati"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur Novak Djokovic a-t-il battu en finale de Roland-Garros 2016 pour compléter le Grand Chelem en carrière ?",
+    "answers": [
+      "Rafael Nadal",
+      "Roger Federer",
+      "Andy Murray",
+      "Stan Wawrinka"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur Novak Djokovic a-t-il battu en finale de Roland-Garros 2023 pour décrocher son 23e titre du Grand Chelem ?",
+    "answers": [
+      "Casper Ruud",
+      "Stefanos Tsitsipas",
+      "Carlos Alcaraz",
+      "Alexander Zverev"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle fut la durée de la finale de l'Open d'Australie 2022 entre Rafael Nadal et Daniil Medvedev ?",
+    "answers": [
+      "4 h 53",
+      "5 h 53",
+      "6 h 03",
+      "5 h 24"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur Andy Murray a-t-il battu en cinq sets en finale de l'US Open 2012 pour remporter son premier titre du Grand Chelem ?",
+    "answers": [
+      "Roger Federer",
+      "Novak Djokovic",
+      "David Ferrer",
+      "Tomáš Berdych"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur suisse a remporté la médaille d'or olympique en simple à Barcelone en 1992 ?",
+    "answers": [
+      "Jakob Hlasek",
+      "Marc Rosset",
+      "Heinz Günthardt",
+      "Claudio Mezzadri"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur a remporté à la fois le simple et le double messieurs aux Jeux olympiques d'Athènes 2004 ?",
+    "answers": [
+      "Fernando González",
+      "Mardy Fish",
+      "Tommy Robredo",
+      "Nicolás Massú"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur espagnol Andre Agassi a-t-il battu en finale olympique à Atlanta en 1996 ?",
+    "answers": [
+      "Sergi Bruguera",
+      "Albert Costa",
+      "Carlos Moyá",
+      "Àlex Corretja"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur Ivan Lendl a-t-il battu en finale de Roland-Garros 1984, après avoir été mené deux sets à zéro, pour remporter son premier titre du Grand Chelem ?",
+    "answers": [
+      "Mats Wilander",
+      "Jimmy Connors",
+      "John McEnroe",
+      "Yannick Noah"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a remporté l'Open d'Australie, Roland-Garros et l'US Open en 1988 ?",
+    "answers": [
+      "Mats Wilander",
+      "Ivan Lendl",
+      "Stefan Edberg",
+      "Boris Becker"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur détient le record du plus jeune vainqueur d'un tournoi du Grand Chelem en simple messieurs, sacré à Roland-Garros en 1989 ?",
+    "answers": [
+      "Boris Becker",
+      "Mats Wilander",
+      "Michael Chang",
+      "Pete Sampras"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur Michael Chang a-t-il battu en finale de Roland-Garros 1989 ?",
+    "answers": [
+      "Ivan Lendl",
+      "Andrés Gómez",
+      "Andre Agassi",
+      "Stefan Edberg"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur Andre Agassi a-t-il battu en cinq sets en finale de Wimbledon 1992 ?",
+    "answers": [
+      "Pete Sampras",
+      "Goran Ivanišević",
+      "Boris Becker",
+      "Michael Stich"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de finales de Wimbledon Goran Ivanišević avait-il perdues avant de s'imposer en 2001 ?",
+    "answers": [
+      "Une",
+      "Deux",
+      "Trois",
+      "Quatre"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a battu Cédric Pioline à la fois en finale de l'US Open 1993 et en finale de Wimbledon 1997 ?",
+    "answers": [
+      "Andre Agassi",
+      "Pete Sampras",
+      "Michael Stich",
+      "Goran Ivanišević"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur Jo-Wilfried Tsonga a-t-il battu en demi-finale de l'Open d'Australie 2008 avant de s'incliner en finale face à Novak Djokovic ?",
+    "answers": [
+      "Roger Federer",
+      "Andy Murray",
+      "Andy Roddick",
+      "Rafael Nadal"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Avant Taylor Fritz en 2024, quel Américain avait disputé la dernière finale de l'US Open en simple messieurs, en 2006 ?",
+    "answers": [
+      "Andre Agassi",
+      "James Blake",
+      "Mardy Fish",
+      "Andy Roddick"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel tournoi Masters 1000 Jannik Sinner a-t-il remporté en 2023 pour son premier titre à ce niveau ?",
+    "answers": [
+      "Miami",
+      "Toronto",
+      "Cincinnati",
+      "Paris-Bercy"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle fut la durée de la suspension acceptée par Jannik Sinner en février 2025 dans l'accord conclu avec l'Agence mondiale antidopage ?",
+    "answers": [
+      "Trois mois",
+      "Six mois",
+      "Neuf mois",
+      "Un an"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel tournoi Jannik Sinner a-t-il disputé pour son retour à la compétition après sa suspension de 2025 ?",
+    "answers": [
+      "Le Masters 1000 de Madrid",
+      "Le Masters 1000 de Monte-Carlo",
+      "Le Masters 1000 de Rome",
+      "Roland-Garros"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur Jannik Sinner a-t-il battu en finale de l'Open d'Australie 2025, sans concéder la moindre balle de break ?",
+    "answers": [
+      "Daniil Medvedev",
+      "Novak Djokovic",
+      "Ben Shelton",
+      "Alexander Zverev"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel fut le score de la finale des Nitto ATP Finals 2025 à Turin entre Jannik Sinner et Carlos Alcaraz ?",
+    "answers": [
+      "7-6 (4), 7-5 en faveur de Sinner",
+      "6-4, 6-2 en faveur de Sinner",
+      "7-5, 6-4 en faveur d'Alcaraz",
+      "6-3, 7-6 (5) en faveur d'Alcaraz"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a terminé la saison 2025 au rang de n°1 mondial ATP ?",
+    "answers": [
+      "Jannik Sinner",
+      "Novak Djokovic",
+      "Carlos Alcaraz",
+      "Alexander Zverev"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Contre quel joueur Carlos Alcaraz a-t-il perdu son seul set de l'US Open 2025 ?",
+    "answers": [
+      "Novak Djokovic",
+      "Félix Auger-Aliassime",
+      "Jannik Sinner",
+      "Jiří Lehečka"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel pays a remporté la Coupe Davis en 2023, 2024 et 2025 ?",
+    "answers": [
+      "Italie",
+      "Espagne",
+      "Australie",
+      "Croatie"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur a remporté le premier match de la finale de la Coupe Davis 2025 entre l'Italie et l'Espagne, à Bologne ?",
+    "answers": [
+      "Flavio Cobolli",
+      "Jaume Munar",
+      "Pablo Carreño Busta",
+      "Matteo Berrettini"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur tchèque a battu Novak Djokovic en finale du Masters 1000 de Miami 2025, pour son premier titre ATP ?",
+    "answers": [
+      "Jiří Lehečka",
+      "Jakub Menšík",
+      "Tomáš Macháč",
+      "Vít Kopřiva"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Contre quel joueur Novak Djokovic a-t-il remporté, en finale, son 100e titre ATP en simple, à Genève en mai 2025 ?",
+    "answers": [
+      "Hubert Hurkacz",
+      "Casper Ruud",
+      "Alex de Minaur",
+      "Tommy Paul"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel Britannique a remporté le Masters 1000 d'Indian Wells en 2025, son premier titre à ce niveau ?",
+    "answers": [
+      "Cameron Norrie",
+      "Dan Evans",
+      "Jack Draper",
+      "Jacob Fearnley"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel ancien n°1 mondial suédois a entraîné Roger Federer de fin 2013 à fin 2015 ?",
+    "answers": [
+      "Mats Wilander",
+      "Stefan Edberg",
+      "Björn Borg",
+      "Magnus Norman"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel ancien n°1 mondial Novak Djokovic a-t-il engagé comme entraîneur en novembre 2024 ?",
+    "answers": [
+      "Boris Becker",
+      "Marat Safin",
+      "Lleyton Hewitt",
+      "Andy Murray"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel pays a remporté la première édition de l'ATP Cup, en 2020 ?",
+    "answers": [
+      "Espagne",
+      "Russie",
+      "Canada",
+      "Serbie"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur a remporté la première édition des Next Gen ATP Finals, en 2017 à Milan ?",
+    "answers": [
+      "Andrey Rublev",
+      "Hyeon Chung",
+      "Denis Shapovalov",
+      "Alex de Minaur"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quelle ville s'est tenue la première Laver Cup, en 2017 ?",
+    "answers": [
+      "Chicago",
+      "Genève",
+      "Prague",
+      "Londres"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a battu Rafael Nadal lors de son dernier match en simple professionnel, en Coupe Davis à Malaga en novembre 2024 ?",
+    "answers": [
+      "Botic van de Zandschulp",
+      "Tallon Griekspoor",
+      "Alexander Bublik",
+      "Taylor Fritz"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de victoires consécutives sur gazon Roger Federer a-t-il enchaînées entre 2003 et 2008, record de l'ère Open ?",
+    "answers": [
+      "48",
+      "60",
+      "65",
+      "72"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle fut la durée de jeu effective (hors interruptions dues à la pluie) de la finale de Wimbledon 2008 entre Rafael Nadal et Roger Federer, remportée par Nadal ?",
+    "answers": [
+      "4 h 48",
+      "4 h 18",
+      "5 h 02",
+      "4 h 03"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a remporté Roland-Garros et l'US Open en 1977, ce dernier sur terre battue ?",
+    "answers": [
+      "Björn Borg",
+      "Guillermo Vilas",
+      "Jimmy Connors",
+      "Harold Solomon"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur est devenu en 1996, à Roland-Garros, le premier Russe sacré en simple messieurs dans un tournoi du Grand Chelem ?",
+    "answers": [
+      "Marat Safin",
+      "Andreï Medvedev",
+      "Andreï Chesnokov",
+      "Yevgeny Kafelnikov"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur a battu Roger Federer en demi-finale de l'Open d'Australie 2005, au terme d'un cinquième set conclu sur le score de 9-7 ?",
+    "answers": [
+      "Lleyton Hewitt",
+      "Marat Safin",
+      "David Nalbandian",
+      "Andy Roddick"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de demi-finales de Wimbledon Tim Henman a-t-il disputées, toutes perdues ?",
+    "answers": [
+      "Deux",
+      "Trois",
+      "Cinq",
+      "Quatre"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur a infligé à Rafael Nadal sa première défaite à Roland-Garros, en huitièmes de finale en 2009 ?",
+    "answers": [
+      "Robin Söderling",
+      "Tomáš Berdych",
+      "Juan Martín del Potro",
+      "Nicolás Almagro"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quel âge Jimmy Connors a-t-il atteint les demi-finales de l'US Open 1991 ?",
+    "answers": [
+      "37 ans",
+      "38 ans",
+      "39 ans",
+      "40 ans"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  }
 ]
