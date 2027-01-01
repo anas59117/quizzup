@@ -406,5 +406,772 @@
     "difficulty": "expert",
     "angle": "milieux",
     "fact": "bassin-endor"
+  },
+  {
+    "text": "Depuis 2006, quelle ville est la capitale administrative de la Birmanie (Myanmar) ?",
+    "answers": [
+      "Rangoun",
+      "Naypyidaw",
+      "Mandalay",
+      "Bago"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-1"
+  },
+  {
+    "text": "Quelle ville est la capitale constitutionnelle de la Bolivie ?",
+    "answers": [
+      "La Paz",
+      "Santa Cruz de la Sierra",
+      "Sucre",
+      "Cochabamba"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-2"
+  },
+  {
+    "text": "Quel nom la capitale du Kazakhstan a-t-elle porté de 2019 à 2022 ?",
+    "answers": [
+      "Nour-Soultan",
+      "Akmola",
+      "Karaganda",
+      "Tselinograd"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-3"
+  },
+  {
+    "text": "Quelle ville est la capitale officielle de la Côte d'Ivoire, désignée comme telle en 1983 ?",
+    "answers": [
+      "Abidjan",
+      "Bouaké",
+      "San-Pédro",
+      "Yamoussoukro"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-4"
+  },
+  {
+    "text": "Quelle ville est la capitale législative du Sri Lanka ?",
+    "answers": [
+      "Colombo",
+      "Kandy",
+      "Sri Jayawardenepura Kotte",
+      "Galle"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-5"
+  },
+  {
+    "text": "Quelle ville est la capitale administrative d'Eswatini ?",
+    "answers": [
+      "Manzini",
+      "Mbabane",
+      "Lobamba",
+      "Siteki"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-6"
+  },
+  {
+    "text": "Quelle ville sud-africaine, siège de la Cour suprême d'appel, est la capitale judiciaire du pays ?",
+    "answers": [
+      "Bloemfontein",
+      "Le Cap",
+      "Pretoria",
+      "Durban"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-7"
+  },
+  {
+    "text": "Quelle ville est la capitale du Belize depuis 1970, après que l'ancienne capitale a été dévastée par un ouragan en 1961 ?",
+    "answers": [
+      "Belize City",
+      "San Ignacio",
+      "Orange Walk",
+      "Belmopan"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-8"
+  },
+  {
+    "text": "Quelle ville planifiée, proche de Kuala Lumpur, est le centre administratif fédéral de la Malaisie ?",
+    "answers": [
+      "Putrajaya",
+      "Cyberjaya",
+      "Shah Alam",
+      "Johor Bahru"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "villes",
+    "fact": "lot5-geography-editorial-9"
+  },
+  {
+    "text": "Quel fleuve est le plus long d'Europe, avec environ 3 530 km ?",
+    "answers": [
+      "Le Danube",
+      "La Volga",
+      "L'Oural",
+      "Le Dniepr"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "eaux",
+    "fact": "lot5-geography-editorial-10"
+  },
+  {
+    "text": "Quel lac est le plus profond d'Afrique ?",
+    "answers": [
+      "Le lac Victoria",
+      "Le lac Malawi",
+      "Le lac Tchad",
+      "Le lac Tanganyika"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "eaux",
+    "fact": "lot5-geography-editorial-11"
+  },
+  {
+    "text": "Quels deux pays se partagent les chutes d'Iguazú ?",
+    "answers": [
+      "Le Brésil et le Paraguay",
+      "L'Argentine et le Brésil",
+      "L'Argentine et le Paraguay",
+      "L'Argentine et l'Uruguay"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "eaux",
+    "fact": "lot5-geography-editorial-12"
+  },
+  {
+    "text": "Quelle étendue d'eau fermée, sans débouché sur l'océan, est la plus vaste du monde, avec environ 371 000 km² ?",
+    "answers": [
+      "La mer Caspienne",
+      "Le lac Supérieur",
+      "Le lac Victoria",
+      "Le lac Baïkal"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "eaux",
+    "fact": "lot5-geography-editorial-13"
+  },
+  {
+    "text": "Quel détroit sépare l'île de Tasmanie du continent australien ?",
+    "answers": [
+      "Le détroit de Torrès",
+      "Le détroit de Cook",
+      "Le détroit de Magellan",
+      "Le détroit de Bass"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "eaux",
+    "fact": "lot5-geography-editorial-14"
+  },
+  {
+    "text": "Lequel de ces Grands Lacs nord-américains est situé entièrement sur le territoire des États-Unis ?",
+    "answers": [
+      "Le lac Érié",
+      "Le lac Huron",
+      "Le lac Michigan",
+      "Le lac Ontario"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "eaux",
+    "fact": "lot5-geography-editorial-15"
+  },
+  {
+    "text": "Quel fleuve forme, sur une grande partie de son cours, la frontière entre la Russie et la Chine ?",
+    "answers": [
+      "L'Amour",
+      "L'Ienisseï",
+      "La Léna",
+      "L'Ob"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "eaux",
+    "fact": "lot5-geography-editorial-16"
+  },
+  {
+    "text": "Quel sommet est le point culminant de l'Antarctique ?",
+    "answers": [
+      "Le mont Erebus",
+      "Le massif Vinson",
+      "Le mont Sidley",
+      "Le mont Tyree"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-17"
+  },
+  {
+    "text": "Quel est le point culminant de l'Australie continentale, à 2 228 m ?",
+    "answers": [
+      "Le mont Bogong",
+      "Le mont Cook",
+      "Le mont Kosciuszko",
+      "Le mont Wilhelm"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-18"
+  },
+  {
+    "text": "Quel lieu constitue le point le plus bas de la terre ferme découverte (ni sous l'eau, ni sous la glace) ?",
+    "answers": [
+      "La vallée de la Mort",
+      "Les rives de la mer Morte",
+      "Le lac Assal",
+      "La dépression de Qattara"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-19"
+  },
+  {
+    "text": "Quel volcan, situé à la frontière entre le Chili et l'Argentine, est le plus haut volcan du monde ?",
+    "answers": [
+      "Le Llullaillaco",
+      "Le Cotopaxi",
+      "Le Licancabur",
+      "L'Ojos del Salado"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-20"
+  },
+  {
+    "text": "Quel sommet est le point de la surface terrestre le plus éloigné du centre de la Terre ?",
+    "answers": [
+      "Le Chimborazo",
+      "L'Everest",
+      "Le Mauna Kea",
+      "Le Huascarán"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-21"
+  },
+  {
+    "text": "Quelle montagne est la plus haute du monde lorsqu'on la mesure de sa base, sous l'océan, à son sommet (environ 10 200 m) ?",
+    "answers": [
+      "L'Everest",
+      "Le Denali",
+      "Le Mauna Kea",
+      "Le Kilimandjaro"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-22"
+  },
+  {
+    "text": "Quelle montagne est la deuxième plus haute de la Terre ?",
+    "answers": [
+      "Le Kangchenjunga",
+      "Le K2",
+      "Le Lhotse",
+      "Le Makalu"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-23"
+  },
+  {
+    "text": "Quel sommet est le point culminant de la Corse, à 2 706 m ?",
+    "answers": [
+      "Le Monte Cinto",
+      "Le Monte Rotondo",
+      "Le Paglia Orba",
+      "Le Monte d'Oro"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-24"
+  },
+  {
+    "text": "Quel est le point culminant de l'Espagne, toutes régions incluses (îles comprises) ?",
+    "answers": [
+      "Le Mulhacén",
+      "L'Aneto",
+      "Le Teide",
+      "Le Mont-Perdu"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "relief",
+    "fact": "lot5-geography-editorial-25"
+  },
+  {
+    "text": "Quel oblast russe forme une exclave entre la Pologne et la Lituanie, sur la mer Baltique ?",
+    "answers": [
+      "Pskov",
+      "Saint-Pétersbourg",
+      "Carélie",
+      "Kaliningrad"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-26"
+  },
+  {
+    "text": "À quel pays appartient l'exclave du Nakhitchevan, séparée du reste du pays par l'Arménie ?",
+    "answers": [
+      "L'Azerbaïdjan",
+      "La Géorgie",
+      "L'Iran",
+      "La Turquie"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-27"
+  },
+  {
+    "text": "Quel pays d'Asie centrale est doublement enclavé, c'est-à-dire entouré uniquement de pays eux-mêmes sans accès à l'océan ?",
+    "answers": [
+      "Le Kazakhstan",
+      "Le Turkménistan",
+      "L'Ouzbékistan",
+      "Le Kirghizistan"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-28"
+  },
+  {
+    "text": "Quel pays exerce la souveraineté sur l'archipel du Svalbard, en vertu du traité de 1920 ?",
+    "answers": [
+      "Le Danemark",
+      "La Norvège",
+      "La Russie",
+      "L'Islande"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-29"
+  },
+  {
+    "text": "Depuis l'indépendance du Soudan du Sud en 2011, quel pays est le plus vaste d'Afrique par sa superficie ?",
+    "answers": [
+      "L'Algérie",
+      "La République démocratique du Congo",
+      "Le Soudan",
+      "La Libye"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-30"
+  },
+  {
+    "text": "Quel État du Pacifique a un territoire réparti sur les quatre hémisphères (Nord, Sud, Est et Ouest) ?",
+    "answers": [
+      "Tuvalu",
+      "Fidji",
+      "Samoa",
+      "Kiribati"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-31"
+  },
+  {
+    "text": "Quel pays possède l'exclave de Llívia, située en territoire français dans les Pyrénées ?",
+    "answers": [
+      "Andorre",
+      "Monaco",
+      "L'Espagne",
+      "L'Italie"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-32"
+  },
+  {
+    "text": "À quel État souverain appartient l'archipel autonome d'Åland, où le suédois est la seule langue officielle ?",
+    "answers": [
+      "La Suède",
+      "La Finlande",
+      "La Norvège",
+      "L'Estonie"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "territoires",
+    "fact": "lot5-geography-editorial-33"
+  },
+  {
+    "text": "Quel est le plus vaste désert du monde, toutes catégories confondues ?",
+    "answers": [
+      "Le Sahara",
+      "Le désert de l'Antarctique",
+      "Le désert d'Arabie",
+      "Le désert de Gobi"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-34"
+  },
+  {
+    "text": "Dans quel État indien se trouvent Cherrapunji et Mawsynram, parmi les lieux les plus pluvieux du monde ?",
+    "answers": [
+      "Le Kerala",
+      "L'Assam",
+      "Le Meghalaya",
+      "Le Sikkim"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-35"
+  },
+  {
+    "text": "Quel vent sec et poussiéreux venu du Sahara souffle sur l'Afrique de l'Ouest en saison sèche ?",
+    "answers": [
+      "L'harmattan",
+      "Le khamsin",
+      "Le sirocco",
+      "Le chergui"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-36"
+  },
+  {
+    "text": "Quel vent froid et violent souffle sur la côte adriatique, notamment à Trieste et en Croatie ?",
+    "answers": [
+      "Le mistral",
+      "La tramontane",
+      "Le sirocco",
+      "La bora"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-37"
+  },
+  {
+    "text": "Quel est le nom du vent chaud et sec descendant des Andes vers Mendoza, en Argentine ?",
+    "answers": [
+      "Le pampero",
+      "Le zonda",
+      "Le sudestada",
+      "Le minuano"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-38"
+  },
+  {
+    "text": "Dans la classification de Köppen-Geiger, quel type de climat est noté Cfb ?",
+    "answers": [
+      "Méditerranéen",
+      "Subtropical humide",
+      "Océanique tempéré",
+      "Continental humide"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-39"
+  },
+  {
+    "text": "Quel surnom les marins donnent-ils à la zone de calmes et d'orages de la convergence intertropicale dans l'Atlantique ?",
+    "answers": [
+      "Le rouleau",
+      "Les quarantièmes rugissants",
+      "Les cinquantièmes hurlants",
+      "Le pot-au-noir"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-40"
+  },
+  {
+    "text": "Parmi ces pays d'Afrique, lequel est traversé par le tropique du Capricorne ?",
+    "answers": [
+      "La Namibie",
+      "La Tanzanie",
+      "L'Éthiopie",
+      "Le Gabon"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "climats",
+    "fact": "lot5-geography-editorial-41"
+  },
+  {
+    "text": "Quel nom porte la vaste plaine herbeuse d'Argentine, d'Uruguay et du sud du Brésil ?",
+    "answers": [
+      "Les Llanos",
+      "Le Chaco",
+      "La Pampa",
+      "Le Cerrado"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-42"
+  },
+  {
+    "text": "Quelle savane arborée occupe une grande partie du plateau central du Brésil ?",
+    "answers": [
+      "La Caatinga",
+      "Le Pantanal",
+      "La forêt atlantique",
+      "Le Cerrado"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-43"
+  },
+  {
+    "text": "Quelle zone humide, partagée entre le Brésil, la Bolivie et le Paraguay, est considérée comme la plus vaste zone humide tropicale du monde ?",
+    "answers": [
+      "Le Pantanal",
+      "Les Sundarbans",
+      "Les Everglades",
+      "Le Sudd"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-44"
+  },
+  {
+    "text": "Comment appelle-t-on un cordon de sable reliant une île à la côte, comme à Giens, dans le Var ?",
+    "answers": [
+      "Une lagune",
+      "Un tombolo",
+      "Une ria",
+      "Un delta"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-45"
+  },
+  {
+    "text": "Comment appelle-t-on une vallée fluviale envahie par la mer, typique de la côte de Galice ?",
+    "answers": [
+      "Une calanque",
+      "Un fjord",
+      "Une lagune",
+      "Une ria"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-46"
+  },
+  {
+    "text": "Quelle bande semi-aride d'Afrique sépare le Sahara, au nord, des savanes soudaniennes, au sud ?",
+    "answers": [
+      "Le Sahel",
+      "Le Kalahari",
+      "Le Karoo",
+      "Le Maghreb"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-47"
+  },
+  {
+    "text": "Comment appelle-t-on les massifs tabulaires aux parois abruptes du Venezuela, comme le Roraima ?",
+    "answers": [
+      "Les mesas",
+      "Les tepuis",
+      "Les inselbergs",
+      "Les buttes"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-48"
+  },
+  {
+    "text": "Quelle mer de l'Atlantique nord est délimitée par des courants océaniques et non par des côtes ?",
+    "answers": [
+      "La mer des Caraïbes",
+      "La mer du Labrador",
+      "La mer des Sargasses",
+      "La mer d'Irminger"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "milieux",
+    "fact": "lot5-geography-editorial-49"
+  },
+  {
+    "text": "Dans quelle ville s'est tenue en 1884 la conférence internationale qui a retenu le méridien de Greenwich comme origine des longitudes ?",
+    "answers": [
+      "Paris",
+      "Berlin",
+      "Londres",
+      "Washington"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-50"
+  },
+  {
+    "text": "Quelle propriété cartographique conserve la projection de Gall-Peters ?",
+    "answers": [
+      "Les angles",
+      "Les distances",
+      "Les aires",
+      "Les formes"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-51"
+  },
+  {
+    "text": "Quel cartographe a fait imprimer en 1507 la première carte portant le nom « America » ?",
+    "answers": [
+      "Martin Waldseemüller",
+      "Abraham Ortelius",
+      "Gerardus Mercator",
+      "Piri Reis"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-52"
+  },
+  {
+    "text": "Approximativement, quel méridien suit la ligne internationale de changement de date ?",
+    "answers": [
+      "Le méridien 0°",
+      "Le méridien 90° est",
+      "Le méridien 90° ouest",
+      "Le méridien 180°"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-53"
+  },
+  {
+    "text": "Quel pays compte le plus grand nombre de fuseaux horaires, territoires d'outre-mer compris ?",
+    "answers": [
+      "La Russie",
+      "Les États-Unis",
+      "Le Royaume-Uni",
+      "La France"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-54"
+  },
+  {
+    "text": "Quel est le décalage de l'heure légale indienne par rapport au temps universel coordonné (UTC) ?",
+    "answers": [
+      "UTC+5:00",
+      "UTC+5:30",
+      "UTC+5:45",
+      "UTC+6:00"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-55"
+  },
+  {
+    "text": "Quel système géodésique mondial sert de référence au GPS ?",
+    "answers": [
+      "WGS 84",
+      "NAD 27",
+      "ED50",
+      "RGF93"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-56"
+  },
+  {
+    "text": "Comment nomme-t-on une ligne reliant les points recevant la même quantité de précipitations ?",
+    "answers": [
+      "Une isobare",
+      "Une isotherme",
+      "Une isohypse",
+      "Une isohyète"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-57"
+  },
+  {
+    "text": "Quelle projection conique conforme est la projection légale associée au RGF93 en France métropolitaine ?",
+    "answers": [
+      "La projection de Robinson",
+      "La projection de Mollweide",
+      "La projection Lambert-93",
+      "La projection de Goode"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-58"
+  },
+  {
+    "text": "Comment appelle-t-on le point océanique le plus éloigné de toute terre émergée, situé dans le Pacifique sud ?",
+    "answers": [
+      "Le point Zéro",
+      "Le point Nemo",
+      "Le point Magellan",
+      "Le point Darwin"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "cartes",
+    "fact": "lot5-geography-editorial-59"
   }
 ]

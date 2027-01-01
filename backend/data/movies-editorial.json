@@ -425,5 +425,759 @@
     "angle": "genres",
     "fact": "la-jetee-photos-fixes",
     "source": "https://www.bfi.org.uk/film/e6855ee9-c56d-5914-9f9b-69307cef5b18/la-jetee"
+  },
+  {
+    "text": "Quel film a reçu la Palme d'or au Festival de Cannes 2021 ?",
+    "answers": [
+      "Drive My Car",
+      "Titane",
+      "Annette",
+      "Compartiment n°6"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-1"
+  },
+  {
+    "text": "Quel réalisateur a reçu la Palme d'or 2024 du Festival de Cannes ?",
+    "answers": [
+      "Jacques Audiard",
+      "Payal Kapadia",
+      "Coralie Fargeat",
+      "Sean Baker"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-2"
+  },
+  {
+    "text": "Quel film a finalement remporté l'Oscar du meilleur film en février 2017, après l'annonce erronée de La La Land ?",
+    "answers": [
+      "Moonlight",
+      "Manchester by the Sea",
+      "Premier Contact",
+      "Les Figures de l'ombre"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-3"
+  },
+  {
+    "text": "Quel film a remporté cinq Oscars, dont celui du meilleur film, à la cérémonie du 2 mars 2025 ?",
+    "answers": [
+      "The Brutalist",
+      "Emilia Pérez",
+      "Anora",
+      "Wicked"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-4"
+  },
+  {
+    "text": "Quel film a remporté le César du meilleur film à la cérémonie de 2023 ?",
+    "answers": [
+      "Les Amandiers",
+      "La Nuit du 12",
+      "Pacifiction",
+      "Les Années super-8"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-5"
+  },
+  {
+    "text": "Quelle actrice détient le record de quatre Oscars de la meilleure actrice (premier rôle) ?",
+    "answers": [
+      "Meryl Streep",
+      "Frances McDormand",
+      "Ingrid Bergman",
+      "Katharine Hepburn"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-6"
+  },
+  {
+    "text": "Combien d'Oscars « Titanic » a-t-il remportés à la cérémonie de 1998 ?",
+    "answers": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-7"
+  },
+  {
+    "text": "Quel cinéaste français a reçu la Palme d'or 2015 du Festival de Cannes ?",
+    "answers": [
+      "Stéphane Brizé",
+      "Maïwenn",
+      "Valérie Donzelli",
+      "Jacques Audiard"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-8"
+  },
+  {
+    "text": "Pour quel film Jane Campion a-t-elle reçu en 1993 la Palme d'or, ex aequo avec « Adieu ma concubine » ?",
+    "answers": [
+      "La Leçon de piano",
+      "Sweetie",
+      "Un ange à ma table",
+      "Portrait de femme"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-9"
+  },
+  {
+    "text": "Quelle réalisatrice a remporté en 2010 l'Oscar de la meilleure réalisation pour « Démineurs » ?",
+    "answers": [
+      "Jane Campion",
+      "Kathryn Bigelow",
+      "Sofia Coppola",
+      "Nancy Meyers"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "palmares",
+    "fact": "lot5-movies-editorial-10"
+  },
+  {
+    "text": "Qui a réalisé « À bout de souffle » (1960), avec Jean-Paul Belmondo et Jean Seberg ?",
+    "answers": [
+      "François Truffaut",
+      "Claude Chabrol",
+      "Jean-Luc Godard",
+      "Éric Rohmer"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-11"
+  },
+  {
+    "text": "Qui a composé la musique du film « Psychose » (1960) d'Alfred Hitchcock ?",
+    "answers": [
+      "Bernard Herrmann",
+      "Nino Rota",
+      "Maurice Jarre",
+      "Jerry Goldsmith"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-12"
+  },
+  {
+    "text": "Quel musicien a composé la bande originale de « Blade Runner » (1982) ?",
+    "answers": [
+      "Jean-Michel Jarre",
+      "Vangelis",
+      "Giorgio Moroder",
+      "Tangerine Dream"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-13"
+  },
+  {
+    "text": "Qui a réalisé « Le Troisième Homme » (1949), tourné dans Vienne d'après-guerre ?",
+    "answers": [
+      "Orson Welles",
+      "David Lean",
+      "Alfred Hitchcock",
+      "Carol Reed"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-14"
+  },
+  {
+    "text": "Qui a réalisé « Sur les quais » (1954), avec Marlon Brando ?",
+    "answers": [
+      "Elia Kazan",
+      "Joseph L. Mankiewicz",
+      "Billy Wilder",
+      "Fred Zinnemann"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-15"
+  },
+  {
+    "text": "Qui a réalisé « Les Enfants du paradis » (1945) ?",
+    "answers": [
+      "Jean Renoir",
+      "Marcel Carné",
+      "René Clair",
+      "Jacques Becker"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-16"
+  },
+  {
+    "text": "Qui a réalisé « Le Salaire de la peur » (1953), thriller avec Yves Montand sur le transport de nitroglycérine ?",
+    "answers": [
+      "Jean-Pierre Melville",
+      "Robert Bresson",
+      "Henri-Georges Clouzot",
+      "Julien Duvivier"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-17"
+  },
+  {
+    "text": "Qui a composé la musique des « Parapluies de Cherbourg » (1964), entièrement chantés ?",
+    "answers": [
+      "Georges Delerue",
+      "Francis Lai",
+      "Michel Legrand",
+      "Vladimir Cosma"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-18"
+  },
+  {
+    "text": "Quel film de Denis Villeneuve, sorti en 2010, a été nommé à l'Oscar du meilleur film en langue étrangère en 2011 ?",
+    "answers": [
+      "Incendies",
+      "Polytechnique",
+      "Prisoners",
+      "Sicario"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "signatures",
+    "fact": "lot5-movies-editorial-19"
+  },
+  {
+    "text": "Dans le film « Shining » de Stanley Kubrick (1980), quel est le numéro de la chambre interdite de l'hôtel Overlook ?",
+    "answers": [
+      "217",
+      "237",
+      "327",
+      "273"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-20"
+  },
+  {
+    "text": "Dans « Casablanca » (1942), comment s'appelle l'établissement que dirige Rick ?",
+    "answers": [
+      "Le Blue Parrot",
+      "Le Café Marocain",
+      "Rick's Café Américain",
+      "L'Hôtel Continental"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-21"
+  },
+  {
+    "text": "Dans « Citizen Kane » (1941), que désigne « Rosebud », dernier mot prononcé par Kane ?",
+    "answers": [
+      "Un cheval de course",
+      "Le nom d'une ancienne amie",
+      "Un domaine de son enfance",
+      "Un traîneau de son enfance"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-22"
+  },
+  {
+    "text": "Dans « Forrest Gump » (1994), quelle entreprise Forrest fonde-t-il en hommage à son ami mort au Vietnam ?",
+    "answers": [
+      "Bubba Gump Shrimp Company",
+      "Gump & Dan Fishing",
+      "Jenny's Seafood",
+      "Greenbow Boats Company"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-23"
+  },
+  {
+    "text": "Quel personnage Louise Fletcher incarne-t-elle dans « Vol au-dessus d'un nid de coucou », rôle récompensé par l'Oscar de la meilleure actrice en 1976 ?",
+    "answers": [
+      "L'infirmière Fletcher",
+      "L'infirmière Ratched",
+      "La docteure Spivey",
+      "La surveillante Rachel"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-24"
+  },
+  {
+    "text": "Quel personnage de « Inglourious Basterds » a valu à Christoph Waltz son premier Oscar du meilleur second rôle masculin en 2010 ?",
+    "answers": [
+      "Aldo Raine",
+      "Donny Donowitz",
+      "Hans Landa",
+      "Fredrick Zoller"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-25"
+  },
+  {
+    "text": "Dans « Le Grand Bleu » de Luc Besson, comment s'appelle le rival d'apnée de Jacques Mayol, joué par Jean Reno ?",
+    "answers": [
+      "Roberto Molinari",
+      "Marco Maiorca",
+      "Stefano Rossi",
+      "Enzo Molinari"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-26"
+  },
+  {
+    "text": "Dans « La Haine » (1995) de Mathieu Kassovitz, quel personnage Vincent Cassel incarne-t-il ?",
+    "answers": [
+      "Vinz",
+      "Saïd",
+      "Hubert",
+      "Abdel"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-27"
+  },
+  {
+    "text": "Dans « Le Dîner de cons » (1998), avec quels matériaux François Pignon construit-il ses maquettes ?",
+    "answers": [
+      "Des cure-dents",
+      "Des allumettes",
+      "Des capsules de bouteille",
+      "Des boîtes de conserve"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "intrigues",
+    "fact": "lot5-movies-editorial-28"
+  },
+  {
+    "text": "Qui a réalisé « Le Tombeau des lucioles » (1988), film du studio Ghibli ?",
+    "answers": [
+      "Hayao Miyazaki",
+      "Mamoru Hosoda",
+      "Isao Takahata",
+      "Satoshi Kon"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-29"
+  },
+  {
+    "text": "Qui a réalisé le film d'animation « Akira » (1988), adapté de son propre manga ?",
+    "answers": [
+      "Katsuhiro Otomo",
+      "Mamoru Oshii",
+      "Rintaro",
+      "Yoshiaki Kawajiri"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-30"
+  },
+  {
+    "text": "Qui a réalisé « Toy Story » (1995), premier long métrage entièrement en images de synthèse ?",
+    "answers": [
+      "Brad Bird",
+      "John Lasseter",
+      "Pete Docter",
+      "Andrew Stanton"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-31"
+  },
+  {
+    "text": "Qui a réalisé « WALL-E » (2008) pour Pixar ?",
+    "answers": [
+      "Lee Unkrich",
+      "Pete Docter",
+      "Brad Bird",
+      "Andrew Stanton"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-32"
+  },
+  {
+    "text": "Qui a réalisé « Kirikou et la Sorcière » (1998) ?",
+    "answers": [
+      "Michel Ocelot",
+      "Jean-François Laguionie",
+      "Sylvain Chomet",
+      "Michel Gondry"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-33"
+  },
+  {
+    "text": "Quel studio britannique d'animation en volume a créé « Wallace et Gromit » ?",
+    "answers": [
+      "Laika",
+      "Aardman Animations",
+      "Cartoon Saloon",
+      "Illumination"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-34"
+  },
+  {
+    "text": "Quel film a remporté l'Oscar du meilleur film d'animation à la cérémonie d'avril 2021 ?",
+    "answers": [
+      "En avant",
+      "Le Peuple loup",
+      "Soul",
+      "Shaun le mouton, le film : la ferme contre-attaque"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-35"
+  },
+  {
+    "text": "Quel film a reçu le tout premier Oscar du meilleur film d'animation, décerné en 2002 ?",
+    "answers": [
+      "Monstres et Cie",
+      "Jimmy Neutron, garçon génial",
+      "L'Âge de glace",
+      "Shrek"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-36"
+  },
+  {
+    "text": "Quel film de Hayao Miyazaki a remporté l'Ours d'or (ex aequo) au Festival de Berlin en 2002 ?",
+    "answers": [
+      "Le Voyage de Chihiro",
+      "Princesse Mononoké",
+      "Le Château ambulant",
+      "Kiki la petite sorcière"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "animation",
+    "fact": "lot5-movies-editorial-37"
+  },
+  {
+    "text": "En quelle année est sorti « Les Dents de la mer » de Steven Spielberg ?",
+    "answers": [
+      "1973",
+      "1975",
+      "1977",
+      "1979"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "sorties",
+    "fact": "lot5-movies-editorial-38"
+  },
+  {
+    "text": "Quel film a réalisé les plus grosses recettes mondiales parmi les films sortis en 2023, avec environ 1,45 milliard de dollars ?",
+    "answers": [
+      "The Super Mario Bros. Movie",
+      "Oppenheimer",
+      "Avatar : La Voie de l'eau",
+      "Barbie"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "sorties",
+    "fact": "lot5-movies-editorial-39"
+  },
+  {
+    "text": "Quel film, sorti en 2008, a dépassé 20 millions d'entrées en salles en France ?",
+    "answers": [
+      "Bienvenue chez les Ch'tis",
+      "Astérix aux Jeux olympiques",
+      "Taken",
+      "Le Petit Nicolas"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "sorties",
+    "fact": "lot5-movies-editorial-40"
+  },
+  {
+    "text": "En quelle année est sorti « Le Parrain » de Francis Ford Coppola ?",
+    "answers": [
+      "1970",
+      "1971",
+      "1972",
+      "1974"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "sorties",
+    "fact": "lot5-movies-editorial-41"
+  },
+  {
+    "text": "En quelle année est sorti « Les Temps modernes » de Charlie Chaplin ?",
+    "answers": [
+      "1931",
+      "1934",
+      "1938",
+      "1936"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "sorties",
+    "fact": "lot5-movies-editorial-42"
+  },
+  {
+    "text": "Quel film de 1927, avec Al Jolson, a marqué l'avènement du cinéma parlant ?",
+    "answers": [
+      "Le Chanteur de jazz",
+      "Les Lumières de la ville",
+      "Les Ailes",
+      "L'Aurore"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "sorties",
+    "fact": "lot5-movies-editorial-43"
+  },
+  {
+    "text": "En quelle année a eu lieu la première projection publique payante des frères Lumière, au Grand Café à Paris ?",
+    "answers": [
+      "1889",
+      "1895",
+      "1900",
+      "1903"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "sorties",
+    "fact": "lot5-movies-editorial-44"
+  },
+  {
+    "text": "Quelle monteuse, collaboratrice de Martin Scorsese, a remporté l'Oscar du meilleur montage pour « Les Infiltrés » à la cérémonie de 2007 ?",
+    "answers": [
+      "Thelma Schoonmaker",
+      "Anne V. Coates",
+      "Sally Menke",
+      "Dede Allen"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "fabrication",
+    "fact": "lot5-movies-editorial-45"
+  },
+  {
+    "text": "Quel compositeur a remporté l'Oscar de la meilleure musique originale pour « Oppenheimer » ?",
+    "answers": [
+      "Hans Zimmer",
+      "Ludwig Göransson",
+      "Jonny Greenwood",
+      "Michael Giacchino"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "fabrication",
+    "fact": "lot5-movies-editorial-46"
+  },
+  {
+    "text": "Sur un tournage, quel poste désigne le « gaffer » ?",
+    "answers": [
+      "Le chef machiniste",
+      "Le chef décorateur",
+      "Le chef électricien",
+      "Le responsable du son"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "fabrication",
+    "fact": "lot5-movies-editorial-47"
+  },
+  {
+    "text": "Quel film de Stanley Kubrick a utilisé des objectifs Zeiss initialement conçus pour la NASA afin de tourner des scènes à la seule lumière de bougies ?",
+    "answers": [
+      "Orange mécanique",
+      "Full Metal Jacket",
+      "Shining",
+      "Barry Lyndon"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "fabrication",
+    "fact": "lot5-movies-editorial-48"
+  },
+  {
+    "text": "Quel film d'Alfred Hitchcock (1948) est conçu pour donner l'illusion d'être tourné en un seul plan continu ?",
+    "answers": [
+      "La Corde",
+      "La Mort aux trousses",
+      "Fenêtre sur cour",
+      "Les Enchaînés"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "fabrication",
+    "fact": "lot5-movies-editorial-49"
+  },
+  {
+    "text": "Quel directeur de la photographie a remporté l'Oscar à la cérémonie de 1980 pour « Apocalypse Now » ?",
+    "answers": [
+      "Nestor Almendros",
+      "Sven Nykvist",
+      "Vittorio Storaro",
+      "Gordon Willis"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "fabrication",
+    "fact": "lot5-movies-editorial-50"
+  },
+  {
+    "text": "Quel chef décorateur a conçu la « salle de guerre » de « Docteur Folamour » (1964) ?",
+    "answers": [
+      "Ken Adam",
+      "Anton Furst",
+      "Dean Tavoularis",
+      "Carlo Rambaldi"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "fabrication",
+    "fact": "lot5-movies-editorial-51"
+  },
+  {
+    "text": "Quel film muet de F. W. Murnau (1922) est une adaptation non autorisée du « Dracula » de Bram Stoker ?",
+    "answers": [
+      "Le Cabinet du docteur Caligari",
+      "Nosferatu le vampire",
+      "Le Golem",
+      "Le Dernier des hommes"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "genres",
+    "fact": "lot5-movies-editorial-52"
+  },
+  {
+    "text": "Quel réalisateur italien, figure du giallo, a signé « Les Frissons de l'angoisse » (1975) ?",
+    "answers": [
+      "Mario Bava",
+      "Lucio Fulci",
+      "Dario Argento",
+      "Sergio Martino"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "genres",
+    "fact": "lot5-movies-editorial-53"
+  },
+  {
+    "text": "Dans quel western de John Ford (1939) John Wayne joue-t-il le Ringo Kid ?",
+    "answers": [
+      "La Prisonnière du désert",
+      "La Chevauchée fantastique",
+      "L'Homme qui tua Liberty Valance",
+      "Rio Bravo"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "genres",
+    "fact": "lot5-movies-editorial-54"
+  },
+  {
+    "text": "Quel film noir de Billy Wilder (1944), avec Fred MacMurray et Barbara Stanwyck, a un scénario coécrit avec Raymond Chandler ?",
+    "answers": [
+      "Boulevard du crépuscule",
+      "Sabrina",
+      "Assurance sur la mort",
+      "Témoin à charge"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "genres",
+    "fact": "lot5-movies-editorial-55"
+  },
+  {
+    "text": "Quel film de Rob Reiner (1984) est un faux documentaire sur un groupe de heavy metal britannique ?",
+    "answers": [
+      "The Commitments",
+      "A Hard Day's Night",
+      "Rock Star",
+      "This Is Spinal Tap"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "genres",
+    "fact": "lot5-movies-editorial-56"
+  },
+  {
+    "text": "Qui a réalisé « Solaris » (1972), adapté du roman de Stanislas Lem ?",
+    "answers": [
+      "Andreï Tarkovski",
+      "Stanley Kubrick",
+      "Sergueï Eisenstein",
+      "Andrzej Wajda"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "genres",
+    "fact": "lot5-movies-editorial-57"
+  },
+  {
+    "text": "Quel mouvement cinématographique danois, lancé par Lars von Trier et Thomas Vinterberg, impose un « vœu de chasteté » et des règles de tournage très strictes ?",
+    "answers": [
+      "Le Free Cinema",
+      "Dogme 95",
+      "La Nouvelle Vague",
+      "Le néoréalisme"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "genres",
+    "fact": "lot5-movies-editorial-58"
   }
 ]

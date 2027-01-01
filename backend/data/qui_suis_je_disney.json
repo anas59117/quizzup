@@ -713,5 +713,668 @@
     "difficulty": "easy",
     "angle": "princesses",
     "fact": "qui-suis-je-belle"
+  },
+  {
+    "text": "Je suis un perroquet rouge à la voix criarde, perché sur l'épaule d'un grand vizir. Je suis son complice dans toutes ses intrigues pour s'emparer d'une lampe magique. Sarcastique, je ne perds jamais une occasion de crier mon mécontentement. Qui suis-je ?",
+    "answers": [
+      "Abu",
+      "Rajah",
+      "Zazu",
+      "Iago"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "pixar",
+    "fact": "lot5-qui_suis_je_disney-1"
+  },
+  {
+    "text": "Je suis un petit poisson jaune aux rayures bleues, meilleur ami d'une princesse sirène. Lors de l'exploration d'une épave, un requin nous poursuit et je suis terrorisé. Je suis plus peureux que courageux. Qui suis-je ?",
+    "answers": [
+      "Sébastien",
+      "Marin",
+      "Gill",
+      "Polochon"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "classiques-mickey",
+    "fact": "lot5-qui_suis_je_disney-2"
+  },
+  {
+    "text": "Je suis un python à l'accent chuintant et au regard hypnotique. Dans la jungle indienne, j'essaie de dévorer un petit d'homme après l'avoir hypnotisé. Je chante que l'on peut avoir confiance en moi. Qui suis-je ?",
+    "answers": [
+      "Kaa",
+      "Shere Khan",
+      "Baloo",
+      "Bagheera"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "heros",
+    "fact": "lot5-qui_suis_je_disney-3"
+  },
+  {
+    "text": "Je suis une panthère noire, sérieuse et protectrice. J'ai trouvé un bébé humain dans un panier et je l'ai confié à une famille de loups. Plus tard, j'essaie de le ramener au village des hommes. Qui suis-je ?",
+    "answers": [
+      "Baloo",
+      "Colonel Hathi",
+      "Bagheera",
+      "Shere Khan"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "acolytes",
+    "fact": "lot5-qui_suis_je_disney-4"
+  },
+  {
+    "text": "Je suis un orang-outan qui se proclame roi des singes. Je vis dans un temple en ruine et je veux à tout prix connaître le secret du feu des hommes. Je chante que je voudrais être comme les hommes. Qui suis-je ?",
+    "answers": [
+      "Roi Louie",
+      "Baloo",
+      "Kaa",
+      "Colonel Hathi"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "mechants",
+    "fact": "lot5-qui_suis_je_disney-5"
+  },
+  {
+    "text": "Je suis un satyre bougon et expérimenté, entraîneur de héros. Mon dernier élève, Achille, est mort d'une flèche dans le talon, et j'ai renoncé à former des héros. Je finis par accepter d'entraîner un garçon à la force surhumaine. Qui suis-je ?",
+    "answers": [
+      "Pégase",
+      "Zeus",
+      "Philoctète",
+      "Panique"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "personnages-magiques",
+    "fact": "lot5-qui_suis_je_disney-6"
+  },
+  {
+    "text": "Je suis une jeune femme sarcastique qui a vendu son âme à un dieu des Enfers pour sauver son ancien amant. Celui-ci m'a abandonnée. Je travaille pour le dieu tout en m'éprenant d'un héros qui ne doute pas de moi. Qui suis-je ?",
+    "answers": [
+      "Esmeralda",
+      "Mégara",
+      "Kida",
+      "Jane"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "personnages-animaux",
+    "fact": "lot5-qui_suis_je_disney-7"
+  },
+  {
+    "text": "Je suis le ministre de la Justice de Paris, austère et obsédé par une bohémienne. J'ai recueilli un enfant difforme après avoir tué sa mère. Je fais incendier des maisons de la ville pour retrouver cette femme. Qui suis-je ?",
+    "answers": [
+      "Phoebus",
+      "Clopin",
+      "Hugo",
+      "Frollo"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "princesses-modernes",
+    "fact": "lot5-qui_suis_je_disney-8"
+  },
+  {
+    "text": "Je suis le chef des gitans de Paris, marionnettiste et conteur. J'ouvre l'histoire en racontant avec mes marionnettes l'origine d'un enfant difforme. Je dirige la Cour des miracles. Qui suis-je ?",
+    "answers": [
+      "Frollo",
+      "Clopin",
+      "Phoebus",
+      "Quasimodo"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "robots-pixar",
+    "fact": "lot5-qui_suis_je_disney-9"
+  },
+  {
+    "text": "Je suis l'homme de main costaud et naïf d'une conseillère sans scrupules. Je parle aux écureuils et je prépare de délicieux chaussons aux épinards. Je ne suis pas très doué pour les crimes, je préfère cuisiner. Qui suis-je ?",
+    "answers": [
+      "Kuzco",
+      "Pacha",
+      "Kronk",
+      "Yzma"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "pixar-ocean",
+    "fact": "lot5-qui_suis_je_disney-10"
+  },
+  {
+    "text": "Je suis une conseillère maigre et ambitieuse renvoyée par un jeune empereur. Je veux l'empoisonner, mais mon homme de main se trompe de fiole. Je me retrouve à devoir reprendre mon plan après que mon ennemi a été transformé en animal. Qui suis-je ?",
+    "answers": [
+      "Yzma",
+      "Kronk",
+      "Mère Gothel",
+      "Lady Tremaine"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "frozen",
+    "fact": "lot5-qui_suis_je_disney-11"
+  },
+  {
+    "text": "Je suis un petit criquet porte-bonheur offert à une jeune fille par sa grand-mère. Je l'accompagne dans un camp militaire, même si je suis parfois plus gênant qu'utile. Je suis toujours dans sa poche ou sur son épaule. Qui suis-je ?",
+    "answers": [
+      "Cri-Kee",
+      "Mushu",
+      "Jiminy Cricket",
+      "Heihei"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "toy-story",
+    "fact": "lot5-qui_suis_je_disney-12"
+  },
+  {
+    "text": "Je suis le chef impitoyable de l'armée des Huns. J'ai un faucon qui m'accompagne partout. Je franchis un col montagneux et je menace la Chine. Je suis vaincu près du palais impérial grâce à un feu d'artifice. Qui suis-je ?",
+    "answers": [
+      "Chi-Fu",
+      "Yao",
+      "Shang",
+      "Shan Yu"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "demi-dieux",
+    "fact": "lot5-qui_suis_je_disney-13"
+  },
+  {
+    "text": "Je suis un crabe géant qui vit au Lalotai, le royaume des monstres. Je collectionne les objets brillants et je porte un trésor sur ma carapace. J'ai récupéré l'hameçon d'un demi-dieu. Qui suis-je ?",
+    "answers": [
+      "Sébastien",
+      "Tamatoa",
+      "Maui",
+      "Te Kā"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "heroines",
+    "fact": "lot5-qui_suis_je_disney-14"
+  },
+  {
+    "text": "Je suis un coq au regard vide et à l'intelligence limitée. J'embarque clandestinement sur le bateau d'une jeune navigatrice. J'avale des cailloux en pensant que ce sont des graines. Qui suis-je ?",
+    "answers": [
+      "Pua",
+      "Heihei",
+      "Tamatoa",
+      "Maui"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "vilains",
+    "fact": "lot5-qui_suis_je_disney-15"
+  },
+  {
+    "text": "Je suis un garçon sadique du voisinage d'Andy. J'aime faire exploser et démonter des jouets pour en faire des expériences macabres. Mon chien s'appelle Scud. Qui suis-je ?",
+    "answers": [
+      "Andy",
+      "Al McWiggin",
+      "Lotso",
+      "Sid"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "pixar-cuisine",
+    "fact": "lot5-qui_suis_je_disney-16"
+  },
+  {
+    "text": "Je suis un ours en peluche rose qui sent la fraise. Perdu par ma petite propriétaire, je suis devenu amer. Je dirige d'une main de fer la crèche Sunnyside. Qui suis-je ?",
+    "answers": [
+      "Lotso",
+      "Ken",
+      "Le Prospecteur",
+      "Big Baby"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "pixar-superheros",
+    "fact": "lot5-qui_suis_je_disney-17"
+  },
+  {
+    "text": "Je suis un empereur maléfique de l'espace, ennemi juré d'un célèbre ranger. Je veux l'anéantir. Je révèle à un jouet que je suis son père, en parodie d'une célèbre scène de cinéma. Qui suis-je ?",
+    "answers": [
+      "Lotso",
+      "Le Prospecteur",
+      "Zurg",
+      "Sid"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "princesses",
+    "fact": "lot5-qui_suis_je_disney-18"
+  },
+  {
+    "text": "Je suis une cowgirl en chiffon qui yodle. J'ai été abandonnée par ma petite propriétaire Emily. J'ai une grande peur d'être enfermée dans un carton. Qui suis-je ?",
+    "answers": [
+      "Jessie",
+      "Bo la Bergère",
+      "Madame Patate",
+      "Trixie"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "pixar",
+    "fact": "lot5-qui_suis_je_disney-19"
+  },
+  {
+    "text": "Je suis un dinosaure vert en plastique, timide et anxieux. Je rêve d'être terrifiant mais je m'excuse dès que je fais peur. Je suis l'un des jouets de la chambre d'Andy et je m'inquiète toujours de ne pas être assez effrayant. Qui suis-je ?",
+    "answers": [
+      "Hamm",
+      "Slinky",
+      "Rex",
+      "Trixie"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "classiques-mickey",
+    "fact": "lot5-qui_suis_je_disney-20"
+  },
+  {
+    "text": "Je suis un monstre reptilien capable de me rendre invisible. Je suis le rival d'un grand monstre bleu et je veux devenir le meilleur effrayeur. J'utilise une machine pour extraire les cris des enfants. Qui suis-je ?",
+    "answers": [
+      "Celia",
+      "Roz",
+      "Waternoose",
+      "Randall"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "heros",
+    "fact": "lot5-qui_suis_je_disney-21"
+  },
+  {
+    "text": "Je suis une limace au ton monocorde, préposée aux formulaires à l'usine. Je harcèle un petit monstre borgne pour son formulaire en retard. Je suis en réalité une agente infiltrée qui surveille l'usine de l'intérieur. Qui suis-je ?",
+    "answers": [
+      "Celia",
+      "Waternoose",
+      "Fungus",
+      "Roz"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "acolytes",
+    "fact": "lot5-qui_suis_je_disney-22"
+  },
+  {
+    "text": "Je suis un petit scout dodu qui cherche à obtenir mon dernier badge d'aide aux personnes âgées. Je m'invite chez un vieil homme. Je m'embarque ensuite pour l'Amérique du Sud avec une maison volante. Qui suis-je ?",
+    "answers": [
+      "Carl",
+      "Russell",
+      "Dug",
+      "Kevin"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "mechants",
+    "fact": "lot5-qui_suis_je_disney-23"
+  },
+  {
+    "text": "Je suis un chien golden retriever avec un collier qui traduit mes pensées. J'aime dire que je viens de rencontrer quelqu'un et que je l'aime déjà. Je suis distrait dès qu'un écureuil passe. Qui suis-je ?",
+    "answers": [
+      "Kevin",
+      "Russell",
+      "Dug",
+      "Muntz"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "personnages-magiques",
+    "fact": "lot5-qui_suis_je_disney-24"
+  },
+  {
+    "text": "Je suis un ancien fan obsessionnel d'un super-héros. Enfant, j'ai bricolé des bottes à réaction pour devenir son acolyte, mais il m'a renvoyé. Devenu adulte, je tue des super-héros avec mes robots géants. Qui suis-je ?",
+    "answers": [
+      "Syndrome",
+      "Mirage",
+      "Bomb Voyage",
+      "Frozone"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "personnages-animaux",
+    "fact": "lot5-qui_suis_je_disney-25"
+  },
+  {
+    "text": "Je suis une créatrice de costumes de super-héros de petite taille. Je refuse qu'on porte des capes. Je suis réputée pour mon caractère exigeant et mon franc-parler. Qui suis-je ?",
+    "answers": [
+      "Mirage",
+      "Violet",
+      "Edna Mode",
+      "Elastigirl"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "princesses-modernes",
+    "fact": "lot5-qui_suis_je_disney-26"
+  },
+  {
+    "text": "Je suis un super-héros qui peut geler l'eau et créer de la glace. Mon nom civil est Lucius Best. Je suis le meilleur ami d'un homme à la force incroyable. Je demande toujours où est mon costume. Qui suis-je ?",
+    "answers": [
+      "Frozone",
+      "Bob Parr",
+      "Syndrome",
+      "Bomb Voyage"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "robots-pixar",
+    "fact": "lot5-qui_suis_je_disney-27"
+  },
+  {
+    "text": "Je suis une dépanneuse rouillée et naïve de Radiator Springs. J'adore rouler en marche arrière et effrayer des tracteurs endormis. Dans une suite, on me prend pour un espion américain. Je suis le meilleur ami de Flash McQueen. Qui suis-je ?",
+    "answers": [
+      "Sally",
+      "Doc Hudson",
+      "Luigi",
+      "Martin"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "pixar-ocean",
+    "fact": "lot5-qui_suis_je_disney-28"
+  },
+  {
+    "text": "Je suis le juge et le médecin de Radiator Springs. Je suis un ancien champion de course qui a remporté trois Piston Cup au début des années 1950. Un accident a brisé ma carrière, et je prends pourtant un jeune pilote sous mon aile. Qui suis-je ?",
+    "answers": [
+      "Luigi",
+      "Doc Hudson",
+      "Ramone",
+      "Fillmore"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "frozen",
+    "fact": "lot5-qui_suis_je_disney-29"
+  },
+  {
+    "text": "Je suis une Porsche bleue qui dirige le motel de Radiator Springs. J'étais avocate en Californie avant de m'installer dans cette petite ville. Je fais découvrir la beauté des routes à un jeune pilote. Qui suis-je ?",
+    "answers": [
+      "Flo",
+      "Sally",
+      "Lizzie",
+      "Sarge"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "toy-story",
+    "fact": "lot5-qui_suis_je_disney-30"
+  },
+  {
+    "text": "Je suis un squelette du Pays des morts qui cherche à revoir sa fille avant d'être oublié. Je me lie d'amitié avec un jeune vivant. Je joue de la guitare et je rêve de traverser le pont de fleurs. Qui suis-je ?",
+    "answers": [
+      "Ernesto de la Cruz",
+      "Miguel",
+      "Chicharrón",
+      "Héctor"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "demi-dieux",
+    "fact": "lot5-qui_suis_je_disney-31"
+  },
+  {
+    "text": "Je suis le musicien le plus célèbre de l'histoire du Mexique, et ma guitare blanche est mon emblème. J'ai empoisonné mon ancien partenaire pour m'approprier ses chansons. Qui suis-je ?",
+    "answers": [
+      "Ernesto de la Cruz",
+      "Héctor",
+      "Miguel",
+      "Abuelita"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "heroines",
+    "fact": "lot5-qui_suis_je_disney-32"
+  },
+  {
+    "text": "Je suis un critique gastronomique redouté de Paris, maigre et sévère. Un plat de ratatouille me replonge dans mes souvenirs d'enfance. J'écris ensuite une critique où je reconnais qu'un grand artiste peut venir de n'importe où. Qui suis-je ?",
+    "answers": [
+      "Skinner",
+      "Colette",
+      "Anton Ego",
+      "Gusteau"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "vilains",
+    "fact": "lot5-qui_suis_je_disney-33"
+  },
+  {
+    "text": "Je suis un chef cuisinier célèbre dont le slogan est « Tout le monde peut cuisiner ». Mon restaurant a perdu une étoile après une critique cinglante. Je n'apparais plus qu'à l'état de souvenir à un rat cuisinier. Qui suis-je ?",
+    "answers": [
+      "Gusteau",
+      "Skinner",
+      "Anton Ego",
+      "Linguini"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "pixar-cuisine",
+    "fact": "lot5-qui_suis_je_disney-34"
+  },
+  {
+    "text": "Je suis un magicien à barbe blanche qui vit à l'envers dans le temps. Ma chouette parlante s'appelle Archimède. J'éduque un jeune garçon destiné à devenir roi. Qui suis-je ?",
+    "answers": [
+      "Madame Mim",
+      "Sire Hector",
+      "Merlin",
+      "Kay"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "pixar-superheros",
+    "fact": "lot5-qui_suis_je_disney-35"
+  },
+  {
+    "text": "Je suis une veuve autoritaire aux deux filles gâtées. Je traite durement ma belle-fille. Je fais trébucher le valet du duc pour briser la pantoufle de verre. Qui suis-je ?",
+    "answers": [
+      "Cruella d'Enfer",
+      "Lady Tremaine",
+      "Mère Gothel",
+      "Grimhilde"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "princesses",
+    "fact": "lot5-qui_suis_je_disney-36"
+  },
+  {
+    "text": "Je suis un gros chat sournois qui vit chez une belle-mère autoritaire. Je traque sans relâche les souris de la maison, qui aident sa belle-fille. Un chien nommé Bruno me déteste. Qui suis-je ?",
+    "answers": [
+      "Figaro",
+      "Berlioz",
+      "Duchesse",
+      "Lucifer"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "pixar",
+    "fact": "lot5-qui_suis_je_disney-37"
+  },
+  {
+    "text": "Je suis une petite souris maligne qui aide une jeune fille maltraitée par sa belle-mère. Mon ami Gus est plus gros et plus gourmand que moi. Je l'aide à coudre une robe pour le bal. Qui suis-je ?",
+    "answers": [
+      "Bernard",
+      "Basil",
+      "Timothée",
+      "Jaq"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "classiques-mickey",
+    "fact": "lot5-qui_suis_je_disney-38"
+  },
+  {
+    "text": "Je suis une reine colérique au pays des merveilles. Je joue au croquet avec des flamants roses et des hérissons. Je crie « Qu'on lui coupe la tête ! » à tout bout de champ. Qui suis-je ?",
+    "answers": [
+      "Grimhilde",
+      "Reine de Cœur",
+      "Maléfique",
+      "Madame Mim"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "heros",
+    "fact": "lot5-qui_suis_je_disney-39"
+  },
+  {
+    "text": "Je suis l'hôte d'un thé de non-anniversaire. Je porte un grand haut-de-forme où est glissée une étiquette de prix « 10/6 ». Mon compagnon de table est un lièvre. Qui suis-je ?",
+    "answers": [
+      "Lièvre de Mars",
+      "Loir",
+      "Chapelier fou",
+      "Dodo"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "acolytes",
+    "fact": "lot5-qui_suis_je_disney-40"
+  },
+  {
+    "text": "Je suis un criquet en redingote et haut-de-forme. Je suis nommé conscience officielle d'un pantin de bois qui deviendra un vrai garçon. J'accompagne mon petit protégé dans ses aventures. Qui suis-je ?",
+    "answers": [
+      "Jiminy Cricket",
+      "Cri-Kee",
+      "Timon",
+      "Pascal"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "mechants",
+    "fact": "lot5-qui_suis_je_disney-41"
+  },
+  {
+    "text": "Je suis un vieux menuisier qui a sculpté un pantin de bois. Je vis avec mon chat Figaro et mon poisson rouge Cléo. Après la disparition de mon fils, je suis avalé par une baleine. Qui suis-je ?",
+    "answers": [
+      "Stromboli",
+      "Le Cocher",
+      "Geppetto",
+      "Jiminy Cricket"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "personnages-magiques",
+    "fact": "lot5-qui_suis_je_disney-42"
+  },
+  {
+    "text": "Je suis un chien errant des rues de la ville. Je partage un plat de spaghettis avec une épagneule dans un restaurant italien. Je vis libre, sans collier. Qui suis-je ?",
+    "answers": [
+      "Jock",
+      "Pluto",
+      "Bolt",
+      "Le Clochard"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "personnages-animaux",
+    "fact": "lot5-qui_suis_je_disney-43"
+  },
+  {
+    "text": "Je suis un chien blanc, star d'une série télévisée, persuadé d'avoir de vrais super-pouvoirs. Je me retrouve loin des plateaux de tournage à New York. Je traverse le pays pour retrouver ma petite maîtresse. Qui suis-je ?",
+    "answers": [
+      "Pluto",
+      "Bolt",
+      "Lady",
+      "Pongo"
+    ],
+    "correct": 1,
+    "difficulty": "difficile",
+    "angle": "princesses-modernes",
+    "fact": "lot5-qui_suis_je_disney-44"
+  },
+  {
+    "text": "Je suis un cheval des gardes royaux, dévoué à mon devoir. Je traque un voleur qui s'est introduit dans le château. Je finis par me lier d'amitié avec lui. Qui suis-je ?",
+    "answers": [
+      "Philippe",
+      "Maximus",
+      "Khan",
+      "Angus"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "robots-pixar",
+    "fact": "lot5-qui_suis_je_disney-45"
+  },
+  {
+    "text": "Je suis un petit caméléon vert, muet mais très expressif. Je suis le confident d'une jeune fille aux cheveux magiques. Je change de couleur selon mes émotions. Qui suis-je ?",
+    "answers": [
+      "Abu",
+      "Heihei",
+      "Sven",
+      "Pascal"
+    ],
+    "correct": 3,
+    "difficulty": "difficile",
+    "angle": "pixar-ocean",
+    "fact": "lot5-qui_suis_je_disney-46"
+  },
+  {
+    "text": "Je suis une femme qui cache une fleur magique pour rester jeune. J'ai enlevé un bébé royal pour profiter de ses cheveux. Je joue la mère aimante pendant des années. Qui suis-je ?",
+    "answers": [
+      "Mère Gothel",
+      "Lady Tremaine",
+      "Cruella d'Enfer",
+      "Maléfique"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "frozen",
+    "fact": "lot5-qui_suis_je_disney-47"
+  },
+  {
+    "text": "Je suis un vendeur de blocs de glace, élevé par des trolls. Mon fidèle compagnon est un renne nommé Sven. J'aide une jeune princesse à retrouver sa sœur dans les montagnes. Qui suis-je ?",
+    "answers": [
+      "Hans",
+      "Flynn Rider",
+      "Kristoff",
+      "Prince Eric"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "toy-story",
+    "fact": "lot5-qui_suis_je_disney-48"
+  },
+  {
+    "text": "Je suis le plus jeune d'une longue fratrie de princes des Îles du Sud. Je séduis une princesse pour m'emparer d'un trône. Je révèle mon vrai visage en l'abandonnant à la mort. Qui suis-je ?",
+    "answers": [
+      "Hans",
+      "Kristoff",
+      "Duc de Weselton",
+      "Flynn Rider"
+    ],
+    "correct": 0,
+    "difficulty": "difficile",
+    "angle": "demi-dieux",
+    "fact": "lot5-qui_suis_je_disney-49"
+  },
+  {
+    "text": "Je suis une luciole cajun, un romantique fou amoureux d'une étoile du soir. Je guide deux grenouilles à travers le bayou. Mon ami est un alligator musicien. Qui suis-je ?",
+    "answers": [
+      "Louis",
+      "Naveen",
+      "Ray",
+      "Docteur Facilier"
+    ],
+    "correct": 2,
+    "difficulty": "difficile",
+    "angle": "heroines",
+    "fact": "lot5-qui_suis_je_disney-50"
+  },
+  {
+    "text": "Je suis un sorcier vaudou de La Nouvelle-Orléans qui fait des pactes avec des esprits. Je promets à un prince de lui donner ce qu'il désire. Je finis entraîné dans l'au-delà par les esprits auxquels je dois tout. Qui suis-je ?",
+    "answers": [
+      "Jafar",
+      "Docteur Facilier",
+      "Hadès",
+      "Frollo"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "vilains",
+    "fact": "lot5-qui_suis_je_disney-51"
   }
 ]

@@ -426,5 +426,759 @@
     "angle": "experiences",
     "fact": "chromatographie-papier-affinites",
     "source": "https://goldbook.iupac.org/terms/view/C01075/pdf"
+  },
+  {
+    "text": "Quel élément est le plus abondant en masse dans la croûte terrestre ?",
+    "answers": [
+      "Le silicium",
+      "Le fer",
+      "L'oxygène",
+      "L'aluminium"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-1"
+  },
+  {
+    "text": "Quel élément a pour symbole chimique W, hérité de son nom allemand « Wolfram » ?",
+    "answers": [
+      "Le tungstène",
+      "Le vanadium",
+      "Le tantale",
+      "Le tellure"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "chimie",
+    "fact": "lot5-science-editorial-2"
+  },
+  {
+    "text": "Parmi les halogènes, lequel est liquide à 20 °C sous pression atmosphérique normale ?",
+    "answers": [
+      "Le chlore",
+      "L'iode",
+      "Le fluor",
+      "Le brome"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "chimie",
+    "fact": "lot5-science-editorial-3"
+  },
+  {
+    "text": "Quel gaz noble est le plus abondant dans l'air sec de l'atmosphère terrestre ?",
+    "answers": [
+      "Le néon",
+      "L'argon",
+      "L'hélium",
+      "Le krypton"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "chimie",
+    "fact": "lot5-science-editorial-4"
+  },
+  {
+    "text": "À quelle température, exprimée en degrés Celsius, se situe le point triple de l'eau (environ 273,16 K) ?",
+    "answers": [
+      "0 °C",
+      "4 °C",
+      "0,01 °C",
+      "0,1 °C"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "chimie",
+    "fact": "lot5-science-editorial-5"
+  },
+  {
+    "text": "Quel métal alcalin a pour numéro atomique 55 ?",
+    "answers": [
+      "Le césium",
+      "Le rubidium",
+      "Le francium",
+      "Le potassium"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "chimie",
+    "fact": "lot5-science-editorial-6"
+  },
+  {
+    "text": "Selon la théorie VSEPR, quelle est la géométrie moléculaire de H₂O, c'est-à-dire la disposition de ses trois atomes ?",
+    "answers": [
+      "Linéaire",
+      "Coudée",
+      "Trigonale plane",
+      "Pyramidale"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "chimie",
+    "fact": "lot5-science-editorial-7"
+  },
+  {
+    "text": "Quel élément a pour isotope le plus abondant un noyau qui ne contient aucun neutron ?",
+    "answers": [
+      "L'hélium",
+      "Le lithium",
+      "L'hydrogène",
+      "Le béryllium"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "chimie",
+    "fact": "lot5-science-editorial-8"
+  },
+  {
+    "text": "Quel est le plus grand volcan du système solaire par sa hauteur ?",
+    "answers": [
+      "Olympus Mons",
+      "Maat Mons",
+      "Mauna Loa",
+      "Tharsis Tholus"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-9"
+  },
+  {
+    "text": "Quelle sonde s'est posée à la surface de Titan le 14 janvier 2005 ?",
+    "answers": [
+      "Cassini",
+      "Galileo",
+      "Pioneer 11",
+      "Huygens"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-10"
+  },
+  {
+    "text": "Quelle planète a une période de rotation sidérale d'environ 243 jours terrestres, dans le sens rétrograde ?",
+    "answers": [
+      "Mercure",
+      "Vénus",
+      "Mars",
+      "Neptune"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-11"
+  },
+  {
+    "text": "Comment s'appelle la masse limite, d'environ 1,4 masse solaire, au-delà de laquelle une naine blanche ne peut plus rester stable ?",
+    "answers": [
+      "La limite de Roche",
+      "La limite d'Eddington",
+      "La limite de Chandrasekhar",
+      "La limite de Hill"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-12"
+  },
+  {
+    "text": "Combien de temps la lumière du Soleil met-elle environ pour atteindre Neptune ?",
+    "answers": [
+      "Environ 4 heures",
+      "Environ 40 minutes",
+      "Environ 20 heures",
+      "Environ 4 jours"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-13"
+  },
+  {
+    "text": "Quelle planète du système solaire a une masse volumique moyenne inférieure à celle de l'eau liquide ?",
+    "answers": [
+      "Jupiter",
+      "Uranus",
+      "Neptune",
+      "Saturne"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-14"
+  },
+  {
+    "text": "Quelle grande lune de Neptune, découverte par William Lassell en 1846, orbite dans le sens rétrograde ?",
+    "answers": [
+      "Protée",
+      "Triton",
+      "Néréide",
+      "Larissa"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-15"
+  },
+  {
+    "text": "Quelle sonde a franchi l'héliopause en août 2012 ?",
+    "answers": [
+      "Voyager 2",
+      "Pioneer 10",
+      "Voyager 1",
+      "Pioneer 11"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-16"
+  },
+  {
+    "text": "Quel objet de la ceinture de Kuiper a été survolé par la sonde New Horizons le 1er janvier 2019 ?",
+    "answers": [
+      "Arrokoth",
+      "Eris",
+      "Makemake",
+      "Haumea"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "espace",
+    "fact": "lot5-science-editorial-17"
+  },
+  {
+    "text": "Quel naturaliste suédois a introduit de façon systématique la nomenclature binominale avec Species Plantarum en 1753 ?",
+    "answers": [
+      "Georges Cuvier",
+      "Jean-Baptiste de Lamarck",
+      "Georges-Louis Leclerc de Buffon",
+      "Carl von Linné"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-18"
+  },
+  {
+    "text": "Comment nomme-t-on le processus par lequel une cellule englobe une grosse particule solide, comme une bactérie, dans une vésicule ?",
+    "answers": [
+      "La pinocytose",
+      "La phagocytose",
+      "L'exocytose",
+      "La diffusion facilitée"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-19"
+  },
+  {
+    "text": "Combien de cœurs possède une pieuvre commune (Octopus vulgaris) ?",
+    "answers": [
+      "Deux",
+      "Quatre",
+      "Trois",
+      "Huit"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-20"
+  },
+  {
+    "text": "Quelle enzyme soude entre eux les fragments d'Okazaki sur le brin tardif lors de la réplication de l'ADN ?",
+    "answers": [
+      "L'ADN ligase",
+      "L'ADN hélicase",
+      "L'ARN primase",
+      "La topoisomérase"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-21"
+  },
+  {
+    "text": "Dans quelle partie du chloroplaste se déroule le cycle de Calvin ?",
+    "answers": [
+      "Les thylakoïdes",
+      "La membrane externe",
+      "L'espace intermembranaire",
+      "Le stroma"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-22"
+  },
+  {
+    "text": "Chez l'abeille domestique, comment se développent les mâles (faux-bourdons) ?",
+    "answers": [
+      "À partir d'œufs fécondés",
+      "À partir d'œufs non fécondés",
+      "À partir de larves nourries de gelée royale",
+      "À partir de la division de la reine"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-23"
+  },
+  {
+    "text": "Quel rôle jouent les bactéries du genre Rhizobium dans les nodosités des racines de légumineuses ?",
+    "answers": [
+      "Elles captent le phosphore du sol",
+      "Elles produisent du dioxygène",
+      "Elles fixent l'azote de l'air",
+      "Elles digèrent la cellulose"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-24"
+  },
+  {
+    "text": "Sur quel organisme Thomas Hunt Morgan a-t-il travaillé à partir de 1910 pour établir la théorie chromosomique de l'hérédité ?",
+    "answers": [
+      "La drosophile",
+      "Le pois",
+      "La souris",
+      "Le nématode C. elegans"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-25"
+  },
+  {
+    "text": "Quel polymère azoté, également présent dans la carapace des crustacés, est un constituant majeur de la paroi des champignons ?",
+    "answers": [
+      "La cellulose",
+      "La lignine",
+      "Le peptidoglycane",
+      "La chitine"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "vivant",
+    "fact": "lot5-science-editorial-26"
+  },
+  {
+    "text": "Quelle particule a été observée au CERN en 2012 par les expériences ATLAS et CMS ?",
+    "answers": [
+      "Le boson de Higgs",
+      "Le boson W",
+      "Le graviton",
+      "Le gluon"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-27"
+  },
+  {
+    "text": "Quel phénomène, expliqué par Einstein en 1905 grâce aux quanta de lumière, désigne l'émission d'électrons par un métal éclairé ?",
+    "answers": [
+      "L'effet Compton",
+      "L'effet photoélectrique",
+      "L'effet Zeeman",
+      "L'effet Joule"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-28"
+  },
+  {
+    "text": "Quelle est la composition en quarks de valence d'un neutron ?",
+    "answers": [
+      "Deux quarks up et un quark down",
+      "Trois quarks up",
+      "Un quark up et deux quarks down",
+      "Un quark up, un down et un strange"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-29"
+  },
+  {
+    "text": "Quelle est l'unité du Système international pour la capacité électrique ?",
+    "answers": [
+      "Le farad",
+      "Le henry",
+      "Le weber",
+      "Le tesla"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-30"
+  },
+  {
+    "text": "Quel principe interdit à deux fermions identiques d'occuper simultanément le même état quantique ?",
+    "answers": [
+      "Le principe d'incertitude de Heisenberg",
+      "La complémentarité de Bohr",
+      "Le principe d'Archimède",
+      "Le principe d'exclusion de Pauli"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-31"
+  },
+  {
+    "text": "Quelle est la vitesse du son dans l'air sec à 20 °C ?",
+    "answers": [
+      "240 m/s",
+      "343 m/s",
+      "440 m/s",
+      "1 235 m/s"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-32"
+  },
+  {
+    "text": "Quel phénomène explique surtout la couleur bleue du ciel en plein jour ?",
+    "answers": [
+      "La réfraction de Snell",
+      "La diffraction de Fraunhofer",
+      "La diffusion de Rayleigh",
+      "La fluorescence"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-33"
+  },
+  {
+    "text": "Dans le cœur du Soleil, quel processus de fusion produit la majeure partie de l'énergie rayonnée ?",
+    "answers": [
+      "La chaîne proton-proton",
+      "Le cycle CNO",
+      "Le processus triple alpha",
+      "La fission de l'uranium"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "physique",
+    "fact": "lot5-science-editorial-34"
+  },
+  {
+    "text": "Quel est le plus petit os du corps humain ?",
+    "answers": [
+      "L'enclume",
+      "Le marteau",
+      "L'étrier",
+      "Le pisiforme"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-35"
+  },
+  {
+    "text": "Quelles cellules photoréceptrices de la rétine assurent principalement la vision en faible luminosité ?",
+    "answers": [
+      "Les bâtonnets",
+      "Les cônes",
+      "Les cellules ganglionnaires",
+      "Les cellules bipolaires"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-36"
+  },
+  {
+    "text": "Quel groupe du système ABO ne porte ni antigène A ni antigène B à la surface des globules rouges ?",
+    "answers": [
+      "A",
+      "B",
+      "AB",
+      "O"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-37"
+  },
+  {
+    "text": "Le nerf vague correspond à quelle paire de nerfs crâniens ?",
+    "answers": [
+      "La cinquième paire",
+      "La dixième paire",
+      "La septième paire",
+      "La douzième paire"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-38"
+  },
+  {
+    "text": "Quelle vitamine est indispensable à la synthèse hépatique des facteurs de coagulation II, VII, IX et X ?",
+    "answers": [
+      "La vitamine C",
+      "La vitamine D",
+      "La vitamine K",
+      "La vitamine B12"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-39"
+  },
+  {
+    "text": "Dans quelle structure du néphron le sang est-il filtré pour former l'urine primitive ?",
+    "answers": [
+      "Le glomérule",
+      "L'anse de Henlé",
+      "Le tube contourné distal",
+      "Le tube collecteur"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-40"
+  },
+  {
+    "text": "Quelles cellules, issues de la différenciation de lymphocytes B activés, sécrètent massivement les anticorps ?",
+    "answers": [
+      "Les macrophages",
+      "Les lymphocytes T cytotoxiques",
+      "Les polynucléaires neutrophiles",
+      "Les plasmocytes"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-41"
+  },
+  {
+    "text": "Quelle valve cardiaque sépare l'oreillette gauche du ventricule gauche ?",
+    "answers": [
+      "La valve tricuspide",
+      "La valve mitrale",
+      "La valve aortique",
+      "La valve pulmonaire"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "corps-humain",
+    "fact": "lot5-science-editorial-42"
+  },
+  {
+    "text": "Dans quelle couche de l'atmosphère terrestre se trouve la majeure partie de l'ozone ?",
+    "answers": [
+      "La troposphère",
+      "La mésosphère",
+      "La stratosphère",
+      "L'exosphère"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-43"
+  },
+  {
+    "text": "Comment nomme-t-on la discontinuité sismique qui sépare la croûte terrestre du manteau ?",
+    "answers": [
+      "Le Moho",
+      "La discontinuité de Gutenberg",
+      "La discontinuité de Lehmann",
+      "La discontinuité de Repetti"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-44"
+  },
+  {
+    "text": "Quel supercontinent s'est formé il y a environ 1,1 milliard d'années, bien avant la Pangée ?",
+    "answers": [
+      "Gondwana",
+      "Laurasia",
+      "Pannotia",
+      "Rodinia"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-45"
+  },
+  {
+    "text": "Quelle échelle de magnitude, introduite en 1979, est préférée par les sismologues à celle de Richter pour les grands séismes ?",
+    "answers": [
+      "L'échelle de Mercalli",
+      "La magnitude de moment",
+      "L'échelle de Beaufort",
+      "L'échelle de Mohs"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-46"
+  },
+  {
+    "text": "Quelle est la profondeur approximative du Challenger Deep, point le plus profond de la fosse des Mariannes ?",
+    "answers": [
+      "Environ 8 km",
+      "Environ 13,5 km",
+      "Environ 11 km",
+      "Environ 6,8 km"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-47"
+  },
+  {
+    "text": "Quelle ère géologique s'est achevée il y a environ 66 millions d'années avec l'extinction des dinosaures non aviens ?",
+    "answers": [
+      "Le Mésozoïque",
+      "Le Paléozoïque",
+      "Le Cénozoïque",
+      "Le Précambrien"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-48"
+  },
+  {
+    "text": "Quels cycles orbitaux de la Terre, décrits par un mathématicien serbe, rythment les alternances glaciaires et interglaciaires du Quaternaire ?",
+    "answers": [
+      "Les cycles de Schwabe",
+      "Les cycles de Kondratiev",
+      "Les cycles de Hale",
+      "Les cycles de Milankovitch"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-49"
+  },
+  {
+    "text": "Quel minéral correspond au degré 7 de l'échelle de dureté de Mohs ?",
+    "answers": [
+      "Le corindon",
+      "Le quartz",
+      "La calcite",
+      "Le feldspath orthose"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "terre-climat",
+    "fact": "lot5-science-editorial-50"
+  },
+  {
+    "text": "Quels physiciens ont réalisé en 1887 l'expérience d'interférométrie qui n'a pas détecté de mouvement de la Terre par rapport à l'éther luminifère ?",
+    "answers": [
+      "Fizeau et Foucault",
+      "Hertz et Lenard",
+      "Michelson et Morley",
+      "Davisson et Germer"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-51"
+  },
+  {
+    "text": "Quelle expérience menée par Robert Millikan vers 1909 a permis de mesurer la charge élémentaire de l'électron ?",
+    "answers": [
+      "L'expérience des gouttes d'huile",
+      "L'expérience de la feuille d'or",
+      "L'expérience des rayons cathodiques",
+      "L'expérience de la chambre à brouillard"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-52"
+  },
+  {
+    "text": "Quelle conclusion Rutherford a-t-il tirée de l'expérience de Geiger et Marsden (1909) sur la diffusion de particules alpha par une feuille d'or ?",
+    "answers": [
+      "Les électrons occupent des niveaux d'énergie quantifiés",
+      "Le noyau contient une particule neutre, le neutron",
+      "La charge de l'électron est un multiple entier d'une valeur unique",
+      "La charge positive est concentrée dans un noyau minuscule"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-53"
+  },
+  {
+    "text": "Quelle expérience du début des années 1950 a produit des acides aminés à partir d'un mélange de gaz soumis à des décharges électriques, pour simuler la Terre primitive ?",
+    "answers": [
+      "L'expérience de Meselson et Stahl",
+      "L'expérience de Miller et Urey",
+      "L'expérience de Hershey et Chase",
+      "L'expérience de Griffith"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-54"
+  },
+  {
+    "text": "Quel mode de réplication de l'ADN l'expérience de Meselson et Stahl (1958), avec de l'azote 15, a-t-elle démontré ?",
+    "answers": [
+      "Conservatif",
+      "Dispersif",
+      "Semi-conservatif",
+      "Unidirectionnel"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-55"
+  },
+  {
+    "text": "Quelle propriété de la lumière l'expérience des fentes de Young (1801) a-t-elle mise en évidence ?",
+    "answers": [
+      "Son caractère ondulatoire",
+      "Sa vitesse finie",
+      "Sa polarisation circulaire",
+      "Sa nature corpusculaire"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-56"
+  },
+  {
+    "text": "Quel physicien a estimé en 1798, avec une balance de torsion, la masse volumique de la Terre ?",
+    "answers": [
+      "Isaac Newton",
+      "Thomas Young",
+      "Robert Hooke",
+      "Henry Cavendish"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-57"
+  },
+  {
+    "text": "Quelle observation Ératosthène a-t-il utilisée vers 240 av. J.-C. pour estimer la circonférence de la Terre ?",
+    "answers": [
+      "La durée d'une éclipse de Lune observée à Syène",
+      "L'angle d'ombre à Alexandrie quand le Soleil était au zénith à Syène",
+      "La hauteur de l'étoile Polaire observée depuis Rome",
+      "Le temps de chute d'un objet lâché à Alexandrie"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "experiences",
+    "fact": "lot5-science-editorial-58"
   }
 ]

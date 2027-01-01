@@ -610,5 +610,654 @@
     "answers": ["Le calcul des probabilités", "La géométrie analytique", "Le calcul différentiel", "La théorie des nombres"],
     "correct": 0,
     "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nombre est le point fixe de l'algorithme de Kaprekar (plus grand arrangement des chiffres moins plus petit) pour tout nombre à quatre chiffres non tous identiques ?",
+    "answers": [
+      "6174",
+      "4356",
+      "9801",
+      "1089"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus petit entier strictement positif qui s'écrit de deux façons différentes comme somme de deux cubes d'entiers strictement positifs ?",
+    "answers": [
+      "1458",
+      "1729",
+      "2187",
+      "4104"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus petit nombre de personnes garantissant que, parmi elles, trois se connaissent toutes mutuellement ou trois sont toutes étrangères les unes aux autres (nombre de Ramsey R(3,3)) ?",
+    "answers": [
+      "5",
+      "8",
+      "6",
+      "9"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est la valeur exacte de la somme des inverses des carrés des entiers strictement positifs (1 + 1/4 + 1/9 + 1/16 + …), dont le calcul est connu sous le nom de problème de Bâle et a été résolu par Euler ?",
+    "answers": [
+      "π²/6",
+      "π²/8",
+      "π²/12",
+      "π/2"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle mathématicienne iranienne est devenue en 2014 la première femme à recevoir la médaille Fields ?",
+    "answers": [
+      "Emmy Noether",
+      "Ingrid Daubechies",
+      "Maryam Mirzakhani",
+      "Karen Uhlenbeck"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mathématicien américain a annoncé en 1998 une preuve, assistée par ordinateur, de la conjecture de Kepler sur l'empilement compact de sphères ?",
+    "answers": [
+      "Kenneth Appel",
+      "Thomas Hales",
+      "Andrew Wiles",
+      "John Conway"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quels mathématiciens ont prouvé en 1976, avec l'aide d'un ordinateur, le théorème des quatre couleurs ?",
+    "answers": [
+      "Paul Erdős et Alfréd Rényi",
+      "John Conway et Simon Norton",
+      "Kenneth Appel et Wolfgang Haken",
+      "Thomas Hales et Samuel Ferguson"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le quatrième nombre parfait, égal à la somme de ses diviseurs propres ?",
+    "answers": [
+      "8128",
+      "496",
+      "8256",
+      "8190"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est l'unique entier qui forme avec 220 la plus ancienne paire connue de nombres amiables ?",
+    "answers": [
+      "284",
+      "248",
+      "264",
+      "292"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans un groupe dont les anniversaires sont répartis uniformément sur 365 jours, quel est le plus petit effectif pour lequel la probabilité que deux personnes au moins soient nées le même jour dépasse 50 % ?",
+    "answers": [
+      "19",
+      "28",
+      "42",
+      "23"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans l'expérience de l'aiguille de Buffon, quelle est la probabilité qu'une aiguille, dont la longueur est égale à l'écart entre les lignes du parquet, coupe une ligne ?",
+    "answers": [
+      "2/π",
+      "1/π",
+      "1/2",
+      "π/4"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quel logicien Bertrand Russell a-t-il écrit en 1902 pour lui signaler une contradiction dans son système logique ?",
+    "answers": [
+      "Giuseppe Peano",
+      "David Hilbert",
+      "Ernst Zermelo",
+      "Gottlob Frege"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "D'après un théorème démontré par Lagrange en 1770, quel est le plus petit entier k tel que tout entier naturel soit la somme d'au plus k carrés d'entiers ?",
+    "answers": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "D'après le théorème de Fermat sur les sommes de deux carrés, un nombre premier impair p est somme de deux carrés d'entiers si et seulement si p est congru à combien modulo 4 ?",
+    "answers": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le reste de la division euclidienne de 20! par 23 ?",
+    "answers": [
+      "1",
+      "22",
+      "11",
+      "12"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le reste de la division euclidienne de 3^100 par 7 ?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien d'entiers compris entre 1 et 100 sont premiers avec 100 (valeur de l'indicatrice d'Euler φ(100)) ?",
+    "answers": [
+      "36",
+      "40",
+      "50",
+      "44"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Parmi les connecteurs logiques binaires suivants, lequel suffit à lui seul à exprimer tous les autres ?",
+    "answers": [
+      "ET (conjonction)",
+      "OU exclusif (XOR)",
+      "Implication (→)",
+      "NAND (barre de Sheffer)"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mathématicien allemand a démontré en 1882 la transcendance de π, rendant impossible la quadrature du cercle à la règle et au compas ?",
+    "answers": [
+      "Charles Hermite",
+      "Joseph Liouville",
+      "Ferdinand von Lindemann",
+      "Georg Cantor"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Sur une île, les chevaliers disent toujours la vérité et les valets mentent toujours. A déclare : « B et moi sommes tous deux des valets. » Que sont A et B ?",
+    "answers": [
+      "A est un chevalier, B est un valet",
+      "A et B sont tous deux chevaliers",
+      "A et B sont tous deux valets",
+      "A est un valet, B est un chevalier"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Un polygone dont les sommets sont des points à coordonnées entières compte 7 points entiers intérieurs et 8 points entiers sur son bord. Quelle est son aire d'après le théorème de Pick ?",
+    "answers": [
+      "11",
+      "14",
+      "10",
+      "9"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est l'aire d'un triangle dont les côtés mesurent 13, 14 et 15, d'après la formule de Héron ?",
+    "answers": [
+      "72",
+      "90",
+      "98",
+      "84"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel solide de Platon est le dual du cube ?",
+    "answers": [
+      "L'octaèdre",
+      "Le tétraèdre",
+      "Le dodécaèdre",
+      "L'icosaèdre"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "D'après le théorème de Morley (1899), les intersections des trisectrices adjacentes des angles d'un triangle quelconque forment quel type de triangle ?",
+    "answers": [
+      "Un triangle rectangle",
+      "Un triangle isocèle mais non équilatéral",
+      "Un triangle équilatéral",
+      "Un triangle semblable au triangle initial"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mathématicien indien a énoncé en 628 des règles d'opérations avec le zéro et les nombres négatifs ?",
+    "answers": [
+      "Aryabhata",
+      "Bhaskara II",
+      "Brahmagupta",
+      "Mahavira"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mathématicien et poète persan, actif à la fin du XIe siècle, a résolu géométriquement les équations du troisième degré à l'aide d'intersections de coniques ?",
+    "answers": [
+      "Al-Khwarizmi",
+      "Al-Biruni",
+      "Omar Khayyam",
+      "Ibn al-Haytham"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mathématicien italien a publié en 1545, dans l'Ars Magna, la méthode de résolution des équations du troisième degré obtenue auprès de Tartaglia ?",
+    "answers": [
+      "Gerolamo Cardano",
+      "Leonardo Fibonacci",
+      "Luca Pacioli",
+      "Rafael Bombelli"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel jeune mathématicien norvégien a démontré en 1824 l'impossibilité de résoudre par radicaux l'équation générale du cinquième degré ?",
+    "answers": [
+      "Sophus Lie",
+      "Niels Henrik Abel",
+      "Carl Størmer",
+      "Ole Peder Arvesen"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel polygone régulier Gauss a-t-il démontré constructible à la règle et au compas en 1796 ?",
+    "answers": [
+      "Celui à 7 côtés",
+      "Celui à 17 côtés",
+      "Celui à 9 côtés",
+      "Celui à 11 côtés"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mathématicien britannique a publié en 1854 « Les Lois de la pensée », fondant l'algèbre de la logique qui porte aujourd'hui son nom ?",
+    "answers": [
+      "Augustus De Morgan",
+      "George Boole",
+      "John Venn",
+      "Charles Babbage"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Qui a reçu en 2003 le tout premier prix Abel ?",
+    "answers": [
+      "Pierre Deligne",
+      "Michael Atiyah",
+      "Jean-Pierre Serre",
+      "Laurent Schwartz"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quels mathématiciens ont reçu les deux premières médailles Fields, décernées en 1936 à Oslo ?",
+    "answers": [
+      "Hermann Weyl et Élie Cartan",
+      "Lars Ahlfors et Jesse Douglas",
+      "Oswald Veblen et Norbert Wiener",
+      "Emil Artin et Harald Cramér"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel mathématicien américain a démontré en 1963, par la méthode du forcing, l'indépendance de l'hypothèse du continu par rapport aux axiomes de ZFC ?",
+    "answers": [
+      "Alonzo Church",
+      "Paul Cohen",
+      "Alfred Tarski",
+      "Ernst Zermelo"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel mathématicien russe a achevé en 1970 la preuve de l'indécidabilité du dixième problème de Hilbert (résolution des équations diophantiennes) ?",
+    "answers": [
+      "Youri Matiiassevitch",
+      "Andreï Kolmogorov",
+      "Grigori Perelman",
+      "Israel Gelfand"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quels mathématiciens ont démontré indépendamment, en 1896, le théorème des nombres premiers ?",
+    "answers": [
+      "Adrien-Marie Legendre et Carl Friedrich Gauss",
+      "Bernhard Riemann et Peter Dirichlet",
+      "Jacques Hadamard et Charles de la Vallée Poussin",
+      "Srinivasa Ramanujan et G. H. Hardy"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel résultat Ben Green et Terence Tao ont-ils démontré en 2004 ?",
+    "answers": [
+      "Il existe une infinité de nombres premiers jumeaux",
+      "Tout entier pair supérieur à 2 est somme de deux nombres premiers",
+      "Entre n² et (n+1)² se trouve toujours un nombre premier",
+      "Les nombres premiers contiennent des progressions arithmétiques arbitrairement longues"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Par quel nombre premier Euler a-t-il montré en 1732 que le nombre de Fermat 2³² + 1 est divisible ?",
+    "answers": [
+      "641",
+      "653",
+      "673",
+      "769"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "De combien de façons distinctes peut-on découper un hexagone convexe en triangles à l'aide de diagonales qui ne se croisent pas ?",
+    "answers": [
+      "9",
+      "20",
+      "42",
+      "14"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "De combien de façons peut-on permuter 5 objets distincts de sorte qu'aucun ne reste à sa place initiale ?",
+    "answers": [
+      "36",
+      "53",
+      "48",
+      "44"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "En moyenne, combien de lancers d'un dé équilibré à six faces faut-il pour voir apparaître chacune des six faces au moins une fois ?",
+    "answers": [
+      "14,7",
+      "12",
+      "13,2",
+      "16,5"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "En moyenne, combien de lancers d'une pièce équilibrée faut-il pour obtenir, pour la première fois, deux « face » consécutifs ?",
+    "answers": [
+      "4",
+      "5",
+      "8",
+      "6"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Vers quelle valeur tend la probabilité que deux entiers strictement positifs tirés au hasard, de plus en plus grands, soient premiers entre eux ?",
+    "answers": [
+      "3/π²",
+      "4/π²",
+      "6/π²",
+      "8/π²"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans le paradoxe de Banach-Tarski, quel est le nombre minimal de morceaux nécessaires pour décomposer une boule afin d'en reconstituer deux identiques (résultat de Robinson, 1947) ?",
+    "answers": [
+      "3",
+      "4",
+      "5",
+      "8"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans la suite de Fibonacci (F₁ = F₂ = 1), quelle est la valeur de F₂₀ ?",
+    "answers": [
+      "4181",
+      "10946",
+      "5778",
+      "6765"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Avec des polygones de combien de côtés Archimède a-t-il encadré π entre 3 10/71 et 3 1/7 ?",
+    "answers": [
+      "64",
+      "96",
+      "120",
+      "100"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel mathématicien français a prouvé en 1978 l'irrationalité de ζ(3), la somme des inverses des cubes des entiers strictement positifs ?",
+    "answers": [
+      "Alain Connes",
+      "Laurent Lafforgue",
+      "Roger Apéry",
+      "Jean-Pierre Serre"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Selon la formule de Cayley, combien d'arbres étiquetés distincts existe-t-il sur 5 sommets ?",
+    "answers": [
+      "25",
+      "125",
+      "120",
+      "625"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien d'arêtes possède un tétraèdre tronqué (solide d'Archimède obtenu en coupant les sommets d'un tétraèdre régulier) ?",
+    "answers": [
+      "18",
+      "12",
+      "24",
+      "16"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans un triangle non équilatéral, quel point de la droite d'Euler se situe au milieu du segment reliant l'orthocentre au centre du cercle circonscrit ?",
+    "answers": [
+      "Le centre de gravité",
+      "Le centre du cercle inscrit",
+      "Le point de Lemoine",
+      "Le centre du cercle d'Euler"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Sur quel pont de Dublin William Rowan Hamilton a-t-il gravé en 1843 la formule fondamentale des quaternions ?",
+    "answers": [
+      "Butt Bridge",
+      "Broom Bridge",
+      "Grattan Bridge",
+      "O'Connell Bridge"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel mathématicien français a démontré en 1837 l'impossibilité, à la règle et au compas, de la duplication du cube et de la trisection de l'angle ?",
+    "answers": [
+      "Joseph Liouville",
+      "Augustin Louis Cauchy",
+      "Charles Hermite",
+      "Pierre-Laurent Wantzel"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel ami de Thomas Bayes a présenté à la Royal Society en 1763, après la mort de ce dernier, l'essai contenant le théorème qui porte son nom ?",
+    "answers": [
+      "Pierre-Simon de Laplace",
+      "Abraham de Moivre",
+      "Richard Price",
+      "Jacob Bernoulli"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quel ouvrage posthume, publié en 1713, Jacob Bernoulli a-t-il démontré la loi des grands nombres ?",
+    "answers": [
+      "Théorie analytique des probabilités",
+      "The Doctrine of Chances",
+      "Ars Conjectandi",
+      "Essai philosophique sur les probabilités"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment la logique scolastique nomme-t-elle le syllogisme « Tous les M sont P ; tous les S sont M ; donc tous les S sont P » ?",
+    "answers": [
+      "Barbara",
+      "Celarent",
+      "Darii",
+      "Ferio"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien d'étapes de la suite de Syracuse (si n est pair, on divise par 2 ; sinon on calcule 3n + 1) faut-il à partir de 27 pour atteindre 1 ?",
+    "answers": [
+      "111",
+      "96",
+      "103",
+      "118"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien y a-t-il de nombres premiers strictement inférieurs à 1000 ?",
+    "answers": [
+      "143",
+      "156",
+      "172",
+      "168"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel mathématicien a démontré le premier, en avril 2013, qu'il existe une infinité de paires de nombres premiers séparés de moins de 70 millions ?",
+    "answers": [
+      "Terence Tao",
+      "Yitang Zhang",
+      "Ben Green",
+      "Peter Sarnak"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle est la seule paire d'entiers consécutifs supérieurs à 1 qui soient tous deux des puissances parfaites, ce que Preda Mihăilescu a démontré en 2002 ?",
+    "answers": [
+      "15 et 16",
+      "8 et 9",
+      "24 et 25",
+      "35 et 36"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel nombre suit 111221 dans la suite « look-and-say » de Conway (1, 11, 21, 1211, 111221, …) ?",
+    "answers": [
+      "312211",
+      "312111",
+      "213211",
+      "111222"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
   }
 ]
