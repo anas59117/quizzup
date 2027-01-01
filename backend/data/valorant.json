@@ -98,5 +98,654 @@
   {"text":"Quel espace accessible depuis le menu Entraînement permet de s'exercer contre des cibles ?","answers":["Le stand de tir","Premier","La collection","Le marché nocturne"],"correct":0},
   {"text":"Quel équipement protège la santé du joueur en absorbant une partie des dégâts ?","answers":["Une balise","Un bouclier","Un spray","Un viseur"],"correct":1},
   {"text":"Quelle agente peut planer en maintenant la touche de saut pendant une chute ?","answers":["Sage","Raze","Jett","Clove"],"correct":2},
-  {"text":"Quel effet l'ultime de Deadlock peut-il avoir sur le premier ennemi touché ?","answers":["Le rendre invisible","Le transformer en allié","Lui donner un bouclier","L'enfermer dans un cocon de nanofils"],"correct":3}
+  {"text":"Quel effet l'ultime de Deadlock peut-il avoir sur le premier ennemi touché ?","answers":["Le rendre invisible","Le transformer en allié","Lui donner un bouclier","L'enfermer dans un cocon de nanofils"],"correct":3},
+  {
+    "text": "Quelle équipe a remporté les Champions 2021 de Valorant à Berlin en battant Gambit Esports 3-2 ?",
+    "answers": [
+      "Sentinels",
+      "Team Envy",
+      "Fnatic",
+      "Acend"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle somme Acend a-t-il reçue pour son titre aux Champions 2021 (dotation totale de 1 000 000 $) ?",
+    "answers": [
+      "200 000 $",
+      "350 000 $",
+      "250 000 $",
+      "500 000 $"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Sur quelle carte Acend a-t-il validé son titre, en remportant la cinquième et dernière carte de la finale des Champions 2021 (13-8) ?",
+    "answers": [
+      "Split",
+      "Icebox",
+      "Ascent",
+      "Fracture"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle ville a accueilli en mai 2021 le premier événement international en LAN de Valorant, le Masters Stage 2 ?",
+    "answers": [
+      "Berlin",
+      "Copenhague",
+      "Reykjavik",
+      "Istanbul"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle était la dotation totale du Masters Reykjavik de mai 2021 ?",
+    "answers": [
+      "300 000 $",
+      "600 000 $",
+      "450 000 $",
+      "1 000 000 $"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a remporté le Masters Reykjavik 2021 en battant Fnatic 3-0 en finale ?",
+    "answers": [
+      "100 Thieves",
+      "Team Liquid",
+      "Sentinels",
+      "Gambit Esports"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a remporté le Masters Reykjavik 2022 en battant LOUD 3-0 en finale ?",
+    "answers": [
+      "Sentinels",
+      "Paper Rex",
+      "FunPlus Phoenix",
+      "OpTic Gaming"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a battu Paper Rex 3-2 en finale du Masters Copenhague 2022 ?",
+    "answers": [
+      "FunPlus Phoenix",
+      "OpTic Gaming",
+      "LOUD",
+      "DRX"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a battu OpTic Gaming 3-1 en finale des Champions 2022 à Istanbul ?",
+    "answers": [
+      "Fnatic",
+      "LOUD",
+      "DRX",
+      "FunPlus Phoenix"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle somme LOUD a-t-il reçue pour son titre aux Champions 2022 (dotation totale de 1 000 000 $) ?",
+    "answers": [
+      "300 000 $",
+      "150 000 $",
+      "200 000 $",
+      "400 000 $"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle chanteuse est mise en avant (« ft. ») sur « Fire Again », l'hymne officiel des Champions 2022 ?",
+    "answers": [
+      "Grabbitz",
+      "Bella Poarch",
+      "Ava Max",
+      "Ashnikko"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a battu Paper Rex 3-1 en finale des Champions 2023 à Inglewood ?",
+    "answers": [
+      "LOUD",
+      "Fnatic",
+      "Evil Geniuses",
+      "Sentinels"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel phénomène météo a obligé à jouer sans public les matchs du 20 août des Champions 2023 ?",
+    "answers": [
+      "L'ouragan Idalia",
+      "La tempête Harold",
+      "L'ouragan Lee",
+      "L'ouragan Hilary"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a remporté le LOCK//IN São Paulo de mars 2023 en battant LOUD 3-2 en finale ?",
+    "answers": [
+      "Evil Geniuses",
+      "Paper Rex",
+      "Fnatic",
+      "Team Liquid"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien d'équipes ont participé au LOCK//IN São Paulo de 2023 ?",
+    "answers": [
+      "32",
+      "16",
+      "24",
+      "30"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a remporté les Champions 2024 en Corée du Sud, offrant à la Chine son premier trophée international sur Valorant ?",
+    "answers": [
+      "Bilibili Gaming",
+      "Edward Gaming",
+      "Paper Rex",
+      "Gen.G"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel joueur d'Edward Gaming a été élu MVP des Champions 2024 ?",
+    "answers": [
+      "Smoggy",
+      "nobody",
+      "ZmjjKK",
+      "CHICHOO"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe a remporté le Masters Madrid 2024 en battant Gen.G 3-2 en finale ?",
+    "answers": [
+      "Sentinels",
+      "Team Heretics",
+      "Fnatic",
+      "LOUD"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe coréenne a remporté le Masters Shanghai 2024 en battant Team Heretics 3-2 ?",
+    "answers": [
+      "DRX",
+      "Gen.G",
+      "T1",
+      "Paper Rex"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a remporté le Masters Bangkok 2025 en battant G2 Esports 3-2 en finale ?",
+    "answers": [
+      "Gen.G",
+      "Paper Rex",
+      "Team Secret",
+      "T1"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe a remporté le Masters Toronto 2025 en battant Fnatic 3-1, décrochant ainsi son premier titre mondial ?",
+    "answers": [
+      "T1",
+      "G2 Esports",
+      "Paper Rex",
+      "Wolves Esports"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel joueur de NRG est devenu en 2025 le premier à gagner deux fois les Champions, après un premier titre avec Evil Geniuses en 2023 ?",
+    "answers": [
+      "brawk",
+      "s0m",
+      "Demon1",
+      "Ethan"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Sur quelle carte NRG a-t-il remporté la cinquième et dernière manche décisive (13-5) de la finale des Champions 2025 face à Fnatic ?",
+    "answers": [
+      "Sunset",
+      "Corrode",
+      "Lotus",
+      "Bind"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe coréenne a remporté le Masters Santiago 2026 en battant Paper Rex 3-0 en finale ?",
+    "answers": [
+      "T1",
+      "Nongshim RedForce",
+      "DRX",
+      "Gen.G"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle équipe des Amériques a remporté le Masters Londres 2026 en battant Paper Rex 3-2, pour son premier titre de Masters ?",
+    "answers": [
+      "LOUD",
+      "Leviatán",
+      "NRG",
+      "100 Thieves"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle organisation est devenue, en octobre 2026 à Shanghai, la première à remporter deux fois les Champions ?",
+    "answers": [
+      "NRG",
+      "Evil Geniuses",
+      "Edward Gaming",
+      "LOUD"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle équipe EMEA a terminé deuxième des Champions 2026 à Shanghai, battue 3-1 en grande finale ?",
+    "answers": [
+      "Fnatic",
+      "Team Heretics",
+      "Team Vitality",
+      "G2 Esports"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel nom de code Riot Games utilisait-il pour Valorant lors des premiers teasers d'octobre 2019 ?",
+    "answers": [
+      "Project A",
+      "Project V",
+      "Project Radiant",
+      "Project Spike"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle fréquence tournent les serveurs de Valorant annoncés par Riot Games ?",
+    "answers": [
+      "32 ticks par seconde",
+      "64 ticks par seconde",
+      "256 ticks par seconde",
+      "128 ticks par seconde"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel jour a débuté la bêta fermée de Valorant en 2020 ?",
+    "answers": [
+      "7 avril 2020",
+      "1er mars 2020",
+      "28 mai 2020",
+      "2 juin 2020"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle est la date de sortie complète de Valorant sur PlayStation 5 et Xbox Series X/S ?",
+    "answers": [
+      "7 juin 2024",
+      "14 juin 2024",
+      "2 août 2024",
+      "27 septembre 2024"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Vers quel moteur graphique Valorant a-t-il migré avec la mise à jour 11.02 de juillet 2025 ?",
+    "answers": [
+      "Unreal Engine 3",
+      "Unreal Engine 5",
+      "Unity",
+      "Source 2"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "À quelle date Valorant Mobile a-t-il été lancé en Chine ?",
+    "answers": [
+      "12 juillet 2023",
+      "19 août 2025",
+      "2 juin 2025",
+      "7 octobre 2025"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien d'éliminations faut-il pour gagner une partie de Deathmatch (mode chacun pour soi) ?",
+    "answers": [
+      "25",
+      "50",
+      "40",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien d'éliminations une équipe doit-elle atteindre pour gagner un Team Deathmatch (5 contre 5) ?",
+    "answers": [
+      "100",
+      "50",
+      "75",
+      "150"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien d'armes différentes doit-on utiliser successivement pour terminer le mode Escalation ?",
+    "answers": [
+      "8",
+      "10",
+      "15",
+      "12"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de manches faut-il gagner pour remporter une partie de Swiftplay ?",
+    "answers": [
+      "3",
+      "5",
+      "4",
+      "7"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est la durée du chronomètre d'une manche en Unrated, avant la pose du Spike ?",
+    "answers": [
+      "75 secondes",
+      "90 secondes",
+      "120 secondes",
+      "100 secondes"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de secondes après sa pose le Spike explose-t-il s'il n'est pas désamorcé ?",
+    "answers": [
+      "30 secondes",
+      "40 secondes",
+      "45 secondes",
+      "60 secondes"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel niveau de compte faut-il atteindre pour débloquer le mode Compétitif ?",
+    "answers": [
+      "Niveau 20",
+      "Niveau 5",
+      "Niveau 10",
+      "Niveau 30"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de joueurs par région occupent le rang Radiant en Compétitif ?",
+    "answers": [
+      "100",
+      "250",
+      "1 000",
+      "500"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel mode temporaire de décembre 2020 se jouait uniquement avec un lance-boules de neige ?",
+    "answers": [
+      "Snowball Fight",
+      "Escalation",
+      "Replication",
+      "Spike Rush"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle règle de prolongation a été ajoutée au mode Compétitif en juillet 2020 ?",
+    "answers": [
+      "Une manche de mort subite",
+      "Gagner avec deux manches d'écart",
+      "Un tirage au sort du camp",
+      "Un match nul automatique à 12-12"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de crédits reçoit chaque joueur de l'équipe qui gagne une manche ?",
+    "answers": [
+      "2 000",
+      "2 500",
+      "3 000",
+      "3 500"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de crédits reçoit chaque joueur d'une équipe qui perd une manche alors qu'elle n'avait pas perdu la manche précédente (première défaite d'une série) ?",
+    "answers": [
+      "1 400",
+      "2 400",
+      "2 900",
+      "1 900"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le nombre maximal de crédits qu'un joueur peut détenir ?",
+    "answers": [
+      "5 000",
+      "9 000",
+      "7 000",
+      "12 000"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de crédits chaque attaquant reçoit-il lorsque son équipe pose le Spike, même si elle perd la manche ?",
+    "answers": [
+      "100",
+      "200",
+      "300",
+      "500"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Avec combien de crédits chaque joueur démarre-t-il chaque manche de prolongation en Compétitif ?",
+    "answers": [
+      "5 000",
+      "3 000",
+      "4 000",
+      "9 000"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Avec combien de crédits chaque joueur démarre-t-il la première manche de chaque mi-temps (manches 1 et 13) ?",
+    "answers": [
+      "500",
+      "1 000",
+      "1 500",
+      "800"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle capitale asiatique se déroule la carte Haven ?",
+    "answers": [
+      "Katmandou",
+      "Hanoï",
+      "Thimphou",
+      "Vientiane"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans l'univers de Valorant, sur quelle île norvégienne se situe la carte Abyss, sortie en juin 2024 ?",
+    "answers": [
+      "Jan Mayen",
+      "Spitzberg",
+      "Les Lofoten",
+      "Bouvet"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle carte a été la première ajoutée après la sortie officielle du 2 juin 2020, le 13 octobre 2020 ?",
+    "answers": [
+      "Breeze",
+      "Icebox",
+      "Fracture",
+      "Pearl"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle carte a été ajoutée entre Lotus (janvier 2023) et Abyss (juin 2024) ?",
+    "answers": [
+      "Pearl",
+      "Sunset",
+      "Fracture",
+      "Breeze"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel agent a été le premier ajouté après la sortie officielle du 2 juin 2020, le 4 août 2020 ?",
+    "answers": [
+      "Skye",
+      "Yoru",
+      "Astra",
+      "Killjoy"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel agent est arrivé le 16 novembre 2021, entre KAY/O et Neon ?",
+    "answers": [
+      "Chamber",
+      "Fade",
+      "Harbor",
+      "Astra"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel agent a été le dernier ajouté au jeu en 2022 ?",
+    "answers": [
+      "Fade",
+      "Neon",
+      "Harbor",
+      "Gekko"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel agent a été révélé juste avant la grande finale des Champions 2024 ?",
+    "answers": [
+      "Clove",
+      "Tejo",
+      "Waylay",
+      "Vyse"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de crédits coûte la mitrailleuse lourde Odin ?",
+    "answers": [
+      "2 400",
+      "2 900",
+      "3 200",
+      "4 700"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de balles contient le chargeur du Vandal ?",
+    "answers": [
+      "25",
+      "20",
+      "30",
+      "35"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  }
 ]

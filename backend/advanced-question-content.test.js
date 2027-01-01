@@ -134,6 +134,6 @@ test('legacy catalog matches the reviewed clarity corrections without changing t
   // Rebaseline the intentional 2026-12-26 clarity repairs in 32 banks.
   // Untouched rows have a separate pre-repair digest in question-clarity-content.test.js.
   // The added advanced packs are still checked separately above.
-  assert.equal(corpus.sourceDigest, '5a179d54f142dfdb57a8c7057e1d3c2629b0ce749bf3e8974b88a3e6c8df6918');
-  assert.equal(corpus.stats.questions, 40475);
+  assert.equal(corpus.sourceDigest, 'e49583e2352b696e040a8b2cec3d3ab21db0116aaa05e701c3c429451f4376fc');
+  assert.equal(corpus.stats.questions, 41034);
 });
