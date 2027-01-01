@@ -282,7 +282,7 @@
   {
     "text": "Quel lien relationnel correspond à Max Mayfield ?",
     "answers": [
-      "Demi-sœur de Billy Hargrove",
+      "Sœur par alliance de Billy Hargrove",
       "Grand frère d’Erica",
       "Fils de Joyce Byers",
       "Père adoptif d’Onze"
@@ -553,7 +553,7 @@
     "text": "Quel monstre apparaît comme menace principale de la saison 1 ?",
     "answers": [
       "Vecna",
-      "Le Flagelleur mental",
+      "Le Démochien",
       "Le Mind Flayer",
       "Le Démogorgon"
     ],
@@ -1099,7 +1099,7 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quel fast-food Eleven visite-t-elle avec Mike dans la saison 1 ?",
+    "text": "Dans quel restaurant Onze entre-t-elle seule, affamée, au début de la saison 1 ?",
     "answers": [
       "McDonald's",
       "Burger King",
@@ -1275,7 +1275,7 @@
     "difficulty": "facile"
   },
   {
-    "text": "Quel est le surnom donné à Steve Harrington par les fans ?",
+    "text": "Quel surnom désigne Steve Harrington pour son rôle auprès des enfants du groupe ?",
     "answers": [
       "King Steve",
       "Steve le magnifique",
@@ -1286,7 +1286,7 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel frère de Max devient possédé par le Mind Flayer dans la saison 3 ?",
+    "text": "Quel frère par alliance de Max devient possédé par le Mind Flayer dans la saison 3 ?",
     "answers": [
       "Mike Wheeler",
       "Billy Hargrove",
@@ -1308,14 +1308,14 @@
     "difficulty": "facile"
   },
   {
-    "text": "Quel personnage construit un caisson d'isolement sensoriel improvisé ?",
+    "text": "Dans quel lieu le groupe construit-il un caisson d'isolement sensoriel improvisé pour Onze dans la saison 1 ?",
     "answers": [
-      "Hopper et Joyce",
-      "Dustin et Steve",
-      "Murray et Joyce",
-      "Onze et Mike"
+      "Au laboratoire de Hawkins",
+      "Au collège de Hawkins",
+      "Chez les Byers",
+      "À la cabane de Hopper"
     ],
-    "correct": 0,
+    "correct": 1,
     "difficulty": "difficile"
   },
   {
@@ -1451,25 +1451,25 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel personnage prononce souvent 'son of a bitch' dans la série ?",
+    "text": "Quel personnage prononce la réplique « Mornings are for coffee and contemplation » dans la saison 1 ?",
     "answers": [
       "Joyce Byers",
       "Dustin Henderson",
       "Jim Hopper",
       "Steve Harrington"
     ],
-    "correct": 1,
+    "correct": 2,
     "difficulty": "moyen"
   },
   {
-    "text": "Quel est le premier mot qu'Onze prononce dans la série ?",
+    "text": "Quel numéro est tatoué sur le poignet d'Onze ?",
     "answers": [
-      "Papa",
-      "Non",
-      "Mike",
-      "Amis"
+      "008",
+      "001",
+      "010",
+      "011"
     ],
-    "correct": 1,
+    "correct": 3,
     "difficulty": "difficile"
   },
   {
@@ -1506,14 +1506,14 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Dans quel bâtiment les enfants trouvent-ils Onze au début de la série ?",
+    "text": "Où Mike, Dustin et Lucas trouvent-ils Onze pour la première fois ?",
     "answers": [
       "Au laboratoire",
       "Dans les bois",
       "Au restaurant de Benny",
       "Au poste de police"
     ],
-    "correct": 2,
+    "correct": 1,
     "difficulty": "difficile"
   },
   {

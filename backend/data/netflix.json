@@ -510,7 +510,7 @@
     "correct": 0
   },
   {
-    "text": "Dans quel épisode de « Black Mirror » apparaît la ville virtuelle de San Junipero ?",
+    "text": "Quel épisode de « Black Mirror » (saison 3, 2016) raconte la romance entre Yorkie et Kelly dans une ville balnéaire virtuelle ?",
     "answers": [
       "Nosedive",
       "San Junipero",
@@ -1000,8 +1000,13 @@
     "correct": 1
   },
   {
-    "text": "Dans quelle série Netflix un professeur de chimie se met-il à fabriquer de la drogue ?",
-    "answers": ["Breaking Bad", "Ozark", "Narcos", "Better Call Saul"],
+    "text": "Dans quelle série Netflix un conseiller financier blanchit-il l'argent d'un cartel de la drogue dans une région de lacs du Missouri ?",
+    "answers": [
+      "Ozark",
+      "Breaking Bad",
+      "Narcos",
+      "Better Call Saul"
+    ],
     "correct": 0,
     "difficulty": "facile"
   },
@@ -1150,14 +1155,24 @@
     "difficulty": "facile"
   },
   {
-    "text": "Quel ancien agent du FBI interviewe des tueurs en série dans « Mindhunter » ?",
-    "answers": ["Bill Tench", "Holden Ford", "Wendy Carr", "Jim Barney"],
-    "correct": 1,
+    "text": "Quel acteur incarne l'agent du FBI Holden Ford dans « Mindhunter » ?",
+    "answers": [
+      "Jonathan Groff",
+      "Holt McCallany",
+      "Anna Torv",
+      "Cameron Britton"
+    ],
+    "correct": 0,
     "difficulty": "moyen"
   },
   {
-    "text": "Quel créateur de séries est derrière « Mindhunter » et « House of Cards » version Netflix ?",
-    "answers": ["Shonda Rhimes", "Ryan Murphy", "David Fincher", "Vince Gilligan"],
+    "text": "Quel réalisateur a tourné des épisodes de « House of Cards » (version Netflix) et de « Mindhunter » ?",
+    "answers": [
+      "Shonda Rhimes",
+      "Ryan Murphy",
+      "David Fincher",
+      "Vince Gilligan"
+    ],
     "correct": 2,
     "difficulty": "difficile"
   },
@@ -1186,14 +1201,24 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quelle série documentaire Netflix explore les techniques de manipulation mentale de sectes ?",
-    "answers": ["Making a Murderer", "The Keepers", "Tiger King", "Wild Wild Country"],
+    "text": "Quelle série documentaire Netflix de 2018 retrace le conflit entre les disciples d'Osho et les habitants d'une petite ville de l'Oregon ?",
+    "answers": [
+      "Making a Murderer",
+      "The Keepers",
+      "Tiger King",
+      "Wild Wild Country"
+    ],
     "correct": 3,
     "difficulty": "difficile"
   },
   {
-    "text": "Quel film d'horreur Netflix de Mike Flanagan se passe dans une maison hantée ?",
-    "answers": ["The Haunting of Hill House", "Midnight Mass", "The Midnight Club", "Gerald's Game"],
+    "text": "Quelle série d'horreur Netflix de Mike Flanagan, sortie en 2018, suit une fratrie marquée par son enfance dans une maison hantée ?",
+    "answers": [
+      "The Haunting of Hill House",
+      "Midnight Mass",
+      "The Midnight Club",
+      "Gerald's Game"
+    ],
     "correct": 0,
     "difficulty": "difficile"
   },
@@ -1204,9 +1229,14 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quel acteur joue le rôle de Joe Exotic dans la série dramatique « Tiger King » (le documentaire original) ?",
-    "answers": ["Nicolas Cage", "John Cameron Mitchell", "Joe Exotic lui-même", "Jared Leto"],
-    "correct": 2,
+    "text": "Comment s'appelle le parc animalier de Joe Exotic dans le documentaire Netflix « Tiger King » (2020) ?",
+    "answers": [
+      "G.W. Exotic Animal Park",
+      "Tiger Kingdom Park",
+      "Busch Gardens",
+      "Zoo de San Diego"
+    ],
+    "correct": 0,
     "difficulty": "difficile"
   },
   {
@@ -1216,8 +1246,13 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quelle mini-série Netflix raconte l'histoire vraie d'une joueuse d'échecs prodige ?",
-    "answers": ["Le Jeu de la dame", "Inventing Anna", "Unbelievable", "Maid"],
+    "text": "Quelle minisérie Netflix de 2020, adaptée d'un roman, suit une orpheline prodige des échecs dans l'Amérique des années 1950-1960 ?",
+    "answers": [
+      "Le Jeu de la dame",
+      "Inventing Anna",
+      "Unbelievable",
+      "Maid"
+    ],
     "correct": 0,
     "difficulty": "facile"
   },
@@ -1240,14 +1275,24 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quel film d'animation Netflix raconte l'histoire d'un garçon mexicain dans le monde des morts ?",
-    "answers": ["Klaus", "Maya et les Trois", "Le Monstre des mers", "Over the Moon"],
+    "text": "Quel film d'animation Netflix de 2019 raconte l'origine de la légende du Père Noël ?",
+    "answers": [
+      "Klaus",
+      "Les Mitchell contre les machines",
+      "Le Monstre des mers",
+      "Over the Moon"
+    ],
     "correct": 0,
     "difficulty": "difficile"
   },
   {
-    "text": "Dans « Wednesday », quelle créature surnaturelle Wednesday découvre-t-elle dans les bois de Nevermore ?",
-    "answers": ["Un vampire", "Un Hyde", "Un loup-garou", "Un fantôme"],
+    "text": "Dans la saison 1 de « Wednesday », quel type de créature est Tyler Galpin, responsable des attaques de Jericho ?",
+    "answers": [
+      "Un vampire",
+      "Un Hyde (monstre issu de Dr Jekyll et Mr Hyde)",
+      "Un loup-garou",
+      "Un fantôme"
+    ],
     "correct": 1,
     "difficulty": "difficile"
   },
@@ -1264,8 +1309,13 @@
     "difficulty": "facile"
   },
   {
-    "text": "Quelle série d'anthologie horrifique de Mike Flanagan se déroule dans une communauté insulaire ?",
-    "answers": ["Midnight Mass", "The Haunting of Bly Manor", "Archive 81", "Brand New Cherry Flavor"],
+    "text": "Quelle minisérie d'horreur de Mike Flanagan, sortie en 2021, se déroule dans une communauté insulaire isolée ?",
+    "answers": [
+      "Midnight Mass",
+      "The Haunting of Bly Manor",
+      "Archive 81",
+      "Brand New Cherry Flavor"
+    ],
     "correct": 0,
     "difficulty": "difficile"
   },
@@ -1276,14 +1326,24 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quel personnage de « Stranger Things » travaille dans un salon de glaces appelé Scoops Ahoy ?",
-    "answers": ["Dustin Henderson", "Steve Harrington et Robin Buckley", "Lucas Sinclair", "Jonathan Byers"],
+    "text": "Quelle collègue de Steve Harrington travaille avec lui au salon de glaces Scoops Ahoy dans la saison 3 de « Stranger Things » ?",
+    "answers": [
+      "Dustin Henderson",
+      "Robin Buckley",
+      "Lucas Sinclair",
+      "Jonathan Byers"
+    ],
     "correct": 1,
     "difficulty": "moyen"
   },
   {
-    "text": "Quel film Netflix avec Adam Driver raconte une invasion extraterrestre vue par un soldat ?",
-    "answers": ["The Cloverfield Paradox", "Extinction", "65", "Don't Look Up"],
+    "text": "Dans quel film Netflix de 2018, avec Sandra Bullock, des survivants doivent-ils se déplacer les yeux bandés pour échapper à une menace mystérieuse ?",
+    "answers": [
+      "The Cloverfield Paradox",
+      "Extinction",
+      "Bird Box",
+      "Don't Look Up"
+    ],
     "correct": 2,
     "difficulty": "difficile"
   },

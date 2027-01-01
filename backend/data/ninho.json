@@ -310,24 +310,24 @@
     "correct": 1
   },
   {
-    "text": "Quelle certification l'album Destin a-t-il été le premier de Ninho à obtenir ?",
+    "text": "Quelle certification l'album Destin de Ninho a-t-il obtenue en octobre 2020 ?",
     "answers": [
       "Disque d'or",
       "Disque de platine",
       "Disque de diamant",
-      "Victoire de la musique"
+      "Double disque de diamant"
     ],
     "correct": 2
   },
   {
-    "text": "Combien de temps M.I.L.S 3 est-il resté n°1 des ventes en France en 2020 ?",
+    "text": "Environ combien d'exemplaires (équivalent ventes) M.I.L.S 3.0 a-t-il écoulés en France durant sa première semaine, en 2020 ?",
     "answers": [
-      "Une semaine",
-      "Un an",
-      "Près de trois mois",
-      "Deux jours"
+      "Environ 27 000",
+      "Environ 41 600",
+      "Environ 55 000",
+      "Environ 80 000"
     ],
-    "correct": 2
+    "correct": 1
   },
   {
     "text": "Quel album de Ninho est sorti en 2023 ?",
@@ -340,12 +340,12 @@
     "correct": 0
   },
   {
-    "text": "Quel record Ninho a-t-il établi en France en 2023 ?",
+    "text": "Selon Wikipédia en janvier 2026, combien de singles certifiés platine Ninho compte-t-il ?",
     "answers": [
-      "10 Victoires de la musique",
-      "100 concerts à Bercy",
-      "300 singles certifiés",
-      "Le plus long album du rap"
+      "101",
+      "126",
+      "151",
+      "176"
     ],
     "correct": 2
   },
@@ -486,14 +486,14 @@
     "difficulty": "expert"
   },
   {
-    "text": "En 2023, Ninho est devenu le premier rappeur français à posséder combien de disques de diamant ?",
+    "text": "Selon Wikipédia en janvier 2026, combien de projets de Ninho (albums et mixtapes) sont certifiés disque de diamant ?",
     "answers": [
-      "2",
+      "3",
       "4",
-      "7",
-      "10"
+      "5",
+      "7"
     ],
-    "correct": 1,
+    "correct": 2,
     "difficulty": "expert"
   },
   {
@@ -794,7 +794,7 @@
     "difficulty": "medium"
   },
   {
-    "text": "Sur quel album figure « M.I.L.S 2.0 » ?",
+    "text": "Sur quel projet figure « Bavard » ?",
     "answers": [
       "M.I.L.S 2.0",
       "Jefe",
@@ -827,7 +827,7 @@
     "difficulty": "medium"
   },
   {
-    "text": "Sur quel album figure « Jefe » ?",
+    "text": "Sur quel album figure « Mood » ?",
     "answers": [
       "NI",
       "M.I.L.S",
@@ -1075,14 +1075,14 @@
     "difficulty": "facile"
   },
   {
-    "text": "Quel est le surnom que les fans donnent souvent à Ninho ?",
+    "text": "En 2025, en combien de temps la date supplémentaire du 2 mai de Ninho au Stade de France, ajoutée après le premier complet, a-t-elle affiché complet ?",
     "answers": [
-      "Le Boss",
-      "NI",
-      "Le Roi",
-      "Le Patron"
+      "Moins de 2 heures",
+      "Entre 6 et 12 heures",
+      "Plus d'une journée",
+      "Une semaine"
     ],
-    "correct": 1,
+    "correct": 0,
     "difficulty": "facile"
   },
   {
@@ -1152,14 +1152,14 @@
     "difficulty": "facile"
   },
   {
-    "text": "Quel type de certification musicale française est la plus haute ?",
+    "text": "Quel est le niveau de certification le plus élevé obtenu en France par l'album Destin de Ninho ?",
     "answers": [
-      "Disque de diamant",
       "Disque de platine",
-      "Disque d'or",
-      "Disque de double platine"
+      "Disque de diamant",
+      "Double disque de diamant",
+      "Disque d'or"
     ],
-    "correct": 0,
+    "correct": 2,
     "difficulty": "facile"
   },
   {
@@ -1273,14 +1273,14 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Quel rappeur Ninho mentionne-t-il souvent comme influence dans ses interviews ?",
+    "text": "En combien de jours « Lettre à une femme » a-t-il obtenu le single d'or, un record en France ?",
     "answers": [
-      "IAM",
-      "Booba",
-      "Tupac",
-      "Tous ceux-là"
+      "3 jours",
+      "9 jours",
+      "30 jours",
+      "60 jours"
     ],
-    "correct": 2,
+    "correct": 1,
     "difficulty": "moyen"
   },
   {
@@ -1295,14 +1295,14 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Combien de temps environ M.I.L.S 3 est-il resté numéro 1 des ventes en France ?",
+    "text": "Quelle place M.I.L.S 3.0 a-t-il occupée au classement des meilleures ventes d'albums en France en 2020 ?",
     "answers": [
-      "Environ 3 mois",
-      "2 semaines",
-      "6 mois",
-      "1 an"
+      "1re",
+      "2e",
+      "5e",
+      "10e"
     ],
-    "correct": 0,
+    "correct": 1,
     "difficulty": "moyen"
   },
   {
@@ -1361,12 +1361,12 @@
     "difficulty": "moyen"
   },
   {
-    "text": "Combien de disques de diamant Ninho possédait-il fin 2023 ?",
+    "text": "Selon Wikipédia en janvier 2026, combien de singles certifiés disque de diamant Ninho compte-t-il ?",
     "answers": [
-      "2",
-      "3",
-      "4",
-      "6"
+      "63",
+      "78",
+      "93",
+      "108"
     ],
     "correct": 2,
     "difficulty": "moyen"
@@ -1504,14 +1504,14 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quel producteur est particulièrement associé aux beats de Ninho ?",
+    "text": "Selon Wikipédia en janvier 2026, combien de singles certifiés (or, platine, diamant) Ninho compte-t-il, un record en France ?",
     "answers": [
-      "DJ Kore",
-      "Therapy",
-      "Nk.F",
-      "Djaresma"
+      "408",
+      "458",
+      "358",
+      "508"
     ],
-    "correct": 3,
+    "correct": 1,
     "difficulty": "difficile"
   },
   {
@@ -1582,14 +1582,14 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Combien de singles certifiés Ninho avait-il atteints en 2023, un record dans le rap français ?",
+    "text": "Selon Wikipédia en janvier 2026, combien de singles certifiés disque d'or Ninho compte-t-il ?",
     "answers": [
-      "200",
-      "250",
-      "150",
-      "300"
+      "164",
+      "189",
+      "214",
+      "239"
     ],
-    "correct": 3,
+    "correct": 2,
     "difficulty": "difficile"
   },
   {
@@ -1637,7 +1637,7 @@
     "difficulty": "difficile"
   },
   {
-    "text": "Quel titre de Jefe fait référence à un quartier de transport francilien ?",
+    "text": "Quel titre de l'album Jefe porte le nom d'une ligne de transport en commun d'Île-de-France ?",
     "answers": [
       "RER D",
       "Mood",

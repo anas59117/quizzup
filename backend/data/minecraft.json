@@ -210,12 +210,12 @@
     "correct": 0
   },
   {
-    "text": "Quel effet obtient-on généralement en mangeant une pomme dorée ?",
+    "text": "Quels effets obtient-on en mangeant une pomme dorée ?",
     "answers": [
-      "Invisibilité",
-      "Absorption",
-      "Respiration aquatique",
-      "Vision nocturne"
+      "Force et Vitesse",
+      "Régénération et Absorption",
+      "Résistance au feu et Respiration aquatique",
+      "Invisibilité et Vision nocturne"
     ],
     "correct": 1
   },
@@ -460,14 +460,14 @@
     "correct": 1
   },
   {
-    "text": "Quel matériau est utilisé avec une boussole pour fabriquer une carte de localisation ?",
+    "text": "Quel matériau entoure la poudre de redstone dans la recette d'une boussole ?",
     "answers": [
-      "Un fragment d'écho",
-      "Une pépite d'or",
-      "Du papier",
-      "Une membrane de Phantom"
+      "Des lingots d'or",
+      "Des lingots de fer",
+      "Des diamants",
+      "Des pépites d'or"
     ],
-    "correct": 2
+    "correct": 1
   },
   {
     "text": "Quel bloc attire la foudre lorsqu'il est placé en hauteur ?",
@@ -1080,12 +1080,12 @@
     "correct": 1
   },
   {
-    "text": "Quelle créature hostile apparaît uniquement dans les biomes de montagne ?",
+    "text": "Quel type de squelette apparaît dans les biomes glacés et tire des flèches de lenteur ?",
     "answers": [
-      "La chèvre",
-      "Le pillard",
+      "Le Bogged",
+      "Le Wither Squelette",
       "Le Stray",
-      "Le Zombie"
+      "Le Husk"
     ],
     "correct": 2
   },
@@ -1130,12 +1130,12 @@
     "correct": 2
   },
   {
-    "text": "Quel bloc est immunisé à toutes les explosions sauf la Wither ?",
+    "text": "Quel bloc obtient-on en versant de l'eau sur une source de lave ?",
     "answers": [
       "L'obsidienne",
       "Le bedrock",
-      "Les blocs de nétherite",
-      "Le bloc de commande"
+      "Le nétherrack",
+      "La pierre"
     ],
     "correct": 0
   },
@@ -1180,14 +1180,14 @@
     "correct": 2
   },
   {
-    "text": "Quel minerai apparaît exclusivement dans le Nether ?",
+    "text": "Quel minerai, source de nétherite, n'apparaît que dans le Nether ?",
     "answers": [
-      "Débris antiques",
-      "Minerai de quartz",
-      "Les deux",
-      "Aucun des deux"
+      "Les débris antiques",
+      "Le minerai de diamant",
+      "Le minerai d'émeraude",
+      "Le minerai de lapis-lazuli"
     ],
-    "correct": 2
+    "correct": 0
   },
   {
     "text": "Quel bloc permet de stocker neuf lingots de cuivre ?",
@@ -1300,17 +1300,17 @@
     "correct": 2
   },
   {
-    "text": "Quel est le matériau le plus résistant du jeu obtenu en survivant ?",
+    "text": "Quel matériau d'outils et d'armures, obtenu en améliorant du diamant à la table de forge, est le plus durable ?",
     "answers": [
       "Le diamant",
       "La nétherite",
-      "L'obsidienne",
-      "Le bedrock"
+      "L'or",
+      "Le fer"
     ],
     "correct": 1
   },
   {
-    "text": "Quel enchantement permet de ne pas perdre ses niveaux d'expérience en réparant un objet ?",
+    "text": "Quel enchantement permet de réparer un objet grâce à l'expérience ramassée ?",
     "answers": [
       "Raccommodage",
       "Solidité",
@@ -1320,12 +1320,12 @@
     "correct": 0
   },
   {
-    "text": "Quel mob passif vit exclusivement dans les grottes luxuriantes ?",
+    "text": "Dans quel biome les axolotls apparaissent-ils naturellement ?",
     "answers": [
-      "L'Axolotl",
-      "Le Glow Squid",
-      "La grenouille",
-      "Le poisson-globe"
+      "Les grottes luxuriantes",
+      "Les grottes de dripstone",
+      "Le Nether",
+      "Les profondeurs sombres"
     ],
     "correct": 0
   },
@@ -1390,12 +1390,12 @@
     "correct": 0
   },
   {
-    "text": "Quel objet permet de respirer sous l'eau de façon permanente ?",
+    "text": "Quel bloc, activé par une structure de prismarine, permet de respirer sous l'eau aux joueurs proches ?",
     "answers": [
-      "Le conduit (Conduit)",
-      "Le casque en diamant",
-      "La potion de respiration",
-      "L'enchantement Affinité"
+      "Le conduit",
+      "La balise",
+      "Le cœur de la mer",
+      "La lanterne des mers"
     ],
     "correct": 0
   },
@@ -1440,22 +1440,22 @@
     "correct": 0
   },
   {
-    "text": "Quel est le seul bloc que le Wither ne peut pas détruire ?",
+    "text": "Parmi ces blocs, lequel le Wither ne peut-il pas détruire ?",
     "answers": [
+      "La terre",
+      "Le verre",
       "Le bedrock",
-      "L'obsidienne",
-      "Le bloc de nétherite",
-      "Le bloc de commande"
+      "La pierre"
     ],
-    "correct": 0
+    "correct": 2
   },
   {
-    "text": "Quel aliment restaure le plus de points de faim dans Minecraft ?",
+    "text": "Parmi ces plats, lequel restaure le plus de points de faim ?",
     "answers": [
-      "Steak doré",
-      "Ragoût suspect",
-      "Côtelette de porc cuite",
-      "Steak cuit"
+      "Le ragoût de lapin",
+      "Le steak cuit",
+      "La tarte à la citrouille",
+      "Le pain"
     ],
     "correct": 0
   },
