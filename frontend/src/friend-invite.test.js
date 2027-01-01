@@ -11,12 +11,12 @@ afterEach(() => { act(() => root.unmount()); container.remove(); });
 const render = (element) => act(() => root.render(<I18nProvider>{element}</I18nProvider>));
 const social = { friends: [], requests: [], dms: {} };
 
-test('home leads with four starter suggestions without profile card or fabricated levels', () => {
+test('home leads with four most played quizzes without profile card or fabricated levels', () => {
   render(<HomeContent name="Alex" stats={{ level: 7 }} />);
   expect(container.querySelector('.profile-card-v4')).toBeNull();
   expect(container.querySelectorAll('.topics-grid-v4 .tile-v4')).toHaveLength(4);
   expect(container.querySelectorAll('.personal-theme-level')).toHaveLength(0);
-  expect(container.textContent).toContain('Quelques idées pour commencer');
+  expect(container.querySelector('#home-my-themes').textContent).toBe('Les plus joués');
 });
 
 test('empty friends explains the real room invitation and calls actions only on click', () => {
