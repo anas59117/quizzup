@@ -1,0 +1,222 @@
+[
+  {
+    "text": "Comment appelle-t-on le quadrillage formé par les méridiens et les parallèles ?",
+    "answers": [
+      "Le graticule",
+      "Le cadastre",
+      "Le relief",
+      "Le profil topographique"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle coordonnée mesure la position au nord ou au sud de l’équateur ?",
+    "answers": [
+      "La longitude",
+      "La latitude",
+      "L’altitude",
+      "L’azimut"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle coordonnée mesure la position à l’est ou à l’ouest d’un méridien de référence ?",
+    "answers": [
+      "La latitude",
+      "L’altitude",
+      "La longitude",
+      "La pente"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel méridien sert de référence à la longitude zéro ?",
+    "answers": [
+      "Celui de Paris",
+      "Celui de Rome",
+      "Celui de New York",
+      "Celui de Greenwich"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle carte représente une petite zone avec beaucoup de détails ?",
+    "answers": [
+      "Une carte à grande échelle",
+      "Une carte à petite échelle",
+      "Une carte sans échelle",
+      "Un globe terrestre"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Que signifie une échelle de 1:100 000 sur une carte ?",
+    "answers": [
+      "1 cm représente 100 000 km",
+      "1 cm représente 1 km",
+      "1 cm représente 100 km",
+      "1 km représente 100 000 cm"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle partie d’une carte explique ses symboles et ses couleurs ?",
+    "answers": [
+      "Le quadrillage",
+      "Le titre",
+      "La légende",
+      "Le cadre"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle flèche d’une carte indique habituellement une direction cardinale ?",
+    "answers": [
+      "La flèche d’échelle",
+      "La flèche de pente",
+      "La flèche de débit",
+      "La flèche du nord"
+    ],
+    "correct": 3,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel outil représente la Terre sur une surface sphérique ?",
+    "answers": [
+      "Un globe terrestre",
+      "Un plan cadastral",
+      "Un profil topographique",
+      "Une carte routière"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quelle projection est réputée pour préserver les angles locaux, mais agrandir fortement les hautes latitudes ?",
+    "answers": [
+      "La projection de Peters",
+      "La projection de Mercator",
+      "La projection de Mollweide",
+      "La projection gnomonique"
+    ],
+    "correct": 1,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Sur une carte de Mercator, quelle ligne apparaît droite et garde un cap constant ?",
+    "answers": [
+      "Un grand cercle quelconque",
+      "Un parallèle quelconque",
+      "Une loxodromie",
+      "Une isobathe"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Comment appelle-t-on une ligne reliant des points de même profondeur sous l’eau ?",
+    "answers": [
+      "Une isobare",
+      "Une isotherme",
+      "Une courbe de niveau terrestre",
+      "Une isobathe"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle information une carte choroplèthe représente-t-elle par des plages colorées ?",
+    "answers": [
+      "Une valeur statistique par zone",
+      "La direction du vent à chaque point",
+      "Le relief par perspective",
+      "La vitesse d’un véhicule"
+    ],
+    "correct": 0,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Que représente une échelle graphique sur une carte ?",
+    "answers": [
+      "La superficie totale",
+      "Une distance réelle associée à une longueur tracée",
+      "La variation de température",
+      "La profondeur moyenne"
+    ],
+    "correct": 1,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel système utilise notamment latitude et longitude pour situer un point sur Terre ?",
+    "answers": [
+      "Le code postal",
+      "Le classement alphabétique",
+      "Les coordonnées géographiques",
+      "Les fuseaux horaires seuls"
+    ],
+    "correct": 2,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Comment appelle-t-on la transformation de la surface courbe terrestre en carte plane ?",
+    "answers": [
+      "La triangulation",
+      "La généralisation",
+      "La télédétection",
+      "La projection cartographique"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quelle carte montre surtout les frontières des États et des territoires ?",
+    "answers": [
+      "Une carte politique",
+      "Une carte géologique",
+      "Une carte bathymétrique",
+      "Une carte météorologique"
+    ],
+    "correct": 0,
+    "difficulty": "facile"
+  },
+  {
+    "text": "Quel terme désigne la simplification des détails pour rendre une carte lisible à petite échelle ?",
+    "answers": [
+      "La photogrammétrie",
+      "La généralisation cartographique",
+      "La géodésie",
+      "La géolocalisation"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Sur une carte, que suggèrent des courbes de niveau très rapprochées ?",
+    "answers": [
+      "Une plaine parfaitement plate",
+      "Une mer peu profonde",
+      "Une pente forte",
+      "Une latitude élevée"
+    ],
+    "correct": 2,
+    "difficulty": "moyen"
+  },
+  {
+    "text": "Quel type de carte représente la profondeur des fonds marins ?",
+    "answers": [
+      "Une carte linguistique",
+      "Une carte électorale",
+      "Une carte pédologique",
+      "Une carte bathymétrique"
+    ],
+    "correct": 3,
+    "difficulty": "moyen"
+  }
+]

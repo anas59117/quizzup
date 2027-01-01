@@ -10,9 +10,13 @@ const { auditQuizLocalization } = require('./audit-quiz-localization.cjs');
 
 const firstBatchKeys = ['japon', 'egypte_antique', 'grece_antique', 'rome_antique',
   'echecs', 'aviation', 'patisserie', 'meteo', 'volcans', 'insectes'];
-const keys = process.argv.includes('--batch2')
-  ? [...firstBatchKeys, ...require('../../scripts/batch2-topic-metadata.cjs').map(([key]) => key)]
-  : firstBatchKeys;
+const secondBatchKeys = require('../../scripts/batch2-topic-metadata.cjs').map(([key]) => key);
+const thirdBatchKeys = process.argv.includes('--batch3')
+  ? require('../../scripts/batch3-topic-metadata.cjs').map(([key]) => key)
+  : [];
+const keys = process.argv.includes('--batch3')
+  ? [...firstBatchKeys, ...secondBatchKeys, ...thirdBatchKeys]
+  : process.argv.includes('--batch2') ? [...firstBatchKeys, ...secondBatchKeys] : firstBatchKeys;
 const dictionary = JSON.parse(fs.readFileSync(DEFAULT_DICTIONARY_FILE, 'utf8'));
 const englishLabels = require('../data/localization/en-topic-labels.json');
 let added = 0;
@@ -51,7 +55,7 @@ dictionary.review = { ...previousReview, sourceDigest: corpus.sourceDigest,
   dictionaryDigest: crypto.createHash('sha256').update(JSON.stringify(content)).digest('hex'),
   date: new Date().toISOString().slice(0, 10),
   integrity: { ...previousReview.integrity, topics: report.topics, questions: report.questionsChecked },
-  newTopicsReview: { keys, questions: added, scope: 'Ten new bilingual topic packs',
+  newTopicsReview: { keys, questions: added, scope: `${keys.length} new bilingual topic packs`,
     limitation: 'Automated structure and display checks do not prove factual accuracy' } };
 fs.writeFileSync(DEFAULT_DICTIONARY_FILE, JSON.stringify(dictionary) + '\n');
 console.log(JSON.stringify({ topics: keys.length, added, total: report.questionsChecked,
