@@ -548,5 +548,654 @@
   {"text":"Quel surnom Phoebe adopte-t-elle après son mariage avant de reprendre son nom ?","answers":["Regina Phalange","Monana","Princess Consuela Banana-Hammock","Valerie"],"correct":2},
   {"text":"Quel titre porte la chanson du générique de Friends ?","answers":["How You Doin'?","Friends Forever","Central Perk","I'll Be There for You"],"correct":3},
   {"text":"Quel groupe interprète la chanson du générique ?","answers":["The Rembrandts","The Cranberries","The B Sharps","The Monkees"],"correct":0},
-  {"text":"Quel métier Joey accepte-t-il au grand magasin pour présenter un parfum ?","answers":["Caissier","Vendeur de parfum","Agent de sécurité","Mannequin de vitrine"],"correct":1}
+  {"text":"Quel métier Joey accepte-t-il au grand magasin pour présenter un parfum ?","answers":["Caissier","Vendeur de parfum","Agent de sécurité","Mannequin de vitrine"],"correct":1},
+  {
+    "text": "Quel titre portait le premier projet de série (un traitement de sept pages) présenté à NBC en décembre 1993 ?",
+    "answers": [
+      "Central Perk",
+      "Manhattan Nights",
+      "Insomnia Cafe",
+      "Twenty Somethings"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel sous-titre en « The One… » est associé à l'épisode pilote de Friends, notamment sur l'édition DVD ?",
+    "answers": [
+      "The One Where Monica Gets a Roommate",
+      "The One Where Rachel Runs Away",
+      "The One with the Runaway Bride",
+      "The One Where Ross Is Single"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel personnage prononce la toute première réplique de la série, dans le pilote diffusé le 22 septembre 1994 ?",
+    "answers": [
+      "Ross",
+      "Joey",
+      "Chandler",
+      "Monica"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de téléspectateurs américains a réunis la diffusion de « The Last One » le 6 mai 2004, selon les chiffres cités par Wikipedia ?",
+    "answers": [
+      "Environ 42,5 millions",
+      "Environ 35 millions",
+      "Environ 52,5 millions",
+      "Environ 62,5 millions"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel tarif moyen pour 30 secondes de publicité a été atteint lors de la diffusion américaine de « The Last One » en 2004, selon Wikipedia ?",
+    "answers": [
+      "Environ 2 millions de dollars",
+      "Environ 1 million de dollars",
+      "Environ 3 millions de dollars",
+      "Environ 4 millions de dollars"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "En quelle année Friends a-t-elle remporté l'Emmy de la meilleure série comique ?",
+    "answers": [
+      "1996",
+      "2000",
+      "2002",
+      "2003"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice de Friends a remporté en 1998 l'Emmy du meilleur second rôle féminin dans une série comique pour son rôle dans la série ?",
+    "answers": [
+      "Jennifer Aniston",
+      "Courteney Cox",
+      "Christina Pickles",
+      "Lisa Kudrow"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle date le programme spécial « Friends: The Reunion » est-il sorti sur HBO Max ?",
+    "answers": [
+      "13 mai 2021",
+      "27 mai 2021",
+      "23 mars 2020",
+      "12 novembre 2019"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel cachet par épisode chacun des six acteurs principaux a-t-il touché pour les saisons 9 et 10 ?",
+    "answers": [
+      "500 000 dollars",
+      "750 000 dollars",
+      "1 million de dollars",
+      "1,5 million de dollars"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel compositeur, époux de la cocréatrice Marta Kauffman, a composé la musique du générique de Friends ?",
+    "answers": [
+      "Michael Skloff",
+      "Randy Newman",
+      "Mark Mothersbaugh",
+      "Jeff Beal"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur a remporté en 2000 l'Emmy du meilleur acteur invité dans une série comique pour avoir joué Paul Stevens, père d'Elizabeth, dans Friends ?",
+    "answers": [
+      "Tom Selleck",
+      "Bruce Willis",
+      "Brad Pitt",
+      "Gary Oldman"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice a remporté en 2003 l'Emmy de la meilleure actrice invitée dans une série comique pour avoir joué Amy Green, sœur de Rachel, dans Friends ?",
+    "answers": [
+      "Reese Witherspoon",
+      "Susan Sarandon",
+      "Winona Ryder",
+      "Christina Applegate"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel épisode de la saison 1 marque la première apparition de Janice, jouée par Maggie Wheeler ?",
+    "answers": [
+      "The One with the Butt",
+      "The One with the East German Laundry Detergent",
+      "The One with the Candy Hearts",
+      "The One with the Blackout"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One with the Blackout » (saison 1, épisode 7), avec quelle célébrité Chandler se retrouve-t-il coincé dans le vestibule d'un distributeur de billets ?",
+    "answers": [
+      "Jill Goodacre",
+      "Cindy Crawford",
+      "Christy Turlington",
+      "Claudia Schiffer"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One with the Thumb » (saison 1, épisode 3), quelle somme Phoebe obtient-elle d'une entreprise de sodas après avoir trouvé un pouce dans une canette ?",
+    "answers": [
+      "2 000 dollars",
+      "5 000 dollars",
+      "7 000 dollars",
+      "10 000 dollars"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle actrice joue Julie, la nouvelle petite amie de Ross à son retour de Chine, dans « The One with Ross' New Girlfriend » (saison 2, épisode 1) ?",
+    "answers": [
+      "Lucy Liu",
+      "Tia Carrere",
+      "Lauren Holly",
+      "Lauren Tom"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Le double épisode de la saison 2 diffusé le 28 janvier 1996 (« The One After the Super Bowl ») a été programmé après quelle édition du Super Bowl ?",
+    "answers": [
+      "Super Bowl XXVIII",
+      "Super Bowl XXIX",
+      "Super Bowl XXX",
+      "Super Bowl XXXI"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle actrice joue Susie Moss, ancienne camarade de classe de Chandler qui cherche à se venger, dans « The One After the Super Bowl » (saison 2) ?",
+    "answers": [
+      "Julia Roberts",
+      "Meg Ryan",
+      "Sandra Bullock",
+      "Demi Moore"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans « The One Where Dr. Ramoray Dies » (saison 2, épisode 18), comment les scénaristes de la série Des jours et des vies écartent-ils le personnage de Joey, le docteur Drake Ramoray ?",
+    "answers": [
+      "Il est renversé par une ambulance",
+      "Il tombe dans une cage d'ascenseur",
+      "Il se noie dans une piscine",
+      "Il est empoisonné pendant une opération"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans « The One with Phoebe's Husband » (saison 2, épisode 4), pourquoi Phoebe avait-elle autrefois épousé Duncan, un danseur sur glace canadien ?",
+    "answers": [
+      "Pour financer son premier album",
+      "Pour toucher un héritage familial",
+      "Pour le sortir d'une dette de jeu",
+      "Pour l'aider à obtenir une carte verte"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Frank Buffay Jr., le demi-frère de Phoebe, dans « The One with the Bullies » (saison 2, épisode 21) ?",
+    "answers": [
+      "Giovanni Ribisi",
+      "Seth Green",
+      "Jeremy Davies",
+      "Jason Lee"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans « The One with the Football » (saison 3, épisode 9), de quoi est constituée la « Geller Cup » que se disputent Ross et Monica ?",
+    "answers": [
+      "D'un ballon doré dans une vitrine",
+      "D'une chaussure de sport peinte en or",
+      "D'une poupée troll clouée sur une planche",
+      "D'une coupe en plastique remplie de cailloux"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One with the Giant Poking Device » (saison 3, épisode 8), avec quoi les amis fabriquent-ils leur long instrument pour vérifier que l'Ugly Naked Guy est en vie ?",
+    "answers": [
+      "Des porte-manteaux",
+      "Des baguettes chinoises",
+      "Des cannes à pêche",
+      "Des balais scotchés"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One Where Ross and Rachel Take a Break » (saison 3, épisode 15), quel est le prénom de la jeune femme d'un magasin de photocopies que Joey et Chandler convoitent et avec qui Ross passe la nuit ?",
+    "answers": [
+      "Bonnie",
+      "Julie",
+      "Elizabeth",
+      "Chloe"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One with the Morning After » (saison 3, épisode 16), quel personnage apprend à Rachel que Ross a passé la nuit avec une autre femme, juste avant l'arrivée de Ross au Central Perk ?",
+    "answers": [
+      "Gunther",
+      "Janice",
+      "Mr. Treeger",
+      "Estelle"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Tommy, le petit ami de Rachel qui se révèle être un tyran quand il hurle sur le poussin et le canard, dans « The One with the Screamer » (saison 3, épisode 22) ?",
+    "answers": [
+      "Owen Wilson",
+      "Ben Stiller",
+      "Vince Vaughn",
+      "Jack Black"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice, qui épousera Ben Stiller en 2000, joue Bonnie, la femme que Ross fréquente à la fin de la saison 3 ?",
+    "answers": [
+      "Jennifer Love Hewitt",
+      "Alicia Silverstone",
+      "Christine Taylor",
+      "Sarah Michelle Gellar"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur, plus tard marié à Courteney Cox, joue Malcolm dans « The One with the Jam » (saison 3, épisode 3) ?",
+    "answers": [
+      "Jake Gyllenhaal",
+      "Ethan Hawke",
+      "Vince Vaughn",
+      "David Arquette"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Pete Becker, l'homme d'affaires richissime qui fréquente Monica puis se lance dans le combat libre, dans la saison 3 ?",
+    "answers": [
+      "Jon Favreau",
+      "Vince Vaughn",
+      "Kevin Smith",
+      "Ben Affleck"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Kathy, d'abord petite amie de Joey puis de Chandler, dans la saison 4 ?",
+    "answers": [
+      "Jenna Elfman",
+      "Lauren Graham",
+      "Paget Brewster",
+      "Mary McCormack"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans « The One with All the Rugby » (saison 4, épisode 15), dans quel pays Chandler prétend-il être muté pour échapper à Janice ?",
+    "answers": [
+      "Bahreïn",
+      "Yémen",
+      "Oman",
+      "Jordanie"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quels sont les prénoms des triplés que Phoebe met au monde comme mère porteuse (saison 5, épisode 3, « The One Hundredth ») ?",
+    "answers": [
+      "Frank Jr. Jr., Leslie et Chandler",
+      "Frank Jr. Jr., Alice et Chandler",
+      "Frank Jr. Jr., Leslie et Joey",
+      "Ross Jr., Leslie et Chandler"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur britannique joue le passager assis près de Rachel dans l'avion pour Londres, dans « The One with Ross's Wedding » (saison 4, 1998) ?",
+    "answers": [
+      "Hugh Grant",
+      "Rowan Atkinson",
+      "Stephen Fry",
+      "Hugh Laurie"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Selon les flashbacks de l'épisode de la saison 5 diffusé le 19 novembre 1998, à quelle occasion Chandler, âgé de 9 ans, apprend-il le divorce de ses parents ?",
+    "answers": [
+      "La veille de Noël",
+      "Le jour de son anniversaire",
+      "Thanksgiving",
+      "Halloween"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans « The One with Ross' Sandwich » (saison 5, épisode 9), quel surnom porte la tranche de pain imbibée de sauce placée au milieu du sandwich de Thanksgiving de Ross ?",
+    "answers": [
+      "The Gravy Pillow",
+      "The Moist Maker",
+      "The Soggy Layer",
+      "The Juice Keeper"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle actrice, ancienne star de Punky Brewster, joue Katie, la petite amie de Joey qui le frappe, dans « The One with the Girl Who Hits Joey » (saison 5, épisode 15) ?",
+    "answers": [
+      "Soleil Moon Frye",
+      "Alyssa Milano",
+      "Tracey Gold",
+      "Melissa Joan Hart"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle mannequin australienne joue Janine LaCroix, la colocataire de Joey, dans la saison 6 ?",
+    "answers": [
+      "Naomi Campbell",
+      "Cindy Crawford",
+      "Kate Moss",
+      "Elle Macpherson"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One with the Apothecary Table » (saison 6, épisode 11), dans quelle enseigne Rachel a-t-elle en réalité acheté la table qu'elle prétend avoir dénichée aux puces ?",
+    "answers": [
+      "Crate & Barrel",
+      "Pottery Barn",
+      "Restoration Hardware",
+      "Williams-Sonoma"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Jill Green, la sœur de Rachel, dans « The One with Rachel's Sister » (saison 6, épisode 13) ?",
+    "answers": [
+      "Drew Barrymore",
+      "Cameron Diaz",
+      "Reese Witherspoon",
+      "Gwyneth Paltrow"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Elizabeth Stevens, l'étudiante de Ross avec laquelle il sort dans la saison 6 ?",
+    "answers": [
+      "Alexandra Holden",
+      "Mischa Barton",
+      "Kirsten Dunst",
+      "Rachael Leigh Cook"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One with the Routine » (saison 6, épisode 10), à quelle émission télévisée du Nouvel An Janine invite-t-elle Joey, Ross et Monica à assister ?",
+    "answers": [
+      "Saturday Night Live",
+      "Late Night with David Letterman",
+      "The Tonight Show",
+      "Dick Clark's New Year's Rockin' Eve"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One on the Last Night » (saison 6, épisode 6), quel est le nom du jeu inventé par Chandler pour que Joey gagne de l'argent ?",
+    "answers": [
+      "Tokens",
+      "Pennies",
+      "Cups",
+      "Aces"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans « The One with Phoebe's Cookies » (saison 7, épisode 3), quelle recette se cache derrière la prétendue recette secrète de cookies de la grand-mère de Phoebe ?",
+    "answers": [
+      "Les cookies Oreo",
+      "Les cookies Nestlé Toll House",
+      "Les cookies Chips Ahoy!",
+      "Les cookies Pillsbury"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Tag Jones, l'assistant de Rachel chez Ralph Lauren devenu son petit ami, dans la saison 7 ?",
+    "answers": [
+      "Eddie Cahill",
+      "Jason Behr",
+      "Jesse Bradford",
+      "Chris Klein"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle actrice joue Erin, la femme que Rachel et Phoebe tentent de caser avec Joey, dans « The One with Ross' Library Book » (saison 7, épisode 7) ?",
+    "answers": [
+      "Sarah Jessica Parker",
+      "Cynthia Nixon",
+      "Kim Cattrall",
+      "Kristin Davis"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Earl, l'homme que Phoebe essaie d'empêcher de se suicider lors d'un démarchage téléphonique, dans « The One Where Rosita Dies » (saison 7, épisode 13) ?",
+    "answers": [
+      "Michael Richards",
+      "Jason Alexander",
+      "Wayne Knight",
+      "Jerry Seinfeld"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Cecilia Monroe, l'actrice de Des jours et des vies avec laquelle Joey couche, dans « The One with Joey's New Brain » (saison 7, épisode 15) ?",
+    "answers": [
+      "Meryl Streep",
+      "Sigourney Weaver",
+      "Susan Sarandon",
+      "Geena Davis"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Nora Bing, la mère romancière de Chandler, dans la saison 1 (« The One with Mrs. Bing ») ?",
+    "answers": [
+      "Morgan Fairchild",
+      "Joan Collins",
+      "Linda Evans",
+      "Jaclyn Smith"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Melissa, la femme qui nie avoir embrassé Rachel autrefois, dans « The One with Rachel's Big Kiss » (saison 7, épisode 20) ?",
+    "answers": [
+      "Julia Roberts",
+      "Uma Thurman",
+      "Gwyneth Paltrow",
+      "Winona Ryder"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Charles Bing, alias Helena Handbasket, le père de Chandler, dans « The One with Chandler's Dad » (saison 7, épisode 22) ?",
+    "answers": [
+      "Sigourney Weaver",
+      "Glenn Close",
+      "Kathleen Turner",
+      "Sharon Stone"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur britannique joue Richard Crosby, célèbre partenaire de Joey, dans l'épisode du mariage de Monica et Chandler (finale de la saison 7) ?",
+    "answers": [
+      "Ralph Fiennes",
+      "Gary Oldman",
+      "Daniel Day-Lewis",
+      "Anthony Hopkins"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur joue Eric, le fiancé d'Ursula, dans « The One with the Halloween Party » (saison 8, épisode 6) ?",
+    "answers": [
+      "Sean Penn",
+      "Tim Robbins",
+      "Jeff Bridges",
+      "Kevin Bacon"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Parker, le petit ami très enthousiaste de Phoebe, dans la saison 8 ?",
+    "answers": [
+      "Billy Baldwin",
+      "Tom Hanks",
+      "Kevin Kline",
+      "Alec Baldwin"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel jeune acteur joue Ben Geller dans sa dernière apparition, dans « The One Where Joey Dates Rachel » (saison 8, épisode 12, janvier 2002) ?",
+    "answers": [
+      "Haley Joel Osment",
+      "Cole Sprouse",
+      "Frankie Muniz",
+      "Jake Lloyd"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Sandy, le baby-sitter masculin que Ross licencie, dans « The One with the Male Nanny » (saison 9, épisode 6) ?",
+    "answers": [
+      "Ashton Kutcher",
+      "Josh Hartnett",
+      "Freddie Prinze Jr.",
+      "Paul Walker"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel acteur joue Gavin, qui embrasse Rachel sur le balcon lors de sa fête d'anniversaire, dans « The One with Phoebe's Rats » (saison 9, épisode 12) ?",
+    "answers": [
+      "Matthew McConaughey",
+      "Jeremy Piven",
+      "Rob Lowe",
+      "Dermot Mulroney"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle actrice joue Charlie Wheeler, la paléontologue avec qui sortent successivement Joey puis Ross, dans les saisons 9 et 10 ?",
+    "answers": [
+      "Aisha Tyler",
+      "Gabrielle Union",
+      "Halle Berry",
+      "Lisa Bonet"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur joue Mr. Heckles, le voisin du dessous de Monica et Rachel qui se plaint sans cesse du bruit ?",
+    "answers": [
+      "Jon Lovitz",
+      "Larry Hankin",
+      "Fred Willard",
+      "Harry Dean Stanton"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel acteur joue le strip-teaseur sensible qui se met à pleurer à l'enterrement de vie de jeune fille de Phoebe, dans « The One Where the Stripper Cries » (saison 10, épisode 11) ?",
+    "answers": [
+      "Joe Pesci",
+      "Steve Buscemi",
+      "Danny DeVito",
+      "Paul Giamatti"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  }
 ]

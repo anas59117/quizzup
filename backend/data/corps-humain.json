@@ -99,5 +99,654 @@
   { "text": "Quel muscle sépare la poitrine de l'abdomen et est essentiel à la respiration ?", "answers": ["Le diaphragme", "Le grand pectoral", "Les intercostaux seuls", "L'abdomen transverse"], "correct": 0 },
   { "text": "Quelle partie de l'oreille interne est responsable de l'équilibre ?", "answers": ["Le tympan", "Les canaux semi-circulaires", "Le marteau", "La trompe d'Eustache"], "correct": 1 },
   { "text": "Quelle membrane fine vibre pour transmettre le son dans l'oreille ?", "answers": ["La cochlée", "Le tympan", "L'étrier", "L'enclume"], "correct": 1 },
-  { "text": "Quelle structure en forme de spirale dans l'oreille interne transforme les vibrations en signaux nerveux ?", "answers": ["Le tympan", "La cochlée", "Le vestibule", "L'étrier"], "correct": 1 }
+  { "text": "Quelle structure en forme de spirale dans l'oreille interne transforme les vibrations en signaux nerveux ?", "answers": ["Le tympan", "La cochlée", "Le vestibule", "L'étrier"], "correct": 1 },
+  {
+    "text": "Combien de paires de nerfs crâniens l'être humain possède-t-il ?",
+    "answers": [
+      "12",
+      "10",
+      "14",
+      "31"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel numéro porte le nerf vague dans la classification des paires de nerfs crâniens ?",
+    "answers": [
+      "IX",
+      "X",
+      "XI",
+      "XII"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de paires de nerfs rachidiens (spinaux) partent de la moelle épinière humaine ?",
+    "answers": [
+      "27",
+      "29",
+      "31",
+      "33"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel os du cou, en forme de U, n'est articulé directement à aucun autre os du squelette ?",
+    "answers": [
+      "Le sacrum",
+      "L'atlas",
+      "Le sternum",
+      "L'os hyoïde"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le plus volumineux des os du tarse (pied) ?",
+    "answers": [
+      "Le calcanéum",
+      "Le talus",
+      "Le cuboïde",
+      "Le naviculaire"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien d'os compte une main humaine adulte, poignet (carpe) inclus et sans compter les os sésamoïdes ?",
+    "answers": [
+      "23",
+      "27",
+      "31",
+      "35"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien d'os compte un pied humain adulte, sans compter les os sésamoïdes ?",
+    "answers": [
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel muscle est généralement considéré comme le plus volumineux du corps humain ?",
+    "answers": [
+      "Le grand dorsal",
+      "Le grand pectoral",
+      "Le deltoïde",
+      "Le grand fessier"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel muscle est le plus long du corps humain ?",
+    "answers": [
+      "Le couturier (sartorius)",
+      "Le droit fémoral",
+      "Le biceps fémoral",
+      "Le psoas"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel muscle squelettique est généralement cité comme le plus petit du corps humain ?",
+    "answers": [
+      "Le masséter",
+      "Le stapédien",
+      "Le temporal",
+      "Le platysma"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le nerf le plus volumineux du corps humain ?",
+    "answers": [
+      "Le nerf fémoral",
+      "Le nerf radial",
+      "Le nerf sciatique",
+      "Le nerf médian"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle hormone, sécrétée surtout par les adipocytes, informe le cerveau de l'état des réserves de graisse ?",
+    "answers": [
+      "La ghréline",
+      "La sécrétine",
+      "La gastrine",
+      "La leptine"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle hormone, libérée par la posthypophyse, favorise la réabsorption d'eau par les reins ?",
+    "answers": [
+      "L'hormone antidiurétique (ADH)",
+      "Le glucagon",
+      "La calcitonine",
+      "La parathormone"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de glandes parathyroïdes la plupart des êtres humains possèdent-ils ?",
+    "answers": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel organite cellulaire contient des enzymes hydrolytiques qui dégradent les déchets et débris de la cellule ?",
+    "answers": [
+      "L'appareil de Golgi",
+      "Le ribosome",
+      "Le lysosome",
+      "Le centrosome"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Outre le noyau, quel organite de la cellule humaine possède son propre ADN ?",
+    "answers": [
+      "Le lysosome",
+      "L'appareil de Golgi",
+      "Le réticulum endoplasmique",
+      "La mitochondrie"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Chez l'adulte, où sont produits principalement les globules rouges ?",
+    "answers": [
+      "Dans la moelle osseuse rouge",
+      "Dans le foie",
+      "Dans la rate",
+      "Dans le thymus"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est la durée de vie moyenne d'un globule rouge humain dans la circulation ?",
+    "answers": [
+      "Environ 30 jours",
+      "Environ 120 jours",
+      "Environ 240 jours",
+      "Environ 1 an"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Chez l'adulte sain, quel type de globule blanc est le plus abondant dans le sang ?",
+    "answers": [
+      "Le lymphocyte",
+      "Le monocyte",
+      "Le polynucléaire neutrophile",
+      "Le polynucléaire éosinophile"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment s'appelle la valve cardiaque située entre l'oreillette gauche et le ventricule gauche ?",
+    "answers": [
+      "La valve tricuspide",
+      "La valve aortique",
+      "La valve pulmonaire",
+      "La valve mitrale"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle structure du cœur donne normalement le rythme de base des battements ?",
+    "answers": [
+      "Le nœud sinusal",
+      "Le faisceau de His",
+      "Le réseau de Purkinje",
+      "Les cordages tendineux"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est la plus grosse veine du corps humain par son diamètre ?",
+    "answers": [
+      "La veine porte",
+      "La veine cave inférieure",
+      "La veine jugulaire interne",
+      "La veine fémorale"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelles cellules des îlots de Langerhans sécrètent l'insuline ?",
+    "answers": [
+      "Les cellules alpha",
+      "Les cellules delta",
+      "Les cellules bêta",
+      "Les cellules PP"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de lobes compte le poumon gauche humain ?",
+    "answers": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle substance sécrétée par les pneumocytes de type II empêche l'affaissement des alvéoles pulmonaires ?",
+    "answers": [
+      "Le surfactant",
+      "Le sébum",
+      "La mucine",
+      "La kératine"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel ligament du genou limite surtout le glissement du tibia vers l'avant par rapport au fémur ?",
+    "answers": [
+      "Le ligament croisé postérieur",
+      "Le ligament croisé antérieur",
+      "Le ligament collatéral médial",
+      "Le ligament patellaire"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle structure du lobe temporal médian est essentielle à la formation de nouveaux souvenirs déclaratifs ?",
+    "answers": [
+      "Le cervelet",
+      "Le noyau caudé",
+      "L'hippocampe",
+      "Le bulbe olfactif"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus grand os sésamoïde du corps humain ?",
+    "answers": [
+      "Le pisiforme",
+      "Le talus",
+      "Le coccyx",
+      "La rotule"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelles structures des ventricules cérébraux produisent l'essentiel du liquide cérébrospinal ?",
+    "answers": [
+      "Les plexus choroïdes",
+      "Les granulations arachnoïdiennes",
+      "Les corps mamillaires",
+      "Les noyaux gris centraux"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle méninge est en contact direct avec la surface du cerveau ?",
+    "answers": [
+      "La dure-mère",
+      "La pie-mère",
+      "L'arachnoïde",
+      "La faux du cerveau"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelles cellules forment la gaine de myéline des nerfs du système nerveux périphérique ?",
+    "answers": [
+      "Les oligodendrocytes",
+      "Les astrocytes",
+      "Les cellules de Schwann",
+      "Les cellules microgliales"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment nomme-t-on la propagation de l'influx nerveux d'un nœud de Ranvier au suivant le long d'un axone myélinisé ?",
+    "answers": [
+      "La conduction synaptique",
+      "La conduction tétanique",
+      "La conduction péristaltique",
+      "La conduction saltatoire"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "La maladie de Parkinson est liée à la dégénérescence de quels neurones de la substance noire ?",
+    "answers": [
+      "Les neurones dopaminergiques",
+      "Les neurones cholinergiques",
+      "Les neurones GABAergiques",
+      "Les neurones sérotoninergiques"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle petite zone de la rétine offre la meilleure acuité visuelle ?",
+    "answers": [
+      "La papille optique",
+      "L'ora serrata",
+      "La fovéa",
+      "La choroïde"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Environ combien de gènes codant des protéines contient le génome humain ?",
+    "answers": [
+      "2 000",
+      "100 000",
+      "200 000",
+      "20 000"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de muscles extrinsèques mobilisent chaque globe oculaire humain ?",
+    "answers": [
+      "6",
+      "4",
+      "8",
+      "10"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel organe de la cochlée contient les cellules ciliées sensorielles de l'audition ?",
+    "answers": [
+      "La macule de l'utricule",
+      "L'organe de Corti",
+      "L'ampoule d'un canal semi-circulaire",
+      "La fenêtre ovale"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel conduit relie l'oreille moyenne au rhinopharynx et équilibre les pressions de part et d'autre du tympan ?",
+    "answers": [
+      "Le conduit auditif externe",
+      "L'aqueduc de Sylvius",
+      "La trompe d'Eustache",
+      "Le canal cochléaire"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelles papilles linguales, disposées en V à l'arrière de la langue, sont les plus volumineuses ?",
+    "answers": [
+      "Les papilles filiformes",
+      "Les papilles fongiformes",
+      "Les papilles foliées",
+      "Les papilles caliciformes"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de molaires, dents de sagesse comprises, compte une denture adulte complète ?",
+    "answers": [
+      "12",
+      "8",
+      "16",
+      "20"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel type de cellule représente la grande majorité des cellules de l'épiderme ?",
+    "answers": [
+      "Les mélanocytes",
+      "Les kératinocytes",
+      "Les cellules de Langerhans",
+      "Les cellules de Merkel"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle protéine est la plus abondante du corps humain en masse ?",
+    "answers": [
+      "La kératine",
+      "L'actine",
+      "Le collagène",
+      "L'albumine"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelles paires de côtes sont qualifiées de « flottantes » ?",
+    "answers": [
+      "Les 7e et 8e",
+      "Les 9e et 10e",
+      "Les 10e et 11e",
+      "Les 11e et 12e"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle vitamine est indispensable à la synthèse hépatique de plusieurs facteurs de coagulation ?",
+    "answers": [
+      "La vitamine K",
+      "La vitamine A",
+      "La vitamine D",
+      "La vitamine E"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle substance sécrétée par l'estomac est indispensable à l'absorption de la vitamine B12 ?",
+    "answers": [
+      "La pepsine",
+      "Le facteur intrinsèque",
+      "La gastrine",
+      "La lipase gastrique"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle proportion approximative du volume sanguin est constituée par le plasma ?",
+    "answers": [
+      "25 %",
+      "40 %",
+      "55 %",
+      "75 %"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle portion du tube digestif se déversent la bile et le suc pancréatique ?",
+    "answers": [
+      "Le jéjunum",
+      "L'iléon",
+      "Le côlon ascendant",
+      "Le duodénum"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle portion du gros intestin porte l'appendice vermiforme ?",
+    "answers": [
+      "Le caecum",
+      "Le côlon sigmoïde",
+      "Le côlon transverse",
+      "Le rectum"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Environ combien de néphrons contient en moyenne un rein humain adulte ?",
+    "answers": [
+      "100 000",
+      "1 million",
+      "10 millions",
+      "100 millions"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel organe produit l'essentiel de l'érythropoïétine (EPO) chez l'adulte ?",
+    "answers": [
+      "Le foie",
+      "La rate",
+      "Le rein",
+      "Le pancréas"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel oligo-élément est un constituant indispensable des hormones thyroïdiennes T3 et T4 ?",
+    "answers": [
+      "Le fluor",
+      "Le cobalt",
+      "Le cuivre",
+      "L'iode"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel antigène des globules rouges détermine le caractère Rhésus positif (Rh+) ?",
+    "answers": [
+      "L'antigène D",
+      "L'antigène A",
+      "L'antigène B",
+      "L'antigène H"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Que contient un cordon ombilical normal ?",
+    "answers": [
+      "Deux veines et une artère",
+      "Deux artères et une veine",
+      "Deux artères et deux veines",
+      "Une artère et une veine"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle hormone hypophysaire déclenche l'ovulation par un pic de sécrétion au milieu du cycle ?",
+    "answers": [
+      "La prolactine",
+      "La FSH",
+      "La LH",
+      "L'ocytocine"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quels lymphocytes se différencient en plasmocytes producteurs d'anticorps ?",
+    "answers": [
+      "Les lymphocytes T CD8",
+      "Les lymphocytes NK",
+      "Les lymphocytes T CD4",
+      "Les lymphocytes B"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle classe d'immunoglobulines est la plus abondante dans le sérum sanguin de l'adulte ?",
+    "answers": [
+      "Les IgG",
+      "Les IgA",
+      "Les IgE",
+      "Les IgM"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Chez un adulte sain au repos, quelle variation sanguine est le principal stimulus de la ventilation ?",
+    "answers": [
+      "Une baisse de l'oxygène",
+      "Une hausse du gaz carbonique",
+      "Une baisse du glucose",
+      "Une hausse du sodium"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le volume courant moyen d'un adulte au repos, en millilitres d'air par respiration ?",
+    "answers": [
+      "150 mL",
+      "300 mL",
+      "500 mL",
+      "1 500 mL"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Combien de molécules de dioxygène une molécule d'hémoglobine peut-elle fixer au maximum ?",
+    "answers": [
+      "1",
+      "2",
+      "8",
+      "4"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  }
 ]

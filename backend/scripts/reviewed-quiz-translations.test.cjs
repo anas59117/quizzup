@@ -47,7 +47,7 @@ test('domain corrections preserve scientific meaning and localized character ide
 
 test('all legacy and advanced Science questions have reviewed prompts and four choices with canonical scoring and image metadata', () => {
   const localizer = createQuestionLocalizer({ version: 1, language: 'en', ...overrides });
-  assert.equal(CATEGORIES.science.questions.length, 50 + (require('../advanced-question-content').science || []).length);
+  assert.equal(CATEGORIES.science.questions.length, 50 + 58 + (require('../advanced-question-content').science || []).length);
   for (const q of CATEGORIES.science.questions) {
     const en = localizer.localizeQuestion({ ...q, category: 'Science' }, 'en', 'science');
     assert.notEqual(en.text, q.text);

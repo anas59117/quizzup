@@ -1158,5 +1158,665 @@
   { "text": "Quel animal est capable de courir sur l'eau grâce à sa vitesse et ses pattes spéciales ?", "answers": ["Le gecko", "Le basilic vert", "La gerris", "Le crapaud"], "correct": 1, "difficulty": "difficile" },
   { "text": "Quel est le plus petit oiseau du monde ?", "answers": ["Le roitelet huppé", "Le colibri d'Elena", "Le troglodyte mignon", "Le mésange bleue"], "correct": 1, "difficulty": "moyen" },
   { "text": "Quel animal possède le plus long intestin par rapport à sa taille ?", "answers": ["Le chat", "Le chien", "Le mouton", "Le cheval"], "correct": 2, "difficulty": "difficile" },
-  { "text": "Quel mammifère africain est le plus dangereux pour l'homme en nombre de victimes ?", "answers": ["Le lion", "Le crocodile", "L'hippopotame", "L'éléphant"], "correct": 2, "difficulty": "moyen" }
+  { "text": "Quel mammifère africain est le plus dangereux pour l'homme en nombre de victimes ?", "answers": ["Le lion", "Le crocodile", "L'hippopotame", "L'éléphant"], "correct": 2, "difficulty": "moyen" },
+  {
+    "text": "Parmi les reptiles non aviens actuels, quel groupe possède un cœur à quatre cavités entièrement cloisonnées ?",
+    "answers": [
+      "Les tortues",
+      "Les serpents",
+      "Les crocodiliens",
+      "Les varans"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le plus proche parent vivant de l'okapi ?",
+    "answers": [
+      "Le zèbre",
+      "La girafe",
+      "Le tapir",
+      "Le buffle d'Afrique"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Parmi ces animaux, lequel est le plus proche parent vivant du daman des rochers ?",
+    "answers": [
+      "Le lapin",
+      "Le capybara",
+      "Le cochon d'Inde",
+      "L'éléphant"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Combien de vertèbres cervicales possède une girafe adulte ?",
+    "answers": [
+      "Sept",
+      "Neuf",
+      "Douze",
+      "Quatorze"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Chez l'ornithorynque, sur quelle partie du corps le mâle porte-t-il un éperon venimeux ?",
+    "answers": [
+      "Sur les pattes antérieures",
+      "Sur les pattes postérieures",
+      "À la base de la queue",
+      "Sur le bec"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus grand marsupial vivant ?",
+    "answers": [
+      "Le wombat commun",
+      "Le diable de Tasmanie",
+      "Le kangourou roux",
+      "Le koala"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus grand marsupial carnivore vivant ?",
+    "answers": [
+      "Le diable de Tasmanie",
+      "Le quoll tacheté",
+      "Le numbat",
+      "Le dunnart à queue grasse"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle espèce de manchot est la plus petite ?",
+    "answers": [
+      "Le manchot papou",
+      "Le manchot de Humboldt",
+      "Le gorfou sauteur",
+      "Le manchot pygmée"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel oiseau est réputé effectuer la plus longue migration annuelle, d'un pôle à l'autre ?",
+    "answers": [
+      "L'hirondelle rustique",
+      "La sterne arctique",
+      "La cigogne blanche",
+      "L'oie cendrée"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel oiseau européen a été montré, par des enregistreurs embarqués (étude de 2016), capable de rester en vol sans se poser pendant environ dix mois ?",
+    "answers": [
+      "Le pigeon ramier",
+      "Le goéland argenté",
+      "Le martinet noir",
+      "Le faucon crécerelle"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment nomme-t-on le fait de voler la proie d'un autre animal, pratiqué par les frégates aux dépens d'autres oiseaux marins ?",
+    "answers": [
+      "Le kleptoparasitisme",
+      "Le commensalisme",
+      "L'amensalisme",
+      "Le mimétisme batésien"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment nomme-t-on le comportement du coucou gris qui fait élever ses petits par d'autres espèces d'oiseaux ?",
+    "answers": [
+      "Le commensalisme",
+      "Le mutualisme",
+      "La prédation de nid",
+      "Le parasitisme de couvée"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Comment nomme-t-on le mimétisme par lequel une espèce inoffensive imite l'apparence d'une espèce dangereuse ou toxique ?",
+    "answers": [
+      "Le mimétisme müllérien",
+      "Le mimétisme batésien",
+      "Le mimétisme agressif",
+      "La crypsis"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel marsupial australien produit des excréments de forme cubique ?",
+    "answers": [
+      "Le koala",
+      "Le quokka",
+      "Le wombat",
+      "Le diable de Tasmanie"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Chez l'abeille domestique, de quel type d'œuf naît un faux-bourdon (mâle) ?",
+    "answers": [
+      "D'un œuf non fécondé",
+      "D'un œuf fécondé nourri de pollen",
+      "D'un œuf pondu par une ouvrière fécondée",
+      "D'un œuf fécondé par deux mâles"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est la durée du cycle de vie des cigales périodiques nord-américaines du genre Magicicada ?",
+    "answers": [
+      "7 ou 11 ans",
+      "9 ou 15 ans",
+      "5 ou 19 ans",
+      "13 ou 17 ans"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel insecte a été démontré, en 2013, s'orienter en utilisant la Voie lactée ?",
+    "answers": [
+      "L'abeille charpentière",
+      "Le scarabée bousier",
+      "Le criquet pèlerin",
+      "La libellule empereur"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel coléoptère projette un jet de liquide brûlant issu d'une réaction chimique dans des glandes spécialisées ?",
+    "answers": [
+      "Le coléoptère bombardier",
+      "Le lucane cerf-volant",
+      "La coccinelle à sept points",
+      "Le capricorne"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Dans quelle zone océanique l'anguille européenne est-elle supposée se reproduire ?",
+    "answers": [
+      "La mer du Nord",
+      "La mer des Caraïbes",
+      "La mer des Sargasses",
+      "La mer d'Arabie"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel poisson, longtemps cru disparu depuis la fin du Crétacé, a été redécouvert vivant en 1938 au large de l'Afrique du Sud ?",
+    "answers": [
+      "Le dipneuste",
+      "L'esturgeon",
+      "Le poisson-scie",
+      "Le cœlacanthe"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle est la plus grande espèce de raie ?",
+    "answers": [
+      "La raie manta géante",
+      "La raie pastenague commune",
+      "La raie aigle",
+      "La raie électrique"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus lourd des poissons osseux actuels ?",
+    "answers": [
+      "Le thon rouge",
+      "Le poisson-lune",
+      "Le marlin bleu",
+      "Le mérou géant"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel ordre de mammifères marins regroupe les lamantins et les dugongs ?",
+    "answers": [
+      "Les pinnipèdes",
+      "Les cétacés",
+      "Les siréniens",
+      "Les mustélidés"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "À quelle famille appartient l'orque ?",
+    "answers": [
+      "Les phocœnidés",
+      "Les balénidés",
+      "Les physétéridés",
+      "Les delphinidés"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mammifère détient le record estimé de longévité, au-delà de 200 ans ?",
+    "answers": [
+      "La baleine boréale",
+      "Le rorqual bleu",
+      "L'éléphant d'Asie",
+      "Le cachalot"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle substance, prisée en parfumerie, se forme dans l'intestin du cachalot ?",
+    "answers": [
+      "Le castoréum",
+      "L'ambre gris",
+      "Le musc",
+      "La civette"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Parmi les félins des Amériques, lequel possède l'aire de répartition la plus vaste, du Canada à la Patagonie ?",
+    "answers": [
+      "Le jaguar",
+      "Le lynx roux",
+      "Le puma",
+      "L'ocelot"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus petit canidé du monde ?",
+    "answers": [
+      "Le renard polaire",
+      "Le renard véloce",
+      "Le renard roux",
+      "Le fennec"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus petit primate du monde, vivant à Madagascar ?",
+    "answers": [
+      "Le microcèbe de Madame Berthe",
+      "Le ouistiti pygmée",
+      "Le tarsier des Philippines",
+      "Le galago de Demidoff"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Dans quel pays vivent à l'état sauvage les bonobos, à l'exclusion de tout autre pays ?",
+    "answers": [
+      "La Tanzanie",
+      "La République démocratique du Congo",
+      "Le Cameroun",
+      "Le Gabon"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel lémurien de Madagascar utilise un long doigt grêle pour extraire des larves sous l'écorce ?",
+    "answers": [
+      "L'indri",
+      "Le sifaka de Verreaux",
+      "L'aye-aye",
+      "Le maki catta"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel petit rongeur d'Afrique de l'Est vit en colonies eusociales avec une seule femelle reproductrice ?",
+    "answers": [
+      "Le hamster doré",
+      "Le rat de Gambie",
+      "La gerbille de Mongolie",
+      "Le rat-taupe nu"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel reptile de Nouvelle-Zélande est le dernier représentant vivant de l'ordre des rhynchocéphales ?",
+    "answers": [
+      "Le tuatara",
+      "Le gecko de Duvaucel",
+      "Le scinque d'Otago",
+      "Le varan de Gould"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Chez de nombreuses tortues marines, qu'est-ce qui détermine le sexe des embryons ?",
+    "answers": [
+      "L'humidité du sable",
+      "La température d'incubation",
+      "La profondeur du nid",
+      "La phase de la lune"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus long serpent venimeux du monde ?",
+    "answers": [
+      "Le mamba noir",
+      "Le bushmaster",
+      "Le cobra royal",
+      "Le taïpan du désert"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel serpent terrestre détient, selon les tests de DL50 sous-cutanée sur souris, le venin le plus toxique ?",
+    "answers": [
+      "Le mamba noir",
+      "Le cobra royal",
+      "La vipère heurtante",
+      "Le taïpan du désert"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le serpent le plus lourd du monde ?",
+    "answers": [
+      "L'anaconda vert",
+      "Le python réticulé",
+      "Le python birman",
+      "Le boa constricteur"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel lézard des Galápagos est le seul lézard actuel à se nourrir en mer ?",
+    "answers": [
+      "L'iguane vert",
+      "L'iguane marin",
+      "Le basilic à crête",
+      "Le dragon d'eau chinois"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Chez quel amphibien européen le mâle porte-t-il les œufs enroulés autour de ses pattes postérieures ?",
+    "answers": [
+      "Le sonneur à ventre jaune",
+      "Le pélodyte ponctué",
+      "L'alyte accoucheur",
+      "Le crapaud calamite"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus grand amphibien vivant ?",
+    "answers": [
+      "La grenouille goliath",
+      "Le crapaud-buffle",
+      "L'axolotl",
+      "La salamandre géante de Chine"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle araignée européenne construit sous l'eau une cloche de soie remplie d'air ?",
+    "answers": [
+      "L'argyronète",
+      "L'épeire diadème",
+      "La tégénaire domestique",
+      "La saltique"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel est le plus lourd arthropode terrestre actuel ?",
+    "answers": [
+      "La mygale Goliath",
+      "Le crabe de cocotier",
+      "La scolopendre géante",
+      "Le scarabée Hercule"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment s'appelle l'organe râpeur que les escargots et les limaces utilisent pour racler leur nourriture ?",
+    "answers": [
+      "Le rostre",
+      "Le manteau",
+      "La radula",
+      "Le byssus"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le mollusque bivalve vivant le plus lourd ?",
+    "answers": [
+      "L'huître perlière",
+      "Le pétoncle",
+      "La coquille Saint-Jacques",
+      "Le bénitier géant"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Comment nomme-t-on les algues microscopiques vivant en symbiose dans les tissus des coraux constructeurs de récifs ?",
+    "answers": [
+      "Les zooxanthelles",
+      "Les diatomées",
+      "Les cyanobactéries",
+      "Les coccolithophores"
+    ],
+    "correct": 0,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quelle petite méduse est capable de revenir au stade de polype après avoir atteint la maturité ?",
+    "answers": [
+      "Chironex fleckeri",
+      "Turritopsis dohrnii",
+      "Cyanea capillata",
+      "Pelagia noctiluca"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel organisme marin, souvent pris pour une méduse, est en réalité une colonie d'individus spécialisés ?",
+    "answers": [
+      "La méduse lune",
+      "La méduse-boîte",
+      "La physalie",
+      "La cassiopée"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel oiseau possède une langue très longue dont la base s'enroule autour du crâne ?",
+    "answers": [
+      "Le toucan",
+      "Le martin-pêcheur",
+      "Le perroquet",
+      "Le pic"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel corvidé a réussi le test du miroir lors d'une étude publiée en 2008 ?",
+    "answers": [
+      "La pie bavarde",
+      "Le corbeau freux",
+      "Le geai des chênes",
+      "Le choucas des tours"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel oiseau de Nouvelle-Calédonie fabrique des outils en crochet à partir de brindilles ?",
+    "answers": [
+      "Le kagou huppé",
+      "Le corbeau calédonien",
+      "Le martin triste",
+      "Le cacatoès à huppe jaune"
+    ],
+    "correct": 1,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel mammifère détient le record de plongée en apnée, avec un enregistrement de 2 992 m de profondeur publié en 2014 ?",
+    "answers": [
+      "Le cachalot",
+      "L'éléphant de mer austral",
+      "La baleine à bec de Cuvier",
+      "Le phoque de Weddell"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel naturaliste britannique a donné son nom à la ligne biogéographique passant entre Bali et Lombok ?",
+    "answers": [
+      "Charles Darwin",
+      "Thomas Huxley",
+      "Henry Bates",
+      "Alfred Russel Wallace"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Quel est le plus grand mammifère carnivore terrestre actuel de Madagascar, apparenté aux mangoustes ?",
+    "answers": [
+      "Le fossa",
+      "La genette commune",
+      "Le tenrec rayé",
+      "Le maki catta"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel groupe de mammifères d'Amérique rassemble les paresseux, les tatous et les fourmiliers ?",
+    "answers": [
+      "Les afrothériens",
+      "Les xénarthres",
+      "Les laurasiathériens",
+      "Les monotrèmes"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quelle règle écologique énonce qu'au sein d'un groupe apparenté, les individus des climats froids tendent à être plus grands ?",
+    "answers": [
+      "La règle d'Allen",
+      "La règle de Gloger",
+      "La règle de Bergmann",
+      "La règle de Cope"
+    ],
+    "correct": 2,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Comment nomme-t-on le comportement consistant à feindre la mort face à un prédateur, comme le fait l'opossum ?",
+    "answers": [
+      "La torpeur",
+      "L'aposématisme",
+      "La diapause",
+      "La thanatose"
+    ],
+    "correct": 3,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Lequel de ces animaux appartient au groupe des afrothériens ?",
+    "answers": [
+      "L'oryctérope du Cap",
+      "Le pangolin",
+      "Le tamanoir",
+      "Le tatou"
+    ],
+    "correct": 0,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel oiseau sud-américain, à jabot fermenteur, a des poussins munis de griffes sur les ailes ?",
+    "answers": [
+      "Le toucan",
+      "Le hoazin",
+      "Le tangara",
+      "Le jabiru"
+    ],
+    "correct": 1,
+    "difficulty": "expert"
+  },
+  {
+    "text": "Quel éthologue a décrit l'imprégnation chez les oisons dans les années 1930 ?",
+    "answers": [
+      "Jane Goodall",
+      "Ivan Pavlov",
+      "Konrad Lorenz",
+      "Burrhus Skinner"
+    ],
+    "correct": 2,
+    "difficulty": "difficile"
+  },
+  {
+    "text": "Comment nomme-t-on l'état de torpeur adopté par certains animaux pendant la saison chaude et sèche ?",
+    "answers": [
+      "L'hibernation",
+      "La mue",
+      "La thermorégulation",
+      "L'estivation"
+    ],
+    "correct": 3,
+    "difficulty": "difficile"
+  }
 ]

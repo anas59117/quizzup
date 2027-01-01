@@ -406,5 +406,746 @@
     "difficulty": "hard",
     "angle": "lettres",
     "fact": "edmond-rostand"
+  },
+  {
+    "text": "Quel roi de France a fait édifier la Sainte-Chapelle de Paris, consacrée en 1248, pour abriter la couronne d'épines ?",
+    "answers": [
+      "Philippe Auguste",
+      "Philippe le Bel",
+      "Louis IX (Saint Louis)",
+      "Charles V"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-1"
+  },
+  {
+    "text": "Quel architecte a conçu la pyramide de verre de la cour Napoléon du Louvre, inaugurée en 1989 ?",
+    "answers": [
+      "Jean Nouvel",
+      "Ieoh Ming Pei",
+      "Renzo Piano",
+      "Dominique Perrault"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-2"
+  },
+  {
+    "text": "En quelle année Louis XIV a-t-il officiellement installé la cour et le gouvernement au château de Versailles ?",
+    "answers": [
+      "1661",
+      "1670",
+      "1676",
+      "1682"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-3"
+  },
+  {
+    "text": "Quelle cité fortifiée de l'Aude a été restaurée au XIXe siècle sous la direction de Viollet-le-Duc ?",
+    "answers": [
+      "Carcassonne",
+      "Aigues-Mortes",
+      "Provins",
+      "Saint-Malo"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-4"
+  },
+  {
+    "text": "Quel roi de France fut le dernier à être sacré à la cathédrale de Reims, en 1825 ?",
+    "answers": [
+      "Louis XVIII",
+      "Charles X",
+      "Louis-Philippe Ier",
+      "Louis XVI"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-5"
+  },
+  {
+    "text": "En quelle année le Palais Garnier, à Paris, a-t-il été inauguré ?",
+    "answers": [
+      "1861",
+      "1869",
+      "1875",
+      "1889"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-6"
+  },
+  {
+    "text": "Quel pape fut le premier à s'installer à Avignon, en 1309 ?",
+    "answers": [
+      "Clément V",
+      "Jean XXII",
+      "Benoît XII",
+      "Clément VI"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-7"
+  },
+  {
+    "text": "Combien de sites des fortifications de Vauban ont été inscrits au patrimoine mondial de l'UNESCO en 2008 ?",
+    "answers": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-8"
+  },
+  {
+    "text": "Quel château de la Loire possède un célèbre escalier à double révolution traditionnellement attribué à Léonard de Vinci ?",
+    "answers": [
+      "Chenonceau",
+      "Chambord",
+      "Amboise",
+      "Azay-le-Rideau"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "patrimoine",
+    "fact": "lot5-culture-fr-editorial-9"
+  },
+  {
+    "text": "Quel était le titre d'origine de La Marseillaise, composée par Rouget de Lisle en avril 1792 ?",
+    "answers": [
+      "Chant de guerre pour l'armée du Rhin",
+      "Hymne des Marseillais",
+      "Chant du départ des volontaires",
+      "Chant de la Garde nationale"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-10"
+  },
+  {
+    "text": "En quelle année le 14 juillet a-t-il été institué fête nationale française par une loi ?",
+    "answers": [
+      "1789",
+      "1870",
+      "1875",
+      "1880"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-11"
+  },
+  {
+    "text": "Quelle actrice a prêté ses traits au buste de Marianne des mairies en 1985 ?",
+    "answers": [
+      "Brigitte Bardot",
+      "Michèle Morgan",
+      "Catherine Deneuve",
+      "Isabelle Adjani"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-12"
+  },
+  {
+    "text": "Quel souverain a rétabli le drapeau tricolore comme drapeau de la France après la révolution de Juillet 1830 ?",
+    "answers": [
+      "Charles X",
+      "Louis-Philippe Ier",
+      "Louis XVIII",
+      "Napoléon III"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-13"
+  },
+  {
+    "text": "Que signifie la devise latine de Paris, « Fluctuat nec mergitur » ?",
+    "answers": [
+      "Elle domine les flots et les dompte",
+      "Elle naît des flots et y retourne",
+      "Elle règne sur le fleuve et sur la mer",
+      "Elle est battue par les flots, mais ne sombre pas"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-14"
+  },
+  {
+    "text": "À quelle date la Constitution de la Ve République a-t-elle été promulguée ?",
+    "answers": [
+      "4 octobre 1958",
+      "28 septembre 1958",
+      "1er juin 1958",
+      "13 mai 1958"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-15"
+  },
+  {
+    "text": "Quel article de la Constitution de 1958 permet au président de la République de prendre les mesures exigées par les circonstances lorsque les institutions de la République sont menacées d'une manière grave et immédiate ?",
+    "answers": [
+      "L'article 5",
+      "L'article 12",
+      "L'article 16",
+      "L'article 49"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-16"
+  },
+  {
+    "text": "Dans quel palais parisien siège le Conseil constitutionnel ?",
+    "answers": [
+      "Le Palais Bourbon",
+      "Le Palais-Royal",
+      "Le Palais du Luxembourg",
+      "Le Palais de l'Élysée"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "symboles",
+    "fact": "lot5-culture-fr-editorial-17"
+  },
+  {
+    "text": "Quel cuisinier a publié « Le Guide culinaire » en 1903, ouvrage de référence de la cuisine classique française ?",
+    "answers": [
+      "Marie-Antoine Carême",
+      "Auguste Escoffier",
+      "Paul Bocuse",
+      "Fernand Point"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-18"
+  },
+  {
+    "text": "Quel cuisinier du début du XIXe siècle, auteur de « L'Art de la cuisine française », a notamment travaillé pour Talleyrand ?",
+    "answers": [
+      "Marie-Antoine Carême",
+      "Auguste Escoffier",
+      "François Vatel",
+      "Guillaume Tirel dit Taillevent"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-19"
+  },
+  {
+    "text": "En quelle année le repas gastronomique des Français a-t-il été inscrit au patrimoine culturel immatériel de l'UNESCO ?",
+    "answers": [
+      "2005",
+      "2008",
+      "2010",
+      "2013"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-20"
+  },
+  {
+    "text": "Quelle ville de l'Aude se présente comme la « capitale mondiale du cassoulet » ?",
+    "answers": [
+      "Carcassonne",
+      "Narbonne",
+      "Limoux",
+      "Castelnaudary"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-21"
+  },
+  {
+    "text": "Quelle durée minimale de vieillissement au total, avant commercialisation, l'appellation Champagne impose-t-elle à un champagne non millésimé ?",
+    "answers": [
+      "9 mois",
+      "15 mois",
+      "24 mois",
+      "36 mois"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-22"
+  },
+  {
+    "text": "Quelle ville du Nord est célèbre pour ses bêtises, des bonbons à la menthe ?",
+    "answers": [
+      "Cambrai",
+      "Valenciennes",
+      "Douai",
+      "Arras"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-23"
+  },
+  {
+    "text": "Dans quel département se trouve le village de Chavignol, qui a donné son nom à un fromage de chèvre AOP ?",
+    "answers": [
+      "L'Indre",
+      "Le Loir-et-Cher",
+      "Le Cher",
+      "La Nièvre"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-24"
+  },
+  {
+    "text": "Quelle pâtisserie en forme de couronne, garnie de crème pralinée, rend hommage à une course cycliste ?",
+    "answers": [
+      "Le Saint-Honoré",
+      "La religieuse",
+      "Le mille-feuille",
+      "Le Paris-Brest"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-25"
+  },
+  {
+    "text": "En quelle année le premier Guide Michelin a-t-il été publié ?",
+    "answers": [
+      "1889",
+      "1900",
+      "1910",
+      "1926"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "gastronomie",
+    "fact": "lot5-culture-fr-editorial-26"
+  },
+  {
+    "text": "Quel éditeur a publié la première édition des « Fleurs du mal » de Baudelaire, en 1857 ?",
+    "answers": [
+      "Michel Lévy",
+      "Pierre-Jules Hetzel",
+      "Louis Hachette",
+      "Auguste Poulet-Malassis"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-27"
+  },
+  {
+    "text": "Quel est le véritable nom de l'écrivain Stendhal ?",
+    "answers": [
+      "Henri Bayle",
+      "Henri Brulard",
+      "Henri Beyle",
+      "Julien Sorel"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-28"
+  },
+  {
+    "text": "Quel écrivain a obtenu le prix Goncourt en 1919, devant « Les Croix de bois » de Roland Dorgelès ?",
+    "answers": [
+      "Marcel Proust",
+      "André Gide",
+      "Colette",
+      "Paul Morand"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-29"
+  },
+  {
+    "text": "Quel poète français fut le premier lauréat du prix Nobel de littérature, en 1901 ?",
+    "answers": [
+      "Frédéric Mistral",
+      "Sully Prudhomme",
+      "Romain Rolland",
+      "Anatole France"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-30"
+  },
+  {
+    "text": "Quelle écrivaine est devenue en 1980 la première femme élue à l'Académie française ?",
+    "answers": [
+      "Simone de Beauvoir",
+      "Colette",
+      "Françoise Sagan",
+      "Marguerite Yourcenar"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-31"
+  },
+  {
+    "text": "Quel moraliste du XVIIe siècle est l'auteur des « Caractères », publiés en 1688 ?",
+    "answers": [
+      "Jean de La Bruyère",
+      "François de La Rochefoucauld",
+      "Blaise Pascal",
+      "Jacques-Bénigne Bossuet"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-32"
+  },
+  {
+    "text": "Quel recueil de poèmes de Victor Hugo, publié en 1853 pendant son exil, attaque violemment Napoléon III ?",
+    "answers": [
+      "Les Contemplations",
+      "Les Châtiments",
+      "Les Orientales",
+      "La Légende des siècles"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-33"
+  },
+  {
+    "text": "Quelle pièce de Beaumarchais, créée en 1784, est à l'origine du livret d'un opéra de Mozart ?",
+    "answers": [
+      "Le Barbier de Séville",
+      "La Mère coupable",
+      "Tarare",
+      "Le Mariage de Figaro"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "lettres",
+    "fact": "lot5-culture-fr-editorial-34"
+  },
+  {
+    "text": "Dans quelle ville se tient, le premier week-end de septembre, une braderie célèbre pour ses montagnes de moules ?",
+    "answers": [
+      "Lille",
+      "Roubaix",
+      "Amiens",
+      "Arras"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-35"
+  },
+  {
+    "text": "Quelle ville de la Côte d'Azur organise chaque hiver la Fête du citron, avec des chars et sculptures en agrumes ?",
+    "answers": [
+      "Nice",
+      "Cannes",
+      "Menton",
+      "Grasse"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-36"
+  },
+  {
+    "text": "Dans quelle commune du Finistère se tient le festival des Vieilles Charrues ?",
+    "answers": [
+      "Quimperlé",
+      "Carhaix-Plouguer",
+      "Morlaix",
+      "Douarnenez"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-37"
+  },
+  {
+    "text": "Quelle ville bretonne accueille chaque mois d'août le Festival interceltique ?",
+    "answers": [
+      "Brest",
+      "Vannes",
+      "Rennes",
+      "Lorient"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-38"
+  },
+  {
+    "text": "Quel jour le beaujolais nouveau peut-il être commercialisé, selon la règle en vigueur depuis 1985 ?",
+    "answers": [
+      "Le 1er novembre",
+      "Le 11 novembre",
+      "Le troisième jeudi de novembre",
+      "Le dernier vendredi d'octobre"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-39"
+  },
+  {
+    "text": "Quelles couleurs dominent dans la tenue traditionnelle des festayres aux fêtes de Bayonne ?",
+    "answers": [
+      "Blanc et rouge",
+      "Bleu et jaune",
+      "Noir et blanc",
+      "Vert et rouge"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-40"
+  },
+  {
+    "text": "Quelle ville provençale, située sur le Rhône face à Beaucaire, célèbre chaque année par une fête traditionnelle la légende d'un monstre dompté par sainte Marthe ?",
+    "answers": [
+      "Arles",
+      "Tarascon",
+      "Avignon",
+      "Nîmes"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-41"
+  },
+  {
+    "text": "Quel instrument accompagne traditionnellement le galoubet dans la musique provençale ?",
+    "answers": [
+      "La vielle à roue",
+      "La cabrette",
+      "Le biniou",
+      "Le tambourin"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "traditions",
+    "fact": "lot5-culture-fr-editorial-42"
+  },
+  {
+    "text": "Quel texte de 842, par lequel Louis le Germanique et Charles le Chauve scellent leur alliance, est considéré comme le premier document officiel rédigé en langue romane, ancêtre du français ?",
+    "answers": [
+      "La Cantilène de sainte Eulalie",
+      "Les Serments de Strasbourg",
+      "La Chanson de Roland",
+      "Le Roman de Renart"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-43"
+  },
+  {
+    "text": "Quelle ordonnance de François Ier, en 1539, impose l'usage du français dans les actes de justice et d'administration ?",
+    "answers": [
+      "L'ordonnance de Blois",
+      "L'édit de Nantes",
+      "L'ordonnance de Villers-Cotterêts",
+      "L'ordonnance de Moulins"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-44"
+  },
+  {
+    "text": "En quelle année a paru la première édition du Dictionnaire de l'Académie française ?",
+    "answers": [
+      "1694",
+      "1635",
+      "1762",
+      "1835"
+    ],
+    "correct": 0,
+    "difficulty": "expert",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-45"
+  },
+  {
+    "text": "Quelle figure de style consiste à dire le moins pour suggérer le plus, comme dans « Va, je ne te hais point » ?",
+    "answers": [
+      "L'hyperbole",
+      "L'antiphrase",
+      "L'euphémisme",
+      "La litote"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-46"
+  },
+  {
+    "text": "Quel linguiste suisse est l'auteur du « Cours de linguistique générale », publié en 1916 ?",
+    "answers": [
+      "Roman Jakobson",
+      "Ferdinand de Saussure",
+      "Émile Benveniste",
+      "André Martinet"
+    ],
+    "correct": 1,
+    "difficulty": "hard",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-47"
+  },
+  {
+    "text": "De quelle langue le mot français « bijou » est-il emprunté ?",
+    "answers": [
+      "L'occitan",
+      "Le basque",
+      "Le breton",
+      "Le flamand"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-48"
+  },
+  {
+    "text": "Comment appelle-t-on le jeu de langage qui consiste à permuter des sons dans une phrase pour en obtenir une autre, souvent grivoise ?",
+    "answers": [
+      "La contrepèterie",
+      "Le calembour",
+      "La paronomase",
+      "L'antonomase"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-49"
+  },
+  {
+    "text": "Quel ministre de la Culture donne son nom à la loi du 4 août 1994 relative à l'emploi de la langue française ?",
+    "answers": [
+      "Jack Lang",
+      "François Léotard",
+      "Catherine Trautmann",
+      "Jacques Toubon"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "langue",
+    "fact": "lot5-culture-fr-editorial-50"
+  },
+  {
+    "text": "Quel peintre a présenté « Le Déjeuner sur l'herbe » au Salon des refusés de 1863 ?",
+    "answers": [
+      "Claude Monet",
+      "Gustave Courbet",
+      "Édouard Manet",
+      "Pierre-Auguste Renoir"
+    ],
+    "correct": 2,
+    "difficulty": "hard",
+    "angle": "arts",
+    "fact": "lot5-culture-fr-editorial-51"
+  },
+  {
+    "text": "Quel compositeur a écrit la « Symphonie fantastique », créée en 1830 ?",
+    "answers": [
+      "Hector Berlioz",
+      "Charles Gounod",
+      "Georges Bizet",
+      "Camille Saint-Saëns"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "arts",
+    "fact": "lot5-culture-fr-editorial-52"
+  },
+  {
+    "text": "Quel réalisateur a tourné « À bout de souffle », sorti en 1960 ?",
+    "answers": [
+      "François Truffaut",
+      "Claude Chabrol",
+      "Éric Rohmer",
+      "Jean-Luc Godard"
+    ],
+    "correct": 3,
+    "difficulty": "hard",
+    "angle": "arts",
+    "fact": "lot5-culture-fr-editorial-53"
+  },
+  {
+    "text": "Quel architecte a conçu la Villa Savoye, à Poissy, construite entre 1928 et 1931 ?",
+    "answers": [
+      "Auguste Perret",
+      "Robert Mallet-Stevens",
+      "Le Corbusier",
+      "Hector Guimard"
+    ],
+    "correct": 2,
+    "difficulty": "expert",
+    "angle": "arts",
+    "fact": "lot5-culture-fr-editorial-54"
+  },
+  {
+    "text": "Dans quel musée parisien les grands Nymphéas de Monet sont-ils présentés dans deux salles ovales ?",
+    "answers": [
+      "Le musée de l'Orangerie",
+      "Le musée d'Orsay",
+      "Le musée Marmottan Monet",
+      "Le musée Rodin"
+    ],
+    "correct": 0,
+    "difficulty": "hard",
+    "angle": "arts",
+    "fact": "lot5-culture-fr-editorial-55"
+  },
+  {
+    "text": "Quel compositeur a écrit l'opéra « Pelléas et Mélisande », créé à l'Opéra-Comique en 1902 ?",
+    "answers": [
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Gabriel Fauré",
+      "Camille Saint-Saëns"
+    ],
+    "correct": 1,
+    "difficulty": "expert",
+    "angle": "arts",
+    "fact": "lot5-culture-fr-editorial-56"
+  },
+  {
+    "text": "Quel réalisateur est l'auteur des « Enfants du paradis », film sorti en 1945 ?",
+    "answers": [
+      "Jean Renoir",
+      "René Clair",
+      "Jean Cocteau",
+      "Marcel Carné"
+    ],
+    "correct": 3,
+    "difficulty": "expert",
+    "angle": "arts",
+    "fact": "lot5-culture-fr-editorial-57"
   }
 ]
